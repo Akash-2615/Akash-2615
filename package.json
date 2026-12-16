@@ -1,0 +1,27 @@
+{
+  "name": "akash-2615",
+  "version": "1.0.0",
+  "description": "GitHub profile README animated SVG cards",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akash-2615/Akash-2615.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Akash-2615/Akash-2615/issues"
+  },
+  "homepage": "https://github.com/Akash-2615/Akash-2615#readme",
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}
