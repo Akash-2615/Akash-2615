@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
-  <img alt="AKASH S — AI Engineer &amp; Researcher — Multi-Agent Systems, 6G/O-RAN &amp; Industrial ML" src="profile/cards/header-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="name-matrix-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="name-matrix-light.svg" />
+  <img alt="AKASH S" src="name-matrix-dark.svg" width="100%" />
 </picture>
 
 <picture>
