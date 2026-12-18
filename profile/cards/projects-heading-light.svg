@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="72" viewBox="0 0 1280 72" role="img" aria-label="Featured Projects">
-  <title>Featured Projects</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="72" viewBox="0 0 1280 72" role="img" aria-label="Master Project Directory">
+  <title>Master Project Directory</title>
   <style>
     
     @font-face {
@@ -44,7 +44,7 @@
   <rect class="card-bg" x="1" y="1" width="1278" height="70" rx="12"/>
   
     <rect x="32" y="29" width="14" height="14" rx="2.5" fill="#9A0B10"/>
-    <text class="text-main" x="56" y="42" font-size="18" font-weight="700">FEATURED PROJECTS</text>
+    <text class="text-main" x="56" y="42" font-size="18" font-weight="700">MASTER PROJECT DIRECTORY (18 SYSTEMS)</text>
     <rect class="hd-sq" x="1110" y="28" width="14" height="14" rx="2.5" fill="#F7C6BF" style="animation-delay:0.00s"/><rect class="hd-sq" x="1128" y="28" width="14" height="14" rx="2.5" fill="#F08A80" style="animation-delay:0.08s"/><rect class="hd-sq" x="1146" y="28" width="14" height="14" rx="2.5" fill="#E1141A" style="animation-delay:0.16s"/><rect class="hd-sq" x="1164" y="28" width="14" height="14" rx="2.5" fill="#9A0B10" style="animation-delay:0.24s"/><rect class="hd-sq" x="1182" y="28" width="14" height="14" rx="2.5" fill="#F7C6BF" style="animation-delay:0.32s"/><rect class="hd-sq" x="1200" y="28" width="14" height="14" rx="2.5" fill="#F08A80" style="animation-delay:0.40s"/><rect class="hd-sq" x="1218" y="28" width="14" height="14" rx="2.5" fill="#E1141A" style="animation-delay:0.48s"/><rect class="hd-sq" x="1236" y="28" width="14" height="14" rx="2.5" fill="#9A0B10" style="animation-delay:0.56s"/>
   
 </svg>

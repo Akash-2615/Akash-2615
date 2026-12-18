@@ -60,7 +60,7 @@
     
     <line x1="28" y1="282" x2="602" y2="282" stroke="#EAD3CC" stroke-width="1"/>
     <rect class="drop-block" x="90" y="259" width="36" height="15" rx="3" fill="#F7C6BF" style="animation-delay:0.00s"/><rect class="drop-block" x="90" y="240" width="36" height="15" rx="3" fill="#F7C6BF" style="animation-delay:0.06s"/><rect class="drop-block" x="90" y="221" width="36" height="15" rx="3" fill="#F08A80" style="animation-delay:0.12s"/><rect class="drop-block" x="90" y="202" width="36" height="15" rx="3" fill="#F08A80" style="animation-delay:0.18s"/><rect class="drop-block" x="90" y="183" width="36" height="15" rx="3" fill="#F08A80" style="animation-delay:0.24s"/><rect class="drop-block" x="90" y="164" width="36" height="15" rx="3" fill="#E1141A" style="animation-delay:0.30s"/><rect class="drop-block" x="90" y="145" width="36" height="15" rx="3" fill="#E1141A" style="animation-delay:0.36s"/><rect class="drop-block" x="90" y="126" width="36" height="15" rx="3" fill="#E1141A" style="animation-delay:0.42s"/><rect class="drop-block" x="90" y="107" width="36" height="15" rx="3" fill="#9A0B10" style="animation-delay:0.48s"/><rect class="drop-block" x="90" y="88" width="36" height="15" rx="3" fill="#9A0B10" style="animation-delay:0.54s"/><rect class="drop-block" x="90" y="69" width="36" height="15" rx="3" fill="#9A0B10" style="animation-delay:0.60s"/>
-      <text class="num-pop text-main" x="108" y="59" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.71s">311</text>
+      <text class="num-pop text-main" x="108" y="59" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.71s">312</text>
       <text class="text-sec" x="108" y="302" font-size="13" text-anchor="middle">Commits</text>
     <rect class="drop-block" x="194" y="259" width="36" height="15" rx="3" fill="#F7C6BF" style="animation-delay:0.18s"/>
       <text class="num-pop text-main" x="212" y="249" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.29s">1</text>
@@ -72,7 +72,7 @@
       <text class="num-pop text-main" x="420" y="173" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.89s">12</text>
       <text class="text-sec" x="420" y="302" font-size="13" text-anchor="middle">Stars</text>
     <rect class="drop-block" x="506" y="259" width="36" height="15" rx="3" fill="#F7C6BF" style="animation-delay:0.72s"/><rect class="drop-block" x="506" y="240" width="36" height="15" rx="3" fill="#F7C6BF" style="animation-delay:0.78s"/><rect class="drop-block" x="506" y="221" width="36" height="15" rx="3" fill="#F08A80" style="animation-delay:0.84s"/><rect class="drop-block" x="506" y="202" width="36" height="15" rx="3" fill="#F08A80" style="animation-delay:0.90s"/><rect class="drop-block" x="506" y="183" width="36" height="15" rx="3" fill="#F08A80" style="animation-delay:0.96s"/><rect class="drop-block" x="506" y="164" width="36" height="15" rx="3" fill="#E1141A" style="animation-delay:1.02s"/><rect class="drop-block" x="506" y="145" width="36" height="15" rx="3" fill="#E1141A" style="animation-delay:1.08s"/>
-      <text class="num-pop text-main" x="524" y="135" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:1.19s">39</text>
+      <text class="num-pop text-main" x="524" y="135" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:1.19s">48</text>
       <text class="text-sec" x="524" y="302" font-size="13" text-anchor="middle">Repos</text>
     
   

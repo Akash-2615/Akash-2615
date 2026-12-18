@@ -60,18 +60,18 @@
     
       <g class="commit-row" style="animation-delay:0.00s">
         <rect x="50" y="81" width="12" height="12" rx="2.5" fill="#9A0B10"/>
-        <text x="84" y="92" font-size="15" font-weight="700" fill="#E1141A" font-family="'JetBrains Mono', monospace">2e2e524</text>
+        <text x="84" y="92" font-size="15" font-weight="700" fill="#E1141A" font-family="'JetBrains Mono', monospace">1a6b1ed</text>
         <rect x="174" y="76" width="136" height="22" rx="4" fill="#F7C6BF" stroke="#E1141A" stroke-width="1"/>
          <text class="text-main" x="182" y="91" font-size="13" font-weight="700">(HEAD -&gt; main)</text>
-        <text class="text-main" x="324" y="92" font-size="15" font-weight="400">feat: building ArchitectAI 19-agent debate &amp; SENTINEX industrial ML</text>
+        <text class="text-main" x="324" y="92" font-size="15" font-weight="400">feat: building ArchitectAI 19-agent debate, VYRON &amp; SENTINEX industrial ML</text>
         <text class="text-sec" x="1238" y="92" font-size="13" text-anchor="end">today</text>
       </g>
     
       <g class="commit-row" style="animation-delay:0.35s">
         <rect x="50" y="139" width="12" height="12" rx="2.5" fill="#E1141A"/>
-        <text x="84" y="150" font-size="15" font-weight="700" fill="#E1141A" font-family="'JetBrains Mono', monospace">befca5d</text>
+        <text x="84" y="150" font-size="15" font-weight="700" fill="#E1141A" font-family="'JetBrains Mono', monospace">953b9f2</text>
         
-        <text class="text-main" x="174" y="150" font-size="15" font-weight="400">docs: researching 6G SAGIN digital twins, O-RAN DRL &amp; Neural ODEs</text>
+        <text class="text-main" x="174" y="150" font-size="15" font-weight="400">docs: researching 6G SAGIN digital twins, O-RAN DRL &amp; Secure RAG defense</text>
         <text class="text-sec" x="1238" y="150" font-size="13" text-anchor="end">this week</text>
       </g>
     

@@ -6,11 +6,11 @@
   "photo": "profile/avatar.png",
   "about": [
     {
-      "message": "feat: building ArchitectAI 19-agent debate & SENTINEX industrial ML",
+      "message": "feat: building ArchitectAI 19-agent debate, VYRON & SENTINEX industrial ML",
       "date": "today"
     },
     {
-      "message": "docs: researching 6G SAGIN digital twins, O-RAN DRL & Neural ODEs",
+      "message": "docs: researching 6G SAGIN digital twins, O-RAN DRL & Secure RAG defense",
       "date": "this week"
     },
     {
@@ -40,38 +40,198 @@
     { "name": "Gemini", "icon": "siGooglegemini" },
     { "name": "Supabase", "icon": "siSupabase" }
   ],
-  "projects": [
+  "projectCategories": [
     {
-      "name": "Architect-AI",
-      "url": "https://github.com/Akash-2615/Architect-AI",
-      "description": "Real-time 19-agent LLM swarm that debates, critiques, and synthesises software architectures via SSE.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["Multi-Agent", "FastAPI", "Claude"]
+      "id": "agentic-ai",
+      "title": "AGENTIC AI & LLM REASONING",
+      "projects": [
+        {
+          "name": "ArchitectAI",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/Architect-AI",
+          "description": "19-agent AI debate engine with devil's advocate critique, cost/carbon scoring, cross-voting, and PDF/DOCX export.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["Multi-Agent", "LLMs", "SSE"]
+        },
+        {
+          "name": "Graph of Thoughts",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/Graph-of-Thoughts",
+          "description": "Hand-built DAG reasoning engine where LLM steps score intermediate thoughts and merge partial answers live.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["GoT", "DAG Reasoning", "SSE"]
+        },
+        {
+          "name": "Nebula Mail",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/nebula-mail",
+          "description": "Local-first AI Gmail assistant that searches threads, drafts replies, and enforces human confirmation before sending.",
+          "language": "TypeScript",
+          "languageColor": "#3178C6",
+          "tags": ["Gmail API", "Tool-Calling", "Next.js"]
+        },
+        {
+          "name": "Stepwise AI",
+          "tier": "FEATURED",
+          "url": "https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-",
+          "description": "Goal-oriented planning agent decomposing high-level objectives into ordered sub-tasks with state tracking.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["AI Agents", "Task Planning", "LLMs"]
+        }
+      ]
     },
     {
-      "name": "SENTINEX",
-      "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-      "description": "Physics-ML hybrid monitoring 42 diesel engine sensors with SHAP XAI, Federated Learning & 3D Digital Twin.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["XGBoost", "SHAP", "Three.js"]
+      "id": "research-networks-security",
+      "title": "RESEARCH · AUTONOMOUS NETWORKS, GNNs & SECURITY",
+      "projects": [
+        {
+          "name": "6G SAGIN AI Command Center",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
+          "description": "Real-time 6G Digital Twin for LEO/HAP/ground links using CNN-Transformer, GA-NAS, MAML, SAC, and PSO+JPTA.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["Research", "6G Digital Twin", "Deep RL"]
+        },
+        {
+          "name": "5G O-RAN Federated DRL",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/O-RAN_ARCHITECTURE",
+          "description": "Decentralized Multi-Agent Federated DRL on O-RAN Near-RT RIC xApps allocating PRBs across 10 ms TTI slices.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["Research", "5G O-RAN", "Federated RL"]
+        },
+        {
+          "name": "Secure RAG Agent",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/SECURE-RAG-AGENT",
+          "description": "Security-hardened RAG agent defending against indirect prompt injection via XML isolation and policy gates.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["Research", "RAG Security", "Policy Gate"]
+        },
+        {
+          "name": "DiffPool-3D-Lens",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/DiffPool-3D-Lens",
+          "description": "Differentiable graph pooling learning soft cluster assignments across stacked GNN layers with 3D visualization.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["GNN", "DiffPool", "3D Viz"]
+        }
+      ]
     },
     {
-      "name": "Forensic_Financial_Suite",
-      "url": "https://github.com/Akash-2615/Forensic_Financial_Suite",
-      "description": "Longitudinal dual-lane RAG auditor analysing 10+ years of SEC filings for anomalies and promise tracking.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["RAG", "Qdrant", "Claude"]
+      "id": "computer-vision",
+      "title": "COMPUTER VISION & GENERATIVE VISION",
+      "projects": [
+        {
+          "name": "VYRON: Face Tracker",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/VYRON",
+          "description": "Real-time AI visitor counter combining YOLOv8-face, ByteTrack-lite, and ArcFace 512-d re-identification.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["YOLOv8", "ArcFace", "Re-ID"]
+        },
+        {
+          "name": "CineGuard AI",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/cineguard-ai",
+          "description": "Cinema anti-piracy PoC detecting phone recording via YOLOv8 Pose keypoints and WebSocket incident alerts.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["YOLO Pose", "Anti-Piracy", "MJPEG"]
+        },
+        {
+          "name": "Deepfake Detector",
+          "tier": "FEATURED",
+          "url": "https://github.com/Akash-2615/Deep_Fake_Detector",
+          "description": "Hybrid 3D CNN + ResNet + BiLSTM video forensics classifier with Streamlit inference and Gemini explanations.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["3D CNN", "ResNet", "BiLSTM"]
+        },
+        {
+          "name": "Image Colorization GAN",
+          "tier": "FEATURED",
+          "url": "https://github.com/Akash-2615/Automatic_Image_Colourization",
+          "description": "Conditional GAN in CIE LAB space predicting AB chrominance via ResNet34 Attention U-Net and PatchGAN.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["Attention U-Net", "PatchGAN", "VGG16"]
+        }
+      ]
     },
     {
-      "name": "6G-SAGIN-AI",
-      "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
-      "description": "5-stage autonomous AI digital twin for 6G Space-Air-Ground networks with MAML, SAC RL & 60 FPS WebGL.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["PyTorch", "SAC RL", "WebGL"]
+      "id": "industrial-deeplearning-bio",
+      "title": "INDUSTRIAL ML, TIME-SERIES, HEALTHCARE & OPTIMIZATION",
+      "projects": [
+        {
+          "name": "SENTINEX AI",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+          "description": "Industrial diesel engine leak detection fusing 42-sensor telemetry with physics-ML, XGBoost, and SHAP.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["Physics-ML", "XGBoost", "Digital Twin"]
+        },
+        {
+          "name": "Liquid Neural Networks",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting",
+          "description": "Continuous-time Neural ODE predicting indoor HVAC temperatures 30 min ahead (97.61% R²) via torchdiffeq.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["Neural ODE", "torchdiffeq", "HVAC"]
+        },
+        {
+          "name": "Parkinson's Speech AI",
+          "tier": "FEATURED",
+          "url": "https://github.com/Akash-2615/Parkinson_Disease_prediction",
+          "description": "Multimodal voice screening fusing 40 MFCCs and 66 telemetry features to classify 5 Hoehn & Yahr stages.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["CNN-LSTM", "MFCC", "Healthcare"]
+        },
+        {
+          "name": "Neural-Jackal-Optimizer",
+          "tier": "FEATURED",
+          "url": "https://github.com/Akash-2615/Neural-Jackal-Optimizer",
+          "description": "Nature-inspired cooperative pair-hunting metaheuristic benchmarked on feature selection against PSO and GA.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["Swarm", "Metaheuristics", "GJO"]
+        }
+      ]
+    },
+    {
+      "id": "rag-fintech",
+      "title": "RAG & EXPLAINABLE FINTECH",
+      "projects": [
+        {
+          "name": "Forensic Financial Suite",
+          "tier": "PRIORITY",
+          "url": "https://github.com/Akash-2615/Forensic_Financial_Suite",
+          "description": "Longitudinal RAG auditor ingesting 10+ years of SEC filings via dual-lane embeddings and Cohere Rerank.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["RAG", "Qdrant", "Cohere Rerank"]
+        },
+        {
+          "name": "CrediSense AI",
+          "tier": "FEATURED",
+          "url": "https://github.com/Akash-2615/CREDIT_RISK_PREDICTION",
+          "description": "Real-time credit scoring and loan eligibility engine combining ML classifiers with SHAP/LIME and GPT advisory.",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "tags": ["XAI", "SHAP/LIME", "FinTech"]
+        }
+      ]
     }
   ],
   "links": [

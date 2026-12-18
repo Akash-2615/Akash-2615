@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="Forensic_Financial_Suite">
-  <title>Forensic_Financial_Suite</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="5G O-RAN Federated DRL">
+  <title>5G O-RAN Federated DRL</title>
   <style>
     
     @font-face {
@@ -20,12 +20,12 @@
       font-family: 'JetBrains Mono', monospace;
     }
     .card-bg {
-      fill: #FBF3EC;
-      stroke: #EAD3CC;
+      fill: #140A0B;
+      stroke: #2E1A1C;
       stroke-width: 1.5;
     }
-    .text-main { fill: #1E0B0C; font-family: 'JetBrains Mono', monospace; }
-    .text-sec { fill: #7A5E5A; font-family: 'JetBrains Mono', monospace; }
+    .text-main { fill: #FBF3EC; font-family: 'JetBrains Mono', monospace; }
+    .text-sec { fill: #A98F8B; font-family: 'JetBrains Mono', monospace; }
     
     .p-sq { animation: pPop 12s infinite; transform-box: fill-box; transform-origin: center; }
     .p-body { animation: pFade 12s infinite; }
@@ -49,23 +49,27 @@
   </style>
   <rect class="card-bg" x="1" y="1" width="628" height="218" rx="12"/>
   
-    <rect class="p-sq" x="534" y="28" width="12" height="12" rx="2" fill="#F7C6BF" style="animation-delay:0.30s"/><rect class="p-sq" x="552" y="28" width="12" height="12" rx="2" fill="#F08A80" style="animation-delay:0.38s"/><rect class="p-sq" x="570" y="28" width="12" height="12" rx="2" fill="#E1141A" style="animation-delay:0.46s"/><rect class="p-sq" x="588" y="28" width="12" height="12" rx="2" fill="#9A0B10" style="animation-delay:0.54s"/>
+    <rect class="p-sq" x="534" y="28" width="12" height="12" rx="2" fill="#5A0D12" style="animation-delay:0.15s"/><rect class="p-sq" x="552" y="28" width="12" height="12" rx="2" fill="#9A1218" style="animation-delay:0.23s"/><rect class="p-sq" x="570" y="28" width="12" height="12" rx="2" fill="#E1141A" style="animation-delay:0.31s"/><rect class="p-sq" x="588" y="28" width="12" height="12" rx="2" fill="#FF5A5E" style="animation-delay:0.39s"/>
     <g class="p-body">
       <rect x="28" y="28" width="12" height="12" rx="2" fill="#E1141A"/>
-      <text class="text-main" x="48" y="40" font-size="18" font-weight="700">Forensic_Financial_Suite</text>
-      <text class="text-sec" x="28" y="84" font-size="14">Longitudinal dual-lane RAG auditor analysing 10+ years</text>
-      <text class="text-sec" x="28" y="108" font-size="14">of SEC filings for anomalies and promise tracking.</text>
+      <text class="text-main" x="48" y="40" font-size="17" font-weight="700">5G O-RAN Federated DRL</text>
+      
+    <rect x="446" y="23" width="76" height="22" rx="4" fill="#5A0D12" stroke="#E1141A" stroke-width="1"/>
+    <text class="text-main" x="484" y="38" font-size="10.5" font-weight="700" text-anchor="middle">PRIORITY</text>
+  
+      <text class="text-sec" x="28" y="84" font-size="13.5">Decentralized Multi-Agent Federated DRL on O-RAN Near-RT</text>
+      <text class="text-sec" x="28" y="108" font-size="13.5">RIC xApps allocating PRBs across 10 ms TTI slices.</text>
       <rect x="28" y="170" width="12" height="12" rx="3" fill="#3572A5"/>
       <text class="text-main" x="48" y="181" font-size="13" font-weight="700">Python</text>
       
-      <rect x="150" y="164" width="47.5" height="24" rx="4" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <text class="text-sec" x="161" y="180" font-size="12">RAG</text>
+      <rect x="158" y="164" width="80.4" height="24" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text class="text-sec" x="167" y="180" font-size="11.5">Research</text>
     
-      <rect x="207.5" y="164" width="73" height="24" rx="4" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <text class="text-sec" x="218.5" y="180" font-size="12">Qdrant</text>
+      <rect x="246.4" y="164" width="80.4" height="24" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text class="text-sec" x="255.4" y="180" font-size="11.5">5G O-RAN</text>
     
-      <rect x="290.5" y="164" width="73" height="24" rx="4" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <text class="text-sec" x="301.5" y="180" font-size="12">Claude</text>
+      <rect x="334.8" y="164" width="111.6" height="24" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text class="text-sec" x="343.8" y="180" font-size="11.5">Federated RL</text>
     
     </g>
   

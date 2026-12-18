@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="6G-SAGIN-AI">
-  <title>6G-SAGIN-AI</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="Image Colorization GAN">
+  <title>Image Colorization GAN</title>
   <style>
     
     @font-face {
@@ -52,20 +52,24 @@
     <rect class="p-sq" x="534" y="28" width="12" height="12" rx="2" fill="#5A0D12" style="animation-delay:0.45s"/><rect class="p-sq" x="552" y="28" width="12" height="12" rx="2" fill="#9A1218" style="animation-delay:0.53s"/><rect class="p-sq" x="570" y="28" width="12" height="12" rx="2" fill="#E1141A" style="animation-delay:0.61s"/><rect class="p-sq" x="588" y="28" width="12" height="12" rx="2" fill="#FF5A5E" style="animation-delay:0.69s"/>
     <g class="p-body">
       <rect x="28" y="28" width="12" height="12" rx="2" fill="#E1141A"/>
-      <text class="text-main" x="48" y="40" font-size="18" font-weight="700">6G-SAGIN-AI</text>
-      <text class="text-sec" x="28" y="84" font-size="14">5-stage autonomous AI digital twin for 6G</text>
-      <text class="text-sec" x="28" y="108" font-size="14">Space-Air-Ground networks with MAML, SAC RL &amp; 60 FPS</text>
+      <text class="text-main" x="48" y="40" font-size="17" font-weight="700">Image Colorization GAN</text>
+      
+    <rect x="446" y="23" width="76" height="22" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+    <text class="text-main" x="484" y="38" font-size="10.5" font-weight="700" text-anchor="middle">FEATURED</text>
+  
+      <text class="text-sec" x="28" y="84" font-size="13.5">Conditional GAN in CIE LAB space predicting AB</text>
+      <text class="text-sec" x="28" y="108" font-size="13.5">chrominance via ResNet34 Attention U-Net and PatchGAN.</text>
       <rect x="28" y="170" width="12" height="12" rx="3" fill="#3572A5"/>
       <text class="text-main" x="48" y="181" font-size="13" font-weight="700">Python</text>
       
-      <rect x="150" y="164" width="81.5" height="24" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text class="text-sec" x="161" y="180" font-size="12">PyTorch</text>
+      <rect x="158" y="164" width="135" height="24" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text class="text-sec" x="167" y="180" font-size="11.5">Attention U-Net</text>
     
-      <rect x="241.5" y="164" width="73" height="24" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text class="text-sec" x="252.5" y="180" font-size="12">SAC RL</text>
+      <rect x="301" y="164" width="80.4" height="24" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text class="text-sec" x="310" y="180" font-size="11.5">PatchGAN</text>
     
-      <rect x="324.5" y="164" width="64.5" height="24" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text class="text-sec" x="335.5" y="180" font-size="12">WebGL</text>
+      <rect x="389.4" y="164" width="57" height="24" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text class="text-sec" x="398.4" y="180" font-size="11.5">VGG16</text>
     
     </g>
   

@@ -881,10 +881,10 @@ async function renderStreak(data, palette, mode, fontRegBuf, fontBoldBuf) {
 }
 
 // 7a. PROJECTS HEADING CARD (1280x72)
-async function renderProjectsHeading(palette, mode, fontRegBuf, fontBoldBuf) {
+async function renderProjectsHeading(totalCount, palette, mode, fontRegBuf, fontBoldBuf) {
   const width = 1280;
   const height = 72;
-  const text = 'FEATURED PROJECTS';
+  const text = `MASTER PROJECT DIRECTORY (${totalCount} SYSTEMS)`;
   const fontCss = await buildFontFaceCss(text, fontRegBuf, fontBoldBuf);
 
   let squares = '';
@@ -905,36 +905,75 @@ async function renderProjectsHeading(palette, mode, fontRegBuf, fontBoldBuf) {
 
   const body = `
     <rect x="32" y="29" width="14" height="14" rx="2.5" fill="${palette.squares[4]}"/>
-    <text class="text-main" x="56" y="42" font-size="18" font-weight="700">${text}</text>
+    <text class="text-main" x="56" y="42" font-size="18" font-weight="700">${escapeXml(text)}</text>
     ${squares}
   `;
 
-  return wrapSvg({ width, height, palette, fontCss, extraCss, body, title: 'Featured Projects' });
+  return wrapSvg({ width, height, palette, fontCss, extraCss, body, title: 'Master Project Directory' });
 }
 
-// 7b. PROJECT CARD (630x220)
+// 7b. CATEGORY HEADING CARD (1280x58)
+async function renderCategoryHeading(cat, idx, palette, mode, fontRegBuf, fontBoldBuf) {
+  const width = 1280;
+  const height = 58;
+  const label = `${cat.title} (${cat.projects.length})`;
+  const fontCss = await buildFontFaceCss(label, fontRegBuf, fontBoldBuf);
+
+  let squares = '';
+  for (let i = 0; i < 5; i++) {
+    const delay = (idx * 0.1 + i * 0.07).toFixed(2);
+    squares += `<rect class="cat-sq" x="${width - 118 + i * 16}" y="23" width="11" height="11" rx="2" fill="${palette.squares[Math.min(4, i + 1)]}" style="animation-delay:${delay}s"/>`;
+  }
+
+  const extraCss = `
+    .cat-sq { animation: catPop 12s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes catPop {
+      0%, 2% { opacity: 0; transform: scale(0.3); }
+      14%, 86% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.3); }
+    }
+  `;
+
+  const body = `
+    <rect x="32" y="23" width="12" height="12" rx="2" fill="${palette.squares[3]}"/>
+    <text class="text-sec" x="52" y="34" font-size="14" font-weight="700">${escapeXml(label)}</text>
+    ${squares}
+  `;
+
+  return wrapSvg({ width, height, palette, fontCss, extraCss, body, title: cat.title });
+}
+
+// 7c. PROJECT CARD (630x220)
 async function renderProject(proj, idx, palette, mode, fontRegBuf, fontBoldBuf) {
   const width = 630;
   const height = 220;
   const descLines = wrapText(proj.description, 56).slice(0, 2);
-  let textPool = proj.name + descLines.join('') + proj.language + (proj.tags || []).join('');
+  const tierLabel = proj.tier === 'PRIORITY' ? 'PRIORITY' : 'FEATURED';
+  let textPool = proj.name + descLines.join('') + proj.language + tierLabel + (proj.tags || []).join('');
 
   let tagsSvg = '';
-  let tagX = 150;
+  let tagX = 158;
   for (const tag of (proj.tags || []).slice(0, 3)) {
-    const tw = tag.length * 8.5 + 22;
+    const tw = tag.length * 7.8 + 18;
     tagsSvg += `
       <rect x="${tagX}" y="164" width="${tw}" height="24" rx="4" fill="${palette.squares[0]}" stroke="${palette.border}" stroke-width="1"/>
-      <text class="text-sec" x="${tagX + 11}" y="180" font-size="12">${escapeXml(tag)}</text>
+      <text class="text-sec" x="${tagX + 9}" y="180" font-size="11.5">${escapeXml(tag)}</text>
     `;
-    tagX += tw + 10;
+    tagX += tw + 8;
   }
 
   let cornerSquares = '';
   for (let i = 0; i < 4; i++) {
-    const delay = (idx * 0.15 + i * 0.08).toFixed(2);
+    const delay = ((idx % 4) * 0.15 + i * 0.08).toFixed(2);
     cornerSquares += `<rect class="p-sq" x="${width - 96 + i * 18}" y="28" width="12" height="12" rx="2" fill="${palette.squares[i + 1]}" style="animation-delay:${delay}s"/>`;
   }
+
+  const tierFill = proj.tier === 'PRIORITY' ? palette.squares[1] : palette.squares[0];
+  const tierStroke = proj.tier === 'PRIORITY' ? palette.squares[3] : palette.border;
+  const tierBadge = `
+    <rect x="${width - 184}" y="23" width="76" height="22" rx="4" fill="${tierFill}" stroke="${tierStroke}" stroke-width="1"/>
+    <text class="text-main" x="${width - 146}" y="38" font-size="10.5" font-weight="700" text-anchor="middle">${tierLabel}</text>
+  `;
 
   const fontCss = await buildFontFaceCss(textPool, fontRegBuf, fontBoldBuf);
   const extraCss = `
@@ -956,9 +995,10 @@ async function renderProject(proj, idx, palette, mode, fontRegBuf, fontBoldBuf) 
     ${cornerSquares}
     <g class="p-body">
       <rect x="28" y="28" width="12" height="12" rx="2" fill="${palette.squares[3]}"/>
-      <text class="text-main" x="48" y="40" font-size="18" font-weight="700">${escapeXml(proj.name)}</text>
-      <text class="text-sec" x="28" y="84" font-size="14">${escapeXml(descLines[0] || '')}</text>
-      <text class="text-sec" x="28" y="108" font-size="14">${escapeXml(descLines[1] || '')}</text>
+      <text class="text-main" x="48" y="40" font-size="17" font-weight="700">${escapeXml(proj.name)}</text>
+      ${tierBadge}
+      <text class="text-sec" x="28" y="84" font-size="13.5">${escapeXml(descLines[0] || '')}</text>
+      <text class="text-sec" x="28" y="108" font-size="13.5">${escapeXml(descLines[1] || '')}</text>
       <rect x="28" y="170" width="12" height="12" rx="3" fill="${proj.languageColor || palette.squares[3]}"/>
       <text class="text-main" x="48" y="181" font-size="13" font-weight="700">${escapeXml(proj.language)}</text>
       ${tagsSvg}
@@ -1047,16 +1087,30 @@ function pictureTag(name, alt, widthAttr) {
 </picture>`;
 }
 
+function getCategories(config) {
+  if (Array.isArray(config.projectCategories) && config.projectCategories.length > 0) {
+    return config.projectCategories;
+  }
+  return [{ id: 'featured', title: 'FEATURED PROJECTS', projects: config.projects || [] }];
+}
+
 function buildReadme(config) {
-  const projPairs = [];
-  for (let i = 0; i < config.projects.length; i += 2) {
-    const left = config.projects[i];
-    const right = config.projects[i + 1];
-    const leftHtml = `<a href="${escapeXml(left.url)}">${pictureTag(`project-${i}`, `${left.name} — ${left.description}`, '49%')}</a>`;
-    const rightHtml = right
-      ? `<a href="${escapeXml(right.url)}">${pictureTag(`project-${i + 1}`, `${right.name} — ${right.description}`, '49%')}</a>`
-      : '';
-    projPairs.push(`<p align="center">\n${leftHtml}\n${rightHtml}\n</p>`);
+  const categories = getCategories(config);
+  const categoryBlocks = [];
+
+  for (const cat of categories) {
+    const heading = pictureTag(`projects-cat-${cat.id}`, cat.title, '100%');
+    const pairs = [];
+    for (let i = 0; i < cat.projects.length; i += 2) {
+      const left = cat.projects[i];
+      const right = cat.projects[i + 1];
+      const leftHtml = `<a href="${escapeXml(left.url)}">${pictureTag(`project-${cat.id}-${i}`, `${left.name} — ${left.description}`, '49%')}</a>`;
+      const rightHtml = right
+        ? `<a href="${escapeXml(right.url)}">${pictureTag(`project-${cat.id}-${i + 1}`, `${right.name} — ${right.description}`, '49%')}</a>`
+        : '';
+      pairs.push(`<p align="center">\n${leftHtml}\n${rightHtml}\n</p>`);
+    }
+    categoryBlocks.push(`${heading}\n\n${pairs.join('\n\n')}`);
   }
 
   const linkHtml = config.links
@@ -1078,9 +1132,9 @@ ${pictureTag('languages', `${config.username} Languages Breakdown`, '49%')}
 
 ${pictureTag('streak', `${config.username} Contribution Streak`, '100%')}
 
-${pictureTag('projects-heading', 'Featured Projects', '100%')}
+${pictureTag('projects-heading', 'Master Project Directory', '100%')}
 
-${projPairs.join('\n\n')}
+${categoryBlocks.join('\n\n')}
 
 <p align="center">
 ${linkHtml}
@@ -1092,8 +1146,97 @@ ${pictureTag('footer', 'git push origin main — Everything up-to-date', '100%')
 `;
 }
 
+function buildPreviewHtml(config) {
+  const categories = getCategories(config);
+  const renderModeHtml = (mode) => {
+    const catHtml = categories
+      .map((cat) => {
+        const pairs = [];
+        for (let i = 0; i < cat.projects.length; i += 2) {
+          const left = cat.projects[i];
+          const right = cat.projects[i + 1];
+          const lTag = `<a href="${escapeXml(left.url)}" target="_blank"><img src="/profile/cards/project-${cat.id}-${i}-${mode}.svg" alt="${escapeXml(left.name)}" /></a>`;
+          const rTag = right
+            ? `<a href="${escapeXml(right.url)}" target="_blank"><img src="/profile/cards/project-${cat.id}-${i + 1}-${mode}.svg" alt="${escapeXml(right.name)}" /></a>`
+            : '';
+          pairs.push(`<div class="pair">${lTag}${rTag}</div>`);
+        }
+        return `<img src="/profile/cards/projects-cat-${cat.id}-${mode}.svg" width="100%" alt="${escapeXml(cat.title)}" />\n        ${pairs.join('\n        ')}`;
+      })
+      .join('\n        ');
+
+    const linksHtml = config.links
+      .map((l, i) => `<a href="${escapeXml(l.url)}" target="_blank"><img src="/profile/cards/link-${i}-${mode}.svg" alt="${escapeXml(l.label)}" /></a>`)
+      .join('\n          ');
+
+    return `<div class="gh-readme">
+        <img src="/profile/cards/header-${mode}.svg" width="100%" alt="Header" />
+        <img src="/profile/cards/about-${mode}.svg" width="100%" alt="About" />
+        <img src="/profile/cards/stack-${mode}.svg" width="100%" alt="Stack" />
+        <div class="pair">
+          <img src="/profile/cards/stats-${mode}.svg" alt="Stats" />
+          <img src="/profile/cards/languages-${mode}.svg" alt="Languages" />
+        </div>
+        <img src="/profile/cards/streak-${mode}.svg" width="100%" alt="Streak" />
+        <img src="/profile/cards/projects-heading-${mode}.svg" width="100%" alt="Projects" />
+        ${catHtml}
+        <div class="links">
+          ${linksHtml}
+        </div>
+        <img src="/profile/cards/footer-${mode}.svg" width="100%" alt="Footer" />
+      </div>`;
+  };
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Profile Cards Preview — ${escapeXml(config.username)}</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background: #0d1117; color: #e6edf3; }
+    header { position: sticky; top: 0; z-index: 10; background: #161b22; border-bottom: 1px solid #30363d; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(920px, 1fr)); gap: 24px; padding: 24px; }
+    .panel { border-radius: 12px; padding: 24px; border: 1px solid #30363d; }
+    .panel.light { background: #ffffff; color: #1f2328; border-color: #d0d7de; }
+    .panel.dark { background: #0d1117; color: #e6edf3; }
+    .panel h2 { margin: 0 0 16px; font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.75; }
+    .gh-readme { max-width: 896px; margin: 0 auto; text-align: center; }
+    .gh-readme img { display: inline-block; vertical-align: middle; margin: 6px 0; }
+    .pair { display: flex; justify-content: space-between; gap: 2%; margin: 6px 0; }
+    .pair a, .pair img { width: 49%; }
+    .pair a img { width: 100%; margin: 0; }
+    .links { display: flex; justify-content: space-between; gap: 2.6%; margin: 6px 0; }
+    .links a { width: 23%; }
+    .links a img { width: 100%; margin: 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>GitHub Profile README Preview (896px README width)</strong>
+    <span>Light &amp; Dark Mode — Animated SVG Cards</span>
+  </header>
+  <div class="split">
+    <section class="panel light">
+      <h2>Light Mode</h2>
+      ${renderModeHtml('light')}
+    </section>
+    <section class="panel dark">
+      <h2>Dark Mode</h2>
+      ${renderModeHtml('dark')}
+    </section>
+  </div>
+</body>
+</html>
+`;
+}
+
 async function main() {
   const config = JSON.parse(await fs.readFile(CONFIG_PATH, 'utf8'));
+  const categories = getCategories(config);
+  const totalProjects = categories.reduce((s, c) => s + c.projects.length, 0);
+
   let data;
   try {
     const raw = await fs.readFile(DATA_PATH, 'utf8');
@@ -1110,7 +1253,15 @@ async function main() {
   ]);
 
   await fs.mkdir(CARDS_DIR, { recursive: true });
+  // Remove stale project cards before rendering
+  const existing = await fs.readdir(CARDS_DIR);
+  await Promise.all(
+    existing
+      .filter((f) => f.startsWith('project-') || f.startsWith('projects-cat-'))
+      .map((f) => fs.unlink(path.join(CARDS_DIR, f)))
+  );
 
+  let renderedCount = 0;
   for (const mode of ['light', 'dark']) {
     const palette = config.colors[mode];
     const outputs = [
@@ -1120,25 +1271,40 @@ async function main() {
       ['stats', await renderStats(data, palette, mode, fontRegBuf, fontBoldBuf)],
       ['languages', await renderLanguages(data, palette, mode, fontRegBuf, fontBoldBuf)],
       ['streak', await renderStreak(data, palette, mode, fontRegBuf, fontBoldBuf)],
-      ['projects-heading', await renderProjectsHeading(palette, mode, fontRegBuf, fontBoldBuf)],
+      ['projects-heading', await renderProjectsHeading(totalProjects, palette, mode, fontRegBuf, fontBoldBuf)],
       ['footer', await renderFooter(palette, mode, fontRegBuf, fontBoldBuf)]
     ];
 
-    for (let i = 0; i < config.projects.length; i++) {
-      outputs.push([`project-${i}`, await renderProject(config.projects[i], i, palette, mode, fontRegBuf, fontBoldBuf)]);
+    let globalIdx = 0;
+    for (let ci = 0; ci < categories.length; ci++) {
+      const cat = categories[ci];
+      outputs.push([
+        `projects-cat-${cat.id}`,
+        await renderCategoryHeading(cat, ci, palette, mode, fontRegBuf, fontBoldBuf)
+      ]);
+      for (let pi = 0; pi < cat.projects.length; pi++) {
+        outputs.push([
+          `project-${cat.id}-${pi}`,
+          await renderProject(cat.projects[pi], globalIdx++, palette, mode, fontRegBuf, fontBoldBuf)
+        ]);
+      }
     }
+
     for (let i = 0; i < config.links.length; i++) {
       outputs.push([`link-${i}`, await renderLink(config.links[i], i, palette, mode, fontRegBuf, fontBoldBuf)]);
     }
 
+    renderedCount += outputs.length;
     await Promise.all(
       outputs.map(([name, svg]) => fs.writeFile(path.join(CARDS_DIR, `${name}-${mode}.svg`), svg, 'utf8'))
     );
   }
 
-  const readme = buildReadme(config);
-  await fs.writeFile(path.join(ROOT, 'README.md'), readme, 'utf8');
-  console.log(`Rendered ${2 * (8 + config.projects.length + config.links.length)} SVG cards and updated README.md`);
+  await Promise.all([
+    fs.writeFile(path.join(ROOT, 'README.md'), buildReadme(config), 'utf8'),
+    fs.writeFile(path.join(__dirname, 'preview.html'), buildPreviewHtml(config), 'utf8')
+  ]);
+  console.log(`Rendered ${renderedCount} SVG cards (${totalProjects} categorized projects) and updated README.md`);
 }
 
 main().catch((err) => {

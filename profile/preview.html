@@ -6,42 +6,14 @@
   <title>GitHub Profile Cards Preview — Akash-2615</title>
   <style>
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      background: #0d1117;
-      color: #e6edf3;
-    }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: #161b22;
-      border-bottom: 1px solid #30363d;
-      padding: 12px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .split {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(920px, 1fr));
-      gap: 24px;
-      padding: 24px;
-    }
-    .panel {
-      border-radius: 12px;
-      padding: 24px;
-      border: 1px solid #30363d;
-    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background: #0d1117; color: #e6edf3; }
+    header { position: sticky; top: 0; z-index: 10; background: #161b22; border-bottom: 1px solid #30363d; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(920px, 1fr)); gap: 24px; padding: 24px; }
+    .panel { border-radius: 12px; padding: 24px; border: 1px solid #30363d; }
     .panel.light { background: #ffffff; color: #1f2328; border-color: #d0d7de; }
     .panel.dark { background: #0d1117; color: #e6edf3; }
     .panel h2 { margin: 0 0 16px; font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.75; }
-    .gh-readme {
-      max-width: 896px;
-      margin: 0 auto;
-      text-align: center;
-    }
+    .gh-readme { max-width: 896px; margin: 0 auto; text-align: center; }
     .gh-readme img { display: inline-block; vertical-align: middle; margin: 6px 0; }
     .pair { display: flex; justify-content: space-between; gap: 2%; margin: 6px 0; }
     .pair a, .pair img { width: 49%; }
@@ -69,24 +41,29 @@
         </div>
         <img src="/profile/cards/streak-light.svg" width="100%" alt="Streak" />
         <img src="/profile/cards/projects-heading-light.svg" width="100%" alt="Projects" />
-        <div class="pair">
-          <a href="https://github.com/Akash-2615/Architect-AI" target="_blank"><img src="/profile/cards/project-0-light.svg" alt="Architect-AI" /></a>
-          <a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM" target="_blank"><img src="/profile/cards/project-1-light.svg" alt="SENTINEX" /></a>
-        </div>
-        <div class="pair">
-          <a href="https://github.com/Akash-2615/Forensic_Financial_Suite" target="_blank"><img src="/profile/cards/project-2-light.svg" alt="Forensic Financial Suite" /></a>
-          <a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-" target="_blank"><img src="/profile/cards/project-3-light.svg" alt="6G-SAGIN-AI" /></a>
-        </div>
+        <img src="/profile/cards/projects-cat-agentic-ai-light.svg" width="100%" alt="AGENTIC AI &amp; LLM REASONING" />
+        <div class="pair"><a href="https://github.com/Akash-2615/Architect-AI" target="_blank"><img src="/profile/cards/project-agentic-ai-0-light.svg" alt="ArchitectAI" /></a><a href="https://github.com/Akash-2615/Graph-of-Thoughts" target="_blank"><img src="/profile/cards/project-agentic-ai-1-light.svg" alt="Graph of Thoughts" /></a></div>
+        <div class="pair"><a href="https://github.com/Akash-2615/nebula-mail" target="_blank"><img src="/profile/cards/project-agentic-ai-2-light.svg" alt="Nebula Mail" /></a><a href="https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-" target="_blank"><img src="/profile/cards/project-agentic-ai-3-light.svg" alt="Stepwise AI" /></a></div>
+        <img src="/profile/cards/projects-cat-research-networks-security-light.svg" width="100%" alt="RESEARCH · AUTONOMOUS NETWORKS, GNNs &amp; SECURITY" />
+        <div class="pair"><a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-" target="_blank"><img src="/profile/cards/project-research-networks-security-0-light.svg" alt="6G SAGIN AI Command Center" /></a><a href="https://github.com/Akash-2615/O-RAN_ARCHITECTURE" target="_blank"><img src="/profile/cards/project-research-networks-security-1-light.svg" alt="5G O-RAN Federated DRL" /></a></div>
+        <div class="pair"><a href="https://github.com/Akash-2615/SECURE-RAG-AGENT" target="_blank"><img src="/profile/cards/project-research-networks-security-2-light.svg" alt="Secure RAG Agent" /></a><a href="https://github.com/Akash-2615/DiffPool-3D-Lens" target="_blank"><img src="/profile/cards/project-research-networks-security-3-light.svg" alt="DiffPool-3D-Lens" /></a></div>
+        <img src="/profile/cards/projects-cat-computer-vision-light.svg" width="100%" alt="COMPUTER VISION &amp; GENERATIVE VISION" />
+        <div class="pair"><a href="https://github.com/Akash-2615/VYRON" target="_blank"><img src="/profile/cards/project-computer-vision-0-light.svg" alt="VYRON: Face Tracker" /></a><a href="https://github.com/Akash-2615/cineguard-ai" target="_blank"><img src="/profile/cards/project-computer-vision-1-light.svg" alt="CineGuard AI" /></a></div>
+        <div class="pair"><a href="https://github.com/Akash-2615/Deep_Fake_Detector" target="_blank"><img src="/profile/cards/project-computer-vision-2-light.svg" alt="Deepfake Detector" /></a><a href="https://github.com/Akash-2615/Automatic_Image_Colourization" target="_blank"><img src="/profile/cards/project-computer-vision-3-light.svg" alt="Image Colorization GAN" /></a></div>
+        <img src="/profile/cards/projects-cat-industrial-deeplearning-bio-light.svg" width="100%" alt="INDUSTRIAL ML, TIME-SERIES, HEALTHCARE &amp; OPTIMIZATION" />
+        <div class="pair"><a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM" target="_blank"><img src="/profile/cards/project-industrial-deeplearning-bio-0-light.svg" alt="SENTINEX AI" /></a><a href="https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting" target="_blank"><img src="/profile/cards/project-industrial-deeplearning-bio-1-light.svg" alt="Liquid Neural Networks" /></a></div>
+        <div class="pair"><a href="https://github.com/Akash-2615/Parkinson_Disease_prediction" target="_blank"><img src="/profile/cards/project-industrial-deeplearning-bio-2-light.svg" alt="Parkinson&apos;s Speech AI" /></a><a href="https://github.com/Akash-2615/Neural-Jackal-Optimizer" target="_blank"><img src="/profile/cards/project-industrial-deeplearning-bio-3-light.svg" alt="Neural-Jackal-Optimizer" /></a></div>
+        <img src="/profile/cards/projects-cat-rag-fintech-light.svg" width="100%" alt="RAG &amp; EXPLAINABLE FINTECH" />
+        <div class="pair"><a href="https://github.com/Akash-2615/Forensic_Financial_Suite" target="_blank"><img src="/profile/cards/project-rag-fintech-0-light.svg" alt="Forensic Financial Suite" /></a><a href="https://github.com/Akash-2615/CREDIT_RISK_PREDICTION" target="_blank"><img src="/profile/cards/project-rag-fintech-1-light.svg" alt="CrediSense AI" /></a></div>
         <div class="links">
           <a href="https://akash-aiml-engineer.vercel.app/" target="_blank"><img src="/profile/cards/link-0-light.svg" alt="Portfolio" /></a>
           <a href="https://github.com/Akash-2615" target="_blank"><img src="/profile/cards/link-1-light.svg" alt="GitHub" /></a>
           <a href="https://www.linkedin.com/in/akash-s-778194275/" target="_blank"><img src="/profile/cards/link-2-light.svg" alt="LinkedIn" /></a>
-          <a href="mailto:akash2612005@gmail.com"><img src="/profile/cards/link-3-light.svg" alt="Email" /></a>
+          <a href="mailto:akash2612005@gmail.com" target="_blank"><img src="/profile/cards/link-3-light.svg" alt="Email" /></a>
         </div>
         <img src="/profile/cards/footer-light.svg" width="100%" alt="Footer" />
       </div>
     </section>
-
     <section class="panel dark">
       <h2>Dark Mode</h2>
       <div class="gh-readme">
@@ -99,19 +76,25 @@
         </div>
         <img src="/profile/cards/streak-dark.svg" width="100%" alt="Streak" />
         <img src="/profile/cards/projects-heading-dark.svg" width="100%" alt="Projects" />
-        <div class="pair">
-          <a href="https://github.com/Akash-2615/Architect-AI" target="_blank"><img src="/profile/cards/project-0-dark.svg" alt="Architect-AI" /></a>
-          <a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM" target="_blank"><img src="/profile/cards/project-1-dark.svg" alt="SENTINEX" /></a>
-        </div>
-        <div class="pair">
-          <a href="https://github.com/Akash-2615/Forensic_Financial_Suite" target="_blank"><img src="/profile/cards/project-2-dark.svg" alt="Forensic Financial Suite" /></a>
-          <a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-" target="_blank"><img src="/profile/cards/project-3-dark.svg" alt="6G-SAGIN-AI" /></a>
-        </div>
+        <img src="/profile/cards/projects-cat-agentic-ai-dark.svg" width="100%" alt="AGENTIC AI &amp; LLM REASONING" />
+        <div class="pair"><a href="https://github.com/Akash-2615/Architect-AI" target="_blank"><img src="/profile/cards/project-agentic-ai-0-dark.svg" alt="ArchitectAI" /></a><a href="https://github.com/Akash-2615/Graph-of-Thoughts" target="_blank"><img src="/profile/cards/project-agentic-ai-1-dark.svg" alt="Graph of Thoughts" /></a></div>
+        <div class="pair"><a href="https://github.com/Akash-2615/nebula-mail" target="_blank"><img src="/profile/cards/project-agentic-ai-2-dark.svg" alt="Nebula Mail" /></a><a href="https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-" target="_blank"><img src="/profile/cards/project-agentic-ai-3-dark.svg" alt="Stepwise AI" /></a></div>
+        <img src="/profile/cards/projects-cat-research-networks-security-dark.svg" width="100%" alt="RESEARCH · AUTONOMOUS NETWORKS, GNNs &amp; SECURITY" />
+        <div class="pair"><a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-" target="_blank"><img src="/profile/cards/project-research-networks-security-0-dark.svg" alt="6G SAGIN AI Command Center" /></a><a href="https://github.com/Akash-2615/O-RAN_ARCHITECTURE" target="_blank"><img src="/profile/cards/project-research-networks-security-1-dark.svg" alt="5G O-RAN Federated DRL" /></a></div>
+        <div class="pair"><a href="https://github.com/Akash-2615/SECURE-RAG-AGENT" target="_blank"><img src="/profile/cards/project-research-networks-security-2-dark.svg" alt="Secure RAG Agent" /></a><a href="https://github.com/Akash-2615/DiffPool-3D-Lens" target="_blank"><img src="/profile/cards/project-research-networks-security-3-dark.svg" alt="DiffPool-3D-Lens" /></a></div>
+        <img src="/profile/cards/projects-cat-computer-vision-dark.svg" width="100%" alt="COMPUTER VISION &amp; GENERATIVE VISION" />
+        <div class="pair"><a href="https://github.com/Akash-2615/VYRON" target="_blank"><img src="/profile/cards/project-computer-vision-0-dark.svg" alt="VYRON: Face Tracker" /></a><a href="https://github.com/Akash-2615/cineguard-ai" target="_blank"><img src="/profile/cards/project-computer-vision-1-dark.svg" alt="CineGuard AI" /></a></div>
+        <div class="pair"><a href="https://github.com/Akash-2615/Deep_Fake_Detector" target="_blank"><img src="/profile/cards/project-computer-vision-2-dark.svg" alt="Deepfake Detector" /></a><a href="https://github.com/Akash-2615/Automatic_Image_Colourization" target="_blank"><img src="/profile/cards/project-computer-vision-3-dark.svg" alt="Image Colorization GAN" /></a></div>
+        <img src="/profile/cards/projects-cat-industrial-deeplearning-bio-dark.svg" width="100%" alt="INDUSTRIAL ML, TIME-SERIES, HEALTHCARE &amp; OPTIMIZATION" />
+        <div class="pair"><a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM" target="_blank"><img src="/profile/cards/project-industrial-deeplearning-bio-0-dark.svg" alt="SENTINEX AI" /></a><a href="https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting" target="_blank"><img src="/profile/cards/project-industrial-deeplearning-bio-1-dark.svg" alt="Liquid Neural Networks" /></a></div>
+        <div class="pair"><a href="https://github.com/Akash-2615/Parkinson_Disease_prediction" target="_blank"><img src="/profile/cards/project-industrial-deeplearning-bio-2-dark.svg" alt="Parkinson&apos;s Speech AI" /></a><a href="https://github.com/Akash-2615/Neural-Jackal-Optimizer" target="_blank"><img src="/profile/cards/project-industrial-deeplearning-bio-3-dark.svg" alt="Neural-Jackal-Optimizer" /></a></div>
+        <img src="/profile/cards/projects-cat-rag-fintech-dark.svg" width="100%" alt="RAG &amp; EXPLAINABLE FINTECH" />
+        <div class="pair"><a href="https://github.com/Akash-2615/Forensic_Financial_Suite" target="_blank"><img src="/profile/cards/project-rag-fintech-0-dark.svg" alt="Forensic Financial Suite" /></a><a href="https://github.com/Akash-2615/CREDIT_RISK_PREDICTION" target="_blank"><img src="/profile/cards/project-rag-fintech-1-dark.svg" alt="CrediSense AI" /></a></div>
         <div class="links">
           <a href="https://akash-aiml-engineer.vercel.app/" target="_blank"><img src="/profile/cards/link-0-dark.svg" alt="Portfolio" /></a>
           <a href="https://github.com/Akash-2615" target="_blank"><img src="/profile/cards/link-1-dark.svg" alt="GitHub" /></a>
           <a href="https://www.linkedin.com/in/akash-s-778194275/" target="_blank"><img src="/profile/cards/link-2-dark.svg" alt="LinkedIn" /></a>
-          <a href="mailto:akash2612005@gmail.com"><img src="/profile/cards/link-3-dark.svg" alt="Email" /></a>
+          <a href="mailto:akash2612005@gmail.com" target="_blank"><img src="/profile/cards/link-3-dark.svg" alt="Email" /></a>
         </div>
         <img src="/profile/cards/footer-dark.svg" width="100%" alt="Footer" />
       </div>

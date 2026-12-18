@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="SENTINEX">
-  <title>SENTINEX</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="58" viewBox="0 0 1280 58" role="img" aria-label="AGENTIC AI &amp; LLM REASONING">
+  <title>AGENTIC AI &amp; LLM REASONING</title>
   <style>
     
     @font-face {
@@ -27,17 +27,11 @@
     .text-main { fill: #1E0B0C; font-family: 'JetBrains Mono', monospace; }
     .text-sec { fill: #7A5E5A; font-family: 'JetBrains Mono', monospace; }
     
-    .p-sq { animation: pPop 12s infinite; transform-box: fill-box; transform-origin: center; }
-    .p-body { animation: pFade 12s infinite; }
-    @keyframes pPop {
+    .cat-sq { animation: catPop 12s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes catPop {
       0%, 2% { opacity: 0; transform: scale(0.3); }
       14%, 86% { opacity: 1; transform: scale(1); }
       94%, 100% { opacity: 0; transform: scale(0.3); }
-    }
-    @keyframes pFade {
-      0%, 4% { opacity: 0; }
-      16%, 86% { opacity: 1; }
-      94%, 100% { opacity: 0; }
     }
   
     @media (prefers-reduced-motion: reduce) {
@@ -47,26 +41,10 @@
       }
     }
   </style>
-  <rect class="card-bg" x="1" y="1" width="628" height="218" rx="12"/>
+  <rect class="card-bg" x="1" y="1" width="1278" height="56" rx="12"/>
   
-    <rect class="p-sq" x="534" y="28" width="12" height="12" rx="2" fill="#F7C6BF" style="animation-delay:0.15s"/><rect class="p-sq" x="552" y="28" width="12" height="12" rx="2" fill="#F08A80" style="animation-delay:0.23s"/><rect class="p-sq" x="570" y="28" width="12" height="12" rx="2" fill="#E1141A" style="animation-delay:0.31s"/><rect class="p-sq" x="588" y="28" width="12" height="12" rx="2" fill="#9A0B10" style="animation-delay:0.39s"/>
-    <g class="p-body">
-      <rect x="28" y="28" width="12" height="12" rx="2" fill="#E1141A"/>
-      <text class="text-main" x="48" y="40" font-size="18" font-weight="700">SENTINEX</text>
-      <text class="text-sec" x="28" y="84" font-size="14">Physics-ML hybrid monitoring 42 diesel engine sensors</text>
-      <text class="text-sec" x="28" y="108" font-size="14">with SHAP XAI, Federated Learning &amp; 3D Digital Twin.</text>
-      <rect x="28" y="170" width="12" height="12" rx="3" fill="#3572A5"/>
-      <text class="text-main" x="48" y="181" font-size="13" font-weight="700">Python</text>
-      
-      <rect x="150" y="164" width="81.5" height="24" rx="4" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <text class="text-sec" x="161" y="180" font-size="12">XGBoost</text>
-    
-      <rect x="241.5" y="164" width="56" height="24" rx="4" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <text class="text-sec" x="252.5" y="180" font-size="12">SHAP</text>
-    
-      <rect x="307.5" y="164" width="90" height="24" rx="4" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <text class="text-sec" x="318.5" y="180" font-size="12">Three.js</text>
-    
-    </g>
+    <rect x="32" y="23" width="12" height="12" rx="2" fill="#E1141A"/>
+    <text class="text-sec" x="52" y="34" font-size="14" font-weight="700">AGENTIC AI &amp; LLM REASONING (4)</text>
+    <rect class="cat-sq" x="1162" y="23" width="11" height="11" rx="2" fill="#F7C6BF" style="animation-delay:0.00s"/><rect class="cat-sq" x="1178" y="23" width="11" height="11" rx="2" fill="#F08A80" style="animation-delay:0.07s"/><rect class="cat-sq" x="1194" y="23" width="11" height="11" rx="2" fill="#E1141A" style="animation-delay:0.14s"/><rect class="cat-sq" x="1210" y="23" width="11" height="11" rx="2" fill="#9A0B10" style="animation-delay:0.21s"/><rect class="cat-sq" x="1226" y="23" width="11" height="11" rx="2" fill="#9A0B10" style="animation-delay:0.28s"/>
   
 </svg>
