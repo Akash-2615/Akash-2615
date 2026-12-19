@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="90" viewBox="0 0 84 90" role="img" aria-label="WhatsApp">
+  <title>WhatsApp</title>
+  <defs>
+    <linearGradient id="g_whatsapp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="4" width="64" height="64" rx="16" fill="url(#g_whatsapp)" stroke="#334155" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M42 19c-9.4 0-17 7.4-17 16.5 0 3.2.95 6.2 2.6 8.7L25 53l9.1-2.4c2.4 1.3 5.1 2 7.9 2 9.4 0 17-7.4 17-16.5S51.4 19 42 19zm0 29.8c-2.5 0-4.9-.7-7-2l-.5-.3-5.2 1.4 1.4-5-.3-.5c-1.4-2.1-2.2-4.5-2.2-7 0-7.3 6.2-13.2 13.8-13.2s13.8 5.9 13.8 13.2-6.2 13.4-13.8 13.4z" fill="#FFFFFF"/><path d="M37.5 30.2c-.3-.7-.7-.7-1-.7h-.9c-.3 0-.8.1-1.2.6s-1.6 1.5-1.6 3.7 1.6 4.3 1.8 4.6c.2.3 3.1 4.9 7.6 6.7 3.7 1.5 4.5 1.2 5.3 1.1.8-.1 2.6-1.1 3-2.1.4-1 .4-1.9.3-2.1-.1-.2-.4-.3-.9-.5-.5-.2-2.6-1.3-3-1.4-.4-.1-.7-.2-1 .2-.3.5-1.2 1.4-1.4 1.7-.3.3-.5.3-1 .1-.5-.2-1.9-.7-3.6-2.2-1.3-1.2-2.2-2.6-2.5-3.1-.3-.5 0-.7.2-.9.2-.2.5-.5.7-.8.2-.3.3-.5.5-.8.1-.3.1-.6 0-.8-.1-.3-1-2.4-1.4-3.3z" fill="#FFFFFF"/>
+  <text x="42" y="84" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">WhatsApp</text>
+</svg>

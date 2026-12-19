@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="90" viewBox="0 0 84 90" role="img" aria-label="Substack">
+  <title>Substack</title>
+  <defs>
+    <linearGradient id="g_substack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="4" width="64" height="64" rx="16" fill="url(#g_substack)" stroke="#334155" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="27" y="21" width="30" height="4.2" rx="1" fill="#FFFFFF"/><rect x="27" y="28" width="30" height="4.2" rx="1" fill="#FFFFFF"/><polygon points="27,35 57,35 57,52 42,44.5 27,52" fill="#FFFFFF"/>
+  <text x="42" y="84" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">Substack</text>
+</svg>
