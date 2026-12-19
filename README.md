@@ -25,13 +25,6 @@
   <a href="https://www.credly.com/users/akash-s.a1f9fca3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-credly-dark.svg?v=1"><img alt="Credly: credly.com/users/akash-s" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-credly-light.svg?v=1" width="24%"></picture></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=11">
-    <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=11" width="100%">
-  </picture>
-</p>
-
 <br/>
 
 <p align="center">
@@ -77,6 +70,13 @@
 - **Cloud &amp; MLOps:** AWS, Docker, Kubernetes, Git, GitHub Actions, MLflow
 
 </details>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=11">
+    <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=11" width="100%">
+  </picture>
+</p>
 
 <br/>
 
@@ -280,6 +280,13 @@
 
 </details>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=11">
+    <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=11" width="100%">
+  </picture>
+</p>
+
 <br/>
 
 <table>
@@ -398,6 +405,13 @@ Three industry-focused internships across Machine Learning, Artificial Intellige
 <a href="https://akash-aiml-engineer.vercel.app/images/experience/certificates/novitech-certificate-1.png">📜 Certificate — Data Analytics (Mar–Apr 2025)</a>
 </p>
 </details>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=11">
+    <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=11" width="100%">
+  </picture>
+</p>
 
 <br/>
 
