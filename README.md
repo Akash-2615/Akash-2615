@@ -9,7 +9,7 @@
 <div align="center">
 
 <a href="https://akash-aiml-engineer.vercel.app/" target="_blank">
-  <img alt="Explore My Portfolio — akash-aiml-engineer.vercel.app" src="portfolio-banner.svg" width="100%" />
+  <img alt="Explore My Portfolio — akash-aiml-engineer.vercel.app" src="portfolio-banner-pro.svg" width="100%" />
 </a>
 
 </div>
