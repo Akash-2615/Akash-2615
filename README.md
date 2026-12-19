@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="AKASH — AIML Engineer" src="header-akash-slow.svg" width="100%" />
+<img alt="AKASH — AIML Engineer" src="header-akash-smooth.svg" width="100%" />
 
 </div>
 
