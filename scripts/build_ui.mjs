@@ -576,6 +576,7 @@ function buildAboutHeadline(themeName) {
 
 function buildFocusRowSvg(label, items, withGreenDot, themeName) {
   const th = DS[themeName];
+  const isDark = themeName === 'dark';
   const isPanel = label === 'MY CORE DOMAIN' || label === 'EXPERT IN';
   const id = `fr-${label.toLowerCase().replace(/\s+/g, '-')}-${themeName}`;
   const W = 900;
@@ -602,31 +603,48 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
       }
     }
 
+    const pillColors = isDark
+      ? ['#38bdf8', '#a78bfa', '#34d399', '#fbbf24', '#fb7185', '#818cf8', '#2dd4bf', '#fb923c']
+      : ['#0284c7', '#7c3aed', '#059669', '#d97706', '#e11d48', '#4f46e5', '#0d9488', '#ea580c'];
+
     const pillsStartY = 64;
     const rowStepY = 38;
+    let globalIdx = 0;
     const pills = rows
       .map((row, rIdx) => {
         const totalRowW = row.reduce((s, p) => s + p.pw, 0) + (row.length - 1) * 8;
         let cx = Math.round((W - totalRowW) / 2);
         const py = pillsStartY + rIdx * rowStepY;
         return row
-          .map((p, idx) => {
+          .map((p) => {
+            const idx = globalIdx++;
+            const pCol = pillColors[idx % pillColors.length];
+            const begin = (idx * 0.45).toFixed(2);
             const px = cx;
             cx += p.pw + 8;
             const dot = withGreenDot
-              ? `<circle cx="${px + 14}" cy="${py + 15}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`
+              ? `<circle cx="${px + 14}" cy="${py + 15}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${begin}s" repeatCount="indefinite"/></circle>`
               : '';
             const tx = withGreenDot ? px + 24 : px + 14;
-            const txt = textToPath(FONTS.inter500, p.item, 12.5, tx, py + 19.5, { fill: th.textSecondary });
-            return `  <rect x="${px}" y="${py}" width="${p.pw}" height="30" rx="15" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>
-  ${dot}${txt}`;
+            const txt = textToPath(FONTS.inter500, p.item, 12.5, tx, py + 19.5, { fill: isDark ? '#f1f5f9' : '#1f2328' });
+            return `  <g class="domain-pill">
+    <rect x="${px - 1}" y="${py - 1}" width="${p.pw + 2}" height="32" rx="16" fill="none" stroke="${pCol}" stroke-width="1.5" stroke-opacity="0">
+      <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.15;0.35;1" dur="4.8s" begin="${begin}s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="${px}" y="${py}" width="${p.pw}" height="30" rx="15" fill="${pCol}" fill-opacity="${isDark ? '0.12' : '0.09'}" stroke="${pCol}" stroke-opacity="0.55" stroke-width="1.1">
+      <animate attributeName="fill-opacity" values="${isDark ? '0.10;0.24;0.10;0.10' : '0.08;0.18;0.08;0.08'}" keyTimes="0;0.15;0.35;1" dur="4.8s" begin="${begin}s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.48;0.95;0.48;0.48" keyTimes="0;0.15;0.35;1" dur="4.8s" begin="${begin}s" repeatCount="indefinite"/>
+    </rect>
+    ${dot}${txt}
+  </g>`;
           })
           .join('\n');
       })
       .join('\n');
 
-    const totalH = pillsStartY + rows.length * rowStepY + 12;
+    const totalH = pillsStartY + rows.length * rowStepY + 14;
     const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
+    <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${totalH - 2}" rx="16"/></clipPath>
     <clipPath id="${id}-clip"><rect x="${titleStartX - 2}" y="12" width="${titleW + 6}" height="34">
       <animate attributeName="width" values="0;${titleW + 6};${titleW + 6};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
     </rect></clipPath>
@@ -639,6 +657,14 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
       <animateTransform attributeName="gradientTransform" type="translate" values="${titleStartX - 220} 0;${titleEndX + 40} 0" dur="4s" repeatCount="indefinite"/>
     </linearGradient>`;
     const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: totalH - 1, th, r: 16, cornerGlow: true, sweep: true });
+    const bgWaves = `  <g clip-path="url(#${id}-outer-clip)">
+    <path d="M-120 ${totalH - 26} Q 120 ${totalH - 54} 360 ${totalH - 26} T 840 ${totalH - 26} T 1320 ${totalH - 26}" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.16">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-120 ${totalH - 14} Q 140 ${totalH - 40} 400 ${totalH - 14} T 920 ${totalH - 14} T 1440 ${totalH - 14}" fill="none" stroke="${th.accent}" stroke-width="1" stroke-opacity="0.11">
+      <animateTransform attributeName="transform" type="translate" values="-480 0;0 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+  </g>`;
     const headTitle = textToPath(FONTS.inter600, label, titleSize, 450, 36, {
       anchor: 'middle',
       fill: `url(#${id}-shim)`,
@@ -657,7 +683,8 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
       title: `${label}: ${items.join(', ')}`,
       desc: `${label}: ${items.join(', ')}`,
       defs,
-      body: `${surf}\n${headGroup}\n${cursor}\n${headSep}\n${pills}\n${borderWave}`,
+      extraCss: `    .domain-pill:hover rect { stroke-opacity: 1; fill-opacity: 0.28; }`,
+      body: `${surf}\n${bgWaves}\n${headGroup}\n${cursor}\n${headSep}\n${pills}\n${borderWave}`,
     });
   }
 
