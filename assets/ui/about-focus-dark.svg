@@ -20,6 +20,11 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
+    @keyframes borderPulse {
+      0%, 100% { opacity: 0.12; }
+      50% { opacity: 1; }
+    }
+    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -70,11 +75,9 @@
   <text x="144" y="77.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Computer Vision</text>
   <rect x="256" y="58" width="134" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
   <text x="270" y="77.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Predictive Analytics</text>
-  <rect x="1.5" y="1.5" width="897" height="105" rx="16" fill="none" stroke="#58b6ff" stroke-width="4" stroke-opacity="0.18">
-    <animate attributeName="stroke-opacity" values="0.06;0.38;0.06" dur="3.6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="1.5" y="1.5" width="897" height="105" rx="16" fill="none" stroke="#58b6ff" stroke-width="1.5" stroke-opacity="0.55">
-    <animate attributeName="stroke-opacity" values="0.22;0.88;0.22" dur="3.6s" repeatCount="indefinite"/>
-  </rect>
+  <g class="border-glow">
+    <rect x="2" y="2" width="896" height="104" rx="16" fill="none" stroke="#58b6ff" stroke-width="6" stroke-opacity="0.38"/>
+    <rect x="2" y="2" width="896" height="104" rx="16" fill="none" stroke="#58b6ff" stroke-width="2" stroke-opacity="0.95"/>
+  </g>
   </g>
 </svg>

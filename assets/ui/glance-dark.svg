@@ -20,6 +20,11 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
+    @keyframes borderPulse {
+      0%, 100% { opacity: 0.12; }
+      50% { opacity: 1; }
+    }
+    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
     @keyframes gl-dark-c0-s0 { 0% { opacity: 1; } 2.40% { opacity: 0; } 100% { opacity: 0; } }
     .gl-dark-c0-s0 { animation: gl-dark-c0-s0 10s step-end infinite; }
     @keyframes gl-dark-c0-s1 { 0% { opacity: 0; } 2.40% { opacity: 1; } 4.80% { opacity: 0; } 100% { opacity: 0; } }
@@ -197,11 +202,9 @@
   <rect x="581" y="242" width="24" height="2" rx="1" fill="#58b6ff" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="2.4s" repeatCount="indefinite"/>
   </rect>
-  <rect x="1.5" y="1.5" width="897" height="279" rx="18" fill="none" stroke="#58b6ff" stroke-width="4" stroke-opacity="0.18">
-    <animate attributeName="stroke-opacity" values="0.06;0.38;0.06" dur="3.6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="1.5" y="1.5" width="897" height="279" rx="18" fill="none" stroke="#58b6ff" stroke-width="1.5" stroke-opacity="0.55">
-    <animate attributeName="stroke-opacity" values="0.22;0.88;0.22" dur="3.6s" repeatCount="indefinite"/>
-  </rect>
+  <g class="border-glow">
+    <rect x="2" y="2" width="896" height="278" rx="18" fill="none" stroke="#58b6ff" stroke-width="6" stroke-opacity="0.38"/>
+    <rect x="2" y="2" width="896" height="278" rx="18" fill="none" stroke="#58b6ff" stroke-width="2" stroke-opacity="0.95"/>
+  </g>
   </g>
 </svg>

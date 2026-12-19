@@ -73,6 +73,11 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .banner-cycle { animation: cycle15 24s linear infinite; }
+    @keyframes borderPulse {
+      0%, 100% { opacity: 0.12; }
+      50% { opacity: 1; }
+    }
+    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
       .banner-cycle { animation: none !important; }
     }
@@ -86,11 +91,9 @@
   <rect x="1190" y="382" width="11" height="11" rx="3" fill="#38BDF8"/>
   <text x="1252" y="392" text-anchor="end" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="500" fill="#7DD3FC" opacity="0.85">India</text>
   <rect x="1" y="1" width="1278" height="418" rx="16" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
-  <rect x="1.5" y="1.5" width="1277" height="417" rx="16" fill="none" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.20">
-    <animate attributeName="stroke-opacity" values="0.06;0.40;0.06" dur="3.6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="1.5" y="1.5" width="1277" height="417" rx="16" fill="none" stroke="#7DD3FC" stroke-width="1.6" stroke-opacity="0.55">
-    <animate attributeName="stroke-opacity" values="0.22;0.90;0.22" dur="3.6s" repeatCount="indefinite"/>
-  </rect>
+  <g class="border-glow">
+    <rect x="2" y="2" width="1276" height="416" rx="16" fill="none" stroke="#38BDF8" stroke-width="6.5" stroke-opacity="0.40"/>
+    <rect x="2" y="2" width="1276" height="416" rx="16" fill="none" stroke="#7DD3FC" stroke-width="2.2" stroke-opacity="0.95"/>
+  </g>
   </g>
 </svg>

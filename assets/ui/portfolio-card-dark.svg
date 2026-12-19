@@ -20,6 +20,11 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
+    @keyframes borderPulse {
+      0%, 100% { opacity: 0.12; }
+      50% { opacity: 1; }
+    }
+    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -192,11 +197,9 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="1.8s" repeatCount="indefinite"/>
     <path d="M851 136L857 130m-4.5 0H857v4.5" fill="none" stroke="#6b7685" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <rect x="1.5" y="1.5" width="897" height="191" rx="16" fill="none" stroke="#58b6ff" stroke-width="4" stroke-opacity="0.18">
-    <animate attributeName="stroke-opacity" values="0.06;0.38;0.06" dur="3.6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="1.5" y="1.5" width="897" height="191" rx="16" fill="none" stroke="#58b6ff" stroke-width="1.5" stroke-opacity="0.55">
-    <animate attributeName="stroke-opacity" values="0.22;0.88;0.22" dur="3.6s" repeatCount="indefinite"/>
-  </rect>
+  <g class="border-glow">
+    <rect x="2" y="2" width="896" height="190" rx="16" fill="none" stroke="#58b6ff" stroke-width="6" stroke-opacity="0.38"/>
+    <rect x="2" y="2" width="896" height="190" rx="16" fill="none" stroke="#58b6ff" stroke-width="2" stroke-opacity="0.95"/>
+  </g>
   </g>
 </svg>

@@ -206,7 +206,12 @@ function wrapSvg({ width, height, title, desc, defs = '', extraCss = '', body })
       86.67% { filter: hue-rotate(312deg); }
       93.33% { filter: hue-rotate(336deg); }
     }
-    .accent-cycle { animation: cycle15 24s linear infinite; }${extraCss ? `\n${extraCss}` : ''}
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    @keyframes borderPulse {
+      0%, 100% { opacity: 0.12; }
+      50% { opacity: 1; }
+    }
+    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }${extraCss ? `\n${extraCss}` : ''}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -281,13 +286,11 @@ function renderGlyph(spec, size, x, y, color, prefix) {
   return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
 }
 
-function glowingBorderWave(W, H, rx, th, dur = 3.6) {
-  return `  <rect x="1.5" y="1.5" width="${W - 3}" height="${H - 3}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="4" stroke-opacity="0.18">
-    <animate attributeName="stroke-opacity" values="0.06;0.38;0.06" dur="${dur}s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="1.5" y="1.5" width="${W - 3}" height="${H - 3}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.55">
-    <animate attributeName="stroke-opacity" values="0.22;0.88;0.22" dur="${dur}s" repeatCount="indefinite"/>
-  </rect>`;
+function glowingBorderWave(W, H, rx, th) {
+  return `  <g class="border-glow">
+    <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="6" stroke-opacity="0.38"/>
+    <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="2" stroke-opacity="0.95"/>
+  </g>`;
 }
 
 // ---------------------------------------------------------------------------
