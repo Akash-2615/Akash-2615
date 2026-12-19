@@ -277,8 +277,10 @@ function renderGlyph(spec, size, x, y, color, prefix) {
 function buildPortfolioCard(themeName) {
   const th = DS[themeName];
   const id = `pf-${themeName}`;
+  const W = 900;
+  const H = 244;
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
-  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: 899, h: 191, th, cornerGlow: true, sweep: true });
+  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, cornerGlow: true, sweep: true });
 
   // Live AI/graph neural message-passing constellation on right-of-center
   const nodes = [
@@ -369,33 +371,41 @@ function buildPortfolioCard(themeName) {
   ${btnText}
   ${btnArrow}`;
 
-  // Bottom OPEN TO row inside Portfolio card
-  const openSep = `  <line x1="32" y1="132" x2="868" y2="132" stroke="${th.hairline}" stroke-width="1"/>`;
-  const openLabel = textToPath(FONTS.mono500, 'OPEN TO', 10.5, 32, 166, {
-    letterSpacing: 0.16,
-    fill: th.textTertiary,
-  });
-  let curX = 114;
-  const openPills = CONFIG.openTo
-    .map((item, idx) => {
-      const tw = measureText(FONTS.inter500, item, 12.5);
-      const pw = Math.round(28 + tw + 16);
-      const px = curX;
-      const py = 147;
-      curX += pw + 10;
-      const dot = `<circle cx="${px + 14}" cy="${py + 15}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`;
-      const txt = textToPath(FONTS.inter500, item, 12.5, px + 24, py + 19.5, { fill: th.textSecondary });
-      return `  <rect x="${px}" y="${py}" width="${pw}" height="30" rx="15" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>\n  ${dot}${txt}`;
+  // Bottom row inside Portfolio card: LinkedIn | Résumé | Email
+  const sep = `  <line x1="32" y1="132" x2="868" y2="132" stroke="${th.hairline}" stroke-width="1"/>`;
+  const subW = 270;
+  const subH = 78;
+  const subGap = 13;
+  const startX = 32;
+  const subY = 148;
+
+  const linkCards = CONFIG.links
+    .map((lk, idx) => {
+      const lx = startX + idx * (subW + subGap);
+      const lid = `${id}-${lk.slug}`;
+      const box = `  <rect x="${lx + 0.5}" y="${subY + 0.5}" width="${subW - 1}" height="${subH - 1}" rx="12" fill="${th.surfTop}" fill-opacity="0.78" stroke="url(#${id}-bdr)" stroke-width="1"/>
+  <line x1="${lx + 12}" y1="${subY + 1.5}" x2="${lx + subW - 12}" y2="${subY + 1.5}" stroke="${th.topHighlight}" stroke-width="1"/>`;
+      const well = `  <rect x="${lx + 16}" y="${subY + 21}" width="36" height="36" rx="9" fill="${th.wellBg}" stroke="${th.wellBorder}" stroke-width="1"/>`;
+      const glyph = renderGlyph(lk.icon, 17, lx + 25.5, subY + 30.5, th.accent, lid);
+      const title = textToPath(FONTS.inter600, lk.title, 16, lx + 64, subY + 37, { fill: th.textPrimary });
+      const sub = textToPath(FONTS.inter400, lk.sub, 11, lx + 64, subY + 55, { fill: th.textSecondary });
+      const ax = lx + subW - 22;
+      const ay = subY + 14;
+      const arrow = `<g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="${lk.delay}s" repeatCount="indefinite"/>
+    <path d="M${ax} ${ay + 7}L${ax + 7} ${ay}m-5.5 0H${ax + 7}v5.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>`;
+      return `${box}\n${well}\n  ${glyph}\n  ${title}\n  ${sub}\n  ${arrow}`;
     })
     .join('\n');
 
   return wrapSvg({
-    width: 900,
-    height: 192,
+    width: W,
+    height: H,
     title: 'Portfolio — Akash S',
-    desc: 'Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app. Open to Internships, Research, Collaborations.',
+    desc: 'Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app. LinkedIn, Résumé, Email.',
     defs,
-    body: `${surf}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}\n${openSep}\n  ${openLabel}\n${openPills}`,
+    body: `${surf}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}\n${sep}\n${linkCards}`,
   });
 }
 
