@@ -53,6 +53,7 @@
     </linearGradient>
     <mask id="roleMask"><rect x="300" y="295" width="680" height="45" fill="url(#maskL2R)"/></mask>
     <mask id="tagMask"><rect x="240" y="340" width="800" height="42" fill="url(#maskR2L)"/></mask>
+    <mask id="quoteMask"><rect x="240" y="366" width="800" height="42" fill="url(#maskL2R)"/></mask>
   </defs>
   <style>
     @keyframes cycle15 {
@@ -88,7 +89,7 @@
   <text x="28" y="36" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="500" fill="#7DD3FC" opacity="0.85">@Akash-2615</text>
   <text x="640" y="322" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="24" font-weight="700" letter-spacing="0.03em" fill="url(#roleGrad)" mask="url(#roleMask)">AIML Engineer &amp; Researcher</text>
   <text x="640" y="356" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-style="italic" font-size="21" font-weight="600" fill="url(#tagGrad)" mask="url(#tagMask)">Building intelligent systems that hold up in the real world.</text>
-  <text x="640" y="388" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-style="italic" font-size="19" font-weight="600" letter-spacing="0.02em" fill="url(#tagGrad)" mask="url(#roleMask)">The best way to predict the future is to create it.</text>
+  <text x="640" y="388" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-style="italic" font-size="19" font-weight="600" letter-spacing="0.02em" fill="url(#tagGrad)" mask="url(#quoteMask)">The best way to predict the future is to create it.</text>
   <rect x="1190" y="382" width="11" height="11" rx="3" fill="#38BDF8"/>
   <text x="1252" y="392" text-anchor="end" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="500" fill="#7DD3FC" opacity="0.85">India</text>
   <rect x="1" y="1" width="1278" height="418" rx="16" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
