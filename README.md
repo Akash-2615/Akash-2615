@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="Akash S" src="header-cursive.gif" width="100%" />
+<img alt="Akash S" src="header-cursive.svg" width="100%" />
 
 </div>
 
