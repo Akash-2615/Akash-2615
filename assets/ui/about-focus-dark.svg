@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img">
-  <title>EXPERT IN: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics</title>
-  <desc>EXPERT IN: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="152" viewBox="0 0 900 152" role="img">
+  <title>MY CORE DOMAIN: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics</title>
+  <desc>MY CORE DOMAIN: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
@@ -23,47 +23,65 @@
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <linearGradient id="fr-expert-in-dark-surf" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="fr-my-core-domain-dark-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#131a24"/>
       <stop offset="50%" stop-color="#142033"/>
       <stop offset="100%" stop-color="#0e131b"/>
     </linearGradient>
-    <linearGradient id="fr-expert-in-dark-bdr" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="fr-my-core-domain-dark-bdr" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#58b6ff" stop-opacity="0.34"/>
       <stop offset="50%" stop-color="rgba(255,255,255,0.14)"/>
       <stop offset="100%" stop-color="#58b6ff" stop-opacity="0.16"/>
     </linearGradient>
-    <radialGradient id="fr-expert-in-dark-glow" cx="0.88" cy="0.18" r="0.55">
+    <radialGradient id="fr-my-core-domain-dark-glow" cx="0.88" cy="0.18" r="0.55">
       <stop offset="0%" stop-color="#58b6ff" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#58b6ff" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="fr-expert-in-dark-swp" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="fr-my-core-domain-dark-swp" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
       <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
+    <clipPath id="fr-my-core-domain-dark-clip"><rect x="345" y="12" width="212" height="34">
+      <animate attributeName="width" values="0;212;212;0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <linearGradient id="fr-my-core-domain-dark-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
+      <stop offset="0%" stop-color="#e6edf3"/>
+      <stop offset="35%" stop-color="#e6edf3"/>
+      <stop offset="50%" stop-color="#58b6ff"/>
+      <stop offset="65%" stop-color="#e6edf3"/>
+      <stop offset="100%" stop-color="#e6edf3"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="127 0;597 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
   </defs>
   <g class="accent-cycle">
-  <rect x="0.5" y="0.5" width="899" height="107" rx="16" fill="url(#fr-expert-in-dark-surf)" stroke="url(#fr-expert-in-dark-bdr)" stroke-width="1"/>
-  <rect x="0.5" y="0.5" width="899" height="107" rx="16" fill="url(#fr-expert-in-dark-glow)"/>
+  <rect x="0.5" y="0.5" width="899" height="151" rx="16" fill="url(#fr-my-core-domain-dark-surf)" stroke="url(#fr-my-core-domain-dark-bdr)" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="151" rx="16" fill="url(#fr-my-core-domain-dark-glow)"/>
   <line x1="16.5" y1="1.5" x2="883.5" y2="1.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
-  <text x="28" y="40" font-family="'Times New Roman',Times,Georgia,serif" font-size="10.5" font-weight="500" fill="#6b7685" letter-spacing="0.16em">EXPERT IN</text>
-  <rect x="130" y="20" width="124" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
-  <text x="144" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Machine Learning</text>
-  <rect x="262" y="20" width="107" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
-  <text x="276" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Deep Learning</text>
-  <rect x="377" y="20" width="103" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
-  <text x="391" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Generative AI</text>
-  <rect x="488" y="20" width="88" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
-  <text x="502" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Agentic AI</text>
-  <rect x="584" y="20" width="58" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
-  <text x="598" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">RAG</text>
-  <rect x="650" y="20" width="139" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
-  <text x="664" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Multi-Agent Systems</text>
-  <rect x="130" y="58" width="118" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
-  <text x="144" y="77.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Computer Vision</text>
-  <rect x="256" y="58" width="134" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
-  <text x="270" y="77.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Predictive Analytics</text>
+  <g clip-path="url(#fr-my-core-domain-dark-clip)">
+    <path d="M353.7 21.4L357.8 31L361.8 21.4L367.7 21.4L367.7 21.8L367.2 21.8Q366.6 21.8 366.2 22.1Q365.9 22.2 365.8 22.6Q365.7 22.8 365.7 23.9L365.7 33.5Q365.7 34.6 365.8 34.9Q365.9 35.2 366.3 35.4Q366.6 35.6 367.2 35.6L367.7 35.6L367.7 36L360.1 36L360.1 35.6L360.6 35.6Q361.2 35.6 361.6 35.4Q361.9 35.2 362 34.9Q362.2 34.6 362.2 33.5L362.2 22.7L356.6 36L356.3 36L350.6 22.8L350.6 33.1Q350.6 34.1 350.7 34.4Q350.8 34.9 351.3 35.3Q351.8 35.6 352.8 35.6L352.8 36L347.8 36L347.8 35.6L347.9 35.6Q348.4 35.6 348.8 35.4Q349.3 35.3 349.5 35Q349.7 34.7 349.8 34.2Q349.8 34.1 349.8 33.1L349.8 23.9Q349.8 22.8 349.7 22.5Q349.6 22.3 349.2 22Q348.9 21.8 348.2 21.8L347.8 21.8L347.8 21.4L353.7 21.4M379.3 21.4L383.7 21.4L383.7 21.8Q383 21.9 382.6 22.3Q382.1 22.7 380.9 24.7L377.8 30L377.8 33.5Q377.8 34.6 377.9 34.9Q378 35.2 378.4 35.4Q378.7 35.6 379.3 35.6L380.1 35.6L380.1 36L371.9 36L371.9 35.6L372.7 35.6Q373.3 35.6 373.7 35.4Q374 35.2 374.2 34.9Q374.3 34.6 374.3 33.5L374.3 30.6L370.9 24.3Q369.8 22.5 369.4 22.2Q369 21.8 368.3 21.8L368.3 21.4L375.3 21.4L375.3 21.8L375 21.8Q374.3 21.8 374.1 22Q373.8 22.2 373.8 22.4Q373.8 22.8 374.7 24.3L377.3 29.2L379.9 24.8Q380.9 23.2 380.9 22.6Q380.9 22.3 380.6 22.2Q380.3 21.9 379.3 21.8L379.3 21.4M403.8 21.1L404.2 21.1L404.2 26.1L403.8 26.1Q403.3 24.2 402 23.1Q400.7 22.1 399.1 22.1Q397.7 22.1 396.6 22.9Q395.4 23.6 394.9 24.9Q394.2 26.5 394.2 28.5Q394.2 30.5 394.7 32.1Q395.2 33.7 396.3 34.5Q397.3 35.3 399 35.3Q400.4 35.3 401.5 34.7Q402.7 34.1 403.9 32.6L403.9 33.9Q402.7 35.2 401.4 35.8Q400.1 36.3 398.3 36.3Q396 36.3 394.1 35.4Q392.3 34.5 391.3 32.7Q390.4 31 390.4 29Q390.4 26.9 391.5 25Q392.5 23.2 394.4 22.1Q396.3 21.1 398.3 21.1Q399.9 21.1 401.6 21.8Q402.6 22.2 402.8 22.2Q403.2 22.2 403.4 21.9Q403.7 21.6 403.8 21.1M413.9 21.2Q417.4 21.1 419.5 23.3Q421.7 25.4 421.7 28.7Q421.7 31.4 420.1 33.5Q417.9 36.3 414 36.3Q410.1 36.3 407.9 33.7Q406.2 31.6 406.2 28.7Q406.2 25.4 408.4 23.3Q410.7 21.1 413.9 21.2M414 21.9Q412 21.9 411 24Q410.1 25.6 410.1 28.8Q410.1 32.5 411.4 34.3Q412.3 35.5 414 35.5Q415.1 35.5 415.8 35Q416.8 34.3 417.3 32.8Q417.8 31.3 417.8 28.9Q417.8 26 417.3 24.5Q416.8 23.1 415.9 22.5Q415.1 21.9 414 21.9M429.3 29.4L428.3 29.4L428.3 33.4Q428.3 34.6 428.5 34.9Q428.6 35.2 429 35.4Q429.4 35.6 430.4 35.6L430.4 36L422.9 36L422.9 35.6Q423.9 35.6 424.3 35.4Q424.6 35.2 424.8 34.9Q424.9 34.6 424.9 33.4L424.9 24Q424.9 22.8 424.8 22.5Q424.6 22.2 424.3 22Q423.9 21.8 422.9 21.8L422.9 21.4L429.7 21.4Q432.3 21.4 433.5 21.8Q434.8 22.2 435.5 23.1Q436.3 24.1 436.3 25.5Q436.3 27.1 435.1 28.1Q434.4 28.8 433.1 29.1L436.6 34Q437.3 35 437.6 35.2Q438 35.6 438.6 35.6L438.6 36L434 36L429.3 29.4M429.5 22.2L428.3 22.2L428.3 28.6L429 28.6Q430.4 28.6 431.2 28.3Q431.9 28.1 432.4 27.3Q432.8 26.6 432.8 25.5Q432.8 23.8 432 23Q431.2 22.2 429.5 22.2M445.9 22.3L444.4 22.3L444.4 28.2L444.7 28.2Q446.1 28.2 446.7 27.3Q447.3 26.5 447.5 24.8L447.9 24.8L447.9 32.4L447.5 32.4Q447.3 31.1 446.9 30.3Q446.5 29.6 446 29.3Q445.4 29 444.4 29L444.4 33.1Q444.4 34.3 444.5 34.6Q444.6 34.9 444.9 35Q445.1 35.2 445.8 35.2L446.6 35.2Q448.7 35.2 449.9 34.2Q451.1 33.3 451.7 31.4L452.1 31.4L451.4 36L438.8 36L438.8 35.6L439.3 35.6Q439.9 35.6 440.3 35.4Q440.6 35.2 440.8 34.9Q440.9 34.6 440.9 33.5L440.9 23.9Q440.9 22.9 440.8 22.7Q440.7 22.3 440.4 22.1Q440 21.8 439.3 21.8L438.8 21.8L438.8 21.4L451 21.4L451 25.7L450.6 25.7Q450.3 24.2 449.7 23.5Q449.2 22.8 448.1 22.5Q447.5 22.3 445.9 22.3M465.4 36L458.8 36L458.8 35.6L459.3 35.6Q460 35.6 460.3 35.4Q460.6 35.2 460.8 34.9Q460.9 34.6 460.9 33.5L460.9 23.9Q460.9 22.8 460.8 22.5Q460.7 22.3 460.3 22Q459.9 21.8 459.3 21.8L458.8 21.8L458.8 21.4L465.4 21.4Q468 21.4 469.6 22.1Q471.5 23 472.5 24.8Q473.5 26.5 473.5 28.8Q473.5 30.3 473 31.6Q472.5 32.9 471.7 33.7Q471 34.6 469.9 35.1Q468.9 35.6 467.4 35.9Q466.8 36 465.4 36M464.4 22.3L464.4 33.6Q464.4 34.5 464.5 34.7Q464.6 34.9 464.8 35Q465.1 35.2 465.6 35.2Q467.4 35.2 468.4 34Q469.6 32.3 469.6 28.8Q469.6 26 468.8 24.4Q468.1 23.1 467 22.6Q466.2 22.3 464.4 22.3M482.9 21.2Q486.4 21.1 488.6 23.3Q490.8 25.4 490.8 28.7Q490.8 31.4 489.1 33.5Q487 36.3 483.1 36.3Q479.1 36.3 477 33.7Q475.3 31.6 475.3 28.7Q475.3 25.4 477.5 23.3Q479.7 21.1 482.9 21.2M483.1 21.9Q481.1 21.9 480 24Q479.2 25.6 479.2 28.8Q479.2 32.5 480.5 34.3Q481.4 35.5 483 35.5Q484.2 35.5 484.9 35Q485.8 34.3 486.4 32.8Q486.9 31.3 486.9 28.9Q486.9 26 486.4 24.5Q485.8 23.1 485 22.5Q484.2 21.9 483.1 21.9M497.9 21.4L502 31L506 21.4L511.9 21.4L511.9 21.8L511.5 21.8Q510.8 21.8 510.4 22.1Q510.2 22.2 510 22.6Q509.9 22.8 509.9 23.9L509.9 33.5Q509.9 34.6 510 34.9Q510.1 35.2 510.5 35.4Q510.8 35.6 511.5 35.6L511.9 35.6L511.9 36L504.3 36L504.3 35.6L504.8 35.6Q505.4 35.6 505.8 35.4Q506.1 35.2 506.3 34.9Q506.4 34.6 506.4 33.5L506.4 22.7L500.8 36L500.5 36L494.9 22.8L494.9 33.1Q494.9 34.1 494.9 34.4Q495 34.9 495.5 35.3Q496 35.6 497 35.6L497 36L492 36L492 35.6L492.1 35.6Q492.6 35.6 493 35.4Q493.5 35.3 493.7 35Q493.9 34.7 494 34.2Q494 34.1 494 33.1L494 23.9Q494 22.8 493.9 22.5Q493.8 22.3 493.4 22Q493.1 21.8 492.5 21.8L492 21.8L492 21.4L497.9 21.4M522.2 33.7L521.5 31.9L516.3 31.9L515.7 33.3Q515.4 34 515.4 34.4Q515.4 35.1 515.9 35.3Q516.2 35.5 517.3 35.6L517.3 36L512.5 36L512.5 35.6Q513.3 35.5 513.8 35Q514.3 34.4 515 32.8L520.2 21.1L520.4 21.1L525.7 33.1Q526.4 34.8 526.9 35.2Q527.3 35.5 528 35.6L528 36L520.9 36L520.9 35.6L521.2 35.6Q522.1 35.6 522.4 35.4Q522.6 35.2 522.6 34.9Q522.6 34.7 522.6 34.5Q522.5 34.4 522.2 33.7M516.7 31.1L521.1 31.1L518.9 26L516.7 31.1M535.8 35.6L536.3 35.6L536.3 36L528.6 36L528.6 35.6L529.1 35.6Q529.8 35.6 530.2 35.4Q530.4 35.2 530.6 34.9Q530.7 34.6 530.7 33.5L530.7 23.9Q530.7 22.8 530.6 22.5Q530.5 22.3 530.1 22Q529.7 21.8 529.1 21.8L528.6 21.8L528.6 21.4L536.3 21.4L536.3 21.8L535.8 21.8Q535.1 21.8 534.8 22.1Q534.5 22.2 534.3 22.6Q534.2 22.8 534.2 23.9L534.2 33.5Q534.2 34.6 534.3 34.9Q534.4 35.2 534.8 35.4Q535.2 35.6 535.8 35.6M537.1 21.4L542.2 21.4L549.4 30.5L549.4 24.2Q549.4 22.9 549.1 22.4Q548.5 21.8 547.3 21.8L547.3 21.4L552.1 21.4L552.1 21.8Q551.2 21.9 550.9 22.1Q550.6 22.3 550.4 22.7Q550.2 23.2 550.2 24.2L550.2 36.3L549.9 36.3L540 24.2L540 33.5Q540 34.7 540.6 35.2Q541.2 35.6 541.9 35.6L542.2 35.6L542.2 36L537.1 36L537.1 35.6Q538.3 35.6 538.8 35.1Q539.2 34.6 539.2 33.5L539.2 23.2L538.9 22.8Q538.5 22.2 538.1 22Q537.7 21.9 537.1 21.8" fill="url(#fr-my-core-domain-dark-shim)"/>
+  </g>
+  <rect x="557" y="17" width="2.2" height="21" rx="1" fill="#58b6ff">
+    <animate attributeName="x" values="347;557;557;347" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
+  </rect>
+  <line x1="28" y1="50" x2="872" y2="50" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+  <rect x="58" y="64" width="124" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="72" y="83.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Machine Learning</text>
+  <rect x="190" y="64" width="107" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="204" y="83.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Deep Learning</text>
+  <rect x="305" y="64" width="103" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="319" y="83.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Generative AI</text>
+  <rect x="416" y="64" width="88" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="430" y="83.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Agentic AI</text>
+  <rect x="512" y="64" width="58" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="526" y="83.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">RAG</text>
+  <rect x="578" y="64" width="139" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="592" y="83.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Multi-Agent Systems</text>
+  <rect x="725" y="64" width="118" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="739" y="83.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Computer Vision</text>
+  <rect x="383" y="102" width="134" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="397" y="121.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Predictive Analytics</text>
 
   </g>
 </svg>

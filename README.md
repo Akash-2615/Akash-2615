@@ -56,8 +56,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=11">
-    <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=11" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=12">
+    <img alt="My Core Domain: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=12" width="100%">
   </picture>
 </p>
 
@@ -265,8 +265,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=11">
-    <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=11" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=12">
+    <img alt="My Core Domain: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=12" width="100%">
   </picture>
 </p>
 
@@ -391,8 +391,8 @@ Three industry-focused internships across Machine Learning, Artificial Intellige
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=11">
-    <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=11" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=12">
+    <img alt="My Core Domain: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=12" width="100%">
   </picture>
 </p>
 

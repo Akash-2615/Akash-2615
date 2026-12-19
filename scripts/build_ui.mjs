@@ -576,13 +576,95 @@ function buildAboutHeadline(themeName) {
 
 function buildFocusRowSvg(label, items, withGreenDot, themeName) {
   const th = DS[themeName];
-  const isPanel = label === 'EXPERT IN';
+  const isPanel = label === 'MY CORE DOMAIN' || label === 'EXPERT IN';
   const id = `fr-${label.toLowerCase().replace(/\s+/g, '-')}-${themeName}`;
   const W = 900;
-  const startX = isPanel ? 130 : 96;
-  const maxX = isPanel ? 872 : 900;
+
+  if (isPanel) {
+    const titleSize = 22;
+    const titleW = Math.ceil(measureText(FONTS.inter600, label, titleSize));
+    const titleStartX = Math.round(450 - titleW / 2);
+    const titleEndX = titleStartX + titleW + 4;
+
+    const maxRowW = 844;
+    const rows = [[]];
+    let curRowW = 0;
+    for (const item of items) {
+      const tw = measureText(FONTS.inter500, item, 12.5);
+      const pw = Math.round((withGreenDot ? 28 : 16) + tw + 16);
+      const addW = rows[rows.length - 1].length === 0 ? pw : pw + 8;
+      if (curRowW + addW > maxRowW && rows[rows.length - 1].length > 0) {
+        rows.push([{ item, pw }]);
+        curRowW = pw;
+      } else {
+        rows[rows.length - 1].push({ item, pw });
+        curRowW += addW;
+      }
+    }
+
+    const pillsStartY = 64;
+    const rowStepY = 38;
+    const pills = rows
+      .map((row, rIdx) => {
+        const totalRowW = row.reduce((s, p) => s + p.pw, 0) + (row.length - 1) * 8;
+        let cx = Math.round((W - totalRowW) / 2);
+        const py = pillsStartY + rIdx * rowStepY;
+        return row
+          .map((p, idx) => {
+            const px = cx;
+            cx += p.pw + 8;
+            const dot = withGreenDot
+              ? `<circle cx="${px + 14}" cy="${py + 15}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`
+              : '';
+            const tx = withGreenDot ? px + 24 : px + 14;
+            const txt = textToPath(FONTS.inter500, p.item, 12.5, tx, py + 19.5, { fill: th.textSecondary });
+            return `  <rect x="${px}" y="${py}" width="${p.pw}" height="30" rx="15" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>
+  ${dot}${txt}`;
+          })
+          .join('\n');
+      })
+      .join('\n');
+
+    const totalH = pillsStartY + rows.length * rowStepY + 12;
+    const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
+    <clipPath id="${id}-clip"><rect x="${titleStartX - 2}" y="12" width="${titleW + 6}" height="34">
+      <animate attributeName="width" values="0;${titleW + 6};${titleW + 6};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="35%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="${titleStartX - 220} 0;${titleEndX + 40} 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>`;
+    const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: totalH - 1, th, r: 16, cornerGlow: true, sweep: true });
+    const headTitle = textToPath(FONTS.inter600, label, titleSize, 450, 36, {
+      anchor: 'middle',
+      fill: `url(#${id}-shim)`,
+    });
+    const headGroup = `  <g clip-path="url(#${id}-clip)">\n    ${headTitle}\n  </g>`;
+    const cursor = `  <rect x="${titleEndX}" y="17" width="2.2" height="21" rx="1" fill="${th.accent}">
+    <animate attributeName="x" values="${titleStartX};${titleEndX};${titleEndX};${titleStartX}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
+  </rect>`;
+    const headSep = `  <line x1="28" y1="50" x2="872" y2="50" stroke="${th.hairline}" stroke-width="1"/>`;
+    const borderWave = glowingBorderWave(W, totalH, 16, th);
+
+    return wrapSvg({
+      width: W,
+      height: totalH,
+      title: `${label}: ${items.join(', ')}`,
+      desc: `${label}: ${items.join(', ')}`,
+      defs,
+      body: `${surf}\n${headGroup}\n${cursor}\n${headSep}\n${pills}\n${borderWave}`,
+    });
+  }
+
+  const startX = 96;
+  const maxX = 900;
   let curX = startX;
-  let curY = isPanel ? 20 : 2;
+  let curY = 2;
   const pills = items
     .map((item, idx) => {
       const tw = measureText(FONTS.inter500, item, 12.5);
@@ -603,25 +685,11 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
   ${dot}${txt}`;
     })
     .join('\n');
-  const totalH = isPanel ? curY + 50 : curY + 36;
-  const eyebrow = textToPath(FONTS.mono500, label, 10.5, isPanel ? 28 : 0, isPanel ? 40 : 22, {
+  const totalH = curY + 36;
+  const eyebrow = textToPath(FONTS.mono500, label, 10.5, 0, 22, {
     letterSpacing: 0.16,
     fill: th.textTertiary,
   });
-
-  if (isPanel) {
-    const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
-    const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: totalH - 1, th, r: 16, cornerGlow: true, sweep: true });
-    const borderWave = glowingBorderWave(W, totalH, 16, th);
-    return wrapSvg({
-      width: W,
-      height: totalH,
-      title: `${label}: ${items.join(', ')}`,
-      desc: `${label}: ${items.join(', ')}`,
-      defs,
-      body: `${surf}\n  ${eyebrow}\n${pills}\n${borderWave}`,
-    });
-  }
 
   return wrapSvg({
     width: W,
@@ -965,7 +1033,7 @@ for (const theme of ['dark', 'light']) {
   if (!phase1Only) {
     write(`about-card-${theme}.svg`, buildAboutCard(theme));
     write(`about-headline-${theme}.svg`, buildAboutHeadline(theme));
-    write(`about-focus-${theme}.svg`, buildFocusRowSvg('EXPERT IN', CONFIG.focus, false, theme));
+    write(`about-focus-${theme}.svg`, buildFocusRowSvg('MY CORE DOMAIN', CONFIG.focus, false, theme));
     write(`about-opento-${theme}.svg`, buildFocusRowSvg('OPEN TO', CONFIG.openTo, true, theme));
     write(`now-strip-${theme}.svg`, buildNowStrip(theme));
     write(`glance-${theme}.svg`, buildGlance(theme));
