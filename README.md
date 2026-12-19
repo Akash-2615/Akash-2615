@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="name-matrix-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="name-matrix-light.svg" />
-  <img alt="AKASH S" src="name-matrix-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="header-cursive-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="header-cursive-light.svg" />
+  <img alt="Akash S" src="header-cursive-dark.svg" width="100%" />
 </picture>
 
 </div>
