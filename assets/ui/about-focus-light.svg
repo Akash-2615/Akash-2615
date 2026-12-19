@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="76" viewBox="0 0 900 76" role="img">
-  <title>FOCUS</title>
-  <desc>FOCUS: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img">
+  <title>EXPERT IN: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics</title>
+  <desc>EXPERT IN: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
@@ -23,25 +23,61 @@
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-
+    <linearGradient id="fr-expert-in-light-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f0f5fc"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="fr-expert-in-light-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="rgba(31,35,40,0.14)"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0.16"/>
+    </linearGradient>
+    <radialGradient id="fr-expert-in-light-glow" cx="0.88" cy="0.18" r="0.55">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fr-expert-in-light-swp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <g class="accent-cycle">
-  <text x="0" y="22" font-family="'Times New Roman',Times,Georgia,serif" font-size="10.5" font-weight="500" fill="#818b98" letter-spacing="0.16em">FOCUS</text>
-  <rect x="96" y="2" width="124" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <text x="110" y="21.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Machine Learning</text>
-  <rect x="228" y="2" width="107" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <text x="242" y="21.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Deep Learning</text>
-  <rect x="343" y="2" width="103" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <text x="357" y="21.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Generative AI</text>
-  <rect x="454" y="2" width="88" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <text x="468" y="21.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Agentic AI</text>
-  <rect x="550" y="2" width="58" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <text x="564" y="21.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">RAG</text>
-  <rect x="616" y="2" width="139" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <text x="630" y="21.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Multi-Agent Systems</text>
-  <rect x="763" y="2" width="118" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <text x="777" y="21.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Computer Vision</text>
-  <rect x="96" y="40" width="134" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <text x="110" y="59.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Predictive Analytics</text>
+  <rect x="0.5" y="0.5" width="899" height="107" rx="16" fill="url(#fr-expert-in-light-surf)" stroke="url(#fr-expert-in-light-bdr)" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="107" rx="16" fill="url(#fr-expert-in-light-glow)"/>
+  <line x1="16.5" y1="1.5" x2="883.5" y2="1.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
+  <clipPath id="fr-expert-in-light-clip"><rect x="1.5" y="0.5" width="897" height="3" rx="1"/></clipPath>
+  <g clip-path="url(#fr-expert-in-light-clip)">
+    <rect x="-179.5" y="1" width="180" height="1.5" fill="url(#fr-expert-in-light-swp)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;1079 0;1079 0" keyTimes="0;0.25;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="28" y="40" font-family="'Times New Roman',Times,Georgia,serif" font-size="10.5" font-weight="500" fill="#818b98" letter-spacing="0.16em">EXPERT IN</text>
+  <rect x="130" y="20" width="124" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <text x="144" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Machine Learning</text>
+  <rect x="262" y="20" width="107" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <text x="276" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Deep Learning</text>
+  <rect x="377" y="20" width="103" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <text x="391" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Generative AI</text>
+  <rect x="488" y="20" width="88" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <text x="502" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Agentic AI</text>
+  <rect x="584" y="20" width="58" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <text x="598" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">RAG</text>
+  <rect x="650" y="20" width="139" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <text x="664" y="39.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Multi-Agent Systems</text>
+  <rect x="130" y="58" width="118" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <text x="144" y="77.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Computer Vision</text>
+  <rect x="256" y="58" width="134" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <text x="270" y="77.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Predictive Analytics</text>
+  <rect x="2" y="2" width="896" height="104" rx="16" fill="none" stroke="#0969da" stroke-width="5" stroke-opacity="0.28" stroke-dasharray="316 1657" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-1973" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="896" height="104" rx="16" fill="none" stroke="#0969da" stroke-width="2.4" stroke-opacity="0.78" stroke-dasharray="197 1776" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-1973" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="896" height="104" rx="16" fill="none" stroke="#0969da" stroke-width="1.2" stroke-opacity="0.88" stroke-dasharray="99 1874" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-1973" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
   </g>
 </svg>

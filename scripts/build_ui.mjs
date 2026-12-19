@@ -137,9 +137,10 @@ function textToPath(font, text, size, x, y, opts = {}) {
 // ---------------------------------------------------------------------------
 export const CONFIG = {
   links: [
-    { slug: 'linkedin', title: 'LinkedIn', sub: 'in/akash-s-778194275', icon: 'si:linkedin', delay: 0.0 },
-    { slug: 'resume', title: 'Résumé', sub: 'View my CV', icon: 'lu:file-text', delay: 0.8 },
-    { slug: 'email', title: 'Email', sub: 'akash2612005@gmail.com', icon: 'lu:mail', delay: 1.6 },
+    { slug: 'linkedin', title: 'LinkedIn', sub: 'in/akash-s-778194275', icon: 'si:linkedin', brandColor: '#0A66C2', delay: 0.0 },
+    { slug: 'resume', title: 'Résumé', sub: 'View my CV', icon: 'lu:file-text', brandColor: '#10b981', delay: 0.6 },
+    { slug: 'email', title: 'Email', sub: 'akash2612005@gmail.com', icon: 'si:gmail', brandColor: '#EA4335', delay: 1.2 },
+    { slug: 'credly', title: 'Credly', sub: 'credly.com/users/akash-s', icon: 'si:credly', brandColor: '#FF6B00', delay: 1.8 },
   ],
   metrics: [
     { slug: 'projects', value: '30+', label: 'AIML Projects', sub: 'AI, RAG & Agentic systems', icon: 'lu:cpu', steps: ['0', '10', '20', '30+'] },
@@ -160,7 +161,7 @@ export const CONFIG = {
     'Computer Vision',
     'Predictive Analytics',
   ],
-  openTo: ['Internships', 'Research', 'Collaborations'],
+  openTo: ['Job Opportunities', 'Research', 'Collaborations'],
   headings: [
     { slug: 'about', eyebrow: '01 / ABOUT', title: 'About' },
     { slug: 'glance', eyebrow: '02 / AT A GLANCE', title: 'At a glance' },
@@ -280,14 +281,34 @@ function renderGlyph(spec, size, x, y, color, prefix) {
   return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
 }
 
+function glowingBorderWave(W, H, rx, th, dur = 4.5) {
+  const perim = Math.round(2 * (W - 4 + (H - 4)) - 8 * rx + 2 * Math.PI * rx);
+  const dash1 = Math.round(perim * 0.16);
+  const gap1 = perim - dash1;
+  const dash2 = Math.round(perim * 0.10);
+  const gap2 = perim - dash2;
+  const dash3 = Math.round(perim * 0.05);
+  const gap3 = perim - dash3;
+  const coreColor = th === DS.dark ? '#ffffff' : th.accent;
+  return `  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="5" stroke-opacity="0.28" stroke-dasharray="${dash1} ${gap1}" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-${perim}" dur="${dur}s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="2.4" stroke-opacity="0.78" stroke-dasharray="${dash2} ${gap2}" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-${perim}" dur="${dur}s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${coreColor}" stroke-width="1.2" stroke-opacity="0.88" stroke-dasharray="${dash3} ${gap3}" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-${perim}" dur="${dur}s" repeatCount="indefinite"/>
+  </rect>`;
+}
+
 // ---------------------------------------------------------------------------
-// Component A: Portfolio Card (900x192, includes OPEN TO row)
+// Component A: Portfolio Card (900x228)
 // ---------------------------------------------------------------------------
 function buildPortfolioCard(themeName) {
   const th = DS[themeName];
   const id = `pf-${themeName}`;
   const W = 900;
-  const H = 244;
+  const H = 228;
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
   const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, cornerGlow: true, sweep: true });
 
@@ -380,41 +401,43 @@ function buildPortfolioCard(themeName) {
   ${btnText}
   ${btnArrow}`;
 
-  // Bottom row inside Portfolio card: LinkedIn | Résumé | Email
-  const sep = `  <line x1="32" y1="132" x2="868" y2="132" stroke="${th.hairline}" stroke-width="1"/>`;
-  const subW = 270;
-  const subH = 78;
-  const subGap = 13;
+  // Bottom row inside Portfolio card: LinkedIn | Résumé | Email | Credly (compact 4-card row)
+  const sep = `  <line x1="32" y1="130" x2="868" y2="130" stroke="${th.hairline}" stroke-width="1"/>`;
+  const subW = 200;
+  const subH = 66;
+  const subGap = 12;
   const startX = 32;
-  const subY = 148;
+  const subY = 144;
 
   const linkCards = CONFIG.links
     .map((lk, idx) => {
       const lx = startX + idx * (subW + subGap);
       const lid = `${id}-${lk.slug}`;
-      const box = `  <rect x="${lx + 0.5}" y="${subY + 0.5}" width="${subW - 1}" height="${subH - 1}" rx="12" fill="${th.surfTop}" fill-opacity="0.78" stroke="url(#${id}-bdr)" stroke-width="1"/>
+      const box = `  <rect x="${lx + 0.5}" y="${subY + 0.5}" width="${subW - 1}" height="${subH - 1}" rx="12" fill="${th.surfTop}" fill-opacity="0.82" stroke="url(#${id}-bdr)" stroke-width="1"/>
   <line x1="${lx + 12}" y1="${subY + 1.5}" x2="${lx + subW - 12}" y2="${subY + 1.5}" stroke="${th.topHighlight}" stroke-width="1"/>`;
-      const well = `  <rect x="${lx + 16}" y="${subY + 21}" width="36" height="36" rx="9" fill="${th.wellBg}" stroke="${th.wellBorder}" stroke-width="1"/>`;
-      const glyph = renderGlyph(lk.icon, 17, lx + 25.5, subY + 30.5, th.accent, lid);
-      const title = textToPath(FONTS.inter600, lk.title, 16, lx + 64, subY + 37, { fill: th.textPrimary });
-      const sub = textToPath(FONTS.inter400, lk.sub, 11, lx + 64, subY + 55, { fill: th.textSecondary });
-      const ax = lx + subW - 22;
-      const ay = subY + 14;
+      const well = `  <rect x="${lx + 12}" y="${subY + 17}" width="32" height="32" rx="8" fill="${lk.brandColor}" fill-opacity="0.14" stroke="${lk.brandColor}" stroke-opacity="0.35" stroke-width="1"/>`;
+      const glyph = renderGlyph(lk.icon, 16, lx + 20, subY + 25, lk.brandColor, lid);
+      const title = textToPath(FONTS.inter600, lk.title, 14.5, lx + 54, subY + 31, { fill: th.textPrimary });
+      const sub = textToPath(FONTS.inter400, lk.sub, 9.8, lx + 54, subY + 47, { fill: th.textSecondary });
+      const ax = lx + subW - 18;
+      const ay = subY + 11;
       const arrow = `<g>
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="${lk.delay}s" repeatCount="indefinite"/>
-    <path d="M${ax} ${ay + 7}L${ax + 7} ${ay}m-5.5 0H${ax + 7}v5.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M${ax} ${ay + 6}L${ax + 6} ${ay}m-4.5 0H${ax + 6}v4.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
   </g>`;
       return `${box}\n${well}\n  ${glyph}\n  ${title}\n  ${sub}\n  ${arrow}`;
     })
     .join('\n');
 
+  const borderWave = glowingBorderWave(W, H, 16, th);
+
   return wrapSvg({
     width: W,
     height: H,
     title: 'Portfolio — Akash S',
-    desc: 'Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app. LinkedIn, Résumé, Email.',
+    desc: 'Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app. LinkedIn, Résumé, Email, Credly.',
     defs,
-    body: `${surf}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}\n${sep}\n${linkCards}`,
+    body: `${surf}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}\n${sep}\n${linkCards}\n${borderWave}`,
   });
 }
 
@@ -503,8 +526,11 @@ function buildAboutCard(themeName) {
     <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="12s" repeatCount="indefinite"/>
   </rect>`;
 
-  const tagPill = `  <rect x="780" y="22" width="92" height="22" rx="11" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>
-  ${textToPath(FONTS.mono500, 'ABOUT ME', 10, 826, 36.5, { anchor: 'middle', letterSpacing: 0.14, fill: th.textTertiary })}`;
+  const pillColor = themeName === 'dark' ? '#a78bfa' : '#7c3aed';
+  const pillTextCol = themeName === 'dark' ? '#ddd6fe' : '#5b21b6';
+  const tagPill = `  <rect x="760" y="21" width="112" height="24" rx="12" fill="${pillColor}" fill-opacity="0.16" stroke="${pillColor}" stroke-opacity="0.65" stroke-width="1"/>
+  <circle cx="774" cy="33" r="3" fill="${pillColor}"><animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/></circle>
+  ${textToPath(FONTS.mono500, 'ABOUT ME', 10.5, 823, 36.5, { anchor: 'middle', letterSpacing: 0.14, fill: pillTextCol })}`;
 
   const sep = `  <line x1="28" y1="58" x2="872" y2="58" stroke="${th.hairline}" stroke-width="1"/>`;
 
@@ -540,7 +566,7 @@ function buildAboutCard(themeName) {
   ], 28, 140, `${id}-l3-clip`);
 
   const line4 = renderMixedLine([
-    { text: 'Open to internships, research opportunities and collaborations that create meaningful real-world impact.', bold: false },
+    { text: 'Open to job opportunities, research and collaborations that create meaningful real-world impact.', bold: false },
   ], 28, 167, `${id}-l4-clip`);
 
   // OPEN TO row inside Hi there! / About panel
@@ -563,18 +589,13 @@ function buildAboutCard(themeName) {
     })
     .join('\n');
 
-  const borderWave = `  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16" fill="none" stroke="${th.accent}" stroke-width="3.5" stroke-opacity="0.16" stroke-dasharray="280 2020" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-2300" dur="6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-opacity="0.72" stroke-dasharray="220 2080" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-2300" dur="6s" repeatCount="indefinite"/>
-  </rect>`;
+  const borderWave = glowingBorderWave(W, H, 16, th);
 
   return wrapSvg({
     width: W,
     height: H,
     title: 'Hi there! — About Me',
-    desc: "I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Internships, Research, Collaborations.",
+    desc: "I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Job Opportunities, Research, Collaborations.",
     defs,
     body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}\n${openSep}\n  ${openLabel}\n${openPills}\n${borderWave}`,
   });
@@ -596,18 +617,19 @@ function buildAboutHeadline(themeName) {
 
 function buildFocusRowSvg(label, items, withGreenDot, themeName) {
   const th = DS[themeName];
-  const eyebrow = textToPath(FONTS.mono500, label, 10.5, 0, 22, {
-    letterSpacing: 0.16,
-    fill: th.textTertiary,
-  });
-  let curX = 96;
-  let curY = 2;
+  const isPanel = label === 'EXPERT IN';
+  const id = `fr-${label.toLowerCase().replace(/\s+/g, '-')}-${themeName}`;
+  const W = 900;
+  const startX = isPanel ? 130 : 96;
+  const maxX = isPanel ? 872 : 900;
+  let curX = startX;
+  let curY = isPanel ? 20 : 2;
   const pills = items
     .map((item, idx) => {
       const tw = measureText(FONTS.inter500, item, 12.5);
       const pw = Math.round((withGreenDot ? 28 : 16) + tw + 16);
-      if (curX + pw > 900) {
-        curX = 96;
+      if (curX + pw > maxX) {
+        curX = startX;
         curY += 38;
       }
       const px = curX;
@@ -622,10 +644,28 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
   ${dot}${txt}`;
     })
     .join('\n');
-  const totalH = curY + 36;
+  const totalH = isPanel ? curY + 50 : curY + 36;
+  const eyebrow = textToPath(FONTS.mono500, label, 10.5, isPanel ? 28 : 0, isPanel ? 40 : 22, {
+    letterSpacing: 0.16,
+    fill: th.textTertiary,
+  });
+
+  if (isPanel) {
+    const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
+    const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: totalH - 1, th, r: 16, cornerGlow: true, sweep: true });
+    const borderWave = glowingBorderWave(W, totalH, 16, th);
+    return wrapSvg({
+      width: W,
+      height: totalH,
+      title: `${label}: ${items.join(', ')}`,
+      desc: `${label}: ${items.join(', ')}`,
+      defs,
+      body: `${surf}\n  ${eyebrow}\n${pills}\n${borderWave}`,
+    });
+  }
 
   return wrapSvg({
-    width: 900,
+    width: W,
     height: totalH,
     title: label,
     desc: `${label}: ${items.join(', ')}`,
@@ -689,13 +729,7 @@ function buildGlance(themeName) {
     </path>
   </g>`;
 
-  // Glowing border wave animation around the common panel perimeter (~2330px)
-  const borderWave = `  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="18" fill="none" stroke="${th.accent}" stroke-width="3.5" stroke-opacity="0.16" stroke-dasharray="280 2060" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-2340" dur="6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="18" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-opacity="0.72" stroke-dasharray="220 2120" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-2340" dur="6s" repeatCount="indefinite"/>
-  </rect>`;
+  const borderWave = glowingBorderWave(W, H, 18, th);
 
   const durSec = 10;
   const cssParts = [];
@@ -911,7 +945,7 @@ for (const theme of ['dark', 'light']) {
   if (!phase1Only) {
     write(`about-card-${theme}.svg`, buildAboutCard(theme));
     write(`about-headline-${theme}.svg`, buildAboutHeadline(theme));
-    write(`about-focus-${theme}.svg`, buildFocusRowSvg('FOCUS', CONFIG.focus, false, theme));
+    write(`about-focus-${theme}.svg`, buildFocusRowSvg('EXPERT IN', CONFIG.focus, false, theme));
     write(`about-opento-${theme}.svg`, buildFocusRowSvg('OPEN TO', CONFIG.openTo, true, theme));
     write(`now-strip-${theme}.svg`, buildNowStrip(theme));
     write(`glance-${theme}.svg`, buildGlance(theme));

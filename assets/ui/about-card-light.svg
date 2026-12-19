@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img">
   <title>Hi there! — About Me</title>
-  <desc>I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Internships, Research, Collaborations.</desc>
+  <desc>I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Job Opportunities, Research, Collaborations.</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
@@ -91,8 +91,9 @@
     <animate attributeName="x" values="28;134;134;28" keyTimes="0;0.10;0.96;1" dur="12s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="12s" repeatCount="indefinite"/>
   </rect>
-  <rect x="780" y="22" width="92" height="22" rx="11" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <text x="826" y="36.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="10" font-weight="500" fill="#818b98" text-anchor="middle" letter-spacing="0.14em">ABOUT ME</text>
+  <rect x="760" y="21" width="112" height="24" rx="12" fill="#7c3aed" fill-opacity="0.16" stroke="#7c3aed" stroke-opacity="0.65" stroke-width="1"/>
+  <circle cx="774" cy="33" r="3" fill="#7c3aed"><animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/></circle>
+  <text x="823" y="36.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="10.5" font-weight="500" fill="#5b21b6" text-anchor="middle" letter-spacing="0.14em">ABOUT ME</text>
   <line x1="28" y1="58" x2="872" y2="58" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
   <g clip-path="url(#ac-light-l1-clip)">
     <text x="28" y="86" font-family="'Times New Roman',Times,Georgia,serif" font-size="16.5" font-weight="400" fill="url(#ac-light-shimmer)">I'm an <tspan font-weight="700" fill="url(#ac-light-shimmer-bold)">AI/ML Engineer</tspan> building intelligent systems with machine learning, deep learning, generative AI</text>
@@ -104,21 +105,24 @@
     <text x="28" y="140" font-family="'Times New Roman',Times,Georgia,serif" font-size="16.5" font-weight="400" fill="url(#ac-light-shimmer)"><tspan font-weight="700" fill="url(#ac-light-shimmer-bold)">predictive analytics</tspan>, and I'm currently exploring <tspan font-weight="700" fill="url(#ac-light-shimmer-bold)">scalable AI architectures, LLMs and autonomous AI agents</tspan>.</text>
   </g>
   <g clip-path="url(#ac-light-l4-clip)">
-    <text x="28" y="167" font-family="'Times New Roman',Times,Georgia,serif" font-size="16.5" font-weight="400" fill="url(#ac-light-shimmer)">Open to internships, research opportunities and collaborations that create meaningful real-world impact.</text>
+    <text x="28" y="167" font-family="'Times New Roman',Times,Georgia,serif" font-size="16.5" font-weight="400" fill="url(#ac-light-shimmer)">Open to job opportunities, research and collaborations that create meaningful real-world impact.</text>
   </g>
   <line x1="28" y1="192" x2="872" y2="192" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
   <text x="28" y="227" font-family="'Times New Roman',Times,Georgia,serif" font-size="10.5" font-weight="500" fill="#818b98" letter-spacing="0.16em">OPEN TO</text>
-  <rect x="110" y="208" width="100" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <circle cx="124" cy="223" r="3" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></circle><text x="134" y="227.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Internships</text>
-  <rect x="220" y="208" width="90" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <circle cx="234" cy="223" r="3" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle><text x="244" y="227.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Research</text>
-  <rect x="320" y="208" width="118" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <circle cx="334" cy="223" r="3" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle><text x="344" y="227.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Collaborations</text>
-  <rect x="1" y="1" width="898" height="258" rx="16" fill="none" stroke="#0969da" stroke-width="3.5" stroke-opacity="0.16" stroke-dasharray="280 2020" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-2300" dur="6s" repeatCount="indefinite"/>
+  <rect x="110" y="208" width="133" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <circle cx="124" cy="223" r="3" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></circle><text x="134" y="227.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Job Opportunities</text>
+  <rect x="253" y="208" width="90" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <circle cx="267" cy="223" r="3" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle><text x="277" y="227.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Research</text>
+  <rect x="353" y="208" width="118" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
+  <circle cx="367" cy="223" r="3" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle><text x="377" y="227.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Collaborations</text>
+  <rect x="2" y="2" width="896" height="256" rx="16" fill="none" stroke="#0969da" stroke-width="5" stroke-opacity="0.28" stroke-dasharray="364 1913" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2277" dur="4.5s" repeatCount="indefinite"/>
   </rect>
-  <rect x="1" y="1" width="898" height="258" rx="16" fill="none" stroke="#0969da" stroke-width="1.6" stroke-opacity="0.72" stroke-dasharray="220 2080" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-2300" dur="6s" repeatCount="indefinite"/>
+  <rect x="2" y="2" width="896" height="256" rx="16" fill="none" stroke="#0969da" stroke-width="2.4" stroke-opacity="0.78" stroke-dasharray="228 2049" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2277" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="896" height="256" rx="16" fill="none" stroke="#0969da" stroke-width="1.2" stroke-opacity="0.88" stroke-dasharray="114 2163" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2277" dur="4.5s" repeatCount="indefinite"/>
   </rect>
   </g>
 </svg>
