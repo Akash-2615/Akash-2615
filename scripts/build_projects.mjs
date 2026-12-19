@@ -77,7 +77,7 @@ export const FEATURED_PROJECTS = [
     name: 'VYRON: Intelligent Face Tracker',
     category: 'Computer Vision',
     badge: null,
-    desc: 'Real-time visitor counter with one ENTRY/EXIT per visit via 2-step ArcFace re-ID.',
+    desc: 'Real-time multi-camera visitor analytics & people counter guaranteeing one ENTRY/EXIT per visit via 2-step ArcFace 512-d re-ID & ByteTrack.',
     repo: 'https://github.com/Akash-2615/VYRON',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -94,7 +94,7 @@ export const FEATURED_PROJECTS = [
     name: 'ArchitectAI',
     category: 'Agentic AI',
     badge: null,
-    desc: '19-agent architecture debate engine: proposals, critique, cost/carbon/ML scoring, cross-voting & PDF/DOCX.',
+    desc: '19-agent architecture debate engine where specialist architects propose, devil\'s advocate critiques, analysts score cost/carbon & agents cross-vote.',
     repo: 'https://github.com/Akash-2615/Architect-AI',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -112,7 +112,7 @@ export const FEATURED_PROJECTS = [
     name: 'SENTINEX AI',
     category: 'Industrial / Physics-ML',
     badge: { text: 'Caterpillar Top 10', tone: 'gold' },
-    desc: 'Diesel engine leak detection on 42-sensor telemetry using physics-informed features, XGBoost/RF/NN & SHAP.',
+    desc: 'Industrial diesel engine leak detection across 42-sensor telemetry combining physics-informed features, XGBoost/RF/NN ensembles & SHAP.',
     repo: 'https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -130,7 +130,7 @@ export const FEATURED_PROJECTS = [
     name: 'Forensic Financial Suite',
     category: 'RAG & FinTech',
     badge: null,
-    desc: 'Longitudinal SEC-filing auditor with dual-lane prose/table embeddings, Cohere Rerank & divergence alerts.',
+    desc: 'Longitudinal SEC 10-K/10-Q auditor using dual-lane prose/table embeddings, Qdrant vector search, Cohere Rerank & divergence detection.',
     repo: 'https://github.com/Akash-2615/Forensic_Financial_Suite',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -148,7 +148,7 @@ export const FEATURED_PROJECTS = [
     name: '5G O-RAN Federated DRL',
     category: 'Autonomous Networks & RL',
     badge: { text: 'Research', tone: 'accent' },
-    desc: 'Multi-agent federated DRL on Near-RT RIC xApps for PRB/power allocation across eMBB, URLLC & mMTC.',
+    desc: 'Multi-agent federated DRL on Near-RT RIC xApps for dynamic PRB & power allocation across eMBB, URLLC & mMTC slices at 10 ms TTI.',
     repo: 'https://github.com/Akash-2615/O-RAN_ARCHITECTURE',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -164,7 +164,7 @@ export const FEATURED_PROJECTS = [
     name: '6G SAGIN AI Command Center',
     category: 'Autonomous Networks & RL',
     badge: { text: 'Research', tone: 'accent' },
-    desc: '6G LEO/HAP/ground digital twin uniting CNN-Transformer, GA-NAS, MAML, SAC slicing & PSO+JPTA.',
+    desc: 'Synergistic 6G LEO/HAP/ground digital twin uniting CNN-Transformer, GA-NAS, MAML meta-learning, SAC slicing & PSO+JPTA optimization.',
     repo: 'https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -178,7 +178,7 @@ export const FEATURED_PROJECTS = [
     name: 'Graph of Thoughts',
     category: 'Agentic AI',
     badge: null,
-    desc: 'LLM reasoning as a live interactive DAG with scored thoughts, pruning & multi-parent merges.',
+    desc: 'Non-linear LLM reasoning engine modeling thoughts as a live interactive DAG with automated scoring, pruning & multi-parent merges.',
     repo: 'https://github.com/Akash-2615/Graph-of-Thoughts',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -194,7 +194,7 @@ export const FEATURED_PROJECTS = [
     name: 'Liquid Neural Networks',
     category: 'Deep Learning & Time-Series',
     badge: null,
-    desc: 'Neural ODE HVAC temperature forecasting 30 minutes ahead with 97.61% R² accuracy.',
+    desc: 'Continuous-time Liquid Neural Network (Neural ODE) forecasting HVAC building temperatures 30 minutes ahead with 97.61% R² accuracy.',
     repo: 'https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -399,7 +399,7 @@ function buildProjectCard(proj, themeName) {
   const isDark = themeName === 'dark';
   const id = `pj-${proj.slug}-${themeName}`;
   const W = 442;
-  const H = 224;
+  const H = 244;
   const padX = 18;
   const innerW = W - padX * 2;
 
@@ -440,35 +440,49 @@ function buildProjectCard(proj, themeName) {
       <path d="M${btnX + 60} ${btnY + 11}h11m-4-4 4 4-4 4" fill="none" stroke="${th.accent}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     </g>`;
 
-  // Description wrapped to 2 lines
-  const descLines = wrapWords(fontReg, proj.desc, 12, innerW).slice(0, 2);
+  // Description wrapped to up to 3 lines
+  const descLines = wrapWords(fontReg, proj.desc, 11.8, innerW).slice(0, 3);
   const descPaths = descLines
-    .map((ln, idx) => fontReg.getPath(ln, padX, 86 + idx * 17, 12, { kerning: true }).toPathData(2))
+    .map((ln, idx) => fontReg.getPath(ln, padX, 84 + idx * 16, 11.8, { kerning: true }).toPathData(2))
     .map((d) => `    <path d="${d}" fill="${th.desc}"/>`)
     .join('\n');
 
-  // Tech stack pills wrapped cleanly across up to 2 rows
-  let sx = padX;
-  let sy = 128;
+  // Tech stack pills wrapped into centered rows
   const pillH = 29;
   const iconSize = 18;
   const gapX = 7;
   const gapY = 7;
-  const stackMarkup = proj.stack
-    .map((tech) => {
-      const tw = Math.ceil(fontBold.getAdvanceWidth(tech.name, 11, { kerning: true }));
-      const pw = 8 + iconSize + 6 + tw + 10;
-      if (sx + pw > W - padX && sx > padX) {
-        sx = padX;
-        sy += pillH + gapY;
-      }
-      const px = sx;
-      const py = sy;
-      sx += pw + gapX;
-      const iconSvg = renderIcon(tech, iconSize, px + 8, py + 5.5, id);
-      return `  <rect x="${px}" y="${py}" width="${pw}" height="${pillH}" rx="8.5" fill="${th.pillBg}" stroke="${th.pillBdr}" stroke-width="1"/>
+  const stackRows = [[]];
+  let curRowW = 0;
+  for (const tech of proj.stack) {
+    const tw = Math.ceil(fontBold.getAdvanceWidth(tech.name, 11, { kerning: true }));
+    const pw = 8 + iconSize + 6 + tw + 10;
+    const addW = stackRows[stackRows.length - 1].length === 0 ? pw : pw + gapX;
+    if (curRowW + addW > innerW && stackRows[stackRows.length - 1].length > 0) {
+      stackRows.push([{ tech, pw }]);
+      curRowW = pw;
+    } else {
+      stackRows[stackRows.length - 1].push({ tech, pw });
+      curRowW += addW;
+    }
+  }
+
+  const stackStartY = 148;
+  const stackMarkup = stackRows
+    .map((row, rIdx) => {
+      const totalRowW = row.reduce((s, item) => s + item.pw, 0) + (row.length - 1) * gapX;
+      let sx = Math.round((W - totalRowW) / 2);
+      const py = stackStartY + rIdx * (pillH + gapY);
+      return row
+        .map(({ tech, pw }) => {
+          const px = sx;
+          sx += pw + gapX;
+          const iconSvg = renderIcon(tech, iconSize, px + 8, py + 5.5, id);
+          return `  <rect x="${px}" y="${py}" width="${pw}" height="${pillH}" rx="8.5" fill="${th.pillBg}" stroke="${th.pillBdr}" stroke-width="1"/>
   ${iconSvg}
   <text x="${px + 8 + iconSize + 6}" y="${py + 18}" font-family="${SANS}" font-size="11" font-weight="700" fill="${th.label}">${esc(tech.name)}</text>`;
+        })
+        .join('\n');
     })
     .join('\n');
 
@@ -501,7 +515,7 @@ ${CYCLE_CSS}
 ${catPill}${awardPill}
 ${cta}
 ${descPaths}
-    <line x1="${padX}" y1="116" x2="${W - padX}" y2="116" stroke="${th.hairline}" stroke-width="1"/>
+    <line x1="${padX}" y1="134" x2="${W - padX}" y2="134" stroke="${th.hairline}" stroke-width="1"/>
   </g>
 ${stackMarkup}
 </svg>\n`;
