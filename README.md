@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=9">
-    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Job Opportunities, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=9" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=10">
+    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. NOW: Student &amp; Graduate Intern at Caterpillar Inc. Open to Job Opportunities, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=10" width="100%">
   </picture>
 </p>
 
@@ -22,14 +22,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=10">
     <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=10" width="100%">
-  </picture>
-</p>
-
-<!-- VERIFY: Caterpillar Inc. start date in Experience is Jan 2027 (future relative to Dec 2026); confirm if NOW strip should reflect current or upcoming status -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/now-strip-dark.svg?v=6">
-    <img alt="NOW: Student &amp; Graduate Intern at Caterpillar Inc., Bengaluru" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/now-strip-light.svg?v=6" width="100%">
   </picture>
 </p>
 

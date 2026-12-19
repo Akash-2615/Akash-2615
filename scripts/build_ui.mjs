@@ -574,23 +574,32 @@ function buildAboutCard(themeName) {
     { text: 'Open to job opportunities, research and collaborations that create meaningful real-world impact.', bold: false },
   ], 28, 167, `${id}-l4-clip`);
 
-  // OPEN TO row inside Hi there! / About panel
+  // Bottom row inside Hi there! / About panel: NOW (left) | OPEN TO (right)
   const openSep = `  <line x1="28" y1="192" x2="872" y2="192" stroke="${th.hairline}" stroke-width="1"/>`;
-  const openLabel = textToPath(FONTS.mono500, 'OPEN TO', 10.5, 28, 227, {
-    letterSpacing: 0.16,
+  const nowDot = `  <circle cx="34" cy="223" r="3.5" fill="${th.green}"/>
+  <circle cx="34" cy="223" r="3.5" fill="none" stroke="${th.green}" stroke-width="1.2">
+    <animate attributeName="r" values="3.5;7.5;3.5" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0;0.7" dur="3s" repeatCount="indefinite"/>
+  </circle>`;
+  const nowEyebrow = textToPath(FONTS.mono500, 'NOW', 10, 46, 226.5, { letterSpacing: 0.14, fill: th.textTertiary });
+  const nowText = textToPath(FONTS.inter500, 'Student & Graduate Intern · Caterpillar Inc.', 12, 82, 227, { fill: th.textPrimary });
+  const rowDiv = `  <line x1="366" y1="208" x2="366" y2="238" stroke="${th.hairline}" stroke-width="1"/>`;
+
+  const openLabel = textToPath(FONTS.mono500, 'OPEN TO', 10, 382, 226.5, {
+    letterSpacing: 0.14,
     fill: th.textTertiary,
   });
-  let curX = 110;
+  let curX = 452;
   const openPills = CONFIG.openTo
     .map((item, idx) => {
-      const tw = measureText(FONTS.inter500, item, 12.5);
-      const pw = Math.round(28 + tw + 16);
+      const tw = measureText(FONTS.inter500, item, 12);
+      const pw = Math.round(24 + tw + 14);
       const px = curX;
-      const py = 208;
-      curX += pw + 10;
-      const dot = `<circle cx="${px + 14}" cy="${py + 15}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`;
-      const txt = textToPath(FONTS.inter500, item, 12.5, px + 24, py + 19.5, { fill: th.textSecondary });
-      return `  <rect x="${px}" y="${py}" width="${pw}" height="30" rx="15" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>\n  ${dot}${txt}`;
+      const py = 209;
+      curX += pw + 8;
+      const dot = `<circle cx="${px + 12}" cy="${py + 14}" r="2.8" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`;
+      const txt = textToPath(FONTS.inter500, item, 12, px + 21, py + 18, { fill: th.textSecondary });
+      return `  <rect x="${px}" y="${py}" width="${pw}" height="28" rx="14" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>\n  ${dot}${txt}`;
     })
     .join('\n');
 
@@ -600,9 +609,9 @@ function buildAboutCard(themeName) {
     width: W,
     height: H,
     title: 'Hi there! — About Me',
-    desc: "I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Job Opportunities, Research, Collaborations.",
+    desc: "I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. NOW: Student & Graduate Intern at Caterpillar Inc. Open to Job Opportunities, Research, Collaborations.",
     defs,
-    body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}\n${openSep}\n  ${openLabel}\n${openPills}\n${borderWave}`,
+    body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}\n${openSep}\n${nowDot}\n  ${nowEyebrow}\n  ${nowText}\n${rowDiv}\n  ${openLabel}\n${openPills}\n${borderWave}`,
   });
 }
 
