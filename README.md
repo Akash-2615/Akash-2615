@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="AKASH S — AIML Engineer" src="header-portrait-matrix.svg" width="100%" />
+<img alt="AKASH S — AIML Engineer" src="header-full-matrix.svg" width="100%" />
 
 </div>
 
