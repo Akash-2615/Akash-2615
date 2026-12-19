@@ -446,12 +446,27 @@ function buildCategorySvg(category, themeName) {
   <title>${esc(category.title)}</title>
   <desc>${esc(desc)}</desc>
   <style>
+    @keyframes cycle10 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      10% { filter: hue-rotate(36deg); }
+      20% { filter: hue-rotate(72deg); }
+      30% { filter: hue-rotate(108deg); }
+      40% { filter: hue-rotate(144deg); }
+      50% { filter: hue-rotate(180deg); }
+      60% { filter: hue-rotate(216deg); }
+      70% { filter: hue-rotate(252deg); }
+      80% { filter: hue-rotate(288deg); }
+      90% { filter: hue-rotate(324deg); }
+    }
+    .accent-cycle { animation: cycle10 20s linear infinite; }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
     }
   </style>
 ${cardMarkup}
+  <g class="accent-cycle">
 ${headerMarkup}
+  </g>
 ${tilesMarkup}
 </svg>\n`;
 }
@@ -464,6 +479,19 @@ function buildHeroSvg(themeName, catCount, totalTechs) {
   <title>Skills &amp; Tools</title>
   <desc>${esc(sub)}</desc>
   <style>
+    @keyframes cycle10 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      10% { filter: hue-rotate(36deg); }
+      20% { filter: hue-rotate(72deg); }
+      30% { filter: hue-rotate(108deg); }
+      40% { filter: hue-rotate(144deg); }
+      50% { filter: hue-rotate(180deg); }
+      60% { filter: hue-rotate(216deg); }
+      70% { filter: hue-rotate(252deg); }
+      80% { filter: hue-rotate(288deg); }
+      90% { filter: hue-rotate(324deg); }
+    }
+    .accent-cycle { animation: cycle10 20s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -475,6 +503,7 @@ function buildHeroSvg(themeName, catCount, totalTechs) {
       <stop offset="100%" stop-color="${th.lineGlow}" stop-opacity="0"/>
     </linearGradient>
   </defs>
+  <g class="accent-cycle">
   <text x="450" y="34" text-anchor="middle" font-family="${SANS}" font-size="30" font-weight="700" fill="${th.title}">Skills &amp; Tools</text>
   <text x="450" y="58" text-anchor="middle" font-family="${SANS}" font-size="13" font-weight="500" fill="${th.label}">${esc(sub)}</text>
   <line x1="330" y1="74" x2="570" y2="74" stroke="${th.lineBase}" stroke-width="1.5" stroke-linecap="round"/>
@@ -488,6 +517,7 @@ function buildHeroSvg(themeName, catCount, totalTechs) {
   <circle cx="466" cy="92" r="2.8" fill="${th.lineGlow}" opacity="0.3">
     <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
   </circle>
+  </g>
 </svg>\n`;
 }
 
@@ -516,6 +546,19 @@ function buildSkillsMoreSvg(themeName) {
   <title>See the complete stack on my portfolio</title>
   <desc>All tools, soft skills and certifications on my portfolio — View all skills</desc>
   <style>
+    @keyframes cycle10 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      10% { filter: hue-rotate(36deg); }
+      20% { filter: hue-rotate(72deg); }
+      30% { filter: hue-rotate(108deg); }
+      40% { filter: hue-rotate(144deg); }
+      50% { filter: hue-rotate(180deg); }
+      60% { filter: hue-rotate(216deg); }
+      70% { filter: hue-rotate(252deg); }
+      80% { filter: hue-rotate(288deg); }
+      90% { filter: hue-rotate(324deg); }
+    }
+    .accent-cycle { animation: cycle10 20s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -528,6 +571,7 @@ function buildSkillsMoreSvg(themeName) {
       <stop offset="100%" stop-color="${bdrBot}"/>
     </linearGradient>
   </defs>
+  <g class="accent-cycle">
   <rect x="0.5" y="0.5" width="899" height="95" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
   <line x1="16.5" y1="1.5" x2="883.5" y2="1.5" stroke="${hi}" stroke-width="1"/>
   <path d="${headlineD}" fill="${txtPri}"/>
@@ -537,6 +581,7 @@ function buildSkillsMoreSvg(themeName) {
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
     <path d="M${btnX + 122} ${btnY + 20}h14m-5-5 5 5-5 5" fill="none" stroke="${accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   </g>
 </svg>\n`;
 }

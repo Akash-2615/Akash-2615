@@ -27,7 +27,27 @@ PALETTE = {
 }
 
 
+CYCLE10_CSS = (
+    "@keyframes cycle10{"
+    "0%,100%{filter:hue-rotate(0deg)}"
+    "10%{filter:hue-rotate(36deg)}"
+    "20%{filter:hue-rotate(72deg)}"
+    "30%{filter:hue-rotate(108deg)}"
+    "40%{filter:hue-rotate(144deg)}"
+    "50%{filter:hue-rotate(180deg)}"
+    "60%{filter:hue-rotate(216deg)}"
+    "70%{filter:hue-rotate(252deg)}"
+    "80%{filter:hue-rotate(288deg)}"
+    "90%{filter:hue-rotate(324deg)}}"
+    "svg{animation:cycle10 20s linear infinite}"
+)
+
+
 def write_svg(name: str, content: str) -> None:
+    if name in {"divider.svg", "status.svg", "stats-strip.svg", "stack-marquee.svg"}:
+        return
+    if "<style>" in content:
+        content = content.replace("<style>", f"<style>\n    {CYCLE10_CSS}", 1)
     path = ASSETS_DIR / name
     path.write_text(content.strip() + "\n", encoding="utf-8")
 

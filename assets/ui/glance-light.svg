@@ -2,6 +2,19 @@
   <title>At a glance</title>
   <desc>18 Projects, 4 Research Papers, 21 Case Studies, 2 Literature Reviews, 4 Internship Orgs, 3 Achievements</desc>
   <style>
+    @keyframes cycle10 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      10% { filter: hue-rotate(36deg); }
+      20% { filter: hue-rotate(72deg); }
+      30% { filter: hue-rotate(108deg); }
+      40% { filter: hue-rotate(144deg); }
+      50% { filter: hue-rotate(180deg); }
+      60% { filter: hue-rotate(216deg); }
+      70% { filter: hue-rotate(252deg); }
+      80% { filter: hue-rotate(288deg); }
+      90% { filter: hue-rotate(324deg); }
+    }
+    .accent-cycle { animation: cycle10 20s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -19,6 +32,7 @@
       <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </linearGradient>
   </defs>
+  <g class="accent-cycle">
   <rect x="0.5" y="0.5" width="899" height="139" rx="16" fill="url(#gl-light-surf)" stroke="url(#gl-light-bdr)" stroke-width="1"/>
   <line x1="16.5" y1="1.5" x2="883.5" y2="1.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
   <clipPath id="gl-light-clip"><rect x="1.5" y="0.5" width="897" height="3" rx="1"/></clipPath>
@@ -47,4 +61,5 @@
   <rect x="57" y="86" width="36" height="2" rx="1" fill="#0969da">
     <animateTransform attributeName="transform" type="translate" values="0 0;150 0;300 0;450 0;600 0;750 0;0 0" keyTimes="0.0000;0.1667;0.3333;0.5000;0.6667;0.8333;1.0000" calcMode="discrete" dur="12s" repeatCount="indefinite"/>
   </rect>
+  </g>
 </svg>

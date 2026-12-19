@@ -190,12 +190,27 @@ function wrapSvg({ width, height, title, desc, defs = '', body }) {
   <title>${esc(title)}</title>
   <desc>${esc(desc)}</desc>
   <style>
+    @keyframes cycle10 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      10% { filter: hue-rotate(36deg); }
+      20% { filter: hue-rotate(72deg); }
+      30% { filter: hue-rotate(108deg); }
+      40% { filter: hue-rotate(144deg); }
+      50% { filter: hue-rotate(180deg); }
+      60% { filter: hue-rotate(216deg); }
+      70% { filter: hue-rotate(252deg); }
+      80% { filter: hue-rotate(288deg); }
+      90% { filter: hue-rotate(324deg); }
+    }
+    .accent-cycle { animation: cycle10 20s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
 ${defs}
   </defs>
+  <g class="accent-cycle">
 ${body}
+  </g>
 </svg>\n`;
 }
 

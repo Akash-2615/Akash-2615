@@ -2,11 +2,25 @@
   <title>FOCUS</title>
   <desc>FOCUS: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics</desc>
   <style>
+    @keyframes cycle10 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      10% { filter: hue-rotate(36deg); }
+      20% { filter: hue-rotate(72deg); }
+      30% { filter: hue-rotate(108deg); }
+      40% { filter: hue-rotate(144deg); }
+      50% { filter: hue-rotate(180deg); }
+      60% { filter: hue-rotate(216deg); }
+      70% { filter: hue-rotate(252deg); }
+      80% { filter: hue-rotate(288deg); }
+      90% { filter: hue-rotate(324deg); }
+    }
+    .accent-cycle { animation: cycle10 20s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
 
   </defs>
+  <g class="accent-cycle">
   <text x="0" y="22" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" fill="#818b98" letter-spacing="0.16em">FOCUS</text>
   <rect x="96" y="2" width="139" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
   <text x="110" y="21.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#59636e">Machine Learning</text>
@@ -24,4 +38,5 @@
   <text x="110" y="59.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#59636e">Computer Vision</text>
   <rect x="236" y="40" width="151" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
   <text x="250" y="59.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#59636e">Predictive Analytics</text>
+  </g>
 </svg>

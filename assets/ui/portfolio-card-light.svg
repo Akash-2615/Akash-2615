@@ -2,6 +2,19 @@
   <title>Portfolio — Akash S</title>
   <desc>Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app</desc>
   <style>
+    @keyframes cycle10 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      10% { filter: hue-rotate(36deg); }
+      20% { filter: hue-rotate(72deg); }
+      30% { filter: hue-rotate(108deg); }
+      40% { filter: hue-rotate(144deg); }
+      50% { filter: hue-rotate(180deg); }
+      60% { filter: hue-rotate(216deg); }
+      70% { filter: hue-rotate(252deg); }
+      80% { filter: hue-rotate(288deg); }
+      90% { filter: hue-rotate(324deg); }
+    }
+    .accent-cycle { animation: cycle10 20s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -23,6 +36,7 @@
       <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </linearGradient>
   </defs>
+  <g class="accent-cycle">
   <rect x="0.5" y="0.5" width="899" height="149" rx="16" fill="url(#pf-light-surf)" stroke="url(#pf-light-bdr)" stroke-width="1"/>
   <rect x="0.5" y="0.5" width="899" height="149" rx="16" fill="url(#pf-light-glow)"/>
   <line x1="16.5" y1="1.5" x2="883.5" y2="1.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
@@ -65,5 +79,6 @@
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
     <path d="M832 75h14m-5-5 5 5-5 5" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   </g>
 </svg>
