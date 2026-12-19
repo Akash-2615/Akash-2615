@@ -603,6 +603,167 @@ function buildSkillsMoreSvg(themeName) {
 </svg>\n`;
 }
 
+function buildTechArsenalSvg(themeName) {
+  const th = THEMES[themeName];
+  const isDark = themeName === 'dark';
+  const width = 900;
+  const surfTop = isDark ? '#131a24' : '#ffffff';
+  const surfBot = isDark ? '#0e131b' : '#f6f8fa';
+  const bdrTop = isDark ? 'rgba(255,255,255,0.14)' : 'rgba(31,35,40,0.14)';
+  const bdrBot = isDark ? 'rgba(255,255,255,0.04)' : 'rgba(31,35,40,0.05)';
+  const hi = isDark ? 'rgba(255,255,255,0.07)' : 'rgba(255,255,255,0.9)';
+  const accent = isDark ? '#58b6ff' : '#0969da';
+  const id = `ta-${themeName}`;
+
+  const totalTechs = SKILLS.categories.reduce((s, c) => s + c.items.length, 0);
+  const catCount = SKILLS.categories.length;
+  const subText = `Tools & Technologies · ${catCount} categories · ${totalTechs} core technologies`;
+
+  const titleText = 'TECH ARSENAL';
+  const titleSize = 24;
+  const titleW = Math.ceil(inter600.getAdvanceWidth(titleText, titleSize, { kerning: true }));
+  const titleStartX = Math.round(450 - titleW / 2);
+  const titleEndX = titleStartX + titleW + 4;
+  const titlePathD = inter600.getPath(titleText, titleStartX, 40, titleSize, { kerning: true }).toPathData(2);
+
+  const headerH = 88;
+  const catH = 152;
+  const botPad = 18;
+  const height = headerH + catCount * catH + botPad;
+
+  const lineDefs = [];
+  const catBlocks = SKILLS.categories
+    .map((category, cIdx) => {
+      const yOff = headerH + cIdx * catH;
+      const count = category.items.length;
+      const tileSize = 72;
+      const gap = 28;
+      const catOffset = (hashSlug(category.slug) % 30) * 0.1;
+      const lineId = `${id}-line-${category.slug}`;
+
+      lineDefs.push(`    <linearGradient id="${lineId}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${th.lineGlow}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.lineGlow}" stop-opacity="0.95">
+        <animate attributeName="offset" values="-0.2;1.2" dur="5s" begin="${catOffset.toFixed(2)}s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="${th.lineGlow}" stop-opacity="0"/>
+    </linearGradient>`);
+
+      const catHeader = `    <text x="450" y="${yOff + 22}" text-anchor="middle" font-family="${SANS}" font-size="17" font-weight="700" fill="${th.title}">${esc(category.title)}</text>
+    <line x1="380" y1="${yOff + 31}" x2="520" y2="${yOff + 31}" stroke="${th.lineBase}" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="380" y1="${yOff + 31}" x2="520" y2="${yOff + 31}" stroke="url(#${lineId})" stroke-width="1.8" stroke-linecap="round"/>`;
+
+      const rowW = count * tileSize + (count - 1) * gap;
+      const startX = Math.round((width - rowW) / 2);
+      const tileY = yOff + 42;
+      const fontSize = 12.5;
+
+      const tilesMarkup = category.items
+        .map((item, idx) => {
+          const x = startX + idx * (tileSize + gap);
+          const begin = (catOffset + idx * 0.12).toFixed(2);
+          const tileInner = renderTileInner(item, tileSize, x, tileY, `${id}-${category.slug}`);
+          const labelLines = wrapLabel(item.name, 13);
+          const labelY = tileY + tileSize + 17;
+          const labelSvg =
+            labelLines.length === 1
+              ? `<text x="${x + tileSize / 2}" y="${labelY}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize}" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[0])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`
+              : `<text x="${x + tileSize / 2}" y="${labelY - 2}" text-anchor="middle" font-family="${SANS}" font-size="12" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[0])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>` +
+                `<text x="${x + tileSize / 2}" y="${labelY + 11}" text-anchor="middle" font-family="${SANS}" font-size="12" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[1])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`;
+
+          return `    <g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="${begin}s" repeatCount="indefinite"/>
+        ${tileInner}
+      </g>
+      ${labelSvg}
+    </g>`;
+        })
+        .join('\n');
+
+      return `  <g class="accent-cycle">\n${catHeader}\n  </g>\n${tilesMarkup}`;
+    })
+    .join('\n');
+
+  const desc = `TECH ARSENAL — ${subText}: ${SKILLS.categories.map((c) => `${c.title} (${c.items.map((i) => i.name).join(', ')})`).join('; ')}`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img">
+  <title>TECH ARSENAL — Tools &amp; Technologies</title>
+  <desc>${esc(desc)}</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${surfTop}"/>
+      <stop offset="100%" stop-color="${surfBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${bdrTop}"/>
+      <stop offset="100%" stop-color="${bdrBot}"/>
+    </linearGradient>
+    <radialGradient id="${id}-glow" cx="88%" cy="8%" r="45%">
+      <stop offset="0%" stop-color="${accent}" stop-opacity="${isDark ? '0.09' : '0.05'}"/>
+      <stop offset="100%" stop-color="${accent}" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="18"/></clipPath>
+    <clipPath id="${id}-title-clip"><rect x="${titleStartX - 2}" y="14" width="${titleW + 6}" height="36">
+      <animate attributeName="width" values="0;${titleW + 6};${titleW + 6};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
+      <stop offset="0%" stop-color="${th.title}"/>
+      <stop offset="35%" stop-color="${th.title}"/>
+      <stop offset="50%" stop-color="${accent}"/>
+      <stop offset="65%" stop-color="${th.title}"/>
+      <stop offset="100%" stop-color="${th.title}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="${titleStartX - 220} 0;${titleEndX + 40} 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+${lineDefs.join('\n')}
+  </defs>
+  <g class="accent-cycle">
+    <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="18" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="18" fill="url(#${id}-glow)"/>
+    <line x1="18.5" y1="1.5" x2="${width - 18.5}" y2="1.5" stroke="${hi}" stroke-width="1"/>
+    <g clip-path="url(#${id}-outer-clip)">
+      <path d="M-120 ${height - 52} Q 120 ${height - 87} 360 ${height - 52} T 840 ${height - 52} T 1320 ${height - 52}" fill="none" stroke="${accent}" stroke-width="1.5" stroke-opacity="0.12">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-120 ${height - 34} Q 140 ${height - 67} 400 ${height - 34} T 920 ${height - 34} T 1440 ${height - 34}" fill="none" stroke="${accent}" stroke-width="1" stroke-opacity="0.08">
+        <animateTransform attributeName="transform" type="translate" values="-480 0;0 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g clip-path="url(#${id}-title-clip)">
+      <path d="${titlePathD}" fill="url(#${id}-shim)"/>
+    </g>
+    <rect x="${titleEndX}" y="19" width="2.2" height="23" rx="1" fill="${accent}">
+      <animate attributeName="x" values="${titleStartX};${titleEndX};${titleEndX};${titleStartX}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
+    </rect>
+    <text x="450" y="61" text-anchor="middle" font-family="${SANS}" font-size="13" font-weight="500" fill="${th.label}">${esc(subText)}</text>
+    <line x1="28" y1="76" x2="872" y2="76" stroke="${th.lineBase}" stroke-width="1" stroke-opacity="0.65"/>
+  </g>
+${catBlocks}
+</svg>\n`;
+}
+
 // CLI execution
 const onlyArg = process.argv.find((a) => a.startsWith('--only='));
 const onlySlug = onlyArg ? onlyArg.split('=')[1] : null;
@@ -614,6 +775,10 @@ const generated = [];
 
 if (!onlySlug) {
   for (const theme of ['dark', 'light']) {
+    const unifiedPath = path.join(OUT_DIR, `tech-arsenal-${theme}.svg`);
+    fs.writeFileSync(unifiedPath, buildTechArsenalSvg(theme), 'utf8');
+    generated.push({ file: `tech-arsenal-${theme}.svg`, bytes: fs.statSync(unifiedPath).size });
+
     const heroPath = path.join(OUT_DIR, `skills-hero-${theme}.svg`);
     fs.writeFileSync(heroPath, buildHeroSvg(theme, SKILLS.categories.length, totalMainTechs), 'utf8');
     generated.push({ file: `skills-hero-${theme}.svg`, bytes: fs.statSync(heroPath).size });
