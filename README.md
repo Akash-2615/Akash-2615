@@ -48,7 +48,7 @@
 
 ---
 
-## 🧬 About Me
+## About Me
 
 Hi, I'm **Akash S** — an **AI / ML Engineer & Researcher** specializing in **Agentic AI**, **Generative AI**, **RAG & LLM Security**, **Computer Vision**, and **Deep Reinforcement Learning**.
 
@@ -805,6 +805,60 @@ A **transparent ML pipeline** for loan default risk assessment — PCA-compresse
 <br/><br/>
 
 *If you're building something at the frontier of applied AI —* **let's talk.**
+
+<br/>
+
+---
+
+## 📡 Connect & Contact Hub
+
+<div align="center">
+
+<img alt="Connect &amp; Collaborate" src="contact/contact-banner.svg" width="100%" />
+
+<br/><br/>
+
+<a href="https://akash-aiml-engineer.vercel.app" target="_blank">
+  <img alt="Portfolio — akash-aiml-engineer.vercel.app" src="contact/contact-portfolio.svg" width="23%" />
+</a>
+<a href="https://akash-2615.github.io/Akash-Resume/" target="_blank">
+  <img alt="Live Resume" src="contact/contact-resume.svg" width="23%" />
+</a>
+<a href="https://github.com/Akash-2615" target="_blank">
+  <img alt="GitHub — @Akash-2615" src="contact/contact-github.svg" width="23%" />
+</a>
+<a href="https://www.linkedin.com/in/akash-s-778194275/" target="_blank">
+  <img alt="LinkedIn — Akash S" src="contact/contact-linkedin.svg" width="23%" />
+</a>
+
+<br/>
+
+<a href="https://medium.com/@akash2612005" target="_blank">
+  <img alt="Medium — @akash2612005" src="contact/contact-medium.svg" width="23%" />
+</a>
+<a href="https://substack.com/@akash369129" target="_blank">
+  <img alt="Substack — @akash369129" src="contact/contact-substack.svg" width="23%" />
+</a>
+<a href="https://www.credly.com/users/akash-s.a1f9fca3" target="_blank">
+  <img alt="Credly — Verified Badges" src="contact/contact-credly.svg" width="23%" />
+</a>
+<a href="https://x.com/akash2612005" target="_blank">
+  <img alt="X (Twitter) — @akash2612005" src="contact/contact-x.svg" width="23%" />
+</a>
+
+<br/>
+
+<a href="https://instagram.com/akash_2615" target="_blank">
+  <img alt="Instagram — @akash_2615" src="contact/contact-instagram.svg" width="23%" />
+</a>
+<a href="mailto:akash2612005@gmail.com">
+  <img alt="Email — akash2612005@gmail.com" src="contact/contact-email.svg" width="23%" />
+</a>
+<a href="https://wa.me/918610340958" target="_blank">
+  <img alt="WhatsApp — +91 86103 40958" src="contact/contact-whatsapp.svg" width="23%" />
+</a>
+
+</div>
 
 <br/>
 
