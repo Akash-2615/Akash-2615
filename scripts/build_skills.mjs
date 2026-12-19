@@ -626,18 +626,29 @@ function buildTechArsenalSvg(themeName) {
   const titleEndX = titleStartX + titleW + 4;
   const titlePathD = inter600.getPath(titleText, titleStartX, 40, titleSize, { kerning: true }).toPathData(2);
 
-  const headerH = 88;
-  const catH = 152;
-  const botPad = 18;
-  const height = headerH + catCount * catH + botPad;
+  const headerH = 82;
+  const cardW = 423;
+  const cardH = 128;
+  const colGap = 14;
+  const rowGap = 12;
+  const rowsCount = Math.ceil(catCount / 2);
+  const botPad = 16;
+  const height = headerH + rowsCount * cardH + (rowsCount - 1) * rowGap + botPad;
+  const labelColor = isDark ? '#eef2f6' : '#1f2328';
 
   const lineDefs = [];
   const catBlocks = SKILLS.categories
     .map((category, cIdx) => {
-      const yOff = headerH + cIdx * catH;
+      const row = Math.floor(cIdx / 2);
+      const col = cIdx % 2;
+      const isLastOdd = cIdx === catCount - 1 && catCount % 2 === 1;
+      const cx = isLastOdd ? Math.round((width - cardW) / 2) : 20 + col * (cardW + colGap);
+      const cy = headerH + row * (cardH + rowGap);
+      const cardCenterX = Math.round(cx + cardW / 2);
+
       const count = category.items.length;
-      const tileSize = 72;
-      const gap = 28;
+      const tileSize = 44;
+      const gap = count >= 7 ? 12 : count === 6 ? 16 : count === 5 ? 20 : 24;
       const catOffset = (hashSlug(category.slug) % 30) * 0.1;
       const lineId = `${id}-line-${category.slug}`;
 
@@ -649,27 +660,30 @@ function buildTechArsenalSvg(themeName) {
       <stop offset="100%" stop-color="${th.lineGlow}" stop-opacity="0"/>
     </linearGradient>`);
 
-      const catHeader = `    <text x="450" y="${yOff + 22}" text-anchor="middle" font-family="${SANS}" font-size="17" font-weight="700" fill="${th.title}">${esc(category.title)}</text>
-    <line x1="380" y1="${yOff + 31}" x2="520" y2="${yOff + 31}" stroke="${th.lineBase}" stroke-width="1.4" stroke-linecap="round"/>
-    <line x1="380" y1="${yOff + 31}" x2="520" y2="${yOff + 31}" stroke="url(#${lineId})" stroke-width="1.8" stroke-linecap="round"/>`;
+      const subCardBox = `    <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="${surfTop}" fill-opacity="0.78" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <line x1="${cx + 14}" y1="${cy + 1.5}" x2="${cx + cardW - 14}" y2="${cy + 1.5}" stroke="${hi}" stroke-width="1"/>`;
+
+      const catHeader = `    <text x="${cardCenterX}" y="${cy + 24}" text-anchor="middle" font-family="${SANS}" font-size="15.5" font-weight="700" fill="${th.title}">${esc(category.title)}</text>
+    <line x1="${cardCenterX - 58}" y1="${cy + 32}" x2="${cardCenterX + 58}" y2="${cy + 32}" stroke="${th.lineBase}" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="${cardCenterX - 58}" y1="${cy + 32}" x2="${cardCenterX + 58}" y2="${cy + 32}" stroke="url(#${lineId})" stroke-width="1.8" stroke-linecap="round"/>`;
 
       const rowW = count * tileSize + (count - 1) * gap;
-      const startX = Math.round((width - rowW) / 2);
-      const tileY = yOff + 42;
-      const fontSize = 12.5;
+      const startX = Math.round(cx + (cardW - rowW) / 2);
+      const tileY = cy + 43;
+      const fontSize = count >= 7 ? 10.8 : 11.5;
 
       const tilesMarkup = category.items
         .map((item, idx) => {
           const x = startX + idx * (tileSize + gap);
           const begin = (catOffset + idx * 0.12).toFixed(2);
           const tileInner = renderTileInner(item, tileSize, x, tileY, `${id}-${category.slug}`);
-          const labelLines = wrapLabel(item.name, 13);
-          const labelY = tileY + tileSize + 17;
+          const labelLines = wrapLabel(item.name, 11);
+          const labelY = tileY + tileSize + 15;
           const labelSvg =
             labelLines.length === 1
-              ? `<text x="${x + tileSize / 2}" y="${labelY}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize}" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[0])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`
-              : `<text x="${x + tileSize / 2}" y="${labelY - 2}" text-anchor="middle" font-family="${SANS}" font-size="12" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[0])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>` +
-                `<text x="${x + tileSize / 2}" y="${labelY + 11}" text-anchor="middle" font-family="${SANS}" font-size="12" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[1])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`;
+              ? `<text x="${x + tileSize / 2}" y="${labelY}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize}" font-weight="700" fill="${labelColor}" opacity="0.92">${esc(labelLines[0])}<animate attributeName="opacity" values="0.92;1;0.92;0.92" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`
+              : `<text x="${x + tileSize / 2}" y="${labelY - 2}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize - 0.5}" font-weight="700" fill="${labelColor}" opacity="0.92">${esc(labelLines[0])}<animate attributeName="opacity" values="0.92;1;0.92;0.92" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>` +
+                `<text x="${x + tileSize / 2}" y="${labelY + 10}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize - 0.5}" font-weight="700" fill="${labelColor}" opacity="0.92">${esc(labelLines[1])}<animate attributeName="opacity" values="0.92;1;0.92;0.92" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`;
 
           return `    <g>
       <g>
@@ -681,7 +695,7 @@ function buildTechArsenalSvg(themeName) {
         })
         .join('\n');
 
-      return `  <g class="accent-cycle">\n${catHeader}\n  </g>\n${tilesMarkup}`;
+      return `  <g class="accent-cycle">\n${subCardBox}\n${catHeader}\n  </g>\n${tilesMarkup}`;
     })
     .join('\n');
 
