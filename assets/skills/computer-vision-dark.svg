@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="192" viewBox="0 0 900 192" role="img">
+  <title>Computer Vision</title>
+  <desc>Computer Vision: OpenCV, YOLO, InsightFace, MediaPipe</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="line-computer-vision-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.95">
+        <animate attributeName="offset" values="-0.2;1.2" dur="5s" begin="2.20s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <text x="450" y="28" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#e6edf3">Computer Vision</text>
+  <line x1="370" y1="42" x2="530" y2="42" stroke="#30363d" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="370" y1="42" x2="530" y2="42" stroke="url(#line-computer-vision-dark)" stroke-width="2" stroke-linecap="round"/>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.20s" repeatCount="indefinite"/>
+      <svg x="289" y="62" width="64" height="64" viewBox="0 0 256 256"><g fill="none"><rect width="256" height="256" fill="#242938" rx="60"/><path fill="#ff0101" d="M104.0 122.5a46.9 46.9 0 1 1 46.9 0l-14.1-24.4a18.6 18.6 0 0 0 2.0-30.9a18.6 18.6 0 1 0-20.7 30.9z"/><path fill="#0101ff" d="M204.5 133.9a46.9 46.9 0 0 1-23.4 87.5a46.9 46.9 0 0 1-23.4-87.5l14.1 24.4a18.6 18.6 0 0 0 9.3 34.8a18.6 18.6 0 0 0 18.0-13.8a18.6 18.6 0 0 0-8.6-21.0z"/><path fill="#01ff01" d="M121.8 174.5a46.9 46.9 0 0 1-9.6 28.5a46.9 46.9 0 0 1-77.8-5.1a46.9 46.9 0 0 1 64.1-64.1L84.2 158.4a18.6 18.6 0 0 0-11.7-2.3a18.6 18.6 0 1 0 21.1 18.5z"/></g></svg>
+      <rect x="289.75" y="62.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#5C3EE8" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.20s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="321" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#8b949e" opacity="0.75">OpenCV<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.20s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.32s" repeatCount="indefinite"/>
+      <rect x="375" y="62" width="64" height="64" rx="15" fill="#242938"/><svg x="388" y="75" width="38" height="38" viewBox="0 0 24 24" fill="#4C6FFF"><path fill="#4C6FFF" d="M18.25 0a5.523 5.523 0 0 0-5.52 5.523c0 3.842-3.125 6.967-6.972 6.967a6.96 6.96 0 0 1-4.03-1.26a11.9 11.9 0 0 0 4.759 4.67v2.51c0 3.04 2.428 5.56 5.463 5.59c3.07 0 5.58-2.46 5.58-5.52V15.9c3.64-1.96 6.16-5.8 6.23-10.208v-.165C23.76 2.477 21.28 0 18.25 0M5.758 0A5.526 5.526 0 0 0 .24 5.523a5.52 5.52 0 0 0 5.518 5.517a5.517 5.517 0 0 0 5.512-5.517C11.27 2.477 8.802 0 5.758 0"/></svg>
+      <rect x="375.75" y="62.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#4C6FFF" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.32s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="407" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#8b949e" opacity="0.75">YOLO<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.32s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.44s" repeatCount="indefinite"/>
+      <rect x="461" y="62" width="64" height="64" rx="15" fill="#242938"/><svg x="474" y="75" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#a5a0f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="#a5a0f8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 7V5a2 2 0 0 1 2-2h2m10 0h2a2 2 0 0 1 2 2v2m0 10v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2m5-3s1.5 2 4 2s4-2 4-2M9 9h.01M15 9h.01"/></svg>
+      <rect x="461.75" y="62.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#a5a0f8" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.44s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="493" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#8b949e" opacity="0.75">InsightFace<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.44s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.56s" repeatCount="indefinite"/>
+      <rect x="547" y="62" width="64" height="64" rx="15" fill="#242938"/><svg x="560" y="75" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#a5a0f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="#a5a0f8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M3 7V5a2 2 0 0 1 2-2h2m10 0h2a2 2 0 0 1 2 2v2m0 10v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/></g></svg>
+      <rect x="547.75" y="62.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#0097A7" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.56s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="579" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#8b949e" opacity="0.75">MediaPipe<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.56s" repeatCount="indefinite"/></text>
+  </g>
+</svg>

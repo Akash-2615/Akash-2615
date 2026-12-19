@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="304" viewBox="0 0 900 304" role="img">
+  <title>Agentic AI &amp; Multi-Agent</title>
+  <desc>Agentic AI &amp; Multi-Agent: LangChain, LangGraph, LlamaIndex, CrewAI, MCP, Pydantic, n8n, Flowise, LangSmith, Tool Calling, Strands Agents</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="line-agentic-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.95">
+        <animate attributeName="offset" values="-0.2;1.2" dur="5s" begin="2.10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <text x="450" y="28" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#1f2328">Agentic AI &amp; Multi-Agent</text>
+  <line x1="370" y1="42" x2="530" y2="42" stroke="#d0d7de" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="370" y1="42" x2="530" y2="42" stroke="url(#line-agentic-light)" stroke-width="2" stroke-linecap="round"/>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.10s" repeatCount="indefinite"/>
+      <rect x="203" y="62" width="64" height="64" rx="15" fill="#242938"/><svg x="216" y="75" width="38" height="38" viewBox="0 0 24 24" fill="#7FC8FF"><path fill="#7FC8FF" d="M13.796 0a6.93 6.93 0 0 0-4.91 2.019L5.451 5.455l3.273 3.27l3.432-3.432a2.284 2.284 0 0 1 3.277 0a2.28 2.28 0 0 1 0 3.275L12 12.001l3.273 3.273l3.433-3.435c2.692-2.692 2.692-7.127 0-9.82A6.92 6.92 0 0 0 13.796 0m-5.07 8.728l-3.433 3.434c-2.692 2.693-2.692 7.126 0 9.819A6.92 6.92 0 0 0 10.203 24a6.93 6.93 0 0 0 4.911-2.02l3.432-3.432l-3.271-3.272l-3.433 3.433a2.284 2.284 0 0 1-3.277 0a2.28 2.28 0 0 1 0-3.276L12 12z"/></svg>
+      <rect x="203.75" y="62.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#7FC8FF" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.10s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="235" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">LangChain<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.10s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.22s" repeatCount="indefinite"/>
+      <rect x="289" y="62" width="64" height="64" rx="15" fill="#242938"/><svg x="302" y="75" width="38" height="38" viewBox="0 0 24 24" fill="#3DDC97"><path fill="#3DDC97" d="M5 19h5a5 5 0 1 1-5-5Zm14-5a5 5 0 1 1-5 5h5Zm-9-9a5 5 0 1 0-5 5V5Zm9 0v5a5 5 0 1 0-5-5Z"/></svg>
+      <rect x="289.75" y="62.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#3DDC97" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.22s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="321" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">LangGraph<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.22s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.34s" repeatCount="indefinite"/>
+      <rect x="375" y="62" width="64" height="64" rx="15" fill="#242938"/><svg x="388" y="75" width="38" height="38" viewBox="0 0 24 24"><path d="M15.8 17.1c-2.0.924-4.3.545-5.2.24 0 .21-.01.8-.048 1.7-.038.9-.332 1.5-.475 1.6.016.5.029 1.8-.047 2.2a1.9 1.9 0 01-.476.9H8.2c.114-.577.5-.946.7-1.0.114-1.1-.11-2.2-.238-2.5-.126.4-.437 1.4-.665 2.0a6.4 6.4 0 01-.713 1.2h-.951c-.048-.578.2-.77.4-.77.0-.177.3-.731.4-1.5.152-.807-.064-2.3-.19-2.9v-2.0c-1.5-.818-2.0-1.6-2.4-2.5-.304-.73-.222-1.8-.142-2.3-.096-.176-.373-.625-.476-1.2-.142-.866-.063-1.4 0-1.8-.095-.096-.285-.587-.285-1.7 0-1.1.349-1.8.523-1.9v-.529c-.666-.048-1.3-.336-1.7-.721-.38-.385-.095-.962.1-1.1.238-.193.4-.049.8-.145.3-.096.6-.192.7-.48C4.5 1.4 4.2.448 4.1 0c.57.0.935.5 1.0.818V0c.713.3 1.9 1.1 2.4 2.9.342 1.4.586 4.4.665 5.7 1.8.016 4.1-.26 6.2.193 1.9.412 2.7 1.2 3.7 1.2.999 0 1.5-.577 2.2-.096.7.481 1.0 1.8.999 2.8-.076.8-.697 1.0-.998 1.1-.38 1.2 0 2.4.237 2.9v1.8c.111.1.333.6.333 1.3 0 .693-.222 1.1-.333 1.2.19 1.0-.08 2.1-.238 2.5h-1.2c.152-.385.4-.481.5-.481.2-1.1.063-2.2-.048-2.6-.722-.424-1.1-1.1-1.3-1.4.016.2-.029 1.0-.333 1.8-.304.8-.76 1.3-.95 1.4v1.0h-1.2c0-.615.3-.737.5-.721.2-.4.7-1.0.76-2.2 0-1.0-.713-1.4-1.2-2.4-.248-.434-.127-.978-.047-1.2z" fill="url(#agentic-light-llamaindex-lobe-icons-llama-index-_R_0_)"></path><defs><linearGradient gradientUnits="userSpaceOnUse" id="agentic-light-llamaindex-lobe-icons-llama-index-_R_0_" x1="4.0" x2="24.6" y1="2.0" y2="19.2"><stop offset=".062" stop-color="#F6DCD9"></stop><stop offset=".326" stop-color="#FFA5EA"></stop><stop offset=".589" stop-color="#45DFF8"></stop><stop offset="1" stop-color="#BC8DEB"></stop></linearGradient></defs></svg>
+      <rect x="375.75" y="62.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#C4B5FD" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.34s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="407" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">LlamaIndex<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.34s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.46s" repeatCount="indefinite"/>
+      <rect x="461" y="62" width="64" height="64" rx="15" fill="#242938"/><svg x="474" y="75" width="38" height="38" viewBox="0 0 24 24" fill="#F4F4F5"><path fill="#F4F4F5" d="M12.482.18C7.161 1.319 1.478 9.069 1.426 15.372c-.051 5.527 3.1 8.68 8.68 8.627c6.716-.05 14.259-6.87 12.09-10.9c-.672-1.292-1.396-1.344-2.687-.207c-1.602 1.395-1.654.31-.207-2.893c1.757-3.98 1.705-5.322-.31-7.544C17.03.388 14.962-.388 12.482.181Zm5.322 2.068c2.273 2.015 2.376 4.236.465 8.42c-1.395 3.1-2.17 3.515-3.824 1.86c-1.24-1.24-1.343-3.46-.258-6.044c1.137-2.635.982-3.1-.568-1.653c-3.72 3.358-6.458 9.765-5.424 12.503c.464 1.189.825 1.395 2.737 1.395c2.79 0 6.303-1.705 7.957-3.926c1.756-2.274 2.79-2.274 2.79-.052c0 3.875-6.459 8.627-11.625 8.627c-6.251 0-9.351-4.752-7.491-11.47c.878-2.995 4.443-7.904 7.077-9.66c3.255-2.17 5.684-2.17 8.164 0"/></svg>
+      <rect x="461.75" y="62.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#F4F4F5" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.46s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="493" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">CrewAI<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.46s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.58s" repeatCount="indefinite"/>
+      <rect x="547" y="62" width="64" height="64" rx="15" fill="#242938"/><svg x="560" y="75" width="38" height="38" viewBox="0 0 24 24" fill="#F4F4F5"><path fill="#F4F4F5" d="M13.85 0a4.16 4.16 0 0 0-2.95 1.217L1.456 10.66a.835.835 0 0 0 0 1.18a.835.835 0 0 0 1.18 0l9.442-9.442a2.49 2.49 0 0 1 3.541 0a2.49 2.49 0 0 1 0 3.541L8.59 12.97l-.1.1a.835.835 0 0 0 0 1.18a.835.835 0 0 0 1.18 0l.1-.098l7.03-7.034a2.49 2.49 0 0 1 3.542 0l.049.05a2.49 2.49 0 0 1 0 3.54l-8.54 8.54a1.96 1.96 0 0 0 0 2.755l1.753 1.753a.835.835 0 0 0 1.18 0a.835.835 0 0 0 0-1.18l-1.753-1.753a.266.266 0 0 1 0-.394l8.54-8.54a4.185 4.185 0 0 0 0-5.9l-.05-.05a4.16 4.16 0 0 0-2.95-1.218c-.2 0-.401.02-.6.048a4.17 4.17 0 0 0-1.17-3.552A4.16 4.16 0 0 0 13.85 0m0 3.333a.84.84 0 0 0-.59.245L6.275 10.56a4.186 4.186 0 0 0 0 5.902a4.186 4.186 0 0 0 5.902 0L19.16 9.48a.835.835 0 0 0 0-1.18a.835.835 0 0 0-1.18 0l-6.985 6.984a2.49 2.49 0 0 1-3.54 0a2.49 2.49 0 0 1 0-3.54l6.983-6.985a.835.835 0 0 0 0-1.18a.84.84 0 0 0-.59-.245"/></svg>
+      <rect x="547.75" y="62.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#F4F4F5" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.58s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="579" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">MCP<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.58s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.70s" repeatCount="indefinite"/>
+      <rect x="633" y="62" width="64" height="64" rx="15" fill="#242938"/><svg x="646" y="75" width="38" height="38" viewBox="0 0 24 24" fill="#E92063"><path fill="#E92063" d="m23.826 17.316l-4.23-5.866l-6.847-9.496c-.348-.48-1.151-.48-1.497 0l-6.845 9.494l-4.233 5.868a.925.925 0 0 0 .46 1.417l11.078 3.626h.002a.92.92 0 0 0 .572 0h.002l11.077-3.626c.28-.092.5-.31.59-.592a.92.92 0 0 0-.13-.825h.002ZM12.001 4.07l4.44 6.158l-4.152-1.36c-.032-.01-.066-.008-.098-.016a1 1 0 0 0-.096-.016c-.032-.004-.062-.016-.094-.016s-.062.012-.094.016a1 1 0 0 0-.096.016c-.032.006-.066.006-.096.016L7.59 10.221l-.026.008l4.44-6.158h-.002Zm-6.273 8.7l4.834-1.583l.516-.168v9.19L2.41 17.372l3.317-4.6Zm7.197 7.437V11.02l5.35 1.752l3.316 4.598l-8.666 2.838Z"/></svg>
+      <rect x="633.75" y="62.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#E92063" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.70s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="665" y="142" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">Pydantic<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.70s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.82s" repeatCount="indefinite"/>
+      <rect x="246" y="174" width="64" height="64" rx="15" fill="#242938"/><svg x="259" y="187" width="38" height="38" viewBox="0 0 24 24" fill="#EA4B71"><path fill="#EA4B71" d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg>
+      <rect x="246.75" y="174.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#EA4B71" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.82s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="278" y="254" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">n8n<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.82s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.94s" repeatCount="indefinite"/>
+      <rect x="332" y="174" width="64" height="64" rx="15" fill="#242938"/><svg x="345" y="187" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#a5a0f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="#a5a0f8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M15 6a9 9 0 0 0-9 9V3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></g></svg>
+      <rect x="332.75" y="174.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#a5a0f8" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.94s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="364" y="254" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">Flowise<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.94s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="3.06s" repeatCount="indefinite"/>
+      <rect x="418" y="174" width="64" height="64" rx="15" fill="#242938"/><svg x="431" y="187" width="38" height="38" viewBox="0 0 24 24" fill="#5EEAD4"><path d="M14.0 15.2c-.067.1-.268.1-.44.0a.466.4 0 01-.19-.2c-.032-.071-.033-.138-.002-.189.0-.057.1-.086.1-.086.0 0 .165.0.246.0.17.1.259.2.192.3zM24 12c0 3.3-2.7 6-6.0 6H6.1C2.7 18 0 15.3 0 12s2.7-6 6.0-6H17.9C21.2 6 24 8.6 24 12zm-12.2 3.0c.096-.116-.348-.439-.439-.557-.184-.197-.185-.48-.31-.71-.304-.694-.654-1.3-1.1-1.9-.518-.643-1.1-1.1-1.7-1.7-.417-.421-.528-1.0-.895-1.4-.507-.735-2.1-.936-2.3.103.0.033-.009.0-.038.0-.13.0-.245.1-.342.3-.238.3-.274.8.022 1.1.01-.154.0-.3.1-.41.2.194.5.262.8.117.5.825.4 1.9.908 2.8.13.2.259.4.424.6.135.2.598.4.625.6.005.3-.034.6.184.9.102.2-.15.4-.352.3-.264.0-.585-.175-.816-.046-.082.0-.241-.009-.312.1-.024.0-.156.1-.077.2.087-.065.1-.133.2-.095-.018.0.058.1.118.1-.002.0-.04.1.01.1.058-.058.0-.14.1-.163.3.401.6-.407 1.2-.043-.134-.006-.253.0-.344.1-.023.0-.042.0-.002.0.358-.227.3.078.5-.016.1-.092.3-.206.5-.174-.206.0-.214.2-.335.3-.02.0-.03.0-.007.0.429-.036.4-.176.8-.348.2-.155.5.221.7.007.0-.046.1-.03.1-.037-.078-.41-.936.0-.923-.474.2-.185.2-.539.2-.824.3.173.6.274.9.44.1.249.4.579.7.557l.025-.072c.1.0.228.0.283-.043.1.154.3.146.5.107.1-.116-.27-.28-.326-.398zm4.4-1.9l-.653-.867c-.57.6-.95.9-.957.9-.004.0-.367.3-.698.6-.325.2-.582.5-.713.7a.763.7 0 00-.004.5c.085.2.2.342.5.423.0.024.1.034.2.034.4 0 .767-.457.7-.46.0-.006.3-.56.8-1.2.16-.232.3-.478.6-.846zm3.0 1.9a.518.5 0 00-.134-.347l-.081-.09-2.2-2.4a37.6 37.6 0 01-1.3-1.6l-.082-.168v-.296a.8.8 0 00-.065-.314l-.174-.408c-.003-.006-.004-.013-.003-.019l.007-.057c0-.009.0-.017.0-.023a2.0 2.0 0 011.4-.469c.103.0.12-.05.1-.074.0-.114-.25-.247-.494-.297-.337-.067-1.2-.247-1.9.215l-.006.0c-.462.3-.834.6-.838.6l-.008.0a.476.4 0 00-.105.3c.02.1-.046.1-.05.1-.004.0-.096.0-.19-.005-.115-.084-.314.0-.355.0l-.3.2-.006.0c-.006.0-.135.1.038.3.149.2.201.2.33.4.132.1.368.3.381.3.006.0.15.1.35-.037.1-.124.2-.235.2-.235.0-.009.1-.085.1-.199v-.086c-.003-.08-.003-.104.0-.142.0 0 .119.0.196.0a.83.8 0 00.3.104c.11.0.232.1.274.1.004.0.377.3.902 1.0.1.1.468.6.568.7l.695.9c.474.6 1.0 1.3 1.2 1.6.08.1.197.1.329.2l.09.0a.524.5 0 00.5-.18l.004-.007a.512.5 0 00.1-.32v-.08zm.42-5.6l-.105-.102a.155.1 0 00-.227.0l-.653.7a.111.1 0 01-.074.0l-.232.0a.113.1 0 01-.083-.025l-.371-.31a.109.1 0 01-.04-.079l-.005-.183a.107.1 0 01.0-.073l.636-.753a.15.1 0 000-.196l-.065-.074a.156.1 0 00-.171-.044 7.5 7.5 0 00-.803.3c-.387.2-.656.5-.702.8-.034.2-.02.6-.008.8a.443.4 0 01-.055.2c-.05.0-.138.2-.271.4-.069.0-.112.1-.17.1l.719.8c.173-.199.3-.35.4-.495.2-.264.3-.267.5-.273.1-.005.2-.01.5-.076.7-.18.9-.962.9-.997l.182-.71a.151.1 0 00-.04-.144zM8.4 14.3c-.08.3-.105.8-.506.8-.033.1.123.2.265.1.141-.064.2.05.2.164.2.031.5-.072.5-.325-.325-.184-.425-.535-.567-.86h.001z" fill="#5EEAD4"></path></svg>
+      <rect x="418.75" y="174.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#5EEAD4" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="3.06s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="450" y="254" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">LangSmith<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="3.06s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="3.18s" repeatCount="indefinite"/>
+      <rect x="504" y="174" width="64" height="64" rx="15" fill="#242938"/><svg x="517" y="187" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#a5a0f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="#a5a0f8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg>
+      <rect x="504.75" y="174.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#a5a0f8" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="3.18s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="536" y="254" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">Tool Calling<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="3.18s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="3.30s" repeatCount="indefinite"/>
+      <rect x="590" y="174" width="64" height="64" rx="15" fill="#242938"/><svg x="603" y="187" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#a5a0f8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="#a5a0f8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="m10.586 5.414l-5.172 5.172m13.172 2.828l-5.172 5.172M6 12h12"/><circle cx="12" cy="20" r="2"/><circle cx="12" cy="4" r="2"/><circle cx="20" cy="12" r="2"/><circle cx="4" cy="12" r="2"/></g></svg>
+      <rect x="590.75" y="174.75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#a5a0f8" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="3.30s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="622" y="254" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">Strands<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="3.30s" repeatCount="indefinite"/></text><text x="622" y="267" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#59636e" opacity="0.75">Agents<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="3.30s" repeatCount="indefinite"/></text>
+  </g>
+</svg>
