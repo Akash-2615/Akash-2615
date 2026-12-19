@@ -68,23 +68,23 @@
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-dark.svg?v=1"><img alt="FEATURED PROJECTS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-light.svg?v=1" width="100%"></picture></h2>
 
 <p align="center">
-  <a href="https://github.com/Akash-2615/VYRON"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-dark.svg?v=3"><img alt="01 · VYRON: Intelligent Face Tracker — Python, FastAPI, React, YOLOv8, OpenCV, PostgreSQL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-light.svg?v=3" width="49%"></picture></a>
-  <a href="https://github.com/Akash-2615/Architect-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-architectai-dark.svg?v=3"><img alt="02 · ArchitectAI — Python, FastAPI, React, TypeScript, Claude, PostgreSQL, Docker" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-architectai-light.svg?v=3" width="49%"></picture></a>
+  <a href="https://github.com/Akash-2615/VYRON"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-dark.svg?v=4"><img alt="01 · VYRON: Intelligent Face Tracker — Python, FastAPI, React, YOLOv8, OpenCV, PostgreSQL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-light.svg?v=4" width="49%"></picture></a>
+  <a href="https://github.com/Akash-2615/Architect-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-architectai-dark.svg?v=4"><img alt="02 · ArchitectAI — Python, FastAPI, React, TypeScript, Claude, PostgreSQL, Docker" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-architectai-light.svg?v=4" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sentinex-dark.svg?v=3"><img alt="03 · SENTINEX AI — Python, FastAPI, React, XGBoost, SHAP, AWS, Supabase" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sentinex-light.svg?v=3" width="49%"></picture></a>
-  <a href="https://github.com/Akash-2615/Forensic_Financial_Suite"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-finsuite-dark.svg?v=3"><img alt="04 · Forensic Financial Suite — Python, FastAPI, LangChain, Qdrant, Redis, Celery, PostgreSQL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-finsuite-light.svg?v=3" width="49%"></picture></a>
+  <a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sentinex-dark.svg?v=4"><img alt="03 · SENTINEX AI — Python, FastAPI, React, XGBoost, SHAP, AWS, Supabase" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sentinex-light.svg?v=4" width="49%"></picture></a>
+  <a href="https://github.com/Akash-2615/Forensic_Financial_Suite"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-finsuite-dark.svg?v=4"><img alt="04 · Forensic Financial Suite — Python, FastAPI, LangChain, Qdrant, Redis, Celery, PostgreSQL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-finsuite-light.svg?v=4" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Akash-2615/O-RAN_ARCHITECTURE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-oran-5g-dark.svg?v=3"><img alt="05 · 5G O-RAN Federated DRL — Python, PyTorch, FastAPI, Three.js, SHAP" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-oran-5g-light.svg?v=3" width="49%"></picture></a>
-  <a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sagin-6g-dark.svg?v=3"><img alt="06 · 6G SAGIN AI Command Center — Python, PyTorch, WebGL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sagin-6g-light.svg?v=3" width="49%"></picture></a>
+  <a href="https://github.com/Akash-2615/O-RAN_ARCHITECTURE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-oran-5g-dark.svg?v=4"><img alt="05 · 5G O-RAN Federated DRL — Python, PyTorch, FastAPI, Three.js, SHAP" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-oran-5g-light.svg?v=4" width="49%"></picture></a>
+  <a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sagin-6g-dark.svg?v=4"><img alt="06 · 6G SAGIN AI Command Center — Python, PyTorch, WebGL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sagin-6g-light.svg?v=4" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Akash-2615/Graph-of-Thoughts"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-got-dark.svg?v=3"><img alt="07 · Graph of Thoughts — Python, FastAPI, React 19, React Flow, Groq" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-got-light.svg?v=3" width="49%"></picture></a>
-  <a href="https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-liquid-nn-dark.svg?v=3"><img alt="08 · Liquid Neural Networks — Python, PyTorch, torchdiffeq, FastAPI, React" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-liquid-nn-light.svg?v=3" width="49%"></picture></a>
+  <a href="https://github.com/Akash-2615/Graph-of-Thoughts"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-got-dark.svg?v=4"><img alt="07 · Graph of Thoughts — Python, FastAPI, React 19, React Flow, Groq" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-got-light.svg?v=4" width="49%"></picture></a>
+  <a href="https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-liquid-nn-dark.svg?v=4"><img alt="08 · Liquid Neural Networks — Python, PyTorch, torchdiffeq, FastAPI, React" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-liquid-nn-light.svg?v=4" width="49%"></picture></a>
 </p>
 
 <br/>
@@ -94,96 +94,18 @@
 
 <br/>
 
-<table>
-  <tr>
-    <th>#</th>
-    <th>Project</th>
-    <th>Category</th>
-    <th>Overview</th>
-    <th>Stack</th>
-    <th>Repo</th>
-  </tr>
-  <tr>
-    <td>09</td>
-    <td><strong>Nebula Mail</strong></td>
-    <td>Agentic AI</td>
-    <td>Local-first AI Gmail client, tool-calling assistant, human confirmation before send, voice input.</td>
-    <td><code>TypeScript</code> <code>Next.js</code> <code>Tailwind</code> <code>Prisma</code> <code>SQLite</code> <code>Groq</code></td>
-    <td><a href="https://github.com/Akash-2615/nebula-mail">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>10</td>
-    <td><strong>Secure RAG Agent</strong><br/><img src="https://img.shields.io/badge/Research-4fc3f7?style=flat-square" alt="Research" /></td>
-    <td>RAG &amp; AI Security</td>
-    <td>Indirect prompt-injection defense: XML escaping + deterministic tool-call policy + audit logs.</td>
-    <td><code>Python</code> <code>FastAPI</code> <code>ChromaDB</code> <code>Groq</code></td>
-    <td><a href="https://github.com/Akash-2615/SECURE-RAG-AGENT">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>11</td>
-    <td><strong>CineGuard AI</strong></td>
-    <td>Computer Vision</td>
-    <td>In-theatre phone-recording detection via YOLOv8 Pose + temporal heuristics, MJPEG + WebSocket alerts.</td>
-    <td><code>Python</code> <code>FastAPI</code> <code>YOLOv8 Pose</code> <code>OpenCV</code> <code>Docker</code></td>
-    <td><a href="https://github.com/Akash-2615/cineguard-ai">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>12</td>
-    <td><strong>DiffPool-3D-Lens</strong></td>
-    <td>Graph Neural Networks</td>
-    <td>Differentiable pooling, hierarchical graph classification, 3D visualization.</td>
-    <td><code>Python</code> <code>PyTorch</code> <code>PyTorch Geometric</code> <code>NetworkX</code></td>
-    <td><a href="https://github.com/Akash-2615/DiffPool-3D-Lens">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>13</td>
-    <td><strong>CrediSense AI</strong><br/><img src="https://img.shields.io/badge/%F0%9F%A5%87%20HackRush%202025-10b981?style=flat-square" alt="HackRush 2025 1st Place" /></td>
-    <td>Explainable ML &amp; FinTech</td>
-    <td>Credit scoring with SHAP/LIME + GenAI advisory; HackRush 2025 1st place.</td>
-    <td><code>Python</code> <code>scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code> <code>OpenAI</code></td>
-    <td><a href="https://github.com/Akash-2615/CREDIT_RISK_PREDICTION">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>14</td>
-    <td><strong>Deepfake Detector</strong></td>
-    <td>Computer Vision</td>
-    <td>3D CNN + ResNet + BiLSTM video forensics with Gemini explanations.</td>
-    <td><code>Python</code> <code>PyTorch</code> <code>Streamlit</code> <code>OpenCV</code> <code>Gemini</code></td>
-    <td><a href="https://github.com/Akash-2615/Deep_Fake_Detector">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>15</td>
-    <td><strong>Stepwise AI</strong></td>
-    <td>Agentic AI</td>
-    <td>Goal decomposition and sequential execution agent planner.</td>
-    <td><code>Python</code> <code>LLM agents</code></td>
-    <td><a href="https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>16</td>
-    <td><strong>Image Colorization GAN</strong></td>
-    <td>Generative Vision</td>
-    <td>CIE LAB, ResNet34 Attention U-Net, PatchGAN, VGG16 perceptual loss.</td>
-    <td><code>Python</code> <code>PyTorch</code> <code>OpenCV</code> <code>Streamlit</code></td>
-    <td><a href="https://github.com/Akash-2615/Automatic_Image_Colourization">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>17</td>
-    <td><strong>Parkinson's Speech AI</strong></td>
-    <td>Healthcare AI</td>
-    <td>40 MFCC + 66 telemetry features, CNN-LSTM, 5 Hoehn &amp; Yahr stages, Gemini summaries.</td>
-    <td><code>Python</code> <code>TensorFlow</code> <code>Keras</code> <code>Librosa</code> <code>Streamlit</code> <code>Gemini</code></td>
-    <td><a href="https://github.com/Akash-2615/Parkinson_Disease_prediction">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>18</td>
-    <td><strong>Neural-Jackal-Optimizer (GJO)</strong></td>
-    <td>Metaheuristics &amp; ML</td>
-    <td>Golden Jackal Optimization for feature selection vs PSO/GA.</td>
-    <td><code>Python</code> <code>NumPy</code> <code>ML pipelines</code></td>
-    <td><a href="https://github.com/Akash-2615/Neural-Jackal-Optimizer">GitHub</a></td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/Akash-2615/nebula-mail"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-nebula-mail-dark.svg?v=1"><img alt="09 · Nebula Mail — TypeScript, Next.js, Prisma, SQLite, Groq" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-nebula-mail-light.svg?v=1" width="100%"></picture></a>
+  <a href="https://github.com/Akash-2615/SECURE-RAG-AGENT"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-secure-rag-dark.svg?v=1"><img alt="10 · Secure RAG Agent — Python, FastAPI, ChromaDB, Groq" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-secure-rag-light.svg?v=1" width="100%"></picture></a>
+  <a href="https://github.com/Akash-2615/cineguard-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-cineguard-dark.svg?v=1"><img alt="11 · CineGuard AI — Python, FastAPI, YOLOv8, OpenCV, Docker" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-cineguard-light.svg?v=1" width="100%"></picture></a>
+  <a href="https://github.com/Akash-2615/DiffPool-3D-Lens"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-diffpool-dark.svg?v=1"><img alt="12 · DiffPool-3D-Lens — Python, PyTorch, PyG, NetworkX" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-diffpool-light.svg?v=1" width="100%"></picture></a>
+  <a href="https://github.com/Akash-2615/CREDIT_RISK_PREDICTION"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-credisense-dark.svg?v=1"><img alt="13 · CrediSense AI — Python, scikit-learn, FastAPI, Streamlit, OpenAI" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-credisense-light.svg?v=1" width="100%"></picture></a>
+  <a href="https://github.com/Akash-2615/Deep_Fake_Detector"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-deepfake-dark.svg?v=1"><img alt="14 · Deepfake Detector — Python, PyTorch, OpenCV, Streamlit, Gemini" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-deepfake-light.svg?v=1" width="100%"></picture></a>
+  <a href="https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-stepwise-dark.svg?v=1"><img alt="15 · Stepwise AI — Python, LLM Agents" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-stepwise-light.svg?v=1" width="100%"></picture></a>
+  <a href="https://github.com/Akash-2615/Automatic_Image_Colourization"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-colorization-dark.svg?v=1"><img alt="16 · Image Colorization GAN — Python, PyTorch, OpenCV, Streamlit" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-colorization-light.svg?v=1" width="100%"></picture></a>
+  <a href="https://github.com/Akash-2615/Parkinson_Disease_prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-parkinsons-dark.svg?v=1"><img alt="17 · Parkinson's Speech AI — Python, TensorFlow, Keras, Streamlit, Gemini" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-parkinsons-light.svg?v=1" width="100%"></picture></a>
+  <a href="https://github.com/Akash-2615/Neural-Jackal-Optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-gjo-dark.svg?v=1"><img alt="18 · Neural-Jackal-Optimizer (GJO) — Python, NumPy, ML Pipelines" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-gjo-light.svg?v=1" width="100%"></picture></a>
+</div>
 
 </details>
 

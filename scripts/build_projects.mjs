@@ -297,7 +297,11 @@ function renderIcon(item, size, x, y, prefix) {
     const raw = fs.readFileSync(path.join(VENDOR_DIR, spec.slice(7)), 'utf8');
     let { viewBox, inner } = extractSvgParts(raw);
     if (item.color) {
-      inner = inner.replace(/fill=["']#000(?:000)?["']/gi, `fill="${item.color}"`).replace(/currentColor/g, item.color);
+      inner = inner
+        .replace(/fill=["']#000(?:000)?["']/gi, `fill="${item.color}"`)
+        .replace(/fill=["']#1[0-9a-f]{5}["']/gi, `fill="${item.color}"`)
+        .replace(/fill=["']#231F20["']/gi, `fill="${item.color}"`)
+        .replace(/currentColor/g, item.color);
     }
     return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="${viewBox}" preserveAspectRatio="xMidYMid meet">${namespaceIds(inner, slug)}</svg>`;
   }
@@ -399,7 +403,7 @@ function buildProjectCard(proj, themeName) {
   const isDark = themeName === 'dark';
   const id = `pj-${proj.slug}-${themeName}`;
   const W = 442;
-  const H = 244;
+  const H = 258;
   const padX = 18;
   const innerW = W - padX * 2;
 
@@ -440,10 +444,10 @@ function buildProjectCard(proj, themeName) {
       <path d="M${btnX + 60} ${btnY + 11}h11m-4-4 4 4-4 4" fill="none" stroke="${th.accent}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     </g>`;
 
-  // Description wrapped to up to 3 lines
-  const descLines = wrapWords(fontReg, proj.desc, 11.8, innerW).slice(0, 3);
+  // Description wrapped to up to 3 lines (bigger 13.2px text)
+  const descLines = wrapWords(fontReg, proj.desc, 13.2, innerW).slice(0, 3);
   const descPaths = descLines
-    .map((ln, idx) => fontReg.getPath(ln, padX, 84 + idx * 16, 11.8, { kerning: true }).toPathData(2))
+    .map((ln, idx) => fontReg.getPath(ln, padX, 86 + idx * 18.5, 13.2, { kerning: true }).toPathData(2))
     .map((d) => `    <path d="${d}" fill="${th.desc}"/>`)
     .join('\n');
 
@@ -467,7 +471,7 @@ function buildProjectCard(proj, themeName) {
     }
   }
 
-  const stackStartY = 148;
+  const stackStartY = 160;
   const stackMarkup = stackRows
     .map((row, rIdx) => {
       const totalRowW = row.reduce((s, item) => s + item.pw, 0) + (row.length - 1) * gapX;
@@ -515,7 +519,258 @@ ${CYCLE_CSS}
 ${catPill}${awardPill}
 ${cta}
 ${descPaths}
-    <line x1="${padX}" y1="134" x2="${W - padX}" y2="134" stroke="${th.hairline}" stroke-width="1"/>
+    <line x1="${padX}" y1="146" x2="${W - padX}" y2="146" stroke="${th.hairline}" stroke-width="1"/>
+  </g>
+${stackMarkup}
+</svg>\n`;
+}
+
+export const MORE_PROJECTS = [
+  {
+    num: '09',
+    slug: 'nebula-mail',
+    name: 'Nebula Mail',
+    category: 'Agentic AI',
+    badge: null,
+    desc: 'Local-first AI Gmail client with tool-calling assistant, human confirmation before send & voice input.',
+    repo: 'https://github.com/Akash-2615/nebula-mail',
+    stack: [
+      { name: 'TypeScript', icon: 'sk:typescript' },
+      { name: 'Next.js', icon: 'sk:nextjs-dark' },
+      { name: 'Prisma', icon: 'sk:prisma' },
+      { name: 'SQLite', icon: 'sk:sqlite' },
+      { name: 'Groq', icon: 'vendor:groq.svg', color: '#F55036' },
+    ],
+  },
+  {
+    num: '10',
+    slug: 'secure-rag',
+    name: 'Secure RAG Agent',
+    category: 'RAG & AI Security',
+    badge: { text: 'Research', tone: 'accent' },
+    desc: 'Indirect prompt-injection defense using XML escaping, deterministic tool-call policy & audit logs.',
+    repo: 'https://github.com/Akash-2615/SECURE-RAG-AGENT',
+    stack: [
+      { name: 'Python', icon: 'sk:python-dark' },
+      { name: 'FastAPI', icon: 'sk:fastapi' },
+      { name: 'ChromaDB', icon: 'vendor:chroma.svg' },
+      { name: 'Groq', icon: 'vendor:groq.svg', color: '#F55036' },
+    ],
+  },
+  {
+    num: '11',
+    slug: 'cineguard',
+    name: 'CineGuard AI',
+    category: 'Computer Vision',
+    badge: null,
+    desc: 'In-theatre phone-recording detection via YOLOv8 Pose, temporal heuristics, MJPEG & WebSocket alerts.',
+    repo: 'https://github.com/Akash-2615/cineguard-ai',
+    stack: [
+      { name: 'Python', icon: 'sk:python-dark' },
+      { name: 'FastAPI', icon: 'sk:fastapi' },
+      { name: 'YOLOv8', icon: 'si:yolo', color: '#4C6FFF' },
+      { name: 'OpenCV', icon: 'sk:opencv-dark' },
+      { name: 'Docker', icon: 'sk:docker' },
+    ],
+  },
+  {
+    num: '12',
+    slug: 'diffpool',
+    name: 'DiffPool-3D-Lens',
+    category: 'Graph Neural Networks',
+    badge: null,
+    desc: 'Differentiable pooling for hierarchical graph classification with interactive 3D graph visualization.',
+    repo: 'https://github.com/Akash-2615/DiffPool-3D-Lens',
+    stack: [
+      { name: 'Python', icon: 'sk:python-dark' },
+      { name: 'PyTorch', icon: 'sk:pytorch-dark' },
+      { name: 'PyG', icon: 'lu:network' },
+      { name: 'NetworkX', icon: 'lu:share-2' },
+    ],
+  },
+  {
+    num: '13',
+    slug: 'credisense',
+    name: 'CrediSense AI',
+    category: 'Explainable ML & FinTech',
+    badge: { text: 'HackRush 2025 1st', tone: 'gold' },
+    desc: 'Credit risk scoring with SHAP/LIME explainability & GenAI financial advisory (HackRush 2025 winner).',
+    repo: 'https://github.com/Akash-2615/CREDIT_RISK_PREDICTION',
+    stack: [
+      { name: 'Python', icon: 'sk:python-dark' },
+      { name: 'scikit-learn', icon: 'si:scikitlearn', color: '#F7931E' },
+      { name: 'FastAPI', icon: 'sk:fastapi' },
+      { name: 'Streamlit', icon: 'si:streamlit', color: '#FF4B4B' },
+      { name: 'OpenAI', icon: 'si:openai', color: '#F8FAFC' },
+    ],
+  },
+  {
+    num: '14',
+    slug: 'deepfake',
+    name: 'Deepfake Detector',
+    category: 'Computer Vision',
+    badge: null,
+    desc: '3D CNN + ResNet + BiLSTM video forensics pipeline with Gemini-powered forensic explanations.',
+    repo: 'https://github.com/Akash-2615/Deep_Fake_Detector',
+    stack: [
+      { name: 'Python', icon: 'sk:python-dark' },
+      { name: 'PyTorch', icon: 'sk:pytorch-dark' },
+      { name: 'OpenCV', icon: 'sk:opencv-dark' },
+      { name: 'Streamlit', icon: 'si:streamlit', color: '#FF4B4B' },
+      { name: 'Gemini', icon: 'si:googlegemini', color: '#8E75B2' },
+    ],
+  },
+  {
+    num: '15',
+    slug: 'stepwise',
+    name: 'Stepwise AI',
+    category: 'Agentic AI',
+    badge: null,
+    desc: 'Goal decomposition and sequential execution autonomous agent planner.',
+    repo: 'https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-',
+    stack: [
+      { name: 'Python', icon: 'sk:python-dark' },
+      { name: 'LLM Agents', icon: 'lu:bot' },
+    ],
+  },
+  {
+    num: '16',
+    slug: 'colorization',
+    name: 'Image Colorization GAN',
+    category: 'Generative Vision',
+    badge: null,
+    desc: 'CIE LAB colorization using ResNet34 Attention U-Net, PatchGAN & VGG16 perceptual loss.',
+    repo: 'https://github.com/Akash-2615/Automatic_Image_Colourization',
+    stack: [
+      { name: 'Python', icon: 'sk:python-dark' },
+      { name: 'PyTorch', icon: 'sk:pytorch-dark' },
+      { name: 'OpenCV', icon: 'sk:opencv-dark' },
+      { name: 'Streamlit', icon: 'si:streamlit', color: '#FF4B4B' },
+    ],
+  },
+  {
+    num: '17',
+    slug: 'parkinsons',
+    name: "Parkinson's Speech AI",
+    category: 'Healthcare AI',
+    badge: null,
+    desc: '40 MFCC + 66 telemetry features with CNN-LSTM across 5 Hoehn & Yahr stages + Gemini summaries.',
+    repo: 'https://github.com/Akash-2615/Parkinson_Disease_prediction',
+    stack: [
+      { name: 'Python', icon: 'sk:python-dark' },
+      { name: 'TensorFlow', icon: 'sk:tensorflow-dark' },
+      { name: 'Keras', icon: 'si:keras', color: '#D00000' },
+      { name: 'Streamlit', icon: 'si:streamlit', color: '#FF4B4B' },
+      { name: 'Gemini', icon: 'si:googlegemini', color: '#8E75B2' },
+    ],
+  },
+  {
+    num: '18',
+    slug: 'gjo',
+    name: 'Neural-Jackal-Optimizer (GJO)',
+    category: 'Metaheuristics & ML',
+    badge: null,
+    desc: 'Golden Jackal Optimization for high-dimensional feature selection benchmarked against PSO & GA.',
+    repo: 'https://github.com/Akash-2615/Neural-Jackal-Optimizer',
+    stack: [
+      { name: 'Python', icon: 'sk:python-dark' },
+      { name: 'NumPy', icon: 'si:numpy', color: '#4DABCF' },
+      { name: 'ML Pipelines', icon: 'lu:workflow' },
+    ],
+  },
+];
+
+function buildMoreProjectRow(proj, themeName) {
+  const th = THEMES[themeName];
+  const isDark = themeName === 'dark';
+  const id = `mp-${proj.slug}-${themeName}`;
+  const W = 900;
+  const H = 104;
+  const padX = 22;
+
+  const numStr = `${proj.num} · `;
+  const titleSize = 15.5;
+  const numW = Math.ceil(fontBold.getAdvanceWidth(numStr, titleSize, { kerning: true }));
+  const nameW = Math.ceil(fontBold.getAdvanceWidth(proj.name, titleSize, { kerning: true }));
+  const numPath = fontBold.getPath(numStr, padX, 29, titleSize, { kerning: true }).toPathData(2);
+  const namePath = fontBold.getPath(proj.name, padX + numW, 29, titleSize, { kerning: true }).toPathData(2);
+
+  let tagX = padX + numW + nameW + 12;
+  const catTextW = Math.ceil(fontBold.getAdvanceWidth(proj.category, 10.5, { kerning: true }));
+  const catPillW = catTextW + 18;
+  const catPill = `    <rect x="${tagX}" y="13" width="${catPillW}" height="21" rx="10.5" fill="${th.badgeBg}" stroke="${th.badgeBdr}" stroke-width="1"/>
+    <text x="${tagX + catPillW / 2}" y="27" text-anchor="middle" font-family="${SANS}" font-size="10.5" font-weight="700" fill="${th.accent}">${esc(proj.category)}</text>`;
+  tagX += catPillW + 6;
+
+  let awardPill = '';
+  if (proj.badge) {
+    const isGold = proj.badge.tone === 'gold';
+    const bFill = isGold ? th.goldBg : th.badgeBg;
+    const bStroke = isGold ? th.goldBdr : th.badgeBdr;
+    const bTxt = isGold ? th.gold : th.accent;
+    const bW = Math.ceil(fontBold.getAdvanceWidth(proj.badge.text, 10.5, { kerning: true })) + 18;
+    awardPill = `\n    <rect x="${tagX}" y="13" width="${bW}" height="21" rx="10.5" fill="${bFill}" stroke="${bStroke}" stroke-width="1"/>
+    <text x="${tagX + bW / 2}" y="27" text-anchor="middle" font-family="${SANS}" font-size="10.5" font-weight="700" fill="${bTxt}">${esc(proj.badge.text)}</text>`;
+  }
+
+  // Right CTA pill
+  const btnW = 84;
+  const btnH = 22;
+  const btnX = W - padX - btnW;
+  const btnY = 12.5;
+  const cta = `    <rect x="${btnX}" y="${btnY}" width="${btnW}" height="${btnH}" rx="11" fill="none" stroke="${th.accent}" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="${btnX + 11}" y="${btnY + 14.5}" font-family="${SANS}" font-size="11" font-weight="700" fill="${th.accent}">GitHub</text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
+      <path d="M${btnX + 58} ${btnY + 11}h11m-4-4 4 4-4 4" fill="none" stroke="${th.accent}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>`;
+
+  // Description on row 2 full width
+  const descPath = fontReg.getPath(proj.desc, padX, 53, 13, { kerning: true }).toPathData(2);
+
+  // Stack pills on row 3 left-aligned cleanly below description
+  const pillH = 25;
+  const iconSize = 16;
+  const gapX = 7;
+  let sx = padX;
+  const sy = 67;
+  const stackMarkup = proj.stack
+    .map((tech) => {
+      const tw = Math.ceil(fontBold.getAdvanceWidth(tech.name, 10.8, { kerning: true }));
+      const pw = 7 + iconSize + 5 + tw + 9;
+      const px = sx;
+      sx += pw + gapX;
+      const iconSvg = renderIcon(tech, iconSize, px + 7, sy + 4.5, id);
+      return `  <rect x="${px}" y="${sy}" width="${pw}" height="${pillH}" rx="7.5" fill="${th.pillBg}" stroke="${th.pillBdr}" stroke-width="1"/>
+  ${iconSvg}
+  <text x="${px + 7 + iconSize + 5}" y="${sy + 16}" font-family="${SANS}" font-size="10.8" font-weight="700" fill="${th.label}">${esc(tech.name)}</text>`;
+    })
+    .join('\n');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>${esc(proj.num)} · ${esc(proj.name)}</title>
+  <desc>${esc(proj.desc)} — Stack: ${esc(proj.stack.map((t) => t.name).join(', '))}</desc>
+  <style>
+${CYCLE_CSS}
+  </style>
+  <defs>
+    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.surfTop}"/>
+      <stop offset="100%" stop-color="${th.surfBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.bdrTop}"/>
+      <stop offset="100%" stop-color="${th.bdrBot}"/>
+    </linearGradient>
+  </defs>
+  <g class="accent-cycle">
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="13" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <line x1="14" y1="1.5" x2="${W - 14}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
+    <path d="${numPath}" fill="${th.accent}"/>
+    <path d="${namePath}" fill="${th.title}"/>
+${catPill}${awardPill}
+${cta}
+    <path d="${descPath}" fill="${th.desc}"/>
   </g>
 ${stackMarkup}
 </svg>\n`;
@@ -532,6 +787,13 @@ for (const theme of ['dark', 'light']) {
     const fileName = `project-${proj.slug}-${theme}.svg`;
     const filePath = path.join(OUT_DIR, fileName);
     fs.writeFileSync(filePath, buildProjectCard(proj, theme), 'utf8');
+    generated.push({ file: fileName, bytes: fs.statSync(filePath).size });
+  }
+
+  for (const proj of MORE_PROJECTS) {
+    const fileName = `more-${proj.slug}-${theme}.svg`;
+    const filePath = path.join(OUT_DIR, fileName);
+    fs.writeFileSync(filePath, buildMoreProjectRow(proj, theme), 'utf8');
     generated.push({ file: fileName, bytes: fs.statSync(filePath).size });
   }
 }
