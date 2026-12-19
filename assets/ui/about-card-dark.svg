@@ -114,5 +114,11 @@
   <circle cx="234" cy="223" r="3" fill="#3fb950" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle><text x="244" y="227.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Research</text>
   <rect x="320" y="208" width="118" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
   <circle cx="334" cy="223" r="3" fill="#3fb950" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle><text x="344" y="227.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Collaborations</text>
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="none" stroke="#58b6ff" stroke-width="3.5" stroke-opacity="0.16" stroke-dasharray="280 2020" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2300" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="none" stroke="#58b6ff" stroke-width="1.6" stroke-opacity="0.72" stroke-dasharray="220 2080" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2300" dur="6s" repeatCount="indefinite"/>
+  </rect>
   </g>
 </svg>

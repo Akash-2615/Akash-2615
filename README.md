@@ -1,11 +1,11 @@
 <div align="center">
-  <img alt="AKASH — AIML Engineer &amp; Researcher · Building intelligent systems that hold up in the real world." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/header-akash-v2.svg?v=7" width="100%" />
+  <img alt="AKASH — AIML Engineer &amp; Researcher · Building intelligent systems that hold up in the real world." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/header-akash-v2.svg?v=8" width="100%" />
 </div>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=4">
-    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Internships, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=5">
+    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Internships, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=5" width="100%">
   </picture>
 </p>
 

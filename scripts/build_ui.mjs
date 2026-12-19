@@ -563,13 +563,20 @@ function buildAboutCard(themeName) {
     })
     .join('\n');
 
+  const borderWave = `  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16" fill="none" stroke="${th.accent}" stroke-width="3.5" stroke-opacity="0.16" stroke-dasharray="280 2020" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2300" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-opacity="0.72" stroke-dasharray="220 2080" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2300" dur="6s" repeatCount="indefinite"/>
+  </rect>`;
+
   return wrapSvg({
     width: W,
     height: H,
     title: 'Hi there! — About Me',
     desc: "I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Internships, Research, Collaborations.",
     defs,
-    body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}\n${openSep}\n  ${openLabel}\n${openPills}`,
+    body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}\n${openSep}\n  ${openLabel}\n${openPills}\n${borderWave}`,
   });
 }
 
