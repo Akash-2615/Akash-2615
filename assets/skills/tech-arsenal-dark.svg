@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="646" viewBox="0 0 900 646" role="img">
   <title>TECH ARSENAL — Tools &amp; Technologies</title>
-  <desc>TECH ARSENAL — Tools &amp; Technologies · 7 categories · 40 core technologies: Languages (Python, SQL, JavaScript, TypeScript, C); Machine Learning &amp; Deep Learning (PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, SHAP); Computer Vision &amp; Speech (OpenCV, YOLO, InsightFace, Whisper); Generative AI &amp; LLMs (Claude, OpenAI, Gemini, Groq, Ollama); Agentic AI &amp; RAG (LangChain, LangGraph, CrewAI, MCP, Qdrant, ChromaDB, FAISS); Backend &amp; Data (FastAPI, React, Streamlit, PostgreSQL, Redis, Supabase, Pandas); Cloud &amp; MLOps (AWS, Docker, Kubernetes, Git, GitHub Actions, MLflow)</desc>
+  <desc>TECH ARSENAL — Tools &amp; Technologies: Languages (Python, SQL, JavaScript, TypeScript, C); Machine Learning &amp; Deep Learning (PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, SHAP); Computer Vision &amp; Speech (OpenCV, YOLO, InsightFace, Whisper); Generative AI &amp; LLMs (Claude, OpenAI, Gemini, Groq, Ollama); Agentic AI &amp; RAG (LangChain, LangGraph, CrewAI, MCP, Qdrant, ChromaDB, FAISS); Backend &amp; Data (FastAPI, React, Streamlit, PostgreSQL, Redis, Supabase, Pandas); Cloud &amp; MLOps (AWS, Docker, Kubernetes, Git, GitHub Actions, MLflow)</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
@@ -116,7 +116,7 @@
       <animate attributeName="x" values="356;549;549;356" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
     </rect>
-    <text x="450" y="61" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="13" font-weight="500" fill="#8b949e">Tools &amp; Technologies · 7 categories · 40 core technologies</text>
+    <text x="450" y="61" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="13" font-weight="500" fill="#8b949e">Tools &amp; Technologies</text>
     <line x1="28" y1="76" x2="872" y2="76" stroke="#30363d" stroke-width="1" stroke-opacity="0.65"/>
   </g>
   <g class="accent-cycle">

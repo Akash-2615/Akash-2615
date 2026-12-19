@@ -617,7 +617,7 @@ function buildTechArsenalSvg(themeName) {
 
   const totalTechs = SKILLS.categories.reduce((s, c) => s + c.items.length, 0);
   const catCount = SKILLS.categories.length;
-  const subText = `Tools & Technologies · ${catCount} categories · ${totalTechs} core technologies`;
+  const subText = 'Tools & Technologies';
 
   const titleText = 'TECH ARSENAL';
   const titleSize = 24;

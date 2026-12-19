@@ -43,7 +43,7 @@
 
 <div align="center">
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/tech-arsenal-dark.svg?v=11"><img alt="TECH ARSENAL — Tools &amp; Technologies: 7 categories, 40 core technologies" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/tech-arsenal-light.svg?v=11" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/tech-arsenal-dark.svg?v=12"><img alt="TECH ARSENAL — Tools &amp; Technologies" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/tech-arsenal-light.svg?v=12" width="100%"></picture></h2>
 
 <div align="center">
   <a href="https://akash-aiml-engineer.vercel.app/#skills">
