@@ -705,18 +705,24 @@ function buildGlance(themeName) {
   const th = DS[themeName];
   const id = `gl-${themeName}`;
   const W = 900;
-  const H = 282;
+  const H = 330;
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
     <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="18"/></clipPath>`;
 
   const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, r: 18, cornerGlow: true, sweep: true });
 
+  // Panel header inside At a glance
+  const headTitle = textToPath(FONTS.inter600, 'At a glance', 22, 28, 39, { fill: th.textPrimary });
+  const headPill = `  <rect x="752" y="19" width="120" height="24" rx="12" fill="${th.accent}" fill-opacity="0.12" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1"/>
+  ${textToPath(FONTS.mono500, 'AT A GLANCE', 10, 812, 34.5, { anchor: 'middle', letterSpacing: 0.14, fill: th.accent })}`;
+  const headSep = `  <line x1="28" y1="54" x2="872" y2="54" stroke="${th.hairline}" stroke-width="1"/>`;
+
   // Ambient wave inside the common background panel
   const bgWaves = `  <g clip-path="url(#${id}-outer-clip)">
-    <path d="M-120 220 Q 120 185 360 220 T 840 220 T 1320 220" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.12">
+    <path d="M-120 268 Q 120 233 360 268 T 840 268 T 1320 268" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.12">
       <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>
     </path>
-    <path d="M-120 238 Q 140 205 400 238 T 920 238 T 1440 238" fill="none" stroke="${th.accent}" stroke-width="1" stroke-opacity="0.08">
+    <path d="M-120 286 Q 140 253 400 286 T 920 286 T 1440 286" fill="none" stroke="${th.accent}" stroke-width="1" stroke-opacity="0.08">
       <animateTransform attributeName="transform" type="translate" values="-480 0;0 0" dur="14s" repeatCount="indefinite"/>
     </path>
   </g>`;
@@ -736,7 +742,7 @@ function buildGlance(themeName) {
       const rowCount = isRow1 ? 4 : 3;
       const rowW = rowCount * cardW + (rowCount - 1) * gap;
       const x = Math.round((W - rowW) / 2 + col * (cardW + gap));
-      const y = isRow1 ? 22 : 148;
+      const y = isRow1 ? 70 : 196;
       const cid = `${id}-c${idx}`;
 
       const cardBox = `  <rect x="${x + 0.5}" y="${y + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="${th.surfTop}" fill-opacity="0.78" stroke="url(#${id}-bdr)" stroke-width="1"/>
@@ -798,7 +804,7 @@ function buildGlance(themeName) {
     desc: CONFIG.metrics.map((m) => `${m.value} ${m.label} — ${m.sub}`).join(', '),
     defs,
     extraCss: cssParts.join('\n'),
-    body: `${surf}\n${bgWaves}\n${subCards}\n${borderWave}`,
+    body: `${surf}\n${bgWaves}\n  ${headTitle}\n${headPill}\n${headSep}\n${subCards}\n${borderWave}`,
   });
 }
 

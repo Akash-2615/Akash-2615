@@ -35,12 +35,10 @@
 
 <br/>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-glance-dark.svg?v=6"><img alt="02 / AT A GLANCE — At a glance" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-glance-light.svg?v=6" width="100%"></picture></h2>
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-dark.svg?v=11">
-    <img alt="At a glance: 30+ AIML Projects, 4 Research Papers, 20+ Case Studies, 2 Literature Reviews, 4 Industry Internships, 20+ Certifications, 3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-light.svg?v=11" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-dark.svg?v=12">
+    <img alt="At a glance: 30+ AIML Projects, 4 Research Papers, 20+ Case Studies, 2 Literature Reviews, 4 Industry Internships, 20+ Certifications, 3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-light.svg?v=12" width="100%">
   </picture>
 </p>
 
