@@ -1,0 +1,590 @@
+{
+  "totalUnique": 117,
+  "items": [
+    {
+      "name": "Python",
+      "source": "portfolio:react-icons/si:SiPython",
+      "fallback": false
+    },
+    {
+      "name": "SQL",
+      "source": "portfolio:lucide-react:Database",
+      "fallback": true
+    },
+    {
+      "name": "C",
+      "source": "portfolio:react-icons/si:SiC",
+      "fallback": false
+    },
+    {
+      "name": "JavaScript",
+      "source": "portfolio:react-icons/si:SiJavascript",
+      "fallback": false
+    },
+    {
+      "name": "TypeScript",
+      "source": "portfolio:react-icons/si:SiTypescript",
+      "fallback": false
+    },
+    {
+      "name": "Bash",
+      "source": "portfolio:vendor-svg:bash.svg",
+      "fallback": false
+    },
+    {
+      "name": "DSA",
+      "source": "portfolio:lucide-react:Binary",
+      "fallback": true
+    },
+    {
+      "name": "OOP",
+      "source": "portfolio:lucide-react:Boxes",
+      "fallback": true
+    },
+    {
+      "name": "Sys Design",
+      "source": "portfolio:lucide-react:Workflow",
+      "fallback": true
+    },
+    {
+      "name": "DBMS",
+      "source": "portfolio:lucide-react:Database",
+      "fallback": true
+    },
+    {
+      "name": "OS",
+      "source": "portfolio:lucide-react:Cpu",
+      "fallback": true
+    },
+    {
+      "name": "Networks",
+      "source": "portfolio:lucide-react:Network",
+      "fallback": true
+    },
+    {
+      "name": "spaCy",
+      "source": "portfolio:react-icons/si:SiSpacy",
+      "fallback": false
+    },
+    {
+      "name": "NLTK",
+      "source": "portfolio:lucide-react:Languages",
+      "fallback": true
+    },
+    {
+      "name": "SBERT",
+      "source": "portfolio:lucide-react:TextSearch",
+      "fallback": true
+    },
+    {
+      "name": "Whisper",
+      "source": "portfolio:lucide-react:AudioLines",
+      "fallback": true
+    },
+    {
+      "name": "STT",
+      "source": "portfolio:lucide-react:Mic",
+      "fallback": true
+    },
+    {
+      "name": "TTS",
+      "source": "portfolio:lucide-react:Volume2",
+      "fallback": true
+    },
+    {
+      "name": "OpenCV",
+      "source": "portfolio:react-icons/si:SiOpencv",
+      "fallback": false
+    },
+    {
+      "name": "YOLO",
+      "source": "portfolio:react-icons/si:SiYolo",
+      "fallback": false
+    },
+    {
+      "name": "InsightFace",
+      "source": "portfolio:lucide-react:ScanFace",
+      "fallback": true
+    },
+    {
+      "name": "MediaPipe",
+      "source": "portfolio:react-icons/si:SiMediapipe",
+      "fallback": false
+    },
+    {
+      "name": "PyTorch",
+      "source": "portfolio:react-icons/si:SiPytorch",
+      "fallback": false
+    },
+    {
+      "name": "TensorFlow",
+      "source": "portfolio:react-icons/si:SiTensorflow",
+      "fallback": false
+    },
+    {
+      "name": "Keras",
+      "source": "portfolio:react-icons/si:SiKeras",
+      "fallback": false
+    },
+    {
+      "name": "Transformers",
+      "source": "portfolio:@lobehub/icons:HuggingFace",
+      "fallback": false
+    },
+    {
+      "name": "scikit-learn",
+      "source": "portfolio:react-icons/si:SiScikitlearn",
+      "fallback": false
+    },
+    {
+      "name": "XGBoost",
+      "source": "portfolio:vendor-svg:xgboost.svg",
+      "fallback": false
+    },
+    {
+      "name": "SHAP",
+      "source": "portfolio:lucide-react:ChartPie",
+      "fallback": true
+    },
+    {
+      "name": "Optuna",
+      "source": "portfolio:vendor-svg:optuna.svg",
+      "fallback": false
+    },
+    {
+      "name": "CUDA",
+      "source": "portfolio:react-icons/si:SiNvidia",
+      "fallback": false
+    },
+    {
+      "name": "LoRA/PEFT",
+      "source": "portfolio:lucide-react:SlidersHorizontal",
+      "fallback": true
+    },
+    {
+      "name": "Claude",
+      "source": "portfolio:react-icons/si:SiAnthropic",
+      "fallback": false
+    },
+    {
+      "name": "OpenAI",
+      "source": "portfolio:@lobehub/icons:OpenAI",
+      "fallback": false
+    },
+    {
+      "name": "Gemini",
+      "source": "portfolio:react-icons/si:SiGooglegemini",
+      "fallback": false
+    },
+    {
+      "name": "Cohere",
+      "source": "portfolio:@lobehub/icons:Cohere",
+      "fallback": false
+    },
+    {
+      "name": "Groq",
+      "source": "portfolio:vendor-svg:groq.svg",
+      "fallback": false
+    },
+    {
+      "name": "Ollama",
+      "source": "portfolio:react-icons/si:SiOllama",
+      "fallback": false
+    },
+    {
+      "name": "vLLM",
+      "source": "portfolio:react-icons/si:SiVllm",
+      "fallback": false
+    },
+    {
+      "name": "HF",
+      "source": "portfolio:react-icons/si:SiHuggingface",
+      "fallback": false
+    },
+    {
+      "name": "Prompting",
+      "source": "portfolio:lucide-react:Sparkles",
+      "fallback": true
+    },
+    {
+      "name": "LangChain",
+      "source": "portfolio:react-icons/si:SiLangchain",
+      "fallback": false
+    },
+    {
+      "name": "LangGraph",
+      "source": "portfolio:react-icons/si:SiLanggraph",
+      "fallback": false
+    },
+    {
+      "name": "LlamaIndex",
+      "source": "portfolio:@lobehub/icons:LlamaIndex",
+      "fallback": false
+    },
+    {
+      "name": "CrewAI",
+      "source": "portfolio:react-icons/si:SiCrewai",
+      "fallback": false
+    },
+    {
+      "name": "MCP",
+      "source": "portfolio:react-icons/si:SiModelcontextprotocol",
+      "fallback": false
+    },
+    {
+      "name": "Pydantic",
+      "source": "portfolio:react-icons/si:SiPydantic",
+      "fallback": false
+    },
+    {
+      "name": "n8n",
+      "source": "portfolio:react-icons/si:SiN8N",
+      "fallback": false
+    },
+    {
+      "name": "Flowise",
+      "source": "portfolio:vendor-png:flowise.png",
+      "fallback": false
+    },
+    {
+      "name": "LangSmith",
+      "source": "portfolio:@lobehub/icons:LangSmith",
+      "fallback": false
+    },
+    {
+      "name": "Tool Calling",
+      "source": "portfolio:lucide-react:Wrench",
+      "fallback": true
+    },
+    {
+      "name": "Strands Agents",
+      "source": "portfolio:lucide-react:Waypoints",
+      "fallback": true
+    },
+    {
+      "name": "Qdrant",
+      "source": "portfolio:react-icons/si:SiQdrant",
+      "fallback": false
+    },
+    {
+      "name": "ChromaDB",
+      "source": "portfolio:vendor-svg:chroma.svg",
+      "fallback": false
+    },
+    {
+      "name": "Pinecone",
+      "source": "portfolio:vendor-svg:pinecone.svg",
+      "fallback": false
+    },
+    {
+      "name": "FAISS",
+      "source": "portfolio:react-icons/si:SiMeta",
+      "fallback": false
+    },
+    {
+      "name": "pgvector",
+      "source": "portfolio:react-icons/si:SiPostgresql",
+      "fallback": false
+    },
+    {
+      "name": "Hybrid Search",
+      "source": "portfolio:lucide-react:Blend",
+      "fallback": true
+    },
+    {
+      "name": "Pandas",
+      "source": "portfolio:react-icons/si:SiPandas",
+      "fallback": false
+    },
+    {
+      "name": "NumPy",
+      "source": "portfolio:react-icons/si:SiNumpy",
+      "fallback": false
+    },
+    {
+      "name": "SciPy",
+      "source": "portfolio:react-icons/si:SiScipy",
+      "fallback": false
+    },
+    {
+      "name": "Matplotlib",
+      "source": "portfolio:vendor-svg:matplotlib.svg",
+      "fallback": false
+    },
+    {
+      "name": "Seaborn",
+      "source": "@iconify-json/logos:seaborn",
+      "fallback": false
+    },
+    {
+      "name": "Plotly",
+      "source": "portfolio:react-icons/si:SiPlotly",
+      "fallback": false
+    },
+    {
+      "name": "Power BI",
+      "source": "portfolio:vendor-svg:powerbi.svg",
+      "fallback": false
+    },
+    {
+      "name": "Excel",
+      "source": "portfolio:vendor-svg:excel.svg",
+      "fallback": false
+    },
+    {
+      "name": "Jupyter",
+      "source": "portfolio:react-icons/si:SiJupyter",
+      "fallback": false
+    },
+    {
+      "name": "Snowflake",
+      "source": "portfolio:react-icons/si:SiSnowflake",
+      "fallback": false
+    },
+    {
+      "name": "Spark",
+      "source": "portfolio:react-icons/si:SiApachespark",
+      "fallback": false
+    },
+    {
+      "name": "PySpark",
+      "source": "portfolio:composite:SiApachespark+SiPython",
+      "fallback": false
+    },
+    {
+      "name": "Kafka",
+      "source": "portfolio:react-icons/si:SiApachekafka",
+      "fallback": false
+    },
+    {
+      "name": "PostgreSQL",
+      "source": "portfolio:react-icons/si:SiPostgresql",
+      "fallback": false
+    },
+    {
+      "name": "MySQL",
+      "source": "portfolio:react-icons/si:SiMysql",
+      "fallback": false
+    },
+    {
+      "name": "MongoDB",
+      "source": "portfolio:react-icons/si:SiMongodb",
+      "fallback": false
+    },
+    {
+      "name": "SQLite",
+      "source": "portfolio:react-icons/si:SiSqlite",
+      "fallback": false
+    },
+    {
+      "name": "Supabase",
+      "source": "portfolio:react-icons/si:SiSupabase",
+      "fallback": false
+    },
+    {
+      "name": "AWS",
+      "source": "portfolio:vendor-svg:aws-dark.svg",
+      "fallback": false
+    },
+    {
+      "name": "S3",
+      "source": "portfolio:vendor-svg:amazons3.svg",
+      "fallback": false
+    },
+    {
+      "name": "EC2",
+      "source": "portfolio:vendor-svg:amazonec2.svg",
+      "fallback": false
+    },
+    {
+      "name": "Lambda",
+      "source": "portfolio:vendor-svg:awslambda.svg",
+      "fallback": false
+    },
+    {
+      "name": "IAM",
+      "source": "portfolio:vendor-svg:iam.svg",
+      "fallback": false
+    },
+    {
+      "name": "SageMaker",
+      "source": "portfolio:vendor-svg:sagemaker.svg",
+      "fallback": false
+    },
+    {
+      "name": "Bedrock",
+      "source": "portfolio:vendor-svg:bedrock.svg",
+      "fallback": false
+    },
+    {
+      "name": "ECR",
+      "source": "portfolio:vendor-svg:ecr.svg",
+      "fallback": false
+    },
+    {
+      "name": "CloudWatch",
+      "source": "portfolio:vendor-svg:cloudwatch.svg",
+      "fallback": false
+    },
+    {
+      "name": "Docker",
+      "source": "portfolio:react-icons/si:SiDocker",
+      "fallback": false
+    },
+    {
+      "name": "Docker Compose",
+      "source": "portfolio:react-icons/si:SiDocker",
+      "fallback": false
+    },
+    {
+      "name": "Kubernetes",
+      "source": "portfolio:react-icons/si:SiKubernetes",
+      "fallback": false
+    },
+    {
+      "name": "Terraform",
+      "source": "portfolio:react-icons/si:SiTerraform",
+      "fallback": false
+    },
+    {
+      "name": "Git",
+      "source": "portfolio:react-icons/si:SiGit",
+      "fallback": false
+    },
+    {
+      "name": "GitHub",
+      "source": "portfolio:react-icons/si:SiGithub",
+      "fallback": false
+    },
+    {
+      "name": "GitHub Actions",
+      "source": "portfolio:react-icons/si:SiGithubactions",
+      "fallback": false
+    },
+    {
+      "name": "MLflow",
+      "source": "portfolio:react-icons/si:SiMlflow",
+      "fallback": false
+    },
+    {
+      "name": "Prometheus",
+      "source": "portfolio:react-icons/si:SiPrometheus",
+      "fallback": false
+    },
+    {
+      "name": "Grafana",
+      "source": "portfolio:react-icons/si:SiGrafana",
+      "fallback": false
+    },
+    {
+      "name": "Linux",
+      "source": "portfolio:react-icons/si:SiLinux",
+      "fallback": false
+    },
+    {
+      "name": "FastAPI",
+      "source": "portfolio:react-icons/si:SiFastapi",
+      "fallback": false
+    },
+    {
+      "name": "Flask",
+      "source": "portfolio:react-icons/si:SiFlask",
+      "fallback": false
+    },
+    {
+      "name": "Streamlit",
+      "source": "portfolio:react-icons/si:SiStreamlit",
+      "fallback": false
+    },
+    {
+      "name": "React",
+      "source": "portfolio:react-icons/si:SiReact",
+      "fallback": false
+    },
+    {
+      "name": "Vite",
+      "source": "portfolio:react-icons/si:SiVite",
+      "fallback": false
+    },
+    {
+      "name": "Celery",
+      "source": "portfolio:react-icons/si:SiCelery",
+      "fallback": false
+    },
+    {
+      "name": "Redis",
+      "source": "portfolio:react-icons/si:SiRedis",
+      "fallback": false
+    },
+    {
+      "name": "RabbitMQ",
+      "source": "portfolio:react-icons/si:SiRabbitmq",
+      "fallback": false
+    },
+    {
+      "name": "WebSockets",
+      "source": "portfolio:lucide-react:Wifi",
+      "fallback": true
+    },
+    {
+      "name": "SSE",
+      "source": "portfolio:lucide-react:Activity",
+      "fallback": true
+    },
+    {
+      "name": "Nginx",
+      "source": "portfolio:react-icons/si:SiNginx",
+      "fallback": false
+    },
+    {
+      "name": "REST APIs",
+      "source": "portfolio:lucide-react:Globe",
+      "fallback": true
+    },
+    {
+      "name": "Hadoop",
+      "source": "portfolio:react-icons/si:SiApachehadoop",
+      "fallback": false
+    },
+    {
+      "name": "Databricks",
+      "source": "portfolio:react-icons/si:SiDatabricks",
+      "fallback": false
+    },
+    {
+      "name": "ONNX",
+      "source": "portfolio:react-icons/si:SiOnnx",
+      "fallback": false
+    },
+    {
+      "name": "RAGAS",
+      "source": "portfolio:vendor-svg:ragas.svg",
+      "fallback": false
+    },
+    {
+      "name": "Leadership",
+      "source": "portfolio:lucide-react:Crown",
+      "fallback": true
+    },
+    {
+      "name": "Creativity",
+      "source": "portfolio:lucide-react:Lightbulb",
+      "fallback": true
+    },
+    {
+      "name": "Problem Solving",
+      "source": "portfolio:lucide-react:Puzzle",
+      "fallback": true
+    },
+    {
+      "name": "Team Coordination",
+      "source": "portfolio:lucide-react:Users",
+      "fallback": true
+    },
+    {
+      "name": "Adaptability",
+      "source": "portfolio:lucide-react:RefreshCw",
+      "fallback": true
+    }
+  ]
+}

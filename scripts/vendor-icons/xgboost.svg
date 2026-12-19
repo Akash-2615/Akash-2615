@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="XGBoost">
+  <path fill="#1A74E8" d="M6.5 5h9.2L24 18.2 32.3 5h9.2L28.8 24 41.5 43h-9.2L24 29.8 15.7 43H6.5L19.2 24 6.5 5z"/>
+  <path fill="#0B4DB5" d="M19.2 24 6.5 43h4.6L24 27.4 19.2 24zm9.6 0L24 27.4 36.9 43h4.6L28.8 24z"/>
+  <circle cx="24" cy="24" r="4.2" fill="#F4C430"/>
+</svg>

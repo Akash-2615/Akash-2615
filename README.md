@@ -97,165 +97,39 @@
 
 <h2>🛠️ TECH ARSENAL</h2>
 
-<img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/stack-marquee.svg?v=1" alt="Core technology stack marquee" width="100%" />
+<img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/stack-marquee.svg?v=2" alt="Core technology stack marquee: MCP, Claude, OpenAI, Gemini, PyTorch, LangGraph, FastAPI, Qdrant, ChromaDB, YOLO, SHAP, Docker, Kubernetes, PostgreSQL" width="100%" />
 
-<br/><br/>
-
-<p><strong>ML &amp; DL</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark&perline=8" alt="PyTorch, TensorFlow, scikit-learn" /><br/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
-  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=111827" alt="Transformers" />
-  <img src="https://img.shields.io/badge/XGBoost-111827?style=flat-square&logo=xgboost&logoColor=4fc3f7" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/SHAP-111827?style=flat-square&logoColor=4fc3f7" alt="SHAP" />
-  <img src="https://img.shields.io/badge/Optuna-111827?style=flat-square&logoColor=4fc3f7" alt="Optuna" />
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
-  <img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-7c3aed?style=flat-square" alt="LoRA / PEFT" />
-</p>
-
-<p><strong>GenAI &amp; LLMs</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/Claude-111827?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/OpenAI-111827?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Gemini-111827?style=flat-square&logo=googlegemini&logoColor=4fc3f7" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Cohere-111827?style=flat-square" alt="Cohere" />
-  <img src="https://img.shields.io/badge/Groq-111827?style=flat-square" alt="Groq" />
-  <img src="https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/vLLM-111827?style=flat-square" alt="vLLM" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=111827" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Prompting-7c3aed?style=flat-square" alt="Prompting" />
-</p>
-
-<p><strong>Agentic AI &amp; Multi-Agent</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-111827?style=flat-square" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/LlamaIndex-111827?style=flat-square" alt="LlamaIndex" />
-  <img src="https://img.shields.io/badge/CrewAI-111827?style=flat-square" alt="CrewAI" />
-  <img src="https://img.shields.io/badge/MCP-4fc3f7?style=flat-square&logoColor=111827" alt="MCP" />
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Flowise-111827?style=flat-square" alt="Flowise" />
-  <img src="https://img.shields.io/badge/LangSmith-111827?style=flat-square" alt="LangSmith" />
-  <img src="https://img.shields.io/badge/Tool%20Calling-111827?style=flat-square" alt="Tool Calling" />
-  <img src="https://img.shields.io/badge/Strands%20Agents-111827?style=flat-square" alt="Strands Agents" />
-</p>
-
-<p><strong>RAG &amp; Vector Search</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/Qdrant-111827?style=flat-square" alt="Qdrant" />
-  <img src="https://img.shields.io/badge/ChromaDB-111827?style=flat-square" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/Pinecone-111827?style=flat-square" alt="Pinecone" />
-  <img src="https://img.shields.io/badge/FAISS-111827?style=flat-square" alt="FAISS" />
-  <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
-  <img src="https://img.shields.io/badge/Hybrid%20Search%20%2B%20Reranking-10b981?style=flat-square" alt="Hybrid Search + Reranking" />
-</p>
-
-<p><strong>Languages</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=py,c,js,ts,bash&theme=dark&perline=8" alt="Python, C, JavaScript, TypeScript, Bash" /><br/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-header.svg?v=1" alt="Skills &amp; Tools" width="100%" />
+  <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/row-1.svg?v=1" alt="Languages: Python, SQL, C, JavaScript, TypeScript, Bash. CS Fundamentals: DSA, OOP, Sys Design, DBMS, OS, Networks" width="100%" />
+  <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/row-2.svg?v=1" alt="NLP &amp; Speech: spaCy, NLTK, SBERT, Whisper, STT, TTS. Computer Vision: OpenCV, YOLO, InsightFace, MediaPipe" width="100%" />
+  <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/row-3.svg?v=1" alt="Machine Learning &amp; Deep Learning: PyTorch, TensorFlow, Keras, Transformers, scikit-learn, XGBoost, SHAP, Optuna, CUDA, LoRA/PEFT. Generative AI &amp; LLMs: Claude, OpenAI, Gemini, Cohere, Groq, Ollama, vLLM, HF, Prompting" width="100%" />
+  <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/row-4.svg?v=1" alt="Agentic AI &amp; Multi-Agent: LangChain, LangGraph, LlamaIndex, CrewAI, MCP, Pydantic, n8n, Flowise, LangSmith, Tool Calling, Strands Agents. RAG &amp; Vector Search: Qdrant, ChromaDB, Pinecone, FAISS, pgvector, Hybrid Search" width="100%" />
+  <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/row-5.svg?v=1" alt="Data Science &amp; Analytics: Pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly, Power BI, Excel, Jupyter. Data Engineering &amp; Big Data: Snowflake, Spark, PySpark, Kafka. Databases: PostgreSQL, MySQL, MongoDB, SQLite, Supabase" width="100%" />
+  <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/row-6.svg?v=1" alt="Cloud (AWS): AWS, S3, EC2, Lambda, IAM, SageMaker, Bedrock, ECR, CloudWatch. MLOps &amp; DevOps: Docker, Docker Compose, Kubernetes, Terraform, Git, GitHub, GitHub Actions, MLflow, Prometheus, Grafana, Linux" width="100%" />
+  <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/row-7.svg?v=1" alt="Backend &amp; APIs: FastAPI, Flask, Streamlit, React, Vite, Celery, Redis, RabbitMQ, WebSockets, SSE, Nginx, REST APIs" width="100%" />
+  <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/pills.svg?v=1" alt="Also familiar with: Hadoop, Databricks, ONNX, RAGAS. Soft skills: Leadership, Creativity, Problem Solving, Team Coordination, Adaptability" width="100%" />
 </p>
 
 <details>
-<summary><strong>Full stack (14 categories)</strong></summary>
+<summary>Plain-text stack (for screen readers and search)</summary>
 
-<br/>
-
-<p><strong>CS Fundamentals</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/DSA-111827?style=flat-square" alt="DSA" />
-  <img src="https://img.shields.io/badge/OOP-111827?style=flat-square" alt="OOP" />
-  <img src="https://img.shields.io/badge/System%20Design-111827?style=flat-square" alt="System Design" />
-  <img src="https://img.shields.io/badge/DBMS-111827?style=flat-square" alt="DBMS" />
-  <img src="https://img.shields.io/badge/Operating%20Systems-111827?style=flat-square" alt="Operating Systems" />
-  <img src="https://img.shields.io/badge/Computer%20Networks-111827?style=flat-square" alt="Computer Networks" />
-</p>
-
-<p><strong>NLP &amp; Speech</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy" />
-  <img src="https://img.shields.io/badge/NLTK-111827?style=flat-square" alt="NLTK" />
-  <img src="https://img.shields.io/badge/Sentence%20Transformers%20(SBERT)-111827?style=flat-square" alt="Sentence Transformers (SBERT)" />
-  <img src="https://img.shields.io/badge/Whisper-111827?style=flat-square&logo=openai&logoColor=white" alt="Whisper" />
-  <img src="https://img.shields.io/badge/STT-111827?style=flat-square" alt="STT" />
-  <img src="https://img.shields.io/badge/TTS-111827?style=flat-square" alt="TTS" />
-</p>
-
-<p><strong>Computer Vision</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=opencv&theme=dark&perline=8" alt="OpenCV" /><br/>
-  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=111827" alt="YOLO" />
-  <img src="https://img.shields.io/badge/InsightFace-111827?style=flat-square" alt="InsightFace" />
-  <img src="https://img.shields.io/badge/MediaPipe-111827?style=flat-square" alt="MediaPipe" />
-</p>
-
-<p><strong>Data Science &amp; Analytics</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=111827" alt="SciPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-111827?style=flat-square" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-111827?style=flat-square" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-</p>
-
-<p><strong>Data Engineering &amp; Big Data</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=kafka&theme=dark&perline=8" alt="Kafka" /><br/>
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" />
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
-</p>
-
-<p><strong>Databases</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,supabase&theme=dark&perline=8" alt="PostgreSQL, MySQL, MongoDB, SQLite, Supabase" />
-</p>
-
-<p><strong>Cloud (AWS)</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=aws&theme=dark&perline=8" alt="AWS" /><br/>
-  <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" alt="S3" />
-  <img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=111827" alt="EC2" />
-  <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=111827" alt="Lambda" />
-  <img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square" alt="IAM" />
-  <img src="https://img.shields.io/badge/SageMaker-111827?style=flat-square" alt="SageMaker" />
-  <img src="https://img.shields.io/badge/Bedrock-111827?style=flat-square" alt="Bedrock" />
-  <img src="https://img.shields.io/badge/ECR-FF9900?style=flat-square" alt="ECR" />
-  <img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square" alt="CloudWatch" />
-</p>
-
-<p><strong>Backend &amp; APIs</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,vite,redis&theme=dark&perline=8" alt="FastAPI, Flask, React, Vite, Redis" /><br/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
-  <img src="https://img.shields.io/badge/WebSockets-111827?style=flat-square" alt="WebSockets" />
-  <img src="https://img.shields.io/badge/SSE-111827?style=flat-square" alt="SSE" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/REST%20APIs-111827?style=flat-square" alt="REST APIs" />
-</p>
-
-<p><strong>MLOps &amp; DevOps</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,git,github,githubactions,prometheus,grafana&theme=dark&perline=8" alt="Docker, Kubernetes, Terraform, Git, GitHub, GitHub Actions, Prometheus, Grafana" />
-  <img src="https://skillicons.dev/icons?i=linux&theme=dark&perline=8" alt="Linux" /><br/>
-  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
-</p>
-
-<p><strong>Also Familiar</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=111827" alt="Hadoop" />
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
-  <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX" />
-  <img src="https://img.shields.io/badge/RAGAS-111827?style=flat-square" alt="RAGAS" />
-</p>
+- **Languages:** Python, SQL, C, JavaScript, TypeScript, Bash
+- **CS Fundamentals:** DSA, OOP, Sys Design, DBMS, OS, Networks
+- **NLP &amp; Speech:** spaCy, NLTK, SBERT, Whisper, STT, TTS
+- **Machine Learning &amp; Deep Learning:** PyTorch, TensorFlow, Keras, Transformers, scikit-learn, XGBoost, SHAP, Optuna, CUDA, LoRA/PEFT
+- **Computer Vision:** OpenCV, YOLO, InsightFace, MediaPipe
+- **Generative AI &amp; LLMs:** Claude, OpenAI, Gemini, Cohere, Groq, Ollama, vLLM, HF, Prompting
+- **Data Engineering &amp; Big Data:** Snowflake, Spark, PySpark, Kafka
+- **Agentic AI &amp; Multi-Agent:** LangChain, LangGraph, LlamaIndex, CrewAI, MCP, Pydantic, n8n, Flowise, LangSmith, Tool Calling, Strands Agents
+- **RAG &amp; Vector Search:** Qdrant, ChromaDB, Pinecone, FAISS, pgvector, Hybrid Search
+- **Data Science &amp; Analytics:** Pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly, Power BI, Excel, Jupyter
+- **Databases:** PostgreSQL, MySQL, MongoDB, SQLite, Supabase
+- **Cloud (AWS):** AWS, S3, EC2, Lambda, IAM, SageMaker, Bedrock, ECR, CloudWatch
+- **Backend &amp; APIs:** FastAPI, Flask, Streamlit, React, Vite, Celery, Redis, RabbitMQ, WebSockets, SSE, Nginx, REST APIs
+- **MLOps &amp; DevOps:** Docker, Docker Compose, Kubernetes, Terraform, Git, GitHub, GitHub Actions, MLflow, Prometheus, Grafana, Linux
+- **Also familiar with:** Hadoop, Databricks, ONNX, RAGAS
+- **Soft skills:** Leadership, Creativity, Problem Solving, Team Coordination, Adaptability
 
 </details>
 
