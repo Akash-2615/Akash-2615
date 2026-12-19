@@ -1,20 +1,12 @@
 <div align="center">
 
-<img alt="AKASH — AIML Engineer &amp; Researcher" src="header-akash-v2.svg" width="100%" />
+<img alt="AKASH — AIML Engineer &amp; Researcher · Building intelligent systems that hold up in the real world." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/header-akash-v2.svg?v=2" width="100%" />
 
 </div>
 
 <br/>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-about-dark.svg?v=3"><img alt="About" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-about-light.svg?v=3" width="100%"></picture></h2>
-
-<!-- EDITABLE HEADLINE: Update in scripts/build_ui.mjs (buildAboutHeadline) if you want different copy -->
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-headline-dark.svg?v=2">
-    <img alt="Building intelligent systems that hold up in the real world." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-headline-light.svg?v=2" width="100%">
-  </picture>
-</p>
 
 I'm an **AI/ML Engineer** building intelligent systems with machine learning, deep learning, generative AI and agentic AI. I work on real-world projects across **RAG, multi-agent systems, computer vision and predictive analytics**, and I'm currently exploring **scalable AI architectures, LLMs and autonomous AI agents**. Open to internships, research opportunities and collaborations that create meaningful real-world impact.
 
@@ -35,6 +27,21 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/now-strip-dark.svg?v=2">
     <img alt="NOW: Student &amp; Graduate Intern at Caterpillar Inc., Bengaluru" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/now-strip-light.svg?v=2" width="100%">
   </picture>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://akash-aiml-engineer.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=2">
+      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=2" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/akash-s-778194275/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-linkedin-dark.svg?v=2"><img alt="LinkedIn: in/akash-s-778194275" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-linkedin-light.svg?v=2" width="32%"></picture></a> <a href="https://akash-2615.github.io/Akash-Resume/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-resume-dark.svg?v=2"><img alt="Résumé: View my CV" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-resume-light.svg?v=2" width="32%"></picture></a> <a href="mailto:akash2612005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-email-dark.svg?v=2"><img alt="Email: akash2612005@gmail.com" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-email-light.svg?v=2" width="32%"></picture></a>
 </p>
 
 <br/>
