@@ -142,13 +142,13 @@ export const CONFIG = {
     { slug: 'email', title: 'Email', sub: 'akash2612005@gmail.com', icon: 'lu:mail', delay: 1.6 },
   ],
   metrics: [
-    { slug: 'projects', value: '30+', label: 'AIML Projects', sub: 'AI, RAG & Agentic systems', icon: 'lu:cpu', steps: ['0', '6', '12', '18', '24', '30+'] },
-    { slug: 'papers', value: '4', label: 'Research Papers', sub: 'Springer & IEEE tracks', icon: 'lu:file-text', steps: ['0', '1', '2', '3', '4'] },
-    { slug: 'cases', value: '20+', label: 'Case Studies', sub: 'Applied ML deep-dives', icon: 'lu:book-open', steps: ['0', '4', '8', '12', '16', '20+'] },
+    { slug: 'projects', value: '30+', label: 'AIML Projects', sub: 'AI, RAG & Agentic systems', icon: 'lu:cpu', steps: ['0', '10', '20', '30+'] },
+    { slug: 'papers', value: '4', label: 'Research Papers', sub: 'Springer & IEEE tracks', icon: 'lu:file-text', steps: ['0', '2', '4'] },
+    { slug: 'cases', value: '20+', label: 'Case Studies', sub: 'Applied ML deep-dives', icon: 'lu:book-open', steps: ['0', '7', '14', '20+'] },
     { slug: 'reviews', value: '2', label: 'Literature Reviews', sub: 'Surveys & benchmarks', icon: 'lu:search', steps: ['0', '1', '2'] },
-    { slug: 'internships', value: '4', label: 'Industry Internships', sub: 'Caterpillar · NETIX · Plasmid', icon: 'lu:briefcase', steps: ['0', '1', '2', '3', '4'] },
-    { slug: 'certs', value: '20+', label: 'Certifications', sub: 'AI, Cloud & MLOps', icon: 'lu:award', steps: ['0', '4', '8', '12', '16', '20+'] },
-    { slug: 'achievements', value: '3', label: 'Achievements', sub: 'Hackathons & honors', icon: 'lu:trophy', steps: ['0', '1', '2', '3'] },
+    { slug: 'internships', value: '4', label: 'Industry Internships', sub: 'Caterpillar · NETIX · Plasmid', icon: 'lu:briefcase', steps: ['0', '2', '4'] },
+    { slug: 'certs', value: '20+', label: 'Certifications', sub: 'AI, Cloud & MLOps', icon: 'lu:award', steps: ['0', '7', '14', '20+'] },
+    { slug: 'achievements', value: '3', label: 'Achievements', sub: 'Hackathons & honors', icon: 'lu:trophy', steps: ['0', '1', '3'] },
   ],
   focus: [
     'Machine Learning',
@@ -525,27 +525,60 @@ function buildNowStrip(themeName) {
 function buildGlance(themeName) {
   const th = DS[themeName];
   const id = `gl-${themeName}`;
-  const defs = cardDefs(id, th, { sweep: true });
-  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: 899, h: 139, th, sweep: true });
+  const W = 900;
+  const H = 282;
+  const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
+    <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="18"/></clipPath>`;
 
-  const n = CONFIG.metrics.length;
-  const cellW = 900 / n;
-  const dividers = Array.from({ length: n - 1 }, (_, i) => i + 1)
-    .map((i) => `  <line x1="${(i * cellW).toFixed(2)}" y1="28" x2="${(i * cellW).toFixed(2)}" y2="112" stroke="${th.hairline}" stroke-width="1"/>`)
-    .join('\n');
+  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, r: 18, cornerGlow: true, sweep: true });
+
+  // Ambient wave inside the common background panel
+  const bgWaves = `  <g clip-path="url(#${id}-outer-clip)">
+    <path d="M-120 220 Q 120 185 360 220 T 840 220 T 1320 220" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.12">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-120 238 Q 140 205 400 238 T 920 238 T 1440 238" fill="none" stroke="${th.accent}" stroke-width="1" stroke-opacity="0.08">
+      <animateTransform attributeName="transform" type="translate" values="-480 0;0 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+  </g>`;
+
+  // Glowing border wave animation around the common panel perimeter (~2330px)
+  const borderWave = `  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="18" fill="none" stroke="${th.accent}" stroke-width="3.5" stroke-opacity="0.16" stroke-dasharray="280 2060" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2340" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="18" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-opacity="0.72" stroke-dasharray="220 2120" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2340" dur="6s" repeatCount="indefinite"/>
+  </rect>`;
 
   const durSec = 10;
   const cssParts = [];
-  const cells = CONFIG.metrics
+  const cardW = 202;
+  const cardH = 110;
+  const gap = 14;
+
+  const subCards = CONFIG.metrics
     .map((m, idx) => {
-      const cx = (idx * cellW + cellW / 2).toFixed(2);
-      const steps = m.steps || [m.value];
+      const isRow1 = idx < 4;
+      const col = isRow1 ? idx : idx - 4;
+      const rowCount = isRow1 ? 4 : 3;
+      const rowW = rowCount * cardW + (rowCount - 1) * gap;
+      const x = Math.round((W - rowW) / 2 + col * (cardW + gap));
+      const y = isRow1 ? 22 : 148;
+      const cid = `${id}-c${idx}`;
+
+      const cardBox = `  <rect x="${x + 0.5}" y="${y + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="${th.surfTop}" fill-opacity="0.78" stroke="url(#${id}-bdr)" stroke-width="1"/>
+  <line x1="${x + 14}" y1="${y + 1.5}" x2="${x + cardW - 14}" y2="${y + 1.5}" stroke="${th.topHighlight}" stroke-width="1"/>`;
+
+      const well = `  <rect x="${x + cardW - 44}" y="${y + 14}" width="30" height="30" rx="8" fill="${th.wellBg}" stroke="${th.wellBorder}" stroke-width="1"/>`;
+      const icon = renderGlyph(m.icon, 16, x + cardW - 37, y + 21, th.accent, cid);
+
       const startSec = idx * 0.16;
-      const stepSec = 0.22;
+      const stepSec = 0.24;
+      const steps = m.steps || [m.value];
       const stepGroups = steps
         .map((val, sIdx) => {
           const isLast = sIdx === steps.length - 1;
-          const animName = `${id}-c${idx}-s${sIdx}`;
+          const animName = `${cid}-s${sIdx}`;
           const startPct = (((startSec + sIdx * stepSec) / durSec) * 100).toFixed(2);
           const endPct = (((startSec + (sIdx + 1) * stepSec) / durSec) * 100).toFixed(2);
           if (isLast) {
@@ -564,36 +597,29 @@ function buildGlance(themeName) {
               `    .${animName} { animation: ${animName} ${durSec}s step-end infinite; }`
             );
           }
-          const numPath = textToPath(FONTS.inter600, val, 38, Number(cx), 74, {
-            anchor: 'middle',
-            fill: th.textPrimary,
-          });
+          const numPath = textToPath(FONTS.inter600, val, 28, x + 16, y + 40, { fill: th.textPrimary });
           return `  <g class="${animName}" opacity="${isLast ? '1' : '0'}">${numPath}</g>`;
         })
         .join('\n');
-      const lbl = textToPath(FONTS.inter500, m.label, 11.5, Number(cx), 108, { anchor: 'middle', fill: th.textSecondary });
-      return `${stepGroups}\n  ${lbl}`;
+
+      const title = textToPath(FONTS.inter600, m.label, 13.5, x + 16, y + 66, { fill: th.textPrimary });
+      const sub = textToPath(FONTS.inter400, m.sub, 10.5, x + 16, y + 83, { fill: th.textSecondary });
+      const bar = `  <rect x="${x + 16}" y="${y + 94}" width="24" height="2" rx="1" fill="${th.accent}" opacity="0.55">
+    <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="${(idx * 0.4).toFixed(1)}s" repeatCount="indefinite"/>
+  </rect>`;
+
+      return `${cardBox}\n${well}\n  ${icon}\n${stepGroups}\n  ${title}\n  ${sub}\n${bar}`;
     })
     .join('\n');
 
-  // Single 2px accent marker traveling left-to-right across all cells (2s per cell = 14s loop)
-  const barW = 34;
-  const x0 = (cellW / 2 - barW / 2).toFixed(2);
-  const indices = [...Array(n).keys(), 0];
-  const values = indices.map((i) => `${(i * cellW).toFixed(2)} 0`).join(';');
-  const keyTimes = Array.from({ length: n + 1 }, (_, i) => (i / n).toFixed(4)).join(';');
-  const activeMarker = `  <rect x="${x0}" y="86" width="${barW}" height="2" rx="1" fill="${th.accent}">
-    <animateTransform attributeName="transform" type="translate" values="${values}" keyTimes="${keyTimes}" calcMode="discrete" dur="${n * 2}s" repeatCount="indefinite"/>
-  </rect>`;
-
   return wrapSvg({
-    width: 900,
-    height: 140,
+    width: W,
+    height: H,
     title: 'At a glance',
-    desc: CONFIG.metrics.map((m) => `${m.value} ${m.label}`).join(', '),
+    desc: CONFIG.metrics.map((m) => `${m.value} ${m.label} — ${m.sub}`).join(', '),
     defs,
     extraCss: cssParts.join('\n'),
-    body: `${surf}\n${dividers}\n${cells}\n${activeMarker}`,
+    body: `${surf}\n${bgWaves}\n${subCards}\n${borderWave}`,
   });
 }
 
