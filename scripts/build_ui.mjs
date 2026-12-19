@@ -280,16 +280,52 @@ function buildPortfolioCard(themeName) {
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
   const surf = cardSurface({ id, x: 0.5, y: 0.5, w: 899, h: 191, th, cornerGlow: true, sweep: true });
 
-  // Faint AI/graph constellation on right-of-center (static, 6% opacity)
+  // Live AI/graph neural message-passing constellation on right-of-center
   const nodes = [
     [520, 34], [568, 58], [542, 102], [608, 38], [634, 82], [590, 114], [672, 50],
   ];
   const edges = [
     [0, 1], [1, 2], [0, 3], [1, 3], [1, 4], [2, 5], [4, 5], [3, 6], [4, 6],
   ];
-  const constellation = `  <g opacity="${th.constellationOpacity}" stroke="${th.textPrimary}" fill="${th.textPrimary}">
-    ${edges.map(([a, b]) => `<line x1="${nodes[a][0]}" y1="${nodes[a][1]}" x2="${nodes[b][0]}" y2="${nodes[b][1]}" stroke-width="1"/>`).join('\n    ')}
-    ${nodes.map(([nx, ny]) => `<circle cx="${nx}" cy="${ny}" r="2.5"/>`).join('\n    ')}
+  // Directed message-passing hops (source -> target, staggered begin times)
+  const hops = [
+    { a: 0, b: 1, begin: 0.0, dur: 3.2 },
+    { a: 1, b: 4, begin: 0.8, dur: 3.2 },
+    { a: 4, b: 6, begin: 1.6, dur: 3.2 },
+    { a: 0, b: 3, begin: 0.4, dur: 3.2 },
+    { a: 3, b: 6, begin: 1.3, dur: 3.2 },
+    { a: 1, b: 2, begin: 1.1, dur: 3.2 },
+    { a: 2, b: 5, begin: 1.9, dur: 3.2 },
+    { a: 5, b: 4, begin: 2.5, dur: 3.2 },
+  ];
+  const msgPackets = hops.map(({ a, b, begin, dur }) => {
+    const [x1, y1] = nodes[a];
+    const [x2, y2] = nodes[b];
+    const p = `M${x1} ${y1} L${x2} ${y2}`;
+    return `<g opacity="0">
+      <animateMotion path="${p}" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.15;0.82;1" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/>
+      <circle r="4.5" fill="${th.accent}" fill-opacity="0.24"/>
+      <circle r="2" fill="${th.accent}"/>
+    </g>`;
+  }).join('\n    ');
+  const nodeRipples = [
+    { idx: 1, begin: 0.75 },
+    { idx: 3, begin: 1.15 },
+    { idx: 4, begin: 1.55 },
+    { idx: 6, begin: 2.35 },
+  ].map(({ idx, begin }) => {
+    const [nx, ny] = nodes[idx];
+    return `<circle cx="${nx}" cy="${ny}" r="2.8" fill="none" stroke="${th.accent}" stroke-width="1" opacity="0">
+      <animate attributeName="r" values="2.8;9;2.8" keyTimes="0;0.45;1" dur="3.2s" begin="${begin}s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0;0" keyTimes="0;0.45;1" dur="3.2s" begin="${begin}s" repeatCount="indefinite"/>
+    </circle>`;
+  }).join('\n    ');
+  const constellation = `  <g>
+    ${edges.map(([a, b]) => `<line x1="${nodes[a][0]}" y1="${nodes[a][1]}" x2="${nodes[b][0]}" y2="${nodes[b][1]}" stroke="${th.accent}" stroke-opacity="0.18" stroke-width="1"/>`).join('\n    ')}
+    ${nodes.map(([nx, ny]) => `<circle cx="${nx}" cy="${ny}" r="2.6" fill="${th.accent}" fill-opacity="0.32"/>`).join('\n    ')}
+    ${nodeRipples}
+    ${msgPackets}
   </g>`;
 
   // Left block: PORTFOLIO eyebrow + LIVE pill
