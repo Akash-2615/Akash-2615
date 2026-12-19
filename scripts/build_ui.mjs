@@ -286,24 +286,8 @@ function renderGlyph(spec, size, x, y, color, prefix) {
   return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
 }
 
-function glowingBorderWave(W, H, rx, th, dur = 4.5) {
-  const perim = Math.round(2 * (W - 4 + (H - 4)) - 8 * rx + 2 * Math.PI * rx);
-  const dash1 = Math.round(perim * 0.16);
-  const gap1 = perim - dash1;
-  const dash2 = Math.round(perim * 0.10);
-  const gap2 = perim - dash2;
-  const dash3 = Math.round(perim * 0.05);
-  const gap3 = perim - dash3;
-  const coreColor = th === DS.dark ? '#ffffff' : th.accent;
-  return `  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="5" stroke-opacity="0.28" stroke-dasharray="${dash1} ${gap1}" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-${perim}" dur="${dur}s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="2.4" stroke-opacity="0.78" stroke-dasharray="${dash2} ${gap2}" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-${perim}" dur="${dur}s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${coreColor}" stroke-width="1.2" stroke-opacity="0.88" stroke-dasharray="${dash3} ${gap3}" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-${perim}" dur="${dur}s" repeatCount="indefinite"/>
-  </rect>`;
+function glowingBorderWave() {
+  return '';
 }
 
 // ---------------------------------------------------------------------------
@@ -885,13 +869,7 @@ function buildGlanceSubPanel(m, idx, themeName) {
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="${(idx * 0.4).toFixed(1)}s" repeatCount="indefinite"/>
     <path d="M${ax} ${ay + 6}L${ax + 6} ${ay}m-4.5 0H${ax + 6}v4.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
   </g>`;
-  const subPerim = 612;
-  const borderGlow = `  <rect x="5" y="5" width="210" height="108" rx="14" fill="none" stroke="${th.accent}" stroke-width="3.5" stroke-opacity="0.28" stroke-dasharray="100 512" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-${subPerim}" dur="4s" begin="${(idx * 0.35).toFixed(2)}s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="5" y="5" width="210" height="108" rx="14" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-opacity="0.85" stroke-dasharray="60 552" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-${subPerim}" dur="4s" begin="${(idx * 0.35).toFixed(2)}s" repeatCount="indefinite"/>
-  </rect>`;
+  const borderGlow = '';
 
   return wrapSvg({
     width: 220,

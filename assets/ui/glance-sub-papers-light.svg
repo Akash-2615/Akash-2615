@@ -62,11 +62,6 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="0.4s" repeatCount="indefinite"/>
     <path d="M195 100L201 94m-4.5 0H201v4.5" fill="none" stroke="#818b98" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <rect x="5" y="5" width="210" height="108" rx="14" fill="none" stroke="#0969da" stroke-width="3.5" stroke-opacity="0.28" stroke-dasharray="100 512" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-612" dur="4s" begin="0.35s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="5" y="5" width="210" height="108" rx="14" fill="none" stroke="#0969da" stroke-width="1.6" stroke-opacity="0.85" stroke-dasharray="60 552" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-612" dur="4s" begin="0.35s" repeatCount="indefinite"/>
-  </rect>
+
   </g>
 </svg>
