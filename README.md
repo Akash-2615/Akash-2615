@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=3">
-    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Internships, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=4">
+    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Internships, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=4" width="100%">
   </picture>
 </p>
 
@@ -27,14 +27,10 @@
 <p align="center">
   <a href="https://akash-aiml-engineer.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=10">
-      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app. LinkedIn, Résumé, Email." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=10" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=11">
+      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app. LinkedIn, Résumé, Email." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=11" width="100%">
     </picture>
   </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/akash-s-778194275/">LinkedIn</a> · <a href="https://akash-2615.github.io/Akash-Resume/">Résumé</a> · <a href="mailto:akash2612005@gmail.com">Email</a>
 </p>
 
 <br/>

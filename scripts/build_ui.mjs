@@ -126,7 +126,7 @@ function textToPath(font, text, size, x, y, opts = {}) {
     kerning,
     letterSpacing: letterSpacing || 0,
   });
-  const d = p.toPathData(2);
+  const d = p.toPathData(1);
   if (!d) return '';
   const opAttr = opacity !== null ? ` opacity="${opacity}"` : '';
   return `<path d="${d}" fill="${fill}"${opAttr}/>`;
@@ -456,22 +456,22 @@ function buildAboutCard(themeName) {
   const th = DS[themeName];
   const id = `ac-${themeName}`;
   const W = 900;
-  const H = 244;
-  const hiW = Math.ceil(measureText(FONTS.inter600, 'Hi there!', 24));
+  const H = 260;
+  const hiW = Math.ceil(measureText(FONTS.inter600, 'Hi there!', 26));
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
-    <clipPath id="${id}-hi-clip"><rect x="28" y="16" width="${hiW + 4}" height="36">
+    <clipPath id="${id}-hi-clip"><rect x="28" y="14" width="${hiW + 4}" height="38">
       <animate attributeName="width" values="0;${hiW + 4};${hiW + 4};0" keyTimes="0;0.10;0.96;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l1-clip"><rect x="28" y="64" width="844" height="28">
+    <clipPath id="${id}-l1-clip"><rect x="28" y="64" width="844" height="30">
       <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.08;0.20;0.96;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l2-clip"><rect x="28" y="90" width="844" height="28">
+    <clipPath id="${id}-l2-clip"><rect x="28" y="91" width="844" height="30">
       <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.18;0.30;0.96;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l3-clip"><rect x="28" y="116" width="844" height="28">
+    <clipPath id="${id}-l3-clip"><rect x="28" y="118" width="844" height="30">
       <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.28;0.38;0.96;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l4-clip"><rect x="28" y="142" width="844" height="28">
+    <clipPath id="${id}-l4-clip"><rect x="28" y="145" width="844" height="30">
       <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.36;0.44;0.96;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
     <linearGradient id="${id}-shimmer" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
@@ -493,12 +493,12 @@ function buildAboutCard(themeName) {
 
   const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, r: 16, cornerGlow: true, sweep: true });
 
-  const hiText = textToPath(FONTS.inter600, 'Hi there!', 24, 28, 42, { fill: th.textPrimary });
+  const hiText = textToPath(FONTS.inter600, 'Hi there!', 26, 28, 43, { fill: th.textPrimary });
   const hiGroup = `  <g clip-path="url(#${id}-hi-clip)">\n    ${hiText}\n  </g>`;
 
   // Typing cursor tracking "Hi there!"
   const cursorXEnd = 28 + hiW + 5;
-  const cursor = `  <rect x="${cursorXEnd}" y="21" width="2" height="23" rx="1" fill="${th.accent}">
+  const cursor = `  <rect x="${cursorXEnd}" y="20" width="2.2" height="25" rx="1" fill="${th.accent}">
     <animate attributeName="x" values="28;${cursorXEnd};${cursorXEnd};28" keyTimes="0;0.10;0.96;1" dur="12s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="12s" repeatCount="indefinite"/>
   </rect>`;
@@ -517,34 +517,35 @@ function buildAboutCard(themeName) {
           : esc(text)
       )
       .join('');
-    return `  <g clip-path="url(#${clipId})">\n    <text x="${x}" y="${y}" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="url(#${id}-shimmer)">${inner}</text>\n  </g>`;
+    return `  <g clip-path="url(#${clipId})">\n    <text x="${x}" y="${y}" font-family="'Times New Roman',Times,Georgia,serif" font-size="16.5" font-weight="400" fill="url(#${id}-shimmer)">${inner}</text>\n  </g>`;
   }
 
   const line1 = renderMixedLine([
     { text: "I'm an ", bold: false },
     { text: 'AI/ML Engineer', bold: true },
-    { text: ' building intelligent systems with machine learning, deep learning, generative AI and agentic AI.', bold: false },
-  ], 28, 84, `${id}-l1-clip`);
+    { text: ' building intelligent systems with machine learning, deep learning, generative AI', bold: false },
+  ], 28, 86, `${id}-l1-clip`);
 
   const line2 = renderMixedLine([
-    { text: 'I work on real-world projects across ', bold: false },
-    { text: 'RAG, multi-agent systems, computer vision and predictive analytics', bold: true },
-    { text: ", and I'm", bold: false },
-  ], 28, 110, `${id}-l2-clip`);
+    { text: 'and agentic AI. I work on real-world projects across ', bold: false },
+    { text: 'RAG, multi-agent systems, computer vision', bold: true },
+    { text: ' and', bold: false },
+  ], 28, 113, `${id}-l2-clip`);
 
   const line3 = renderMixedLine([
-    { text: 'currently exploring ', bold: false },
+    { text: 'predictive analytics', bold: true },
+    { text: ", and I'm currently exploring ", bold: false },
     { text: 'scalable AI architectures, LLMs and autonomous AI agents', bold: true },
-    { text: '. Open to internships, research', bold: false },
-  ], 28, 136, `${id}-l3-clip`);
+    { text: '.', bold: false },
+  ], 28, 140, `${id}-l3-clip`);
 
   const line4 = renderMixedLine([
-    { text: 'opportunities and collaborations that create meaningful real-world impact.', bold: false },
-  ], 28, 162, `${id}-l4-clip`);
+    { text: 'Open to internships, research opportunities and collaborations that create meaningful real-world impact.', bold: false },
+  ], 28, 167, `${id}-l4-clip`);
 
   // OPEN TO row inside Hi there! / About panel
-  const openSep = `  <line x1="28" y1="184" x2="872" y2="184" stroke="${th.hairline}" stroke-width="1"/>`;
-  const openLabel = textToPath(FONTS.mono500, 'OPEN TO', 10.5, 28, 217, {
+  const openSep = `  <line x1="28" y1="192" x2="872" y2="192" stroke="${th.hairline}" stroke-width="1"/>`;
+  const openLabel = textToPath(FONTS.mono500, 'OPEN TO', 10.5, 28, 227, {
     letterSpacing: 0.16,
     fill: th.textTertiary,
   });
@@ -554,7 +555,7 @@ function buildAboutCard(themeName) {
       const tw = measureText(FONTS.inter500, item, 12.5);
       const pw = Math.round(28 + tw + 16);
       const px = curX;
-      const py = 198;
+      const py = 208;
       curX += pw + 10;
       const dot = `<circle cx="${px + 14}" cy="${py + 15}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`;
       const txt = textToPath(FONTS.inter500, item, 12.5, px + 24, py + 19.5, { fill: th.textSecondary });
