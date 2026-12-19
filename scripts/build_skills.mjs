@@ -663,9 +663,16 @@ function buildTechArsenalSvg(themeName) {
       const subCardBox = `    <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="${surfTop}" fill-opacity="0.78" stroke="url(#${id}-bdr)" stroke-width="1"/>
     <line x1="${cx + 14}" y1="${cy + 1.5}" x2="${cx + cardW - 14}" y2="${cy + 1.5}" stroke="${hi}" stroke-width="1"/>`;
 
-      const catHeader = `    <text x="${cardCenterX}" y="${cy + 24}" text-anchor="middle" font-family="${SANS}" font-size="15.5" font-weight="700" fill="${th.title}">${esc(category.title)}</text>
-    <line x1="${cardCenterX - 58}" y1="${cy + 32}" x2="${cardCenterX + 58}" y2="${cy + 32}" stroke="${th.lineBase}" stroke-width="1.4" stroke-linecap="round"/>
-    <line x1="${cardCenterX - 58}" y1="${cy + 32}" x2="${cardCenterX + 58}" y2="${cy + 32}" stroke="url(#${lineId})" stroke-width="1.8" stroke-linecap="round"/>`;
+      const catTitleSize = 12.5;
+      const catTitleW = Math.ceil(inter600.getAdvanceWidth(category.title, catTitleSize, { kerning: true }));
+      const pillW = catTitleW + 26;
+      const pillH = 23;
+      const pillX = Math.round(cardCenterX - pillW / 2);
+      const pillY = cy + 11;
+      const catTitleX = Math.round(cardCenterX - catTitleW / 2);
+      const catTitlePath = inter600.getPath(category.title, catTitleX, pillY + 15.5, catTitleSize, { kerning: true }).toPathData(2);
+      const catHeader = `    <rect x="${pillX}" y="${pillY}" width="${pillW}" height="${pillH}" rx="11.5" fill="${accent}" fill-opacity="${isDark ? '0.14' : '0.10'}" stroke="${accent}" stroke-opacity="0.48" stroke-width="1"/>
+    <path d="${catTitlePath}" fill="${th.title}"/>`;
 
       const rowW = count * tileSize + (count - 1) * gap;
       const startX = Math.round(cx + (cardW - rowW) / 2);
