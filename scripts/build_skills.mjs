@@ -40,6 +40,8 @@ const LUCIDE_COLOR = '#a5a0f8';
 const THEMES = {
   dark: {
     pageBg: '#0d1117',
+    cardBg: '#111827',
+    cardBorder: '#1f2a3a',
     title: '#e6edf3',
     label: '#8b949e',
     lineBase: '#30363d',
@@ -47,6 +49,8 @@ const THEMES = {
   },
   light: {
     pageBg: '#ffffff',
+    cardBg: '#f6f8fa',
+    cardBorder: '#d0d7de',
     title: '#1f2328',
     label: '#59636e',
     lineBase: '#d0d7de',
@@ -504,16 +508,25 @@ function splitLines(items) {
 function buildCategorySvg(category, themeName) {
   const th = THEMES[themeName];
   const width = 900;
-  const tileSize = 64;
-  const gap = 22;
-  const titleBlockH = 56;
-  const linePitch = 112;
-  const bottomPad = 24;
-  const lines = splitLines(category.items);
-  const height = titleBlockH + lines.length * linePitch + bottomPad;
-  const catOffset = (hashSlug(category.slug) % 30) * 0.1; // 0..2.9s offset
+  const count = category.items.length;
+  // Dynamically size tiles & gap so every category fits cleanly on a single line
+  const tileSize = count <= 9 ? 58 : count === 10 ? 54 : count === 11 ? 50 : 48;
+  const gap = count <= 8 ? 22 : count <= 10 ? 18 : 15;
+  const rx = Math.round(tileSize * 0.234);
 
+  const cardPadTop = 12;
+  const headerH = 34; // title + underline
+  const floatHeadroom = 8;
+  const labelH = 30; // up to 2 lines of 10.5-11px text
+  const cardPadBot = 10;
+  const cardH = cardPadTop + headerH + floatHeadroom + tileSize + labelH + cardPadBot;
+  const height = cardH + 6; // 6px breathing room below card
+
+  const catOffset = (hashSlug(category.slug) % 30) * 0.1;
   const lineId = `line-${category.slug}-${themeName}`;
+
+  const cardMarkup = `  <rect x="1" y="1" width="${width - 2}" height="${cardH - 2}" rx="14" fill="${th.cardBg}" stroke="${th.cardBorder}" stroke-width="1.2"/>`;
+
   const headerMarkup = `  <defs>
     <linearGradient id="${lineId}" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${th.lineGlow}" stop-opacity="0"/>
@@ -523,44 +536,39 @@ function buildCategorySvg(category, themeName) {
       <stop offset="100%" stop-color="${th.lineGlow}" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <text x="450" y="28" text-anchor="middle" font-family="${SANS}" font-size="22" font-weight="700" fill="${th.title}">${esc(category.title)}</text>
-  <line x1="370" y1="42" x2="530" y2="42" stroke="${th.lineBase}" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="370" y1="42" x2="530" y2="42" stroke="url(#${lineId})" stroke-width="2" stroke-linecap="round"/>`;
+  <text x="450" y="29" text-anchor="middle" font-family="${SANS}" font-size="18" font-weight="700" fill="${th.title}">${esc(category.title)}</text>
+  <line x1="380" y1="39" x2="520" y2="39" stroke="${th.lineBase}" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="380" y1="39" x2="520" y2="39" stroke="url(#${lineId})" stroke-width="1.8" stroke-linecap="round"/>`;
 
-  let globalIdx = 0;
-  const tilesMarkup = lines
-    .map((rowItems, rowIdx) => {
-      const rowW = rowItems.length * tileSize + (rowItems.length - 1) * gap;
-      const startX = Math.round((width - rowW) / 2);
-      const tileY = titleBlockH + 6 + rowIdx * linePitch; // +6px headroom for -3px float
+  const rowW = count * tileSize + (count - 1) * gap;
+  const startX = Math.round((width - rowW) / 2);
+  const tileY = cardPadTop + headerH + floatHeadroom;
+  const fontSize = count >= 11 ? 10.5 : 11;
 
-      return rowItems
-        .map((item, colIdx) => {
-          const x = startX + colIdx * (tileSize + gap);
-          const begin = (catOffset + globalIdx * 0.12).toFixed(2);
-          globalIdx++;
-          const accent = item.accent || '#58a6ff';
-          const tileInner = renderTileInner(item, tileSize, x, tileY, `${category.slug}-${themeName}`);
-          const labelLines = wrapLabel(item.name, 12);
-          const labelY = tileY + tileSize + 16;
-          const labelSvg =
-            labelLines.length === 1
-              ? `<text x="${x + tileSize / 2}" y="${labelY}" text-anchor="middle" font-family="${SANS}" font-size="11" font-weight="600" fill="${th.label}" opacity="0.75">${esc(labelLines[0])}<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`
-              : `<text x="${x + tileSize / 2}" y="${labelY}" text-anchor="middle" font-family="${SANS}" font-size="11" font-weight="600" fill="${th.label}" opacity="0.75">${esc(labelLines[0])}<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>` +
-                `<text x="${x + tileSize / 2}" y="${labelY + 13}" text-anchor="middle" font-family="${SANS}" font-size="11" font-weight="600" fill="${th.label}" opacity="0.75">${esc(labelLines[1])}<animate attributeName="opacity" values="0.75;1;0.75;0.75" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`;
+  const tilesMarkup = category.items
+    .map((item, idx) => {
+      const x = startX + idx * (tileSize + gap);
+      const begin = (catOffset + idx * 0.12).toFixed(2);
+      const accent = item.accent || '#58a6ff';
+      const tileInner = renderTileInner(item, tileSize, x, tileY, `${category.slug}-${themeName}`);
+      const labelLines = wrapLabel(item.name, count >= 11 ? 11 : 12);
+      const labelY = tileY + tileSize + 14;
+      const labelSvg =
+        labelLines.length === 1
+          ? `<text x="${x + tileSize / 2}" y="${labelY}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize}" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[0])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`
+          : `<text x="${x + tileSize / 2}" y="${labelY - 1}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize}" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[0])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>` +
+            `<text x="${x + tileSize / 2}" y="${labelY + 11}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize}" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[1])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`;
 
-          return `  <g>
+      return `  <g>
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="${begin}s" repeatCount="indefinite"/>
       ${tileInner}
-      <rect x="${x + 0.75}" y="${tileY + 0.75}" width="${tileSize - 1.5}" height="${tileSize - 1.5}" rx="14.5" fill="none" stroke="${accent}" stroke-width="1.5" stroke-opacity="0">
+      <rect x="${x + 0.75}" y="${tileY + 0.75}" width="${tileSize - 1.5}" height="${tileSize - 1.5}" rx="${rx - 0.5}" fill="none" stroke="${accent}" stroke-width="1.5" stroke-opacity="0">
         <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/>
       </rect>
     </g>
     ${labelSvg}
   </g>`;
-        })
-        .join('\n');
     })
     .join('\n');
 
@@ -573,6 +581,7 @@ function buildCategorySvg(category, themeName) {
       * { animation: none !important; }
     }
   </style>
+${cardMarkup}
 ${headerMarkup}
 ${tilesMarkup}
 </svg>\n`;
@@ -581,7 +590,7 @@ ${tilesMarkup}
 function buildHeroSvg(themeName, totalTechs) {
   const th = THEMES[themeName];
   const lineId = `hero-line-${themeName}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="106" viewBox="0 0 900 106" role="img">
   <title>Skills &amp; Tools</title>
   <desc>14 categories, ${totalTechs} technologies, always learning</desc>
   <style>
@@ -596,17 +605,17 @@ function buildHeroSvg(themeName, totalTechs) {
       <stop offset="100%" stop-color="${th.lineGlow}" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <text x="450" y="64" text-anchor="middle" font-family="${SANS}" font-size="34" font-weight="700" fill="${th.title}">Skills &amp; Tools</text>
-  <text x="450" y="94" text-anchor="middle" font-family="${SANS}" font-size="14" font-weight="500" fill="${th.label}">14 categories · ${totalTechs} technologies · always learning</text>
-  <line x1="330" y1="116" x2="570" y2="116" stroke="${th.lineBase}" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="330" y1="116" x2="570" y2="116" stroke="url(#${lineId})" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="434" cy="140" r="3" fill="${th.lineGlow}" opacity="0.3">
+  <text x="450" y="34" text-anchor="middle" font-family="${SANS}" font-size="30" font-weight="700" fill="${th.title}">Skills &amp; Tools</text>
+  <text x="450" y="58" text-anchor="middle" font-family="${SANS}" font-size="13" font-weight="500" fill="${th.label}">14 categories · ${totalTechs} technologies · always learning</text>
+  <line x1="330" y1="74" x2="570" y2="74" stroke="${th.lineBase}" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="330" y1="74" x2="570" y2="74" stroke="url(#${lineId})" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="434" cy="92" r="2.8" fill="${th.lineGlow}" opacity="0.3">
     <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="0s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="450" cy="140" r="3" fill="${th.lineGlow}" opacity="0.3">
+  <circle cx="450" cy="92" r="2.8" fill="${th.lineGlow}" opacity="0.3">
     <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="466" cy="140" r="3" fill="${th.lineGlow}" opacity="0.3">
+  <circle cx="466" cy="92" r="2.8" fill="${th.lineGlow}" opacity="0.3">
     <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
   </circle>
 </svg>\n`;

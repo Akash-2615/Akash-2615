@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="106" viewBox="0 0 900 106" role="img">
   <title>Skills &amp; Tools</title>
   <desc>14 categories, 108 technologies, always learning</desc>
   <style>
@@ -13,17 +13,17 @@
       <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <text x="450" y="64" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#1f2328">Skills &amp; Tools</text>
-  <text x="450" y="94" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#59636e">14 categories · 108 technologies · always learning</text>
-  <line x1="330" y1="116" x2="570" y2="116" stroke="#d0d7de" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="330" y1="116" x2="570" y2="116" stroke="url(#hero-line-light)" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="434" cy="140" r="3" fill="#0969da" opacity="0.3">
+  <text x="450" y="34" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#1f2328">Skills &amp; Tools</text>
+  <text x="450" y="58" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#59636e">14 categories · 108 technologies · always learning</text>
+  <line x1="330" y1="74" x2="570" y2="74" stroke="#d0d7de" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="330" y1="74" x2="570" y2="74" stroke="url(#hero-line-light)" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="434" cy="92" r="2.8" fill="#0969da" opacity="0.3">
     <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="0s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="450" cy="140" r="3" fill="#0969da" opacity="0.3">
+  <circle cx="450" cy="92" r="2.8" fill="#0969da" opacity="0.3">
     <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="466" cy="140" r="3" fill="#0969da" opacity="0.3">
+  <circle cx="466" cy="92" r="2.8" fill="#0969da" opacity="0.3">
     <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
   </circle>
 </svg>
