@@ -61,5 +61,13 @@
   <rect x="20" y="98" width="24" height="2" rx="1" fill="#0969da" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="0.8s" repeatCount="indefinite"/>
   </rect>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="0.8s" repeatCount="indefinite"/>
+    <path d="M195 100L201 94m-4.5 0H201v4.5" fill="none" stroke="#818b98" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g class="border-glow">
+    <rect x="5" y="5" width="210" height="108" rx="14" fill="none" stroke="#0969da" stroke-width="3.5" stroke-opacity="0.30"/>
+    <rect x="5" y="5" width="210" height="108" rx="14" fill="none" stroke="#0969da" stroke-width="1.4" stroke-opacity="0.88"/>
+  </g>
   </g>
 </svg>

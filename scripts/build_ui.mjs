@@ -857,6 +857,16 @@ function buildGlanceSubPanel(m, idx, themeName) {
   const bar = `  <rect x="20" y="98" width="24" height="2" rx="1" fill="${th.accent}" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="${(idx * 0.4).toFixed(1)}s" repeatCount="indefinite"/>
   </rect>`;
+  const ax = 195;
+  const ay = 94;
+  const arrow = `  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="${(idx * 0.4).toFixed(1)}s" repeatCount="indefinite"/>
+    <path d="M${ax} ${ay + 6}L${ax + 6} ${ay}m-4.5 0H${ax + 6}v4.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>`;
+  const borderGlow = `  <g class="border-glow">
+    <rect x="5" y="5" width="210" height="108" rx="14" fill="none" stroke="${th.accent}" stroke-width="3.5" stroke-opacity="0.30"/>
+    <rect x="5" y="5" width="210" height="108" rx="14" fill="none" stroke="${th.accent}" stroke-width="1.4" stroke-opacity="0.88"/>
+  </g>`;
 
   return wrapSvg({
     width: 220,
@@ -865,7 +875,28 @@ function buildGlanceSubPanel(m, idx, themeName) {
     desc: `${m.value} ${m.label} — ${m.sub}`,
     defs,
     extraCss: cssParts.join('\n'),
-    body: `${surf}\n${well}\n  ${icon}\n${stepGroups}\n  ${title}\n  ${sub}\n${bar}`,
+    body: `${surf}\n${well}\n  ${icon}\n${stepGroups}\n  ${title}\n  ${sub}\n${bar}\n${arrow}\n${borderGlow}`,
+  });
+}
+
+function buildGlanceHeader(themeName) {
+  const th = DS[themeName];
+  const id = `gh-${themeName}`;
+  const W = 900;
+  const H = 56;
+  const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
+  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, r: 16, cornerGlow: true, sweep: true });
+  const title = textToPath(FONTS.inter600, 'At a glance', 22, 28, 35, { fill: th.textPrimary });
+  const pill = `  <rect x="752" y="16" width="120" height="24" rx="12" fill="${th.accent}" fill-opacity="0.12" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1"/>
+  ${textToPath(FONTS.mono500, 'AT A GLANCE', 10, 812, 31.5, { anchor: 'middle', letterSpacing: 0.14, fill: th.accent })}`;
+  const borderGlow = glowingBorderWave(W, H, 16, th);
+  return wrapSvg({
+    width: W,
+    height: H,
+    title: 'At a glance',
+    desc: 'At a glance metrics',
+    defs,
+    body: `${surf}\n  ${title}\n${pill}\n${borderGlow}`,
   });
 }
 
@@ -953,6 +984,7 @@ for (const theme of ['dark', 'light']) {
     write(`about-opento-${theme}.svg`, buildFocusRowSvg('OPEN TO', CONFIG.openTo, true, theme));
     write(`now-strip-${theme}.svg`, buildNowStrip(theme));
     write(`glance-${theme}.svg`, buildGlance(theme));
+    write(`glance-header-${theme}.svg`, buildGlanceHeader(theme));
     CONFIG.metrics.forEach((m, idx) => {
       write(`glance-sub-${m.slug}-${theme}.svg`, buildGlanceSubPanel(m, idx, theme));
     });

@@ -37,13 +37,22 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-dark.svg?v=12">
-    <img alt="At a glance: 30+ AIML Projects, 4 Research Papers, 20+ Case Studies, 2 Literature Reviews, 4 Industry Internships, 20+ Certifications, 3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-light.svg?v=12" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-header-dark.svg?v=1">
+    <img alt="At a glance" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-header-light.svg?v=1" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://akash-aiml-engineer.vercel.app/#projects">AIML Projects ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#research/papers">Research Papers ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#research/case-studies">Case Studies ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#research/reviews">Literature Reviews ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#experience">Industry Internships ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#certifications">Certifications ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#recognition">Achievements ↗</a>
+  <a href="https://akash-aiml-engineer.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-projects-dark.svg?v=2"><img alt="30+ AIML Projects — AI, RAG &amp; Agentic systems" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-projects-light.svg?v=2" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#research/papers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-papers-dark.svg?v=2"><img alt="4 Research Papers — Springer &amp; IEEE tracks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-papers-light.svg?v=2" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#research/case-studies"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-cases-dark.svg?v=2"><img alt="20+ Case Studies — Applied ML deep-dives" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-cases-light.svg?v=2" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#research/reviews"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-reviews-dark.svg?v=2"><img alt="2 Literature Reviews — Surveys &amp; benchmarks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-reviews-light.svg?v=2" width="24%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://akash-aiml-engineer.vercel.app/#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-internships-dark.svg?v=2"><img alt="4 Industry Internships — Caterpillar · NETIX · Plasmid" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-internships-light.svg?v=2" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#certifications"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-dark.svg?v=2"><img alt="20+ Certifications — AI, Cloud &amp; MLOps" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-light.svg?v=2" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-dark.svg?v=2"><img alt="3 Achievements — Hackathons &amp; honors" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-light.svg?v=2" width="24%"></picture></a>
 </p>
 
 <p align="center">
