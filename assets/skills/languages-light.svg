@@ -30,7 +30,7 @@
       <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <text x="450" y="27" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f2328">Languages</text>
+  <text x="450" y="27" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="17" font-weight="700" fill="#1f2328">Languages</text>
   <line x1="380" y1="36" x2="520" y2="36" stroke="#d0d7de" stroke-width="1.4" stroke-linecap="round"/>
   <line x1="380" y1="36" x2="520" y2="36" stroke="url(#line-languages-light)" stroke-width="1.8" stroke-linecap="round"/>
   </g>
@@ -42,7 +42,7 @@
         <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.50s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <text x="250" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">Python<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.50s" repeatCount="indefinite"/></text>
+    <text x="250" y="137" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">Python<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.50s" repeatCount="indefinite"/></text>
   </g>
   <g>
     <g>
@@ -52,7 +52,7 @@
         <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.62s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <text x="350" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">SQL<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.62s" repeatCount="indefinite"/></text>
+    <text x="350" y="137" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">SQL<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.62s" repeatCount="indefinite"/></text>
   </g>
   <g>
     <g>
@@ -62,7 +62,7 @@
         <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.74s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <text x="450" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">JavaScript<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.74s" repeatCount="indefinite"/></text>
+    <text x="450" y="137" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">JavaScript<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.74s" repeatCount="indefinite"/></text>
   </g>
   <g>
     <g>
@@ -72,7 +72,7 @@
         <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.86s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <text x="550" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">TypeScript<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.86s" repeatCount="indefinite"/></text>
+    <text x="550" y="137" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">TypeScript<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.86s" repeatCount="indefinite"/></text>
   </g>
   <g>
     <g>
@@ -82,6 +82,6 @@
         <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.98s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <text x="650" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">C<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.98s" repeatCount="indefinite"/></text>
+    <text x="650" y="137" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">C<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.98s" repeatCount="indefinite"/></text>
   </g>
 </svg>

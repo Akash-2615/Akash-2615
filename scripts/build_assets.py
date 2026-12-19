@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ASSETS_DIR = ROOT / "assets"
 ASSETS_DIR.mkdir(parents=True, exist_ok=True)
 
-FONT = "'JetBrains Mono','SFMono-Regular',Consolas,monospace"
+FONT = "'Times New Roman',Times,Georgia,serif"
 REDUCED_MOTION_CSS = "@media (prefers-reduced-motion: reduce){ *{animation:none!important} }"
 
 PALETTE = {

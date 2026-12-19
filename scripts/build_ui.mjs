@@ -71,17 +71,17 @@ const DS = {
 // ---------------------------------------------------------------------------
 // Load .woff fonts via opentype.js
 // ---------------------------------------------------------------------------
-function loadFont(relPath) {
-  const full = path.join(__dirname, 'node_modules', relPath);
+function loadFont(absOrRelPath) {
+  const full = path.isAbsolute(absOrRelPath) ? absOrRelPath : path.join(__dirname, 'node_modules', absOrRelPath);
   const buf = fs.readFileSync(full);
   return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
 }
 
 const FONTS = {
-  inter400: loadFont('@fontsource/inter/files/inter-latin-400-normal.woff'),
-  inter500: loadFont('@fontsource/inter/files/inter-latin-500-normal.woff'),
-  inter600: loadFont('@fontsource/inter/files/inter-latin-600-normal.woff'),
-  mono500: loadFont('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff'),
+  inter400: loadFont('/System/Library/Fonts/Supplemental/Times New Roman.ttf'),
+  inter500: loadFont('/System/Library/Fonts/Supplemental/Times New Roman.ttf'),
+  inter600: loadFont('/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf'),
+  mono500: loadFont('/System/Library/Fonts/Supplemental/Times New Roman.ttf'),
 };
 
 /**
@@ -109,11 +109,8 @@ function textToPath(font, text, size, x, y, opts = {}) {
   // For small UI text (<= 14px), native <text> gives razor-sharp OS sub-pixel hinting
   // instead of jagged/heavy unhinted vector outlines.
   if (size <= 14) {
-    const isMono = font === FONTS.mono500;
-    const ff = isMono
-      ? "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace"
-      : "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
-    const fw = font === FONTS.inter600 ? 600 : font === FONTS.inter400 ? 400 : 500;
+    const ff = "'Times New Roman',Times,Georgia,serif";
+    const fw = font === FONTS.inter600 ? 700 : font === FONTS.inter400 ? 400 : 500;
     const lsAttr = letterSpacing ? ` letter-spacing="${letterSpacing}em"` : '';
     const ancAttr = anchor !== 'start' ? ` text-anchor="${anchor}"` : '';
     const opAttr = opacity !== null ? ` opacity="${opacity}"` : '';

@@ -35,8 +35,8 @@
     <animate attributeName="r" values="3.5;8;3.5" dur="3.2s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;0;0.7" dur="3.2s" repeatCount="indefinite"/>
   </circle>
-  <text x="42" y="32" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" fill="#6b7685" letter-spacing="0.16em">NOW</text>
+  <text x="42" y="32" font-family="'Times New Roman',Times,Georgia,serif" font-size="10.5" font-weight="500" fill="#6b7685" letter-spacing="0.16em">NOW</text>
   <line x1="88" y1="16" x2="88" y2="40" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
-  <text x="106" y="33" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#e6edf3">Student &amp; Graduate Intern at Caterpillar Inc., Bengaluru</text>
+  <text x="106" y="33" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="500" fill="#e6edf3">Student &amp; Graduate Intern at Caterpillar Inc., Bengaluru</text>
   </g>
 </svg>

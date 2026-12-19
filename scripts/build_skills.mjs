@@ -34,7 +34,7 @@ const REPORT_OUT = path.join(__dirname, 'icon-report.json');
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
-const SANS = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif";
+const SANS = "'Times New Roman',Times,Georgia,serif";
 const TILE_BG = '#242938';
 const LUCIDE_COLOR = '#a5a0f8';
 
@@ -521,7 +521,7 @@ function buildHeroSvg(themeName, catCount, totalTechs) {
 </svg>\n`;
 }
 
-const inter600Buf = fs.readFileSync(path.join(__dirname, 'node_modules/@fontsource/inter/files/inter-latin-600-normal.woff'));
+const inter600Buf = fs.readFileSync('/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf');
 const inter600 = opentype.parse(inter600Buf.buffer.slice(inter600Buf.byteOffset, inter600Buf.byteOffset + inter600Buf.byteLength));
 
 function buildSkillsMoreSvg(themeName) {

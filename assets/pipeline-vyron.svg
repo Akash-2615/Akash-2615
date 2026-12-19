@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56" role="img" aria-label="Pipeline: Video/RTSP to YOLOv8-face to ByteTrack-lite to ArcFace 512-d to 2-Step Re-ID to Visit Ledger">
   <style>
     @keyframes cycle10{0%,100%{filter:hue-rotate(0deg)}10%{filter:hue-rotate(36deg)}20%{filter:hue-rotate(72deg)}30%{filter:hue-rotate(108deg)}40%{filter:hue-rotate(144deg)}50%{filter:hue-rotate(180deg)}60%{filter:hue-rotate(216deg)}70%{filter:hue-rotate(252deg)}80%{filter:hue-rotate(288deg)}90%{filter:hue-rotate(324deg)}}svg{animation:cycle10 20s linear infinite}
-    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; }
+    text { font-family: 'Times New Roman',Times,Georgia,serif; }
     .flow { animation: march 2.2s linear infinite; }
     @keyframes march { to { stroke-dashoffset: -16; } }
     @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
