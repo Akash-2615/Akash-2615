@@ -673,15 +673,36 @@ function buildGlance(themeName) {
   const id = `gl-${themeName}`;
   const W = 900;
   const H = 330;
-  const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
-    <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="18"/></clipPath>`;
+  const ovW = Math.ceil(measureText(FONTS.inter600, 'Overview', 24));
+  const ovStartX = Math.round(450 - ovW / 2);
+  const ovEndX = ovStartX + ovW + 4;
 
-  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, r: 18, cornerGlow: true, sweep: true });
+  const defs = cardDefs(id, th, { cornerGlow: true }) + `
+    <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="18"/></clipPath>
+    <clipPath id="${id}-ov-clip"><rect x="${ovStartX - 2}" y="12" width="${ovW + 6}" height="36">
+      <animate attributeName="width" values="0;${ovW + 6};${ovW + 6};0" keyTimes="0;0.08;0.96;1" dur="10s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <linearGradient id="${id}-ov-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="35%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="${ovStartX - 220} 0;${ovEndX + 40} 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>`;
 
-  // Panel header inside At a glance
-  const headTitle = textToPath(FONTS.inter600, 'At a glance', 22, 28, 39, { fill: th.textPrimary });
-  const headPill = `  <rect x="752" y="19" width="120" height="24" rx="12" fill="${th.accent}" fill-opacity="0.12" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1"/>
-  ${textToPath(FONTS.mono500, 'AT A GLANCE', 10, 812, 34.5, { anchor: 'middle', letterSpacing: 0.14, fill: th.accent })}`;
+  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, r: 18, cornerGlow: true });
+
+  // Centered "Overview" title with typing + shimmer effects
+  const headTitle = textToPath(FONTS.inter600, 'Overview', 24, 450, 39, {
+    anchor: 'middle',
+    fill: `url(#${id}-ov-shim)`,
+  });
+  const headGroup = `  <g clip-path="url(#${id}-ov-clip)">\n    ${headTitle}\n  </g>`;
+  const cursor = `  <rect x="${ovEndX}" y="18" width="2.2" height="23" rx="1" fill="${th.accent}">
+    <animate attributeName="x" values="${ovStartX};${ovEndX};${ovEndX};${ovStartX}" keyTimes="0;0.08;0.96;1" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
+  </rect>`;
   const headSep = `  <line x1="28" y1="54" x2="872" y2="54" stroke="${th.hairline}" stroke-width="1"/>`;
 
   // Ambient wave inside the common background panel
@@ -767,11 +788,11 @@ function buildGlance(themeName) {
   return wrapSvg({
     width: W,
     height: H,
-    title: 'At a glance',
+    title: 'Overview',
     desc: CONFIG.metrics.map((m) => `${m.value} ${m.label} — ${m.sub}`).join(', '),
     defs,
     extraCss: cssParts.join('\n'),
-    body: `${surf}\n${bgWaves}\n  ${headTitle}\n${headPill}\n${headSep}\n${subCards}\n${borderWave}`,
+    body: `${surf}\n${bgWaves}\n${headGroup}\n${cursor}\n${headSep}\n${subCards}\n${borderWave}`,
   });
 }
 
