@@ -227,7 +227,7 @@ function renderTileInner(item, tileSize, x, y, prefixSlug) {
   const spec = item.icon;
   const slug = `${prefixSlug}-${slugify(item.name)}`;
   const rx = Math.round(tileSize * 0.234); // 15 for 64, 10 for 44
-  const logoSize = Math.round(tileSize * 0.6); // 38 for 64, 26 for 44
+  const logoSize = Math.round(tileSize * 0.72);
   const lx = x + Math.round((tileSize - logoSize) / 2);
   const ly = y + Math.round((tileSize - logoSize) / 2);
 
@@ -237,14 +237,16 @@ function renderTileInner(item, tileSize, x, y, prefixSlug) {
     const data = getIconData(skillIconsJson, iconName);
     if (data) {
       const rendered = iconToSVG(data, { height: tileSize });
-      const body = replaceIDs(rendered.body, `${slug}-`).replace(/(\d+\.\d)\d+/g, '$1');
+      const body = replaceIDs(rendered.body, `${slug}-`)
+        .replace(/(\d+\.\d)\d+/g, '$1')
+        .replace(/<rect[^>]*fill="#242938"[^>]*\/?>/gi, '');
       const vb = rendered.attributes.viewBox || `0 0 ${data.width || 256} ${data.height || 256}`;
       iconReport.push({ name: item.name, source: `skill-icons:${iconName}`, fallback: false });
       return `<svg x="${x}" y="${y}" width="${tileSize}" height="${tileSize}" viewBox="${vb}">${body}</svg>`;
     }
   }
 
-  const baseRect = `<rect x="${x}" y="${y}" width="${tileSize}" height="${tileSize}" rx="${rx}" fill="${TILE_BG}"/>`;
+  const baseRect = '';
 
   // 2a. @iconify-json/logos
   if (spec.startsWith('lg:')) {
@@ -252,7 +254,9 @@ function renderTileInner(item, tileSize, x, y, prefixSlug) {
     const data = getIconData(logosJson, iconName);
     if (data) {
       const rendered = iconToSVG(data, { height: logoSize });
-      const body = replaceIDs(rendered.body, `${slug}-`).replace(/(\d+\.\d)\d+/g, '$1');
+      const body = replaceIDs(rendered.body, `${slug}-`)
+        .replace(/(\d+\.\d)\d+/g, '$1')
+        .replace(/<rect[^>]*fill="#242938"[^>]*\/?>/gi, '');
       const vb = rendered.attributes.viewBox || `0 0 ${data.width || 256} ${data.height || 256}`;
       iconReport.push({ name: item.name, source: `logos:${iconName}`, fallback: false });
       return `${baseRect}<svg x="${lx}" y="${ly}" width="${logoSize}" height="${logoSize}" viewBox="${vb}" preserveAspectRatio="xMidYMid meet">${body}</svg>`;
@@ -265,7 +269,9 @@ function renderTileInner(item, tileSize, x, y, prefixSlug) {
     const data = getIconData(deviconJson, iconName);
     if (data) {
       const rendered = iconToSVG(data, { height: logoSize });
-      const body = replaceIDs(rendered.body, `${slug}-`).replace(/(\d+\.\d)\d+/g, '$1');
+      const body = replaceIDs(rendered.body, `${slug}-`)
+        .replace(/(\d+\.\d)\d+/g, '$1')
+        .replace(/<rect[^>]*fill="#242938"[^>]*\/?>/gi, '');
       const vb = rendered.attributes.viewBox || `0 0 ${data.width || 128} ${data.height || 128}`;
       iconReport.push({ name: item.name, source: `devicon:${iconName}`, fallback: false });
       return `${baseRect}<svg x="${lx}" y="${ly}" width="${logoSize}" height="${logoSize}" viewBox="${vb}" preserveAspectRatio="xMidYMid meet">${body}</svg>`;
@@ -432,9 +438,6 @@ function buildCategorySvg(category, themeName) {
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="${begin}s" repeatCount="indefinite"/>
       ${tileInner}
-      <rect x="${x + 0.75}" y="${tileY + 0.75}" width="${tileSize - 1.5}" height="${tileSize - 1.5}" rx="${rx - 0.5}" fill="none" stroke="${accent}" stroke-width="1.5" stroke-opacity="0">
-        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/>
-      </rect>
     </g>
     ${labelSvg}
   </g>`;

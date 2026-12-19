@@ -60,41 +60,41 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-hero-dark.svg?v=7">
-    <img alt="Skills &amp; Tools: 7 categories, 40 core technologies" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-hero-light.svg?v=7" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-hero-dark.svg?v=8">
+    <img alt="Skills &amp; Tools: 7 categories, 40 core technologies" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-hero-light.svg?v=8" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/languages-dark.svg?v=7">
-    <img alt="Languages: Python, SQL, JavaScript, TypeScript, C" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/languages-light.svg?v=7" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/languages-dark.svg?v=8">
+    <img alt="Languages: Python, SQL, JavaScript, TypeScript, C" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/languages-light.svg?v=8" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/ml-dl-dark.svg?v=7">
-    <img alt="Machine Learning &amp; Deep Learning: PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, SHAP" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/ml-dl-light.svg?v=7" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/ml-dl-dark.svg?v=8">
+    <img alt="Machine Learning &amp; Deep Learning: PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, SHAP" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/ml-dl-light.svg?v=8" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cv-speech-dark.svg?v=7">
-    <img alt="Computer Vision &amp; Speech: OpenCV, YOLO, InsightFace, Whisper" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cv-speech-light.svg?v=7" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cv-speech-dark.svg?v=8">
+    <img alt="Computer Vision &amp; Speech: OpenCV, YOLO, InsightFace, Whisper" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cv-speech-light.svg?v=8" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/genai-dark.svg?v=7">
-    <img alt="Generative AI &amp; LLMs: Claude, OpenAI, Gemini, Groq, Ollama" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/genai-light.svg?v=7" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/genai-dark.svg?v=8">
+    <img alt="Generative AI &amp; LLMs: Claude, OpenAI, Gemini, Groq, Ollama" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/genai-light.svg?v=8" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/agentic-rag-dark.svg?v=7">
-    <img alt="Agentic AI &amp; RAG: LangChain, LangGraph, CrewAI, MCP, Qdrant, ChromaDB, FAISS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/agentic-rag-light.svg?v=7" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/agentic-rag-dark.svg?v=8">
+    <img alt="Agentic AI &amp; RAG: LangChain, LangGraph, CrewAI, MCP, Qdrant, ChromaDB, FAISS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/agentic-rag-light.svg?v=8" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/backend-data-dark.svg?v=7">
-    <img alt="Backend &amp; Data: FastAPI, React, Streamlit, PostgreSQL, Redis, Supabase, Pandas" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/backend-data-light.svg?v=7" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/backend-data-dark.svg?v=8">
+    <img alt="Backend &amp; Data: FastAPI, React, Streamlit, PostgreSQL, Redis, Supabase, Pandas" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/backend-data-light.svg?v=8" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cloud-mlops-dark.svg?v=7">
-    <img alt="Cloud &amp; MLOps: AWS, Docker, Kubernetes, Git, GitHub Actions, MLflow" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cloud-mlops-light.svg?v=7" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cloud-mlops-dark.svg?v=8">
+    <img alt="Cloud &amp; MLOps: AWS, Docker, Kubernetes, Git, GitHub Actions, MLflow" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cloud-mlops-light.svg?v=8" width="100%">
   </picture>
   <a href="https://akash-aiml-engineer.vercel.app/#skills">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-more-dark.svg?v=7">
-      <img alt="See the complete stack on my portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-more-light.svg?v=7" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-more-dark.svg?v=8">
+      <img alt="See the complete stack on my portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-more-light.svg?v=8" width="100%">
     </picture>
   </a>
 </div>
