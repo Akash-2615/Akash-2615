@@ -447,12 +447,40 @@ function buildAboutCard(themeName) {
   const th = DS[themeName];
   const id = `ac-${themeName}`;
   const W = 900;
-  const H = 192;
+  const H = 244;
   const hiW = Math.ceil(measureText(FONTS.inter600, 'Hi there!', 24));
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
     <clipPath id="${id}-hi-clip"><rect x="28" y="16" width="${hiW + 4}" height="36">
-      <animate attributeName="width" values="0;${hiW + 4};${hiW + 4};0" keyTimes="0;0.16;0.95;1" dur="9s" repeatCount="indefinite"/>
-    </rect></clipPath>`;
+      <animate attributeName="width" values="0;${hiW + 4};${hiW + 4};0" keyTimes="0;0.10;0.96;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="${id}-l1-clip"><rect x="28" y="64" width="844" height="28">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.08;0.20;0.96;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="${id}-l2-clip"><rect x="28" y="90" width="844" height="28">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.18;0.30;0.96;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="${id}-l3-clip"><rect x="28" y="116" width="844" height="28">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.28;0.38;0.96;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="${id}-l4-clip"><rect x="28" y="142" width="844" height="28">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.36;0.44;0.96;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <linearGradient id="${id}-shimmer" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="${th.textSecondary}"/>
+      <stop offset="40%" stop-color="${th.textSecondary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="60%" stop-color="${th.textSecondary}"/>
+      <stop offset="100%" stop-color="${th.textSecondary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="${id}-shimmer-bold" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="40%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="60%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>`;
 
   const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, r: 16, cornerGlow: true, sweep: true });
 
@@ -462,8 +490,8 @@ function buildAboutCard(themeName) {
   // Typing cursor tracking "Hi there!"
   const cursorXEnd = 28 + hiW + 5;
   const cursor = `  <rect x="${cursorXEnd}" y="21" width="2" height="23" rx="1" fill="${th.accent}">
-    <animate attributeName="x" values="28;${cursorXEnd};${cursorXEnd};28" keyTimes="0;0.16;0.95;1" dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="28;${cursorXEnd};${cursorXEnd};28" keyTimes="0;0.10;0.96;1" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="12s" repeatCount="indefinite"/>
   </rect>`;
 
   const tagPill = `  <rect x="780" y="22" width="92" height="22" rx="11" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>
@@ -471,47 +499,67 @@ function buildAboutCard(themeName) {
 
   const sep = `  <line x1="28" y1="58" x2="872" y2="58" stroke="${th.hairline}" stroke-width="1"/>`;
 
-  // Helper to render a line of mixed normal + bold spans using <tspan> for exact OS kerning
-  function renderMixedLine(spans, x, y) {
+  // Helper to render a line of mixed normal + bold spans with shimmer fill + typing clip
+  function renderMixedLine(spans, x, y, clipId) {
     const inner = spans
       .map(({ text, bold }) =>
         bold
-          ? `<tspan font-weight="700" fill="${th.textPrimary}">${esc(text)}</tspan>`
+          ? `<tspan font-weight="700" fill="url(#${id}-shimmer-bold)">${esc(text)}</tspan>`
           : esc(text)
       )
       .join('');
-    return `  <text x="${x}" y="${y}" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="${th.textSecondary}">${inner}</text>`;
+    return `  <g clip-path="url(#${clipId})">\n    <text x="${x}" y="${y}" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="url(#${id}-shimmer)">${inner}</text>\n  </g>`;
   }
 
   const line1 = renderMixedLine([
     { text: "I'm an ", bold: false },
     { text: 'AI/ML Engineer', bold: true },
     { text: ' building intelligent systems with machine learning, deep learning, generative AI and agentic AI.', bold: false },
-  ], 28, 84);
+  ], 28, 84, `${id}-l1-clip`);
 
   const line2 = renderMixedLine([
     { text: 'I work on real-world projects across ', bold: false },
     { text: 'RAG, multi-agent systems, computer vision and predictive analytics', bold: true },
     { text: ", and I'm", bold: false },
-  ], 28, 110);
+  ], 28, 110, `${id}-l2-clip`);
 
   const line3 = renderMixedLine([
     { text: 'currently exploring ', bold: false },
     { text: 'scalable AI architectures, LLMs and autonomous AI agents', bold: true },
     { text: '. Open to internships, research', bold: false },
-  ], 28, 136);
+  ], 28, 136, `${id}-l3-clip`);
 
   const line4 = renderMixedLine([
     { text: 'opportunities and collaborations that create meaningful real-world impact.', bold: false },
-  ], 28, 162);
+  ], 28, 162, `${id}-l4-clip`);
+
+  // OPEN TO row inside Hi there! / About panel
+  const openSep = `  <line x1="28" y1="184" x2="872" y2="184" stroke="${th.hairline}" stroke-width="1"/>`;
+  const openLabel = textToPath(FONTS.mono500, 'OPEN TO', 10.5, 28, 217, {
+    letterSpacing: 0.16,
+    fill: th.textTertiary,
+  });
+  let curX = 110;
+  const openPills = CONFIG.openTo
+    .map((item, idx) => {
+      const tw = measureText(FONTS.inter500, item, 12.5);
+      const pw = Math.round(28 + tw + 16);
+      const px = curX;
+      const py = 198;
+      curX += pw + 10;
+      const dot = `<circle cx="${px + 14}" cy="${py + 15}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`;
+      const txt = textToPath(FONTS.inter500, item, 12.5, px + 24, py + 19.5, { fill: th.textSecondary });
+      return `  <rect x="${px}" y="${py}" width="${pw}" height="30" rx="15" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>\n  ${dot}${txt}`;
+    })
+    .join('\n');
 
   return wrapSvg({
     width: W,
     height: H,
     title: 'Hi there! — About Me',
-    desc: "I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI.",
+    desc: "I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Internships, Research, Collaborations.",
     defs,
-    body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}`,
+    body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}\n${openSep}\n  ${openLabel}\n${openPills}`,
   });
 }
 

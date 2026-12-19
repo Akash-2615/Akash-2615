@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="192" viewBox="0 0 900 192" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img">
   <title>Hi there! — About Me</title>
-  <desc>I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI.</desc>
+  <desc>I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. Open to Internships, Research, Collaborations.</desc>
   <style>
     @keyframes cycle10 {
       0%, 100% { filter: hue-rotate(0deg); }
@@ -36,12 +36,40 @@
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="ac-dark-hi-clip"><rect x="28" y="16" width="97" height="36">
-      <animate attributeName="width" values="0;97;97;0" keyTimes="0;0.16;0.95;1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;97;97;0" keyTimes="0;0.10;0.96;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
+    <clipPath id="ac-dark-l1-clip"><rect x="28" y="64" width="844" height="28">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.08;0.20;0.96;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="ac-dark-l2-clip"><rect x="28" y="90" width="844" height="28">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.18;0.30;0.96;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="ac-dark-l3-clip"><rect x="28" y="116" width="844" height="28">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.28;0.38;0.96;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="ac-dark-l4-clip"><rect x="28" y="142" width="844" height="28">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.36;0.44;0.96;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <linearGradient id="ac-dark-shimmer" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="#9aa4b2"/>
+      <stop offset="40%" stop-color="#9aa4b2"/>
+      <stop offset="50%" stop-color="#58b6ff"/>
+      <stop offset="60%" stop-color="#9aa4b2"/>
+      <stop offset="100%" stop-color="#9aa4b2"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ac-dark-shimmer-bold" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="#e6edf3"/>
+      <stop offset="40%" stop-color="#e6edf3"/>
+      <stop offset="50%" stop-color="#58b6ff"/>
+      <stop offset="60%" stop-color="#e6edf3"/>
+      <stop offset="100%" stop-color="#e6edf3"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
   </defs>
   <g class="accent-cycle">
-  <rect x="0.5" y="0.5" width="899" height="191" rx="16" fill="url(#ac-dark-surf)" stroke="url(#ac-dark-bdr)" stroke-width="1"/>
-  <rect x="0.5" y="0.5" width="899" height="191" rx="16" fill="url(#ac-dark-glow)"/>
+  <rect x="0.5" y="0.5" width="899" height="243" rx="16" fill="url(#ac-dark-surf)" stroke="url(#ac-dark-bdr)" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="243" rx="16" fill="url(#ac-dark-glow)"/>
   <line x1="16.5" y1="1.5" x2="883.5" y2="1.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
   <clipPath id="ac-dark-clip"><rect x="1.5" y="0.5" width="897" height="3" rx="1"/></clipPath>
   <g clip-path="url(#ac-dark-clip)">
@@ -53,15 +81,31 @@
     <path d="M40.18 34.36L34.56 34.36L34.56 39.28Q34.56 40.50 34.70 40.80Q34.83 41.11 35.22 41.34Q35.62 41.57 36.29 41.57L36.81 41.57L36.81 42L28.50 42L28.50 41.57L29.03 41.57Q29.72 41.57 30.14 41.32Q30.45 41.16 30.61 40.76Q30.74 40.48 30.74 39.28L30.74 28.83Q30.74 27.61 30.61 27.30Q30.48 27 30.09 26.77Q29.70 26.54 29.03 26.54L28.50 26.54L28.50 26.11L36.81 26.11L36.81 26.54L36.29 26.54Q35.59 26.54 35.17 26.79Q34.87 26.95 34.69 27.35Q34.56 27.63 34.56 28.83L34.56 33.33L40.18 33.33L40.18 28.83Q40.18 27.61 40.05 27.30Q39.92 27 39.52 26.77Q39.12 26.54 38.45 26.54L37.94 26.54L37.94 26.11L46.23 26.11L46.23 26.54L45.72 26.54Q45.02 26.54 44.61 26.79Q44.30 26.95 44.13 27.35Q44 27.63 44 28.83L44 39.28Q44 40.50 44.13 40.80Q44.25 41.11 44.65 41.34Q45.05 41.57 45.72 41.57L46.23 41.57L46.23 42L37.94 42L37.94 41.57L38.45 41.57Q39.16 41.57 39.57 41.32Q39.87 41.16 40.05 40.76Q40.18 40.48 40.18 39.28L40.18 34.36M50.11 25.73Q50.88 25.73 51.40 26.27Q51.93 26.80 51.93 27.55Q51.93 28.30 51.40 28.83Q50.86 29.36 50.11 29.36Q49.36 29.36 48.84 28.83Q48.31 28.30 48.31 27.55Q48.31 26.80 48.84 26.27Q49.36 25.73 50.11 25.73M47.16 31.04L51.75 31.04L51.75 39.73Q51.75 40.89 52.02 41.21Q52.29 41.53 53.08 41.58L53.08 42L47.16 42L47.16 41.58Q47.89 41.55 48.24 41.16Q48.47 40.89 48.47 39.73L48.47 33.33Q48.47 32.17 48.20 31.85Q47.93 31.52 47.16 31.48L47.16 31.04M64.11 27.04L64.49 27.04L64.49 31.04L67.09 31.04L67.09 32.20L64.49 32.20L64.49 38.96Q64.49 39.91 64.58 40.19Q64.67 40.46 64.89 40.63Q65.11 40.80 65.30 40.80Q66.06 40.80 66.74 39.64L67.09 39.90Q66.14 42.15 64.01 42.15Q62.97 42.15 62.25 41.57Q61.53 40.99 61.33 40.28Q61.21 39.88 61.21 38.12L61.21 32.20L59.78 32.20L59.78 31.79Q61.26 30.75 62.29 29.60Q63.33 28.45 64.11 27.04M68.15 26.11L72.61 26.11L72.61 32.45Q73.52 31.50 74.27 31.11Q75.02 30.71 75.82 30.71Q76.86 30.71 77.59 31.30Q78.32 31.89 78.56 32.68Q78.80 33.47 78.80 35.34L78.80 39.62Q78.80 40.88 79.04 41.19Q79.27 41.50 79.98 41.58L79.98 42L74.43 42L74.43 41.58Q75.02 41.50 75.31 41.11Q75.52 40.80 75.52 39.62L75.52 34.73Q75.52 33.38 75.41 33.03Q75.31 32.68 75.06 32.49Q74.80 32.30 74.49 32.30Q74.02 32.30 73.57 32.62Q73.13 32.94 72.61 33.75L72.61 39.62Q72.61 40.79 72.79 41.09Q73.01 41.48 73.70 41.58L73.70 42L68.15 42L68.15 41.58Q68.84 41.51 69.13 41.13Q69.33 40.88 69.33 39.62L69.33 28.49Q69.33 27.25 69.10 26.94Q68.88 26.64 68.15 26.54L68.15 26.11M90.77 36.13L84.75 36.13Q84.86 38.31 85.91 39.57Q86.72 40.55 87.86 40.55Q88.56 40.55 89.14 40.15Q89.71 39.76 90.37 38.74L90.77 39Q89.88 40.82 88.80 41.57Q87.72 42.33 86.30 42.33Q83.86 42.33 82.61 40.45Q81.60 38.94 81.60 36.70Q81.60 33.96 83.08 32.34Q84.57 30.71 86.56 30.71Q88.22 30.71 89.45 32.08Q90.67 33.45 90.77 36.13M84.70 35.34L87.88 35.34Q87.88 33.46 87.68 32.75Q87.47 32.05 87.04 31.69Q86.79 31.48 86.38 31.48Q85.77 31.48 85.39 32.07Q84.70 33.12 84.70 34.93L84.70 35.34M92.21 31.04L96.68 31.04L96.68 33.53Q97.77 31.83 98.59 31.27Q99.41 30.71 100.18 30.71Q100.83 30.71 101.22 31.12Q101.62 31.52 101.62 32.26Q101.62 33.05 101.24 33.48Q100.86 33.91 100.32 33.91Q99.70 33.91 99.24 33.52Q98.78 33.12 98.70 33.07Q98.58 33 98.43 33Q98.09 33 97.79 33.26Q97.30 33.66 97.06 34.39Q96.68 35.53 96.68 36.90L96.68 39.42L96.70 40.08Q96.70 40.75 96.78 40.93Q96.92 41.25 97.19 41.40Q97.47 41.54 98.13 41.58L98.13 42L92.21 42L92.21 41.58Q92.92 41.52 93.17 41.19Q93.43 40.85 93.43 39.42L93.43 33.36Q93.43 32.43 93.33 32.17Q93.21 31.84 92.99 31.69Q92.77 31.54 92.21 31.48L92.21 31.04M112.07 36.13L106.06 36.13Q106.16 38.31 107.22 39.57Q108.03 40.55 109.16 40.55Q109.87 40.55 110.44 40.15Q111.02 39.76 111.67 38.74L112.07 39Q111.18 40.82 110.10 41.57Q109.02 42.33 107.61 42.33Q105.17 42.33 103.91 40.45Q102.91 38.94 102.91 36.70Q102.91 33.96 104.39 32.34Q105.87 30.71 107.86 30.71Q109.53 30.71 110.75 32.08Q111.98 33.45 112.07 36.13M106 35.34L109.19 35.34Q109.19 33.46 108.98 32.75Q108.78 32.05 108.34 31.69Q108.10 31.48 107.69 31.48Q107.08 31.48 106.69 32.07Q106 33.12 106 34.93L106 35.34M116.90 36.83L116.38 36.83Q116.30 35.50 115.84 33.60L115.23 31.04Q114.68 28.75 114.68 27.75Q114.68 26.85 115.22 26.30Q115.76 25.75 116.63 25.75Q117.47 25.75 118.03 26.30Q118.59 26.86 118.59 27.71Q118.59 28.61 118 31.04L117.38 33.60Q117.05 34.96 116.90 36.83M116.65 38.51Q117.44 38.51 117.99 39.06Q118.55 39.62 118.55 40.42Q118.55 41.20 117.99 41.76Q117.44 42.32 116.65 42.32Q115.87 42.32 115.31 41.76Q114.75 41.20 114.75 40.42Q114.75 39.63 115.30 39.07Q115.86 38.51 116.65 38.51" fill="#e6edf3"/>
   </g>
   <rect x="126" y="21" width="2" height="23" rx="1" fill="#58b6ff">
-    <animate attributeName="x" values="28;126;126;28" keyTimes="0;0.16;0.95;1" dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="28;126;126;28" keyTimes="0;0.10;0.96;1" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="12s" repeatCount="indefinite"/>
   </rect>
   <rect x="780" y="22" width="92" height="22" rx="11" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
   <text x="826" y="36.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="10" font-weight="500" fill="#6b7685" text-anchor="middle" letter-spacing="0.14em">ABOUT ME</text>
   <line x1="28" y1="58" x2="872" y2="58" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
-  <text x="28" y="84" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="#9aa4b2">I'm an <tspan font-weight="700" fill="#e6edf3">AI/ML Engineer</tspan> building intelligent systems with machine learning, deep learning, generative AI and agentic AI.</text>
-  <text x="28" y="110" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="#9aa4b2">I work on real-world projects across <tspan font-weight="700" fill="#e6edf3">RAG, multi-agent systems, computer vision and predictive analytics</tspan>, and I'm</text>
-  <text x="28" y="136" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="#9aa4b2">currently exploring <tspan font-weight="700" fill="#e6edf3">scalable AI architectures, LLMs and autonomous AI agents</tspan>. Open to internships, research</text>
-  <text x="28" y="162" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="#9aa4b2">opportunities and collaborations that create meaningful real-world impact.</text>
+  <g clip-path="url(#ac-dark-l1-clip)">
+    <text x="28" y="84" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="url(#ac-dark-shimmer)">I'm an <tspan font-weight="700" fill="url(#ac-dark-shimmer-bold)">AI/ML Engineer</tspan> building intelligent systems with machine learning, deep learning, generative AI and agentic AI.</text>
+  </g>
+  <g clip-path="url(#ac-dark-l2-clip)">
+    <text x="28" y="110" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="url(#ac-dark-shimmer)">I work on real-world projects across <tspan font-weight="700" fill="url(#ac-dark-shimmer-bold)">RAG, multi-agent systems, computer vision and predictive analytics</tspan>, and I'm</text>
+  </g>
+  <g clip-path="url(#ac-dark-l3-clip)">
+    <text x="28" y="136" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="url(#ac-dark-shimmer)">currently exploring <tspan font-weight="700" fill="url(#ac-dark-shimmer-bold)">scalable AI architectures, LLMs and autonomous AI agents</tspan>. Open to internships, research</text>
+  </g>
+  <g clip-path="url(#ac-dark-l4-clip)">
+    <text x="28" y="162" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="url(#ac-dark-shimmer)">opportunities and collaborations that create meaningful real-world impact.</text>
+  </g>
+  <line x1="28" y1="184" x2="872" y2="184" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+  <text x="28" y="217" font-family="'Times New Roman',Times,Georgia,serif" font-size="10.5" font-weight="500" fill="#6b7685" letter-spacing="0.16em">OPEN TO</text>
+  <rect x="110" y="198" width="100" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <circle cx="124" cy="213" r="3" fill="#3fb950" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></circle><text x="134" y="217.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Internships</text>
+  <rect x="220" y="198" width="90" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <circle cx="234" cy="213" r="3" fill="#3fb950" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle><text x="244" y="217.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Research</text>
+  <rect x="320" y="198" width="118" height="30" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <circle cx="334" cy="213" r="3" fill="#3fb950" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle><text x="344" y="217.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#9aa4b2">Collaborations</text>
   </g>
 </svg>
