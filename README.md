@@ -8,13 +8,9 @@
 
 <div align="center">
 
-### 🌐 Explore My Portfolio
-
 <a href="https://akash-aiml-engineer.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" />
+  <img alt="Explore My Portfolio — akash-aiml-engineer.vercel.app" src="portfolio-banner.svg" width="100%" />
 </a>
-
-**Step into my portfolio to explore my hands-on AI/ML projects, engineering experience, and research journey.**
 
 </div>
 
