@@ -55,23 +55,6 @@
 </div>
 
 <p align="center">
-  <a href="https://akash-aiml-engineer.vercel.app/#skills">akash-aiml-engineer.vercel.app/#skills</a>
-</p>
-
-<details>
-<summary>Plain-text stack (accessibility)</summary>
-
-- **Languages:** Python, SQL, JavaScript, TypeScript, C
-- **Machine Learning &amp; Deep Learning:** PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, SHAP
-- **Computer Vision &amp; Speech:** OpenCV, YOLO, InsightFace, Whisper
-- **Generative AI &amp; LLMs:** Claude, OpenAI, Gemini, Groq, Ollama
-- **Agentic AI &amp; RAG:** LangChain, LangGraph, CrewAI, MCP, Qdrant, ChromaDB, FAISS
-- **Backend &amp; Data:** FastAPI, React, Streamlit, PostgreSQL, Redis, Supabase, Pandas
-- **Cloud &amp; MLOps:** AWS, Docker, Kubernetes, Git, GitHub Actions, MLflow
-
-</details>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=11">
     <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=11" width="100%">
