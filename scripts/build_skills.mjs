@@ -446,19 +446,24 @@ function buildCategorySvg(category, themeName) {
   <title>${esc(category.title)}</title>
   <desc>${esc(desc)}</desc>
   <style>
-    @keyframes cycle10 {
+    @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
-      10% { filter: hue-rotate(36deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
       20% { filter: hue-rotate(72deg); }
-      30% { filter: hue-rotate(108deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
       40% { filter: hue-rotate(144deg); }
-      50% { filter: hue-rotate(180deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
       60% { filter: hue-rotate(216deg); }
-      70% { filter: hue-rotate(252deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
       80% { filter: hue-rotate(288deg); }
-      90% { filter: hue-rotate(324deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
     }
-    .accent-cycle { animation: cycle10 20s linear infinite; }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
     }
@@ -479,19 +484,24 @@ function buildHeroSvg(themeName, catCount, totalTechs) {
   <title>Skills &amp; Tools</title>
   <desc>${esc(sub)}</desc>
   <style>
-    @keyframes cycle10 {
+    @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
-      10% { filter: hue-rotate(36deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
       20% { filter: hue-rotate(72deg); }
-      30% { filter: hue-rotate(108deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
       40% { filter: hue-rotate(144deg); }
-      50% { filter: hue-rotate(180deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
       60% { filter: hue-rotate(216deg); }
-      70% { filter: hue-rotate(252deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
       80% { filter: hue-rotate(288deg); }
-      90% { filter: hue-rotate(324deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
     }
-    .accent-cycle { animation: cycle10 20s linear infinite; }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -546,19 +556,24 @@ function buildSkillsMoreSvg(themeName) {
   <title>See the complete stack on my portfolio</title>
   <desc>All tools, soft skills and certifications on my portfolio — View all skills</desc>
   <style>
-    @keyframes cycle10 {
+    @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
-      10% { filter: hue-rotate(36deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
       20% { filter: hue-rotate(72deg); }
-      30% { filter: hue-rotate(108deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
       40% { filter: hue-rotate(144deg); }
-      50% { filter: hue-rotate(180deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
       60% { filter: hue-rotate(216deg); }
-      70% { filter: hue-rotate(252deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
       80% { filter: hue-rotate(288deg); }
-      90% { filter: hue-rotate(324deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
     }
-    .accent-cycle { animation: cycle10 20s linear infinite; }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
