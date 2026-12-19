@@ -40,8 +40,8 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-dark.svg?v=5">
-    <img alt="At a glance: 18 Projects, 4 Research Papers, 21 Case Studies, 2 Literature Reviews, 4 Internship Orgs, 3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-light.svg?v=5" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-dark.svg?v=7">
+    <img alt="At a glance: 30+ AIML Projects, 4 Research Papers, 20+ Case Studies, 2 Literature Reviews, 4 Industry Internships, 20+ Certifications, 3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-light.svg?v=7" width="100%">
   </picture>
 </p>
 

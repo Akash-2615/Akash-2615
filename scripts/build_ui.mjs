@@ -142,12 +142,13 @@ export const CONFIG = {
     { slug: 'email', title: 'Email', sub: 'akash2612005@gmail.com', icon: 'lu:mail', delay: 1.6 },
   ],
   metrics: [
-    { value: '18', label: 'Projects' },
-    { value: '4', label: 'Research Papers' },
-    { value: '21', label: 'Case Studies' },
-    { value: '2', label: 'Literature Reviews' },
-    { value: '4', label: 'Internship Orgs' },
-    { value: '3', label: 'Achievements' },
+    { value: '30+', label: 'AIML Projects', steps: ['0', '6', '12', '18', '24', '30+'] },
+    { value: '4', label: 'Research Papers', steps: ['0', '1', '2', '3', '4'] },
+    { value: '20+', label: 'Case Studies', steps: ['0', '4', '8', '12', '16', '20+'] },
+    { value: '2', label: 'Literature Reviews', steps: ['0', '1', '2'] },
+    { value: '4', label: 'Industry Internships', steps: ['0', '1', '2', '3', '4'] },
+    { value: '20+', label: 'Certifications', steps: ['0', '4', '8', '12', '16', '20+'] },
+    { value: '3', label: 'Achievements', steps: ['0', '1', '2', '3'] },
   ],
   focus: [
     'Machine Learning',
@@ -182,7 +183,7 @@ function esc(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
-function wrapSvg({ width, height, title, desc, defs = '', body }) {
+function wrapSvg({ width, height, title, desc, defs = '', extraCss = '', body }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img">
   <title>${esc(title)}</title>
   <desc>${esc(desc)}</desc>
@@ -199,7 +200,7 @@ function wrapSvg({ width, height, title, desc, defs = '', body }) {
       80% { filter: hue-rotate(288deg); }
       90% { filter: hue-rotate(324deg); }
     }
-    .accent-cycle { animation: cycle10 20s linear infinite; }
+    .accent-cycle { animation: cycle10 20s linear infinite; }${extraCss ? `\n${extraCss}` : ''}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -491,27 +492,62 @@ function buildGlance(themeName) {
   const defs = cardDefs(id, th, { sweep: true });
   const surf = cardSurface({ id, x: 0.5, y: 0.5, w: 899, h: 139, th, sweep: true });
 
-  const cellW = 900 / 6; // 150
-  const dividers = [1, 2, 3, 4, 5]
-    .map((i) => `  <line x1="${i * cellW}" y1="28" x2="${i * cellW}" y2="112" stroke="${th.hairline}" stroke-width="1"/>`)
+  const n = CONFIG.metrics.length;
+  const cellW = 900 / n;
+  const dividers = Array.from({ length: n - 1 }, (_, i) => i + 1)
+    .map((i) => `  <line x1="${(i * cellW).toFixed(2)}" y1="28" x2="${(i * cellW).toFixed(2)}" y2="112" stroke="${th.hairline}" stroke-width="1"/>`)
     .join('\n');
 
+  const durSec = 10;
+  const cssParts = [];
   const cells = CONFIG.metrics
     .map((m, idx) => {
-      const cx = idx * cellW + cellW / 2;
-      const num = textToPath(FONTS.inter600, m.value, 44, cx, 76, { anchor: 'middle', fill: th.textPrimary });
-      const lbl = textToPath(FONTS.inter500, m.label, 12, cx, 108, { anchor: 'middle', fill: th.textSecondary });
-      return `  ${num}\n  ${lbl}`;
+      const cx = (idx * cellW + cellW / 2).toFixed(2);
+      const steps = m.steps || [m.value];
+      const startSec = idx * 0.16;
+      const stepSec = 0.22;
+      const stepGroups = steps
+        .map((val, sIdx) => {
+          const isLast = sIdx === steps.length - 1;
+          const animName = `${id}-c${idx}-s${sIdx}`;
+          const startPct = (((startSec + sIdx * stepSec) / durSec) * 100).toFixed(2);
+          const endPct = (((startSec + (sIdx + 1) * stepSec) / durSec) * 100).toFixed(2);
+          if (isLast) {
+            cssParts.push(
+              `    @keyframes ${animName} { 0% { opacity: 0; } ${startPct}% { opacity: 1; } 98% { opacity: 1; } 100% { opacity: 0; } }`,
+              `    .${animName} { animation: ${animName} ${durSec}s step-end infinite; }`
+            );
+          } else if (sIdx === 0) {
+            cssParts.push(
+              `    @keyframes ${animName} { 0% { opacity: 1; } ${endPct}% { opacity: 0; } 100% { opacity: 0; } }`,
+              `    .${animName} { animation: ${animName} ${durSec}s step-end infinite; }`
+            );
+          } else {
+            cssParts.push(
+              `    @keyframes ${animName} { 0% { opacity: 0; } ${startPct}% { opacity: 1; } ${endPct}% { opacity: 0; } 100% { opacity: 0; } }`,
+              `    .${animName} { animation: ${animName} ${durSec}s step-end infinite; }`
+            );
+          }
+          const numPath = textToPath(FONTS.inter600, val, 38, Number(cx), 74, {
+            anchor: 'middle',
+            fill: th.textPrimary,
+          });
+          return `  <g class="${animName}" opacity="${isLast ? '1' : '0'}">${numPath}</g>`;
+        })
+        .join('\n');
+      const lbl = textToPath(FONTS.inter500, m.label, 11.5, Number(cx), 108, { anchor: 'middle', fill: th.textSecondary });
+      return `${stepGroups}\n  ${lbl}`;
     })
     .join('\n');
 
-  // Single 2px accent marker traveling left-to-right across the 6 cells (2s per cell = 12s loop)
-  const barW = 36;
-  const x0 = cellW / 2 - barW / 2;
-  const values = [0, 1, 2, 3, 4, 5, 0].map((i) => `${i * cellW} 0`).join(';');
-  const keyTimes = [0, 1 / 6, 2 / 6, 3 / 6, 4 / 6, 5 / 6, 1].map((k) => k.toFixed(4)).join(';');
+  // Single 2px accent marker traveling left-to-right across all cells (2s per cell = 14s loop)
+  const barW = 34;
+  const x0 = (cellW / 2 - barW / 2).toFixed(2);
+  const indices = [...Array(n).keys(), 0];
+  const values = indices.map((i) => `${(i * cellW).toFixed(2)} 0`).join(';');
+  const keyTimes = Array.from({ length: n + 1 }, (_, i) => (i / n).toFixed(4)).join(';');
   const activeMarker = `  <rect x="${x0}" y="86" width="${barW}" height="2" rx="1" fill="${th.accent}">
-    <animateTransform attributeName="transform" type="translate" values="${values}" keyTimes="${keyTimes}" calcMode="discrete" dur="12s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="${values}" keyTimes="${keyTimes}" calcMode="discrete" dur="${n * 2}s" repeatCount="indefinite"/>
   </rect>`;
 
   return wrapSvg({
@@ -520,6 +556,7 @@ function buildGlance(themeName) {
     title: 'At a glance',
     desc: CONFIG.metrics.map((m) => `${m.value} ${m.label}`).join(', '),
     defs,
+    extraCss: cssParts.join('\n'),
     body: `${surf}\n${dividers}\n${cells}\n${activeMarker}`,
   });
 }
