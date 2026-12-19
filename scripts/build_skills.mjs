@@ -394,7 +394,7 @@ function buildCategorySvg(category, themeName) {
   const catOffset = (hashSlug(category.slug) % 30) * 0.1;
   const lineId = `line-${category.slug}-${themeName}`;
 
-  const cardMarkup = `  <rect x="1" y="1" width="${width - 2}" height="${cardH - 2}" rx="14" fill="${th.cardBg}" stroke="${th.cardBorder}" stroke-width="1.2"/>`;
+  const cardMarkup = '';
 
   const headerMarkup = `  <defs>
     <linearGradient id="${lineId}" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -468,7 +468,6 @@ function buildCategorySvg(category, themeName) {
       * { animation: none !important; }
     }
   </style>
-${cardMarkup}
   <g class="accent-cycle">
 ${headerMarkup}
   </g>

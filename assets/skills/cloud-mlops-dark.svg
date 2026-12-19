@@ -24,7 +24,6 @@
       * { animation: none !important; }
     }
   </style>
-  <rect x="1" y="1" width="898" height="156" rx="14" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/>
   <g class="accent-cycle">
   <defs>
     <linearGradient id="line-cloud-mlops-dark" x1="0%" y1="0%" x2="100%" y2="0%">

@@ -24,7 +24,6 @@
       * { animation: none !important; }
     }
   </style>
-  <rect x="1" y="1" width="898" height="156" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
   <g class="accent-cycle">
   <defs>
     <linearGradient id="line-cv-speech-light" x1="0%" y1="0%" x2="100%" y2="0%">
