@@ -1,0 +1,33 @@
+name: GitHub 3D Skyline
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/skyline.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate 3D GitHub Skyline
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-skyline.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: Akash-2615
+          template: classic
+          base: ""
+          config_timezone: Asia/Kolkata
+          plugin_skyline: yes
+          plugin_skyline_frames: 60
+          plugin_skyline_quality: 0.8
+          committer_branch: main
+          committer_message: "chore: update 3D GitHub Skyline"

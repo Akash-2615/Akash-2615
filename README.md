@@ -594,6 +594,18 @@ A **transparent ML pipeline** for loan default risk assessment — PCA-compresse
 
 ---
 
+## 🏙️ 3D Contribution Skyline
+
+<div align="center">
+
+<img alt="3D GitHub Skyline" src="github-skyline.svg" />
+
+</div>
+
+<br/>
+
+---
+
 ## ⚡ Tech Stack
 
 <div align="center">
