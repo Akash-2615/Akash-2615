@@ -410,6 +410,9 @@ function buildProjectCard(proj, themeName) {
   const numStr = `${proj.num} · `;
   const titleSize = 15.5;
   const numW = Math.ceil(fontBold.getAdvanceWidth(numStr, titleSize, { kerning: true }));
+  const nameW = Math.ceil(fontBold.getAdvanceWidth(proj.name, titleSize, { kerning: true }));
+  const totalTitleW = numW + nameW;
+  const titleEndX = padX + totalTitleW + 3;
   const numPath = fontBold.getPath(numStr, padX, 33, titleSize, { kerning: true }).toPathData(2);
   const namePath = fontBold.getPath(proj.name, padX + numW, 33, titleSize, { kerning: true }).toPathData(2);
 
@@ -444,11 +447,19 @@ function buildProjectCard(proj, themeName) {
       <path d="M${btnX + 60} ${btnY + 11}h11m-4-4 4 4-4 4" fill="none" stroke="${th.accent}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     </g>`;
 
-  // Description wrapped to up to 3 lines (bigger 13.2px text)
-  const descLines = wrapWords(fontReg, proj.desc, 13.2, innerW).slice(0, 3);
+  // Description: thick (fontBold), horizontally & vertically centered between y=66 and y=146
+  const descSize = 12.8;
+  const descLineH = 18.5;
+  const descLines = wrapWords(fontBold, proj.desc, descSize, innerW).slice(0, 3);
+  const blockSpan = (descLines.length - 1) * descLineH;
+  const descBaseY = Math.round(109 - blockSpan / 2);
   const descPaths = descLines
-    .map((ln, idx) => fontReg.getPath(ln, padX, 86 + idx * 18.5, 13.2, { kerning: true }).toPathData(2))
-    .map((d) => `    <path d="${d}" fill="${th.desc}"/>`)
+    .map((ln, idx) => {
+      const lw = Math.ceil(fontBold.getAdvanceWidth(ln, descSize, { kerning: true }));
+      const lx = Math.round((W - lw) / 2);
+      return fontBold.getPath(ln, lx, descBaseY + idx * descLineH, descSize, { kerning: true }).toPathData(2);
+    })
+    .map((d) => `    <path d="${d}" fill="${th.label}"/>`)
     .join('\n');
 
   // Tech stack pills wrapped into centered rows
@@ -509,13 +520,30 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="${isDark ? '0.08' : '0.05'}"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </radialGradient>
+    <clipPath id="${id}-tclip"><rect x="${padX - 1}" y="14" width="${totalTitleW + 4}" height="26">
+      <animate attributeName="width" values="0;${totalTitleW + 4};${totalTitleW + 4};0" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <linearGradient id="${id}-tshim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="160" y2="0">
+      <stop offset="0%" stop-color="${th.title}"/>
+      <stop offset="35%" stop-color="${th.title}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${th.title}"/>
+      <stop offset="100%" stop-color="${th.title}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="${padX - 160} 0;${titleEndX + 40} 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-glow)"/>
     <line x1="16.5" y1="1.5" x2="${W - 16.5}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
-    <path d="${numPath}" fill="${th.accent}"/>
-    <path d="${namePath}" fill="${th.title}"/>
+    <g clip-path="url(#${id}-tclip)">
+      <path d="${numPath}" fill="${th.accent}"/>
+      <path d="${namePath}" fill="url(#${id}-tshim)"/>
+    </g>
+    <rect x="${titleEndX}" y="19" width="1.8" height="16" rx="0.9" fill="${th.accent}">
+      <animate attributeName="x" values="${padX};${titleEndX};${titleEndX};${padX}" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
+    </rect>
 ${catPill}${awardPill}
 ${cta}
 ${descPaths}
