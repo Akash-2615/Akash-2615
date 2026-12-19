@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="174" viewBox="0 0 900 174" role="img">
+  <title>Agentic AI &amp; RAG</title>
+  <desc>Agentic AI &amp; RAG: LangChain, LangGraph, CrewAI, MCP, Qdrant, ChromaDB, FAISS</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <rect x="1" y="1" width="898" height="156" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+  <defs>
+    <linearGradient id="line-agentic-rag-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.95">
+        <animate attributeName="offset" values="-0.2;1.2" dur="5s" begin="2.20s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <text x="450" y="27" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f2328">Agentic AI &amp; RAG</text>
+  <line x1="380" y1="36" x2="520" y2="36" stroke="#d0d7de" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="380" y1="36" x2="520" y2="36" stroke="url(#line-agentic-rag-light)" stroke-width="1.8" stroke-linecap="round"/>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.20s" repeatCount="indefinite"/>
+      <rect x="114" y="48" width="72" height="72" rx="17" fill="#242938"/><svg x="129" y="63" width="43" height="43" viewBox="0 0 24 24" fill="#7FC8FF"><path fill="#7FC8FF" d="M13.796 0a6.93 6.93 0 0 0-4.91 2.019L5.451 5.455l3.273 3.27l3.432-3.432a2.284 2.284 0 0 1 3.277 0a2.28 2.28 0 0 1 0 3.275L12 12.001l3.273 3.273l3.433-3.435c2.692-2.692 2.692-7.127 0-9.82A6.92 6.92 0 0 0 13.796 0m-5.07 8.728l-3.433 3.434c-2.692 2.693-2.692 7.126 0 9.819A6.92 6.92 0 0 0 10.203 24a6.93 6.93 0 0 0 4.911-2.02l3.432-3.432l-3.271-3.272l-3.433 3.433a2.284 2.284 0 0 1-3.277 0a2.28 2.28 0 0 1 0-3.276L12 12z"/></svg>
+      <rect x="114.75" y="48.75" width="70.5" height="70.5" rx="16.5" fill="none" stroke="#7FC8FF" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.20s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="150" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">LangChain<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.20s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.32s" repeatCount="indefinite"/>
+      <rect x="214" y="48" width="72" height="72" rx="17" fill="#242938"/><svg x="229" y="63" width="43" height="43" viewBox="0 0 24 24" fill="#3DDC97"><path fill="#3DDC97" d="M5 19h5a5 5 0 1 1-5-5Zm14-5a5 5 0 1 1-5 5h5Zm-9-9a5 5 0 1 0-5 5V5Zm9 0v5a5 5 0 1 0-5-5Z"/></svg>
+      <rect x="214.75" y="48.75" width="70.5" height="70.5" rx="16.5" fill="none" stroke="#3DDC97" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.32s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="250" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">LangGraph<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.32s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.44s" repeatCount="indefinite"/>
+      <rect x="314" y="48" width="72" height="72" rx="17" fill="#242938"/><svg x="329" y="63" width="43" height="43" viewBox="0 0 24 24" fill="#F4F4F5"><path fill="#F4F4F5" d="M12.482.18C7.161 1.319 1.478 9.069 1.426 15.372c-.051 5.527 3.1 8.68 8.68 8.627c6.716-.05 14.259-6.87 12.09-10.9c-.672-1.292-1.396-1.344-2.687-.207c-1.602 1.395-1.654.31-.207-2.893c1.757-3.98 1.705-5.322-.31-7.544C17.03.388 14.962-.388 12.482.181Zm5.322 2.068c2.273 2.015 2.376 4.236.465 8.42c-1.395 3.1-2.17 3.515-3.824 1.86c-1.24-1.24-1.343-3.46-.258-6.044c1.137-2.635.982-3.1-.568-1.653c-3.72 3.358-6.458 9.765-5.424 12.503c.464 1.189.825 1.395 2.737 1.395c2.79 0 6.303-1.705 7.957-3.926c1.756-2.274 2.79-2.274 2.79-.052c0 3.875-6.459 8.627-11.625 8.627c-6.251 0-9.351-4.752-7.491-11.47c.878-2.995 4.443-7.904 7.077-9.66c3.255-2.17 5.684-2.17 8.164 0"/></svg>
+      <rect x="314.75" y="48.75" width="70.5" height="70.5" rx="16.5" fill="none" stroke="#F4F4F5" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.44s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="350" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">CrewAI<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.44s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.56s" repeatCount="indefinite"/>
+      <rect x="414" y="48" width="72" height="72" rx="17" fill="#242938"/><svg x="429" y="63" width="43" height="43" viewBox="0 0 24 24" fill="#F4F4F5"><path fill="#F4F4F5" d="M13.85 0a4.16 4.16 0 0 0-2.95 1.217L1.456 10.66a.835.835 0 0 0 0 1.18a.835.835 0 0 0 1.18 0l9.442-9.442a2.49 2.49 0 0 1 3.541 0a2.49 2.49 0 0 1 0 3.541L8.59 12.97l-.1.1a.835.835 0 0 0 0 1.18a.835.835 0 0 0 1.18 0l.1-.098l7.03-7.034a2.49 2.49 0 0 1 3.542 0l.049.05a2.49 2.49 0 0 1 0 3.54l-8.54 8.54a1.96 1.96 0 0 0 0 2.755l1.753 1.753a.835.835 0 0 0 1.18 0a.835.835 0 0 0 0-1.18l-1.753-1.753a.266.266 0 0 1 0-.394l8.54-8.54a4.185 4.185 0 0 0 0-5.9l-.05-.05a4.16 4.16 0 0 0-2.95-1.218c-.2 0-.401.02-.6.048a4.17 4.17 0 0 0-1.17-3.552A4.16 4.16 0 0 0 13.85 0m0 3.333a.84.84 0 0 0-.59.245L6.275 10.56a4.186 4.186 0 0 0 0 5.902a4.186 4.186 0 0 0 5.902 0L19.16 9.48a.835.835 0 0 0 0-1.18a.835.835 0 0 0-1.18 0l-6.985 6.984a2.49 2.49 0 0 1-3.54 0a2.49 2.49 0 0 1 0-3.54l6.983-6.985a.835.835 0 0 0 0-1.18a.84.84 0 0 0-.59-.245"/></svg>
+      <rect x="414.75" y="48.75" width="70.5" height="70.5" rx="16.5" fill="none" stroke="#F4F4F5" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.56s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="450" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">MCP<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.56s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.68s" repeatCount="indefinite"/>
+      <rect x="514" y="48" width="72" height="72" rx="17" fill="#242938"/><svg x="529" y="63" width="43" height="43" viewBox="0 0 24 24" fill="#DC244C"><path fill="#DC244C" d="m12 16.5l3.897-2.25v-4.5L12 7.5L8.103 9.75v4.5zM1.607 18L12 24l3.897-2.25v-4.5L12 19.5l-6.495-3.75v-7.5L12 4.5l6.495 3.75v15L22.393 21V6L12 0L1.607 6Z"/></svg>
+      <rect x="514.75" y="48.75" width="70.5" height="70.5" rx="16.5" fill="none" stroke="#DC244C" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.68s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="550" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">Qdrant<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.68s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.80s" repeatCount="indefinite"/>
+      <rect x="614" y="48" width="72" height="72" rx="17" fill="#242938"/><svg x="629" y="63" width="43" height="43" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet"><path fill="#ffde2d" d="M15.9 19.5c4.3 0 7.8 -3.3 7.8 -7.5 0 -4.1 -3.5 -7.5 -7.8 -7.5 -4.3 0 -7.8 3.3 -7.8 7.5 0 4.1 3.5 7.5 7.8 7.5Z" stroke-width="0.2"></path> <path fill="#327eff" d="M8.0 19.5c4.3 0 7.8 -3.3 7.8 -7.5 0 -4.1 -3.5 -7.5 -7.8 -7.5C3.7 4.4 0.2 7.8 0.2 12.0 0.2 16.1 3.7 19.5 8.0 19.5Z" stroke-width="0.2"></path> <path fill="#ff6446" d="M15.9 12.0c0 4.1 -3.5 7.5 -7.8 7.5V12.0h7.8Zm-7.8 0c0 -4.1 3.5 -7.5 7.8 -7.5v7.5H8.0Z" stroke-width="0.2"></path></svg>
+      <rect x="614.75" y="48.75" width="70.5" height="70.5" rx="16.5" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.80s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="650" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">ChromaDB<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.80s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;0.1;0.2;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="6s" begin="2.92s" repeatCount="indefinite"/>
+      <rect x="714" y="48" width="72" height="72" rx="17" fill="#242938"/><svg x="729" y="63" width="43" height="43" viewBox="0 0 24 24" fill="#0081FB"><path fill="#0081FB" d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a7 7 0 0 0 .265.86a5.3 5.3 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927c1.497 0 2.633-.671 3.965-2.444c.76-1.012 1.144-1.626 2.663-4.32l.756-1.339l.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314c1.046.987 1.992 1.22 3.06 1.22c1.075 0 1.876-.355 2.455-.843a3.7 3.7 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745c0-2.72-.681-5.357-2.084-7.45c-1.282-1.912-2.957-2.93-4.716-2.93c-1.047 0-2.088.467-3.053 1.308c-.652.57-1.257 1.29-1.82 2.05c-.69-.875-1.335-1.547-1.958-2.056c-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999c1.132 1.748 1.647 4.195 1.647 6.4c0 1.548-.368 2.9-1.839 2.9c-.58 0-1.027-.23-1.664-1.004c-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a45 45 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327c1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446c.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338c-1.191 1.649-1.81 1.817-2.486 1.817c-.524 0-1.038-.237-1.383-.794c-.263-.426-.464-1.13-.464-2.046c0-2.221.63-4.535 1.66-6.088c.454-.687.964-1.226 1.533-1.533a2.26 2.26 0 0 1 1.088-.285"/></svg>
+      <rect x="714.75" y="48.75" width="70.5" height="70.5" rx="16.5" fill="none" stroke="#0081FB" stroke-width="1.5" stroke-opacity="0">
+        <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.92s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="750" y="137" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#59636e" opacity="0.78">FAISS<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="2.92s" repeatCount="indefinite"/></text>
+  </g>
+</svg>

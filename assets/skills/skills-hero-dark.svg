@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="106" viewBox="0 0 900 106" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" role="img">
   <title>Skills &amp; Tools</title>
-  <desc>14 categories, 108 technologies, always learning</desc>
+  <desc>7 categories · 40 core technologies</desc>
   <style>
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
@@ -14,7 +14,7 @@
     </linearGradient>
   </defs>
   <text x="450" y="34" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e6edf3">Skills &amp; Tools</text>
-  <text x="450" y="58" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#8b949e">14 categories · 108 technologies · always learning</text>
+  <text x="450" y="58" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#8b949e">7 categories · 40 core technologies</text>
   <line x1="330" y1="74" x2="570" y2="74" stroke="#30363d" stroke-width="1.5" stroke-linecap="round"/>
   <line x1="330" y1="74" x2="570" y2="74" stroke="url(#hero-line-dark)" stroke-width="2" stroke-linecap="round"/>
   <circle cx="434" cy="92" r="2.8" fill="#58a6ff" opacity="0.3">

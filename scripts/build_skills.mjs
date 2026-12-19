@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import * as LobeIcons from '@lobehub/icons';
+import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import skillIconsJson from '@iconify-json/skill-icons/icons.json' with { type: 'json' };
 import logosJson from '@iconify-json/logos/icons.json' with { type: 'json' };
@@ -66,34 +67,9 @@ export const SKILLS = {
       items: [
         { name: 'Python', icon: 'sk:python-dark', accent: '#3776AB' },
         { name: 'SQL', icon: 'lu:database', accent: '#a5a0f8' },
-        { name: 'C', icon: 'sk:c', accent: '#A8B9CC' },
         { name: 'JavaScript', icon: 'sk:javascript', accent: '#F7DF1E' },
         { name: 'TypeScript', icon: 'sk:typescript', accent: '#3178C6' },
-        { name: 'Bash', icon: 'sk:bash-dark', accent: '#4EAA25' },
-      ],
-    },
-    {
-      slug: 'cs-fundamentals',
-      title: 'CS Fundamentals',
-      items: [
-        { name: 'DSA', icon: 'lu:binary', accent: '#a5a0f8' },
-        { name: 'OOP', icon: 'lu:boxes', accent: '#a5a0f8' },
-        { name: 'Sys Design', icon: 'lu:workflow', accent: '#a5a0f8' },
-        { name: 'DBMS', icon: 'lu:database', accent: '#a5a0f8' },
-        { name: 'OS', icon: 'lu:cpu', accent: '#a5a0f8' },
-        { name: 'Networks', icon: 'lu:network', accent: '#a5a0f8' },
-      ],
-    },
-    {
-      slug: 'nlp-speech',
-      title: 'NLP & Speech',
-      items: [
-        { name: 'spaCy', icon: 'si:spacy', color: '#09A3D6', accent: '#09A3D6' },
-        { name: 'NLTK', icon: 'lu:languages', accent: '#a5a0f8' },
-        { name: 'SBERT', icon: 'lu:text-search', accent: '#a5a0f8' },
-        { name: 'Whisper', icon: 'lu:audio-lines', accent: '#a5a0f8' },
-        { name: 'STT', icon: 'lu:mic', accent: '#a5a0f8' },
-        { name: 'TTS', icon: 'lu:volume-2', accent: '#a5a0f8' },
+        { name: 'C', icon: 'sk:c', accent: '#A8B9CC' },
       ],
     },
     {
@@ -102,24 +78,20 @@ export const SKILLS = {
       items: [
         { name: 'PyTorch', icon: 'sk:pytorch-dark', accent: '#EE4C2C' },
         { name: 'TensorFlow', icon: 'sk:tensorflow-dark', accent: '#FF6F00' },
-        { name: 'Keras', icon: 'si:keras', color: '#D00000', accent: '#D00000' },
-        { name: 'Transformers', icon: 'dv:huggingface', accent: '#FFD21E' },
         { name: 'scikit-learn', icon: 'si:scikitlearn', color: '#F7931E', accent: '#F7931E' },
         { name: 'XGBoost', icon: 'vendor:xgboost.svg', accent: '#1A74E8' },
+        { name: 'Hugging Face', icon: 'si:huggingface', color: '#FFD21E', accent: '#FFD21E' },
         { name: 'SHAP', icon: 'lu:chart-pie', accent: '#a5a0f8' },
-        { name: 'Optuna', icon: 'vendor:optuna.svg', accent: '#38BDF8' },
-        { name: 'CUDA', icon: 'si:nvidia', color: '#76B900', accent: '#76B900' },
-        { name: 'LoRA/PEFT', icon: 'lu:sliders-horizontal', accent: '#a5a0f8' },
       ],
     },
     {
-      slug: 'computer-vision',
-      title: 'Computer Vision',
+      slug: 'cv-speech',
+      title: 'Computer Vision & Speech',
       items: [
         { name: 'OpenCV', icon: 'sk:opencv-dark', accent: '#5C3EE8' },
         { name: 'YOLO', icon: 'si:yolo', color: '#4C6FFF', accent: '#4C6FFF' },
         { name: 'InsightFace', icon: 'lu:scan-face', accent: '#a5a0f8' },
-        { name: 'MediaPipe', icon: 'lu:focus', accent: '#0097A7' },
+        { name: 'Whisper', icon: 'lu:audio-lines', accent: '#a5a0f8' },
       ],
     },
     {
@@ -129,148 +101,46 @@ export const SKILLS = {
         { name: 'Claude', icon: 'si:claude', color: '#D97757', accent: '#D97757' },
         { name: 'OpenAI', icon: 'lobe:OpenAI', color: '#F8FAFC', accent: '#F8FAFC' },
         { name: 'Gemini', icon: 'dv:gemini', accent: '#8E75B2' },
-        { name: 'Cohere', icon: 'lobe:Cohere', color: '#D97757', accent: '#D97757' },
         { name: 'Groq', icon: 'vendor:groq.svg', color: '#F55036', lightenDark: true, accent: '#F55036' },
         { name: 'Ollama', icon: 'si:ollama', color: '#F4F4F5', accent: '#F4F4F5' },
-        { name: 'vLLM', icon: 'si:vllm', color: '#7C6CFF', accent: '#7C6CFF' },
-        { name: 'HF', icon: 'si:huggingface', color: '#FFD21E', accent: '#FFD21E' },
-        { name: 'Prompting', icon: 'lu:sparkles', accent: '#a5a0f8' },
       ],
     },
     {
-      slug: 'data-engineering',
-      title: 'Data Engineering & Big Data',
-      items: [
-        { name: 'Snowflake', icon: 'si:snowflake', color: '#29B5E8', accent: '#29B5E8' },
-        { name: 'Spark', icon: 'lg:spark', accent: '#E25A1C' },
-        { name: 'PySpark', icon: 'composite:pyspark', accent: '#E25A1C' },
-        { name: 'Kafka', icon: 'sk:kafka', accent: '#F4F4F5' },
-      ],
-    },
-    {
-      slug: 'agentic',
-      title: 'Agentic AI & Multi-Agent',
+      slug: 'agentic-rag',
+      title: 'Agentic AI & RAG',
       items: [
         { name: 'LangChain', icon: 'si:langchain', color: '#7FC8FF', accent: '#7FC8FF' },
         { name: 'LangGraph', icon: 'si:langgraph', color: '#3DDC97', accent: '#3DDC97' },
-        { name: 'LlamaIndex', icon: 'lobe:LlamaIndex', accent: '#C4B5FD' },
         { name: 'CrewAI', icon: 'si:crewai', color: '#F4F4F5', accent: '#F4F4F5' },
         { name: 'MCP', icon: 'si:modelcontextprotocol', color: '#F4F4F5', accent: '#F4F4F5' },
-        { name: 'Pydantic', icon: 'si:pydantic', color: '#E92063', accent: '#E92063' },
-        { name: 'n8n', icon: 'si:n8n', color: '#EA4B71', accent: '#EA4B71' },
-        { name: 'Flowise', icon: 'lu:git-branch', accent: '#a5a0f8' },
-        { name: 'LangSmith', icon: 'lobe:LangSmith', color: '#5EEAD4', accent: '#5EEAD4' },
-        { name: 'Tool Calling', icon: 'lu:wrench', accent: '#a5a0f8' },
-        { name: 'Strands Agents', icon: 'lu:waypoints', accent: '#a5a0f8' },
-      ],
-    },
-    {
-      slug: 'rag',
-      title: 'RAG & Vector Search',
-      items: [
         { name: 'Qdrant', icon: 'si:qdrant', color: '#DC244C', accent: '#DC244C' },
         { name: 'ChromaDB', icon: 'vendor:chroma.svg', accent: '#F59E0B' },
-        { name: 'Pinecone', icon: 'vendor:pinecone.svg', color: '#E2E8F0', lightenDark: true, accent: '#E2E8F0' },
         { name: 'FAISS', icon: 'si:meta', color: '#0081FB', accent: '#0081FB' },
-        { name: 'pgvector', icon: 'si:postgresql', color: '#4169E1', accent: '#4169E1' },
-        { name: 'Hybrid Search', icon: 'lu:blend', accent: '#a5a0f8' },
       ],
     },
     {
-      slug: 'data-science',
-      title: 'Data Science & Analytics',
-      items: [
-        { name: 'Pandas', icon: 'si:pandas', color: '#C4B5FD', accent: '#C4B5FD' },
-        { name: 'NumPy', icon: 'si:numpy', color: '#6CB6E3', accent: '#6CB6E3' },
-        { name: 'SciPy', icon: 'si:scipy', color: '#8CAAE6', accent: '#8CAAE6' },
-        { name: 'Matplotlib', icon: 'vendor:matplotlib.svg', accent: '#11557C' },
-        { name: 'Seaborn', icon: 'lg:seaborn', accent: '#4C72B0' },
-        { name: 'Plotly', icon: 'si:plotly', color: '#7A76FF', accent: '#7A76FF' },
-        { name: 'Power BI', icon: 'vendor:powerbi.svg', accent: '#F2C811' },
-        { name: 'Excel', icon: 'vendor:excel.svg', accent: '#217346' },
-        { name: 'Jupyter', icon: 'lg:jupyter', accent: '#F37626' },
-      ],
-    },
-    {
-      slug: 'databases',
-      title: 'Databases',
-      items: [
-        { name: 'PostgreSQL', icon: 'sk:postgresql-dark', accent: '#4169E1' },
-        { name: 'MySQL', icon: 'sk:mysql-dark', accent: '#4479A1' },
-        { name: 'MongoDB', icon: 'sk:mongodb', accent: '#47A248' },
-        { name: 'SQLite', icon: 'sk:sqlite', accent: '#38BDF8' },
-        { name: 'Supabase', icon: 'sk:supabase-dark', accent: '#3FCF8E' },
-      ],
-    },
-    {
-      slug: 'cloud-aws',
-      title: 'Cloud (AWS)',
-      items: [
-        { name: 'AWS', icon: 'sk:aws-dark', accent: '#FF9900' },
-        { name: 'S3', icon: 'vendor:amazons3.svg', accent: '#569A31' },
-        { name: 'EC2', icon: 'vendor:amazonec2.svg', accent: '#FF9900' },
-        { name: 'Lambda', icon: 'vendor:awslambda.svg', accent: '#FF9900' },
-        { name: 'IAM', icon: 'vendor:iam.svg', accent: '#DD344C' },
-        { name: 'SageMaker', icon: 'vendor:sagemaker.svg', accent: '#01A88D' },
-        { name: 'Bedrock', icon: 'vendor:bedrock.svg', accent: '#01A88D' },
-        { name: 'ECR', icon: 'vendor:ecr.svg', accent: '#FF9900' },
-        { name: 'CloudWatch', icon: 'vendor:cloudwatch.svg', accent: '#E7157B' },
-      ],
-    },
-    {
-      slug: 'backend',
-      title: 'Backend & APIs',
+      slug: 'backend-data',
+      title: 'Backend & Data',
       items: [
         { name: 'FastAPI', icon: 'sk:fastapi', accent: '#009688' },
-        { name: 'Flask', icon: 'sk:flask-dark', accent: '#7ED0D8' },
-        { name: 'Streamlit', icon: 'dv:streamlit', accent: '#FF4B4B' },
         { name: 'React', icon: 'sk:react-dark', accent: '#61DAFB' },
-        { name: 'Vite', icon: 'sk:vite-dark', accent: '#BD7BFF' },
-        { name: 'Celery', icon: 'si:celery', color: '#37B24D', accent: '#37B24D' },
+        { name: 'Streamlit', icon: 'dv:streamlit', accent: '#FF4B4B' },
+        { name: 'PostgreSQL', icon: 'sk:postgresql-dark', accent: '#4169E1' },
         { name: 'Redis', icon: 'sk:redis-dark', accent: '#FF4438' },
-        { name: 'RabbitMQ', icon: 'sk:rabbitmq-dark', accent: '#FF6600' },
-        { name: 'WebSockets', icon: 'lu:wifi', accent: '#a5a0f8' },
-        { name: 'SSE', icon: 'lu:activity', accent: '#a5a0f8' },
-        { name: 'Nginx', icon: 'sk:nginx', accent: '#009639' },
-        { name: 'REST APIs', icon: 'lu:globe', accent: '#a5a0f8' },
+        { name: 'Supabase', icon: 'sk:supabase-dark', accent: '#3FCF8E' },
+        { name: 'Pandas', icon: 'si:pandas', color: '#C4B5FD', accent: '#C4B5FD' },
       ],
     },
     {
-      slug: 'mlops-devops',
-      title: 'MLOps & DevOps',
+      slug: 'cloud-mlops',
+      title: 'Cloud & MLOps',
       items: [
+        { name: 'AWS', icon: 'sk:aws-dark', accent: '#FF9900' },
         { name: 'Docker', icon: 'sk:docker', accent: '#2496ED' },
-        { name: 'Docker Compose', icon: 'sk:docker', accent: '#2496ED' },
         { name: 'Kubernetes', icon: 'sk:kubernetes', accent: '#326CE5' },
-        { name: 'Terraform', icon: 'sk:terraform-dark', accent: '#844FBA' },
         { name: 'Git', icon: 'sk:git', accent: '#F05032' },
-        { name: 'GitHub', icon: 'sk:github-dark', accent: '#F4F4F5' },
         { name: 'GitHub Actions', icon: 'sk:githubactions-dark', accent: '#2088FF' },
         { name: 'MLflow', icon: 'si:mlflow', color: '#0194E2', accent: '#0194E2' },
-        { name: 'Prometheus', icon: 'sk:prometheus', accent: '#E6522C' },
-        { name: 'Grafana', icon: 'sk:grafana-dark', accent: '#F46800' },
-        { name: 'Linux', icon: 'sk:linux-dark', accent: '#FCC624' },
-      ],
-    },
-    {
-      slug: 'also-familiar',
-      title: 'Also Familiar With',
-      items: [
-        { name: 'Hadoop', icon: 'si:apachehadoop', color: '#66CCFF', accent: '#66CCFF' },
-        { name: 'Databricks', icon: 'si:databricks', color: '#FF3621', accent: '#FF3621' },
-        { name: 'ONNX', icon: 'si:onnx', color: '#3B82F6', accent: '#3B82F6' },
-        { name: 'RAGAS', icon: 'vendor:ragas.svg', color: '#E2E8F0', lightenDark: true, accent: '#a5a0f8' },
-      ],
-    },
-    {
-      slug: 'soft-skills',
-      title: 'Soft Skills',
-      items: [
-        { name: 'Leadership', icon: 'lu:crown', color: '#F5C16C', accent: '#F5C16C' },
-        { name: 'Creativity', icon: 'lu:lightbulb', accent: '#a5a0f8' },
-        { name: 'Problem Solving', icon: 'lu:puzzle', accent: '#a5a0f8' },
-        { name: 'Team Coordination', icon: 'lu:users', accent: '#a5a0f8' },
-        { name: 'Adaptability', icon: 'lu:refresh-cw', accent: '#a5a0f8' },
       ],
     },
   ],
@@ -509,18 +379,17 @@ function buildCategorySvg(category, themeName) {
   const th = THEMES[themeName];
   const width = 900;
   const count = category.items.length;
-  // Dynamically size tiles & gap so every category fits cleanly on a single line
-  const tileSize = count <= 9 ? 58 : count === 10 ? 54 : count === 11 ? 50 : 48;
-  const gap = count <= 8 ? 22 : count <= 10 ? 18 : 15;
+  const tileSize = 72;
+  const gap = 28;
   const rx = Math.round(tileSize * 0.234);
 
   const cardPadTop = 12;
-  const headerH = 34; // title + underline
-  const floatHeadroom = 8;
-  const labelH = 30; // up to 2 lines of 10.5-11px text
-  const cardPadBot = 10;
-  const cardH = cardPadTop + headerH + floatHeadroom + tileSize + labelH + cardPadBot;
-  const height = cardH + 6; // 6px breathing room below card
+  const headerH = 30;
+  const floatHeadroom = 6;
+  const labelH = 30;
+  const cardPadBot = 8;
+  const cardH = cardPadTop + headerH + floatHeadroom + tileSize + labelH + cardPadBot; // 158
+  const height = cardH + 16; // 16px vertical gap between panels
 
   const catOffset = (hashSlug(category.slug) % 30) * 0.1;
   const lineId = `line-${category.slug}-${themeName}`;
@@ -536,14 +405,14 @@ function buildCategorySvg(category, themeName) {
       <stop offset="100%" stop-color="${th.lineGlow}" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <text x="450" y="29" text-anchor="middle" font-family="${SANS}" font-size="18" font-weight="700" fill="${th.title}">${esc(category.title)}</text>
-  <line x1="380" y1="39" x2="520" y2="39" stroke="${th.lineBase}" stroke-width="1.4" stroke-linecap="round"/>
-  <line x1="380" y1="39" x2="520" y2="39" stroke="url(#${lineId})" stroke-width="1.8" stroke-linecap="round"/>`;
+  <text x="450" y="27" text-anchor="middle" font-family="${SANS}" font-size="17" font-weight="700" fill="${th.title}">${esc(category.title)}</text>
+  <line x1="380" y1="36" x2="520" y2="36" stroke="${th.lineBase}" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="380" y1="36" x2="520" y2="36" stroke="url(#${lineId})" stroke-width="1.8" stroke-linecap="round"/>`;
 
   const rowW = count * tileSize + (count - 1) * gap;
   const startX = Math.round((width - rowW) / 2);
   const tileY = cardPadTop + headerH + floatHeadroom;
-  const fontSize = count >= 11 ? 10.5 : 11;
+  const fontSize = 12.5;
 
   const tilesMarkup = category.items
     .map((item, idx) => {
@@ -551,13 +420,13 @@ function buildCategorySvg(category, themeName) {
       const begin = (catOffset + idx * 0.12).toFixed(2);
       const accent = item.accent || '#58a6ff';
       const tileInner = renderTileInner(item, tileSize, x, tileY, `${category.slug}-${themeName}`);
-      const labelLines = wrapLabel(item.name, count >= 11 ? 11 : 12);
-      const labelY = tileY + tileSize + 14;
+      const labelLines = wrapLabel(item.name, 13);
+      const labelY = tileY + tileSize + 17;
       const labelSvg =
         labelLines.length === 1
           ? `<text x="${x + tileSize / 2}" y="${labelY}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize}" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[0])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`
-          : `<text x="${x + tileSize / 2}" y="${labelY - 1}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize}" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[0])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>` +
-            `<text x="${x + tileSize / 2}" y="${labelY + 11}" text-anchor="middle" font-family="${SANS}" font-size="${fontSize}" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[1])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`;
+          : `<text x="${x + tileSize / 2}" y="${labelY - 2}" text-anchor="middle" font-family="${SANS}" font-size="12" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[0])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>` +
+            `<text x="${x + tileSize / 2}" y="${labelY + 11}" text-anchor="middle" font-family="${SANS}" font-size="12" font-weight="600" fill="${th.label}" opacity="0.78">${esc(labelLines[1])}<animate attributeName="opacity" values="0.78;1;0.78;0.78" keyTimes="0;0.1;0.2;1" dur="6s" begin="${begin}s" repeatCount="indefinite"/></text>`;
 
       return `  <g>
     <g>
@@ -587,12 +456,13 @@ ${tilesMarkup}
 </svg>\n`;
 }
 
-function buildHeroSvg(themeName, totalTechs) {
+function buildHeroSvg(themeName, catCount, totalTechs) {
   const th = THEMES[themeName];
   const lineId = `hero-line-${themeName}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="106" viewBox="0 0 900 106" role="img">
+  const sub = `${catCount} categories · ${totalTechs} core technologies`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" role="img">
   <title>Skills &amp; Tools</title>
-  <desc>14 categories, ${totalTechs} technologies, always learning</desc>
+  <desc>${esc(sub)}</desc>
   <style>
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
@@ -606,7 +476,7 @@ function buildHeroSvg(themeName, totalTechs) {
     </linearGradient>
   </defs>
   <text x="450" y="34" text-anchor="middle" font-family="${SANS}" font-size="30" font-weight="700" fill="${th.title}">Skills &amp; Tools</text>
-  <text x="450" y="58" text-anchor="middle" font-family="${SANS}" font-size="13" font-weight="500" fill="${th.label}">14 categories · ${totalTechs} technologies · always learning</text>
+  <text x="450" y="58" text-anchor="middle" font-family="${SANS}" font-size="13" font-weight="500" fill="${th.label}">${esc(sub)}</text>
   <line x1="330" y1="74" x2="570" y2="74" stroke="${th.lineBase}" stroke-width="1.5" stroke-linecap="round"/>
   <line x1="330" y1="74" x2="570" y2="74" stroke="url(#${lineId})" stroke-width="2" stroke-linecap="round"/>
   <circle cx="434" cy="92" r="2.8" fill="${th.lineGlow}" opacity="0.3">
@@ -621,95 +491,53 @@ function buildHeroSvg(themeName, totalTechs) {
 </svg>\n`;
 }
 
-function buildMarqueeSvg(themeName) {
-  const th = THEMES[themeName];
-  const row1Items = [
-    { name: 'Python', icon: 'sk:python-dark' },
-    { name: 'PyTorch', icon: 'sk:pytorch-dark' },
-    { name: 'TensorFlow', icon: 'si:tensorflow', color: '#FF6F00' },
-    { name: 'scikit-learn', icon: 'si:scikitlearn', color: '#F7931E' },
-    { name: 'XGBoost', icon: 'vendor:xgboost.svg' },
-    { name: 'Hugging Face', icon: 'si:huggingface', color: '#FFD21E' },
-    { name: 'OpenCV', icon: 'si:opencv', color: '#5C3EE8' },
-    { name: 'YOLO', icon: 'si:yolo', color: '#4C6FFF' },
-    { name: 'LangChain', icon: 'si:langchain', color: '#7FC8FF' },
-    { name: 'LangGraph', icon: 'si:langgraph', color: '#3DDC97' },
-    { name: 'MCP', icon: 'si:modelcontextprotocol', color: '#F4F4F5' },
-    { name: 'Claude', icon: 'si:claude', color: '#D97757' },
-  ];
-  const row2Items = [
-    { name: 'OpenAI', icon: 'lobe:OpenAI', color: '#F8FAFC' },
-    { name: 'Gemini', icon: 'si:googlegemini', color: '#8E75B2' },
-    { name: 'FastAPI', icon: 'sk:fastapi' },
-    { name: 'React', icon: 'sk:react-dark' },
-    { name: 'Docker', icon: 'sk:docker' },
-    { name: 'Kubernetes', icon: 'sk:kubernetes' },
-    { name: 'AWS', icon: 'sk:aws-dark' },
-    { name: 'PostgreSQL', icon: 'sk:postgresql-dark' },
-    { name: 'Qdrant', icon: 'si:qdrant', color: '#DC244C' },
-    { name: 'ChromaDB', icon: 'vendor:chroma.svg' },
-    { name: 'Git', icon: 'sk:git' },
-    { name: 'Linux', icon: 'sk:linux-dark' },
-  ];
+const inter600Buf = fs.readFileSync(path.join(__dirname, 'node_modules/@fontsource/inter/files/inter-latin-600-normal.woff'));
+const inter600 = opentype.parse(inter600Buf.buffer.slice(inter600Buf.byteOffset, inter600Buf.byteOffset + inter600Buf.byteLength));
 
-  const tileSize = 44;
-  const gap = 36;
-  const pitch = tileSize + gap;
-  const trackW = row1Items.length * pitch; // 12 * 80 = 960
+function buildSkillsMoreSvg(themeName) {
+  const isDark = themeName === 'dark';
+  const surfTop = isDark ? '#131a24' : '#ffffff';
+  const surfBot = isDark ? '#0e131b' : '#f6f8fa';
+  const bdrTop = isDark ? 'rgba(255,255,255,0.14)' : 'rgba(31,35,40,0.14)';
+  const bdrBot = isDark ? 'rgba(255,255,255,0.04)' : 'rgba(31,35,40,0.05)';
+  const hi = isDark ? 'rgba(255,255,255,0.07)' : 'rgba(255,255,255,0.9)';
+  const txtPri = isDark ? '#e6edf3' : '#1f2328';
+  const txtSec = isDark ? '#9aa4b2' : '#59636e';
+  const accent = isDark ? '#58b6ff' : '#0969da';
+  const id = `more-${themeName}`;
 
-  const defs = [];
-  const makeSym = (item, idx, rowNum) => {
-    const id = `mq-${themeName}-r${rowNum}-${idx}`;
-    const inner = renderTileInner(item, tileSize, 0, 0, `mq-${themeName}-r${rowNum}`)
-      .replace(/(\d+\.\d)\d+/g, '$1')
-      .replace(/>\s+</g, '><');
-    defs.push(`    <g id="${id}">${inner}</g>`);
-    return id;
-  };
+  const headlineD = inter600.getPath('See the complete stack', 28, 42, 18, { kerning: true }).toPathData(2);
+  const btnX = 716;
+  const btnY = 28;
+  const btnW = 156;
+  const btnH = 40;
 
-  const r1Ids = row1Items.map((it, i) => makeSym(it, i, 1));
-  const r2Ids = row2Items.map((it, i) => makeSym(it, i, 2));
-
-  const useRow = (ids) =>
-    [0, 1]
-      .map((copy) =>
-        ids
-          .map((id, i) => `<use href="#${id}" x="${copy * trackW + i * pitch}" y="0"/>`)
-          .join('')
-      )
-      .join('');
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img">
-  <title>Core Technology Marquee</title>
-  <desc>${esc([...row1Items, ...row2Items].map((i) => i.name).join(', '))}</desc>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" role="img">
+  <title>See the complete stack on my portfolio</title>
+  <desc>All tools, soft skills and certifications on my portfolio — View all skills</desc>
   <style>
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-${defs.join('\n')}
-    <linearGradient id="fade-l-${themeName}" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${th.pageBg}" stop-opacity="1"/>
-      <stop offset="100%" stop-color="${th.pageBg}" stop-opacity="0"/>
+    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${surfTop}"/>
+      <stop offset="100%" stop-color="${surfBot}"/>
     </linearGradient>
-    <linearGradient id="fade-r-${themeName}" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${th.pageBg}" stop-opacity="0"/>
-      <stop offset="100%" stop-color="${th.pageBg}" stop-opacity="1"/>
+    <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${bdrTop}"/>
+      <stop offset="100%" stop-color="${bdrBot}"/>
     </linearGradient>
   </defs>
-  <g transform="translate(0, 12)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-${trackW} 0" dur="40s" repeatCount="indefinite"/>
-      ${useRow(r1Ids)}
-    </g>
+  <rect x="0.5" y="0.5" width="899" height="95" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+  <line x1="16.5" y1="1.5" x2="883.5" y2="1.5" stroke="${hi}" stroke-width="1"/>
+  <path d="${headlineD}" fill="${txtPri}"/>
+  <text x="28" y="66" font-family="${SANS}" font-size="13" font-weight="400" fill="${txtSec}">All tools, soft skills and certifications on my portfolio</text>
+  <rect x="${btnX}" y="${btnY}" width="${btnW}" height="${btnH}" rx="20" fill="none" stroke="${accent}" stroke-opacity="0.75" stroke-width="1"/>
+  <text x="${btnX + 20}" y="${btnY + 24.5}" font-family="${SANS}" font-size="13.5" font-weight="500" fill="${accent}">View all skills</text>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
+    <path d="M${btnX + 122} ${btnY + 20}h14m-5-5 5 5-5 5" fill="none" stroke="${accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g transform="translate(0, 74)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" from="-${trackW} 0" to="0 0" dur="40s" repeatCount="indefinite"/>
-      ${useRow(r2Ids)}
-    </g>
-  </g>
-  <rect x="0" y="0" width="90" height="130" fill="url(#fade-l-${themeName})"/>
-  <rect x="810" y="0" width="90" height="130" fill="url(#fade-r-${themeName})"/>
 </svg>\n`;
 }
 
@@ -717,22 +545,20 @@ ${defs.join('\n')}
 const onlyArg = process.argv.find((a) => a.startsWith('--only='));
 const onlySlug = onlyArg ? onlyArg.split('=')[1] : null;
 
-const totalMainTechs = SKILLS.categories
-  .filter((c) => c.slug !== 'also-familiar' && c.slug !== 'soft-skills')
-  .reduce((s, c) => s + c.items.length, 0);
-const totalAllTechs = SKILLS.categories.reduce((s, c) => s + c.items.length, 0);
+const totalMainTechs = SKILLS.categories.reduce((s, c) => s + c.items.length, 0);
+const totalAllTechs = totalMainTechs;
 
 const generated = [];
 
 if (!onlySlug) {
   for (const theme of ['dark', 'light']) {
     const heroPath = path.join(OUT_DIR, `skills-hero-${theme}.svg`);
-    fs.writeFileSync(heroPath, buildHeroSvg(theme, totalMainTechs), 'utf8');
+    fs.writeFileSync(heroPath, buildHeroSvg(theme, SKILLS.categories.length, totalMainTechs), 'utf8');
     generated.push({ file: `skills-hero-${theme}.svg`, bytes: fs.statSync(heroPath).size });
 
-    const mqPath = path.join(OUT_DIR, `skills-marquee-${theme}.svg`);
-    fs.writeFileSync(mqPath, buildMarqueeSvg(theme), 'utf8');
-    generated.push({ file: `skills-marquee-${theme}.svg`, bytes: fs.statSync(mqPath).size });
+    const morePath = path.join(OUT_DIR, `skills-more-${theme}.svg`);
+    fs.writeFileSync(morePath, buildSkillsMoreSvg(theme), 'utf8');
+    generated.push({ file: `skills-more-${theme}.svg`, bytes: fs.statSync(morePath).size });
   }
 }
 

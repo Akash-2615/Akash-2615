@@ -125,98 +125,59 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-hero-dark.svg?v=2">
-    <img alt="Skills &amp; Tools: 14 categories, 108 technologies, always learning" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-hero-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-hero-dark.svg?v=3">
+    <img alt="Skills &amp; Tools: 7 categories, 40 core technologies" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-hero-light.svg?v=3" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-marquee-dark.svg?v=2">
-    <img alt="Featured technologies: Python, PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, OpenCV, YOLO, LangChain, LangGraph, MCP, Claude, OpenAI, Gemini, FastAPI, React, Docker, Kubernetes, AWS, PostgreSQL, Qdrant, ChromaDB, Git, Linux" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-marquee-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/languages-dark.svg?v=3">
+    <img alt="Languages: Python, SQL, JavaScript, TypeScript, C" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/languages-light.svg?v=3" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/languages-dark.svg?v=2">
-    <img alt="Languages: Python, SQL, C, JavaScript, TypeScript, Bash" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/languages-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/ml-dl-dark.svg?v=3">
+    <img alt="Machine Learning &amp; Deep Learning: PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, SHAP" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/ml-dl-light.svg?v=3" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cs-fundamentals-dark.svg?v=2">
-    <img alt="CS Fundamentals: DSA, OOP, Sys Design, DBMS, OS, Networks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cs-fundamentals-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cv-speech-dark.svg?v=3">
+    <img alt="Computer Vision &amp; Speech: OpenCV, YOLO, InsightFace, Whisper" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cv-speech-light.svg?v=3" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/nlp-speech-dark.svg?v=2">
-    <img alt="NLP &amp; Speech: spaCy, NLTK, SBERT, Whisper, STT, TTS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/nlp-speech-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/genai-dark.svg?v=3">
+    <img alt="Generative AI &amp; LLMs: Claude, OpenAI, Gemini, Groq, Ollama" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/genai-light.svg?v=3" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/ml-dl-dark.svg?v=2">
-    <img alt="Machine Learning &amp; Deep Learning: PyTorch, TensorFlow, Keras, Transformers, scikit-learn, XGBoost, SHAP, Optuna, CUDA, LoRA/PEFT" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/ml-dl-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/agentic-rag-dark.svg?v=3">
+    <img alt="Agentic AI &amp; RAG: LangChain, LangGraph, CrewAI, MCP, Qdrant, ChromaDB, FAISS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/agentic-rag-light.svg?v=3" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/computer-vision-dark.svg?v=2">
-    <img alt="Computer Vision: OpenCV, YOLO, InsightFace, MediaPipe" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/computer-vision-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/backend-data-dark.svg?v=3">
+    <img alt="Backend &amp; Data: FastAPI, React, Streamlit, PostgreSQL, Redis, Supabase, Pandas" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/backend-data-light.svg?v=3" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/genai-dark.svg?v=2">
-    <img alt="Generative AI &amp; LLMs: Claude, OpenAI, Gemini, Cohere, Groq, Ollama, vLLM, HF, Prompting" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/genai-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cloud-mlops-dark.svg?v=3">
+    <img alt="Cloud &amp; MLOps: AWS, Docker, Kubernetes, Git, GitHub Actions, MLflow" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cloud-mlops-light.svg?v=3" width="100%">
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/data-engineering-dark.svg?v=2">
-    <img alt="Data Engineering &amp; Big Data: Snowflake, Spark, PySpark, Kafka" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/data-engineering-light.svg?v=2" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/agentic-dark.svg?v=2">
-    <img alt="Agentic AI &amp; Multi-Agent: LangChain, LangGraph, LlamaIndex, CrewAI, MCP, Pydantic, n8n, Flowise, LangSmith, Tool Calling, Strands Agents" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/agentic-light.svg?v=2" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/rag-dark.svg?v=2">
-    <img alt="RAG &amp; Vector Search: Qdrant, ChromaDB, Pinecone, FAISS, pgvector, Hybrid Search" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/rag-light.svg?v=2" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/data-science-dark.svg?v=2">
-    <img alt="Data Science &amp; Analytics: Pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly, Power BI, Excel, Jupyter" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/data-science-light.svg?v=2" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/databases-dark.svg?v=2">
-    <img alt="Databases: PostgreSQL, MySQL, MongoDB, SQLite, Supabase" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/databases-light.svg?v=2" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cloud-aws-dark.svg?v=2">
-    <img alt="Cloud (AWS): AWS, S3, EC2, Lambda, IAM, SageMaker, Bedrock, ECR, CloudWatch" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/cloud-aws-light.svg?v=2" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/backend-dark.svg?v=2">
-    <img alt="Backend &amp; APIs: FastAPI, Flask, Streamlit, React, Vite, Celery, Redis, RabbitMQ, WebSockets, SSE, Nginx, REST APIs" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/backend-light.svg?v=2" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/mlops-devops-dark.svg?v=2">
-    <img alt="MLOps &amp; DevOps: Docker, Docker Compose, Kubernetes, Terraform, Git, GitHub, GitHub Actions, MLflow, Prometheus, Grafana, Linux" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/mlops-devops-light.svg?v=2" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/also-familiar-dark.svg?v=2">
-    <img alt="Also Familiar With: Hadoop, Databricks, ONNX, RAGAS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/also-familiar-light.svg?v=2" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/soft-skills-dark.svg?v=2">
-    <img alt="Soft Skills: Leadership, Creativity, Problem Solving, Team Coordination, Adaptability" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/soft-skills-light.svg?v=2" width="100%">
-  </picture>
+  <a href="https://akash-aiml-engineer.vercel.app/#skills">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-more-dark.svg?v=1">
+      <img alt="See the complete stack on my portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-more-light.svg?v=1" width="100%">
+    </picture>
+  </a>
 </div>
+
+<p align="center">
+  <a href="https://akash-aiml-engineer.vercel.app/#skills">akash-aiml-engineer.vercel.app/#skills</a>
+</p>
 
 <details>
 <summary>Plain-text stack (accessibility)</summary>
 
-- **Languages:** Python, SQL, C, JavaScript, TypeScript, Bash
-- **CS Fundamentals:** DSA, OOP, Sys Design, DBMS, OS, Networks
-- **NLP &amp; Speech:** spaCy, NLTK, SBERT, Whisper, STT, TTS
-- **Machine Learning &amp; Deep Learning:** PyTorch, TensorFlow, Keras, Transformers, scikit-learn, XGBoost, SHAP, Optuna, CUDA, LoRA/PEFT
-- **Computer Vision:** OpenCV, YOLO, InsightFace, MediaPipe
-- **Generative AI &amp; LLMs:** Claude, OpenAI, Gemini, Cohere, Groq, Ollama, vLLM, HF, Prompting
-- **Data Engineering &amp; Big Data:** Snowflake, Spark, PySpark, Kafka
-- **Agentic AI &amp; Multi-Agent:** LangChain, LangGraph, LlamaIndex, CrewAI, MCP, Pydantic, n8n, Flowise, LangSmith, Tool Calling, Strands Agents
-- **RAG &amp; Vector Search:** Qdrant, ChromaDB, Pinecone, FAISS, pgvector, Hybrid Search
-- **Data Science &amp; Analytics:** Pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly, Power BI, Excel, Jupyter
-- **Databases:** PostgreSQL, MySQL, MongoDB, SQLite, Supabase
-- **Cloud (AWS):** AWS, S3, EC2, Lambda, IAM, SageMaker, Bedrock, ECR, CloudWatch
-- **Backend &amp; APIs:** FastAPI, Flask, Streamlit, React, Vite, Celery, Redis, RabbitMQ, WebSockets, SSE, Nginx, REST APIs
-- **MLOps &amp; DevOps:** Docker, Docker Compose, Kubernetes, Terraform, Git, GitHub, GitHub Actions, MLflow, Prometheus, Grafana, Linux
-- **Also Familiar With:** Hadoop, Databricks, ONNX, RAGAS
-- **Soft Skills:** Leadership, Creativity, Problem Solving, Team Coordination, Adaptability
+- **Languages:** Python, SQL, JavaScript, TypeScript, C
+- **Machine Learning &amp; Deep Learning:** PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, SHAP
+- **Computer Vision &amp; Speech:** OpenCV, YOLO, InsightFace, Whisper
+- **Generative AI &amp; LLMs:** Claude, OpenAI, Gemini, Groq, Ollama
+- **Agentic AI &amp; RAG:** LangChain, LangGraph, CrewAI, MCP, Qdrant, ChromaDB, FAISS
+- **Backend &amp; Data:** FastAPI, React, Streamlit, PostgreSQL, Redis, Supabase, Pandas
+- **Cloud &amp; MLOps:** AWS, Docker, Kubernetes, Git, GitHub Actions, MLflow
 
 </details>
 
