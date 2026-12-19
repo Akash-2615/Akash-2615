@@ -2,9 +2,12 @@
   <img alt="AKASH — AIML Engineer &amp; Researcher · Building intelligent systems that hold up in the real world." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/header-akash-v2.svg?v=6" width="100%" />
 </div>
 
-### 👋 Hi there!
-
-I'm an **AI/ML Engineer** building intelligent systems with machine learning, deep learning, generative AI and agentic AI. I work on real-world projects across **RAG, multi-agent systems, computer vision and predictive analytics**, and I'm currently exploring **scalable AI architectures, LLMs and autonomous AI agents**. Open to internships, research opportunities and collaborations that create meaningful real-world impact.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=1">
+    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=1" width="100%">
+  </picture>
+</p>
 
 <p align="left">
   <picture>

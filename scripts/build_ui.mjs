@@ -433,6 +433,78 @@ function buildLinkBlock(item, themeName) {
 // ---------------------------------------------------------------------------
 // Component C: About Headline (900x46) & Focus/Open-To (900x112)
 // ---------------------------------------------------------------------------
+function buildAboutCard(themeName) {
+  const th = DS[themeName];
+  const id = `ac-${themeName}`;
+  const W = 900;
+  const H = 192;
+  const hiW = Math.ceil(measureText(FONTS.inter600, 'Hi there!', 24));
+  const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
+    <clipPath id="${id}-hi-clip"><rect x="28" y="16" width="${hiW + 4}" height="36">
+      <animate attributeName="width" values="0;${hiW + 4};${hiW + 4};0" keyTimes="0;0.16;0.95;1" dur="9s" repeatCount="indefinite"/>
+    </rect></clipPath>`;
+
+  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, r: 16, cornerGlow: true, sweep: true });
+
+  const hiText = textToPath(FONTS.inter600, 'Hi there!', 24, 28, 42, { fill: th.textPrimary });
+  const hiGroup = `  <g clip-path="url(#${id}-hi-clip)">\n    ${hiText}\n  </g>`;
+
+  // Typing cursor tracking "Hi there!"
+  const cursorXEnd = 28 + hiW + 5;
+  const cursor = `  <rect x="${cursorXEnd}" y="21" width="2" height="23" rx="1" fill="${th.accent}">
+    <animate attributeName="x" values="28;${cursorXEnd};${cursorXEnd};28" keyTimes="0;0.16;0.95;1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="9s" repeatCount="indefinite"/>
+  </rect>`;
+
+  const tagPill = `  <rect x="780" y="22" width="92" height="22" rx="11" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>
+  ${textToPath(FONTS.mono500, 'ABOUT ME', 10, 826, 36.5, { anchor: 'middle', letterSpacing: 0.14, fill: th.textTertiary })}`;
+
+  const sep = `  <line x1="28" y1="58" x2="872" y2="58" stroke="${th.hairline}" stroke-width="1"/>`;
+
+  // Helper to render a line of mixed normal + bold spans using <tspan> for exact OS kerning
+  function renderMixedLine(spans, x, y) {
+    const inner = spans
+      .map(({ text, bold }) =>
+        bold
+          ? `<tspan font-weight="700" fill="${th.textPrimary}">${esc(text)}</tspan>`
+          : esc(text)
+      )
+      .join('');
+    return `  <text x="${x}" y="${y}" font-family="'Times New Roman',Times,Georgia,serif" font-size="14" font-weight="400" fill="${th.textSecondary}">${inner}</text>`;
+  }
+
+  const line1 = renderMixedLine([
+    { text: "I'm an ", bold: false },
+    { text: 'AI/ML Engineer', bold: true },
+    { text: ' building intelligent systems with machine learning, deep learning, generative AI and agentic AI.', bold: false },
+  ], 28, 84);
+
+  const line2 = renderMixedLine([
+    { text: 'I work on real-world projects across ', bold: false },
+    { text: 'RAG, multi-agent systems, computer vision and predictive analytics', bold: true },
+    { text: ", and I'm", bold: false },
+  ], 28, 110);
+
+  const line3 = renderMixedLine([
+    { text: 'currently exploring ', bold: false },
+    { text: 'scalable AI architectures, LLMs and autonomous AI agents', bold: true },
+    { text: '. Open to internships, research', bold: false },
+  ], 28, 136);
+
+  const line4 = renderMixedLine([
+    { text: 'opportunities and collaborations that create meaningful real-world impact.', bold: false },
+  ], 28, 162);
+
+  return wrapSvg({
+    width: W,
+    height: H,
+    title: 'Hi there! — About Me',
+    desc: "I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI.",
+    defs,
+    body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}`,
+  });
+}
+
 function buildAboutHeadline(themeName) {
   const th = DS[themeName];
   const path = textToPath(FONTS.inter600, 'Building intelligent systems that hold up in the real world.', 26, 0, 30, {
@@ -762,6 +834,7 @@ for (const theme of ['dark', 'light']) {
     write(`link-${lk.slug}-${theme}.svg`, buildLinkBlock(lk, theme));
   }
   if (!phase1Only) {
+    write(`about-card-${theme}.svg`, buildAboutCard(theme));
     write(`about-headline-${theme}.svg`, buildAboutHeadline(theme));
     write(`about-focus-${theme}.svg`, buildFocusRowSvg('FOCUS', CONFIG.focus, false, theme));
     write(`about-opento-${theme}.svg`, buildFocusRowSvg('OPEN TO', CONFIG.openTo, true, theme));
