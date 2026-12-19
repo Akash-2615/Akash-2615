@@ -9,25 +9,25 @@
 <p align="center">
   <a href="https://akash-aiml-engineer.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=1">
-      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=1" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=2">
+      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=2" width="100%">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/akash-s-778194275/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-linkedin-dark.svg?v=1"><img alt="LinkedIn: in/akash-s-778194275" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-linkedin-light.svg?v=1" width="32%"></picture></a> <a href="https://akash-2615.github.io/Akash-Resume/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-resume-dark.svg?v=1"><img alt="Résumé: View my CV" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-resume-light.svg?v=1" width="32%"></picture></a> <a href="mailto:akash2612005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-email-dark.svg?v=1"><img alt="Email: akash2612005@gmail.com" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-email-light.svg?v=1" width="32%"></picture></a>
+  <a href="https://www.linkedin.com/in/akash-s-778194275/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-linkedin-dark.svg?v=2"><img alt="LinkedIn: in/akash-s-778194275" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-linkedin-light.svg?v=2" width="32%"></picture></a> <a href="https://akash-2615.github.io/Akash-Resume/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-resume-dark.svg?v=2"><img alt="Résumé: View my CV" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-resume-light.svg?v=2" width="32%"></picture></a> <a href="mailto:akash2612005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-email-dark.svg?v=2"><img alt="Email: akash2612005@gmail.com" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-email-light.svg?v=2" width="32%"></picture></a>
 </p>
 
 <br/>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-about-dark.svg?v=1"><img alt="01 / ABOUT — About" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-about-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-about-dark.svg?v=2"><img alt="01 / ABOUT — About" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-about-light.svg?v=2" width="100%"></picture></h2>
 
 <!-- EDITABLE HEADLINE: Update in scripts/build_ui.mjs (buildAboutHeadline) if you want different copy -->
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-headline-dark.svg?v=1">
-    <img alt="Building intelligent systems that hold up in the real world." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-headline-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-headline-dark.svg?v=2">
+    <img alt="Building intelligent systems that hold up in the real world." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-headline-light.svg?v=2" width="100%">
   </picture>
 </p>
 
@@ -35,44 +35,44 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=1">
-    <img alt="Focus: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=2">
+    <img alt="Focus: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=2" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-opento-dark.svg?v=1">
-    <img alt="Open to: Internships, Research, Collaborations" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-opento-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-opento-dark.svg?v=2">
+    <img alt="Open to: Internships, Research, Collaborations" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-opento-light.svg?v=2" width="100%">
   </picture>
 </p>
 
 <!-- VERIFY: Caterpillar Inc. start date in Experience is Jan 2027 (future relative to Dec 2026); confirm if NOW strip should reflect current or upcoming status -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/now-strip-dark.svg?v=1">
-    <img alt="NOW: Student &amp; Graduate Intern at Caterpillar Inc., Bengaluru" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/now-strip-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/now-strip-dark.svg?v=2">
+    <img alt="NOW: Student &amp; Graduate Intern at Caterpillar Inc., Bengaluru" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/now-strip-light.svg?v=2" width="100%">
   </picture>
 </p>
 
 <br/>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-glance-dark.svg?v=1"><img alt="02 / AT A GLANCE — At a glance" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-glance-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-glance-dark.svg?v=2"><img alt="02 / AT A GLANCE — At a glance" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-glance-light.svg?v=2" width="100%"></picture></h2>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-dark.svg?v=1">
-    <img alt="At a glance: 18 Projects, 4 Research Papers, 21 Case Studies, 2 Literature Reviews, 4 Internship Orgs, 3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-dark.svg?v=2">
+    <img alt="At a glance: 18 Projects, 4 Research Papers, 21 Case Studies, 2 Literature Reviews, 4 Internship Orgs, 3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-light.svg?v=2" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=1">
-    <img alt="" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=2">
+    <img alt="" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=2" width="100%">
   </picture>
 </p>
 
 <div align="center">
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-expertise-dark.svg?v=1"><img alt="03 / CORE EXPERTISE — Core expertise" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-expertise-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-expertise-dark.svg?v=2"><img alt="03 / CORE EXPERTISE — Core expertise" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-expertise-light.svg?v=2" width="100%"></picture></h2>
 
 <table>
   <tr>
@@ -119,9 +119,9 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=1"><img alt="" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=1" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=2"><img alt="" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=2" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-arsenal-dark.svg?v=1"><img alt="04 / TECH ARSENAL — Tech arsenal" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-arsenal-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-arsenal-dark.svg?v=2"><img alt="04 / TECH ARSENAL — Tech arsenal" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-arsenal-light.svg?v=2" width="100%"></picture></h2>
 
 <div align="center">
   <picture>
@@ -222,9 +222,9 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=1"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=1" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=2"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=2" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-projects-dark.svg?v=1"><img alt="05 / FLAGSHIP PROJECTS — Flagship projects" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-projects-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-projects-dark.svg?v=2"><img alt="05 / FLAGSHIP PROJECTS — Flagship projects" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-projects-light.svg?v=2" width="100%"></picture></h2>
 
 <table>
   <tr>
@@ -463,9 +463,9 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=1"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=1" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=2"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=2" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-research-dark.svg?v=1"><img alt="06 / RESEARCH &amp; PUBLICATIONS — Research &amp; publications" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-research-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-research-dark.svg?v=2"><img alt="06 / RESEARCH &amp; PUBLICATIONS — Research &amp; publications" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-research-light.svg?v=2" width="100%"></picture></h2>
 
 <table>
   <tr>
@@ -497,9 +497,9 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=1"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=1" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=2"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=2" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-experience-dark.svg?v=1"><img alt="07 / EXPERIENCE — Experience timeline" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-experience-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-experience-dark.svg?v=2"><img alt="07 / EXPERIENCE — Experience timeline" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-experience-light.svg?v=2" width="100%"></picture></h2>
 
 <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/timeline.svg?v=1" alt="Experience timeline: Caterpillar Inc., NETIX.AI, Plasmid Innovation Ltd., Novitech R&amp;D Private Limited" width="100%" />
 
@@ -543,9 +543,9 @@ Three industry-focused internships across Machine Learning, Artificial Intellige
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=1"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=1" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=2"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=2" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-achievements-dark.svg?v=1"><img alt="08 / ACHIEVEMENTS — Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-achievements-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-achievements-dark.svg?v=2"><img alt="08 / ACHIEVEMENTS — Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-achievements-light.svg?v=2" width="100%"></picture></h2>
 
 <table>
   <tr>
@@ -582,9 +582,9 @@ Three industry-focused internships across Machine Learning, Artificial Intellige
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=1"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=1" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=2"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=2" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-dark.svg?v=1"><img alt="09 / EDUCATION — Education" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-dark.svg?v=2"><img alt="09 / EDUCATION — Education" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-light.svg?v=2" width="100%"></picture></h2>
 
 <table>
   <tr>
@@ -597,9 +597,9 @@ Three industry-focused internships across Machine Learning, Artificial Intellige
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=1"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=1" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=2"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=2" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-telemetry-dark.svg?v=1"><img alt="10 / TELEMETRY — GitHub telemetry" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-telemetry-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-telemetry-dark.svg?v=2"><img alt="10 / TELEMETRY — GitHub telemetry" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-telemetry-light.svg?v=2" width="100%"></picture></h2>
 
 <!-- Self-hosting tip: Public github-readme-stats.vercel.app can hit rate limits. If any stats card fails to load, fork anuraghazra/github-readme-stats, deploy to Vercel with a personal access token (PAT_1), and replace github-readme-stats.vercel.app with your Vercel URL. -->
 
@@ -632,7 +632,7 @@ Three industry-focused internships across Machine Learning, Artificial Intellige
 
 <div align="center">
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-connect-dark.svg?v=1"><img alt="11 / CONNECT — Connect &amp; contact" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-connect-light.svg?v=1" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-connect-dark.svg?v=2"><img alt="11 / CONNECT — Connect &amp; contact" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-connect-light.svg?v=2" width="100%"></picture></h2>
 
 <br/>
 

@@ -106,6 +106,20 @@ function measureText(font, text, size, { letterSpacing = 0, kerning = true } = {
 
 function textToPath(font, text, size, x, y, opts = {}) {
   const { anchor = 'start', letterSpacing = 0, kerning = true, fill = '#e6edf3', opacity = null } = opts;
+  // For small UI text (<= 14px), native <text> gives razor-sharp OS sub-pixel hinting
+  // instead of jagged/heavy unhinted vector outlines.
+  if (size <= 14) {
+    const isMono = font === FONTS.mono500;
+    const ff = isMono
+      ? "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace"
+      : "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
+    const fw = font === FONTS.inter600 ? 600 : font === FONTS.inter400 ? 400 : 500;
+    const lsAttr = letterSpacing ? ` letter-spacing="${letterSpacing}em"` : '';
+    const ancAttr = anchor !== 'start' ? ` text-anchor="${anchor}"` : '';
+    const opAttr = opacity !== null ? ` opacity="${opacity}"` : '';
+    return `<text x="${x}" y="${y}" font-family="${ff}" font-size="${size}" font-weight="${fw}" fill="${fill}"${ancAttr}${lsAttr}${opAttr}>${esc(text)}</text>`;
+  }
+
   const totalW = measureText(font, text, size, { letterSpacing, kerning });
   let startX = x;
   if (anchor === 'middle') startX = x - totalW / 2;
@@ -115,7 +129,7 @@ function textToPath(font, text, size, x, y, opts = {}) {
     kerning,
     letterSpacing: letterSpacing || 0,
   });
-  const d = p.toPathData(0);
+  const d = p.toPathData(2);
   if (!d) return '';
   const opAttr = opacity !== null ? ` opacity="${opacity}"` : '';
   return `<path d="${d}" fill="${fill}"${opAttr}/>`;
