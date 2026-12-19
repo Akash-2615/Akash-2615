@@ -47,6 +47,40 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-projects-dark.svg?v=1">
+    <img alt="30+ AIML Projects — AI, RAG &amp; Agentic systems" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-projects-light.svg?v=1" width="24%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-papers-dark.svg?v=1">
+    <img alt="4 Research Papers — Springer &amp; IEEE tracks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-papers-light.svg?v=1" width="24%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-cases-dark.svg?v=1">
+    <img alt="20+ Case Studies — Applied ML deep-dives" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-cases-light.svg?v=1" width="24%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-reviews-dark.svg?v=1">
+    <img alt="2 Literature Reviews — Surveys &amp; benchmarks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-reviews-light.svg?v=1" width="24%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-internships-dark.svg?v=1">
+    <img alt="4 Industry Internships — Caterpillar · NETIX · Plasmid" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-internships-light.svg?v=1" width="24%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-dark.svg?v=1">
+    <img alt="20+ Certifications — AI, Cloud &amp; MLOps" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-light.svg?v=1" width="24%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-dark.svg?v=1">
+    <img alt="3 Achievements — Hackathons &amp; honors" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-light.svg?v=1" width="24%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=5">
     <img alt="" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=5" width="100%">
   </picture>

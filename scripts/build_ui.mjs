@@ -142,13 +142,13 @@ export const CONFIG = {
     { slug: 'email', title: 'Email', sub: 'akash2612005@gmail.com', icon: 'lu:mail', delay: 1.6 },
   ],
   metrics: [
-    { value: '30+', label: 'AIML Projects', steps: ['0', '6', '12', '18', '24', '30+'] },
-    { value: '4', label: 'Research Papers', steps: ['0', '1', '2', '3', '4'] },
-    { value: '20+', label: 'Case Studies', steps: ['0', '4', '8', '12', '16', '20+'] },
-    { value: '2', label: 'Literature Reviews', steps: ['0', '1', '2'] },
-    { value: '4', label: 'Industry Internships', steps: ['0', '1', '2', '3', '4'] },
-    { value: '20+', label: 'Certifications', steps: ['0', '4', '8', '12', '16', '20+'] },
-    { value: '3', label: 'Achievements', steps: ['0', '1', '2', '3'] },
+    { slug: 'projects', value: '30+', label: 'AIML Projects', sub: 'AI, RAG & Agentic systems', icon: 'lu:cpu', steps: ['0', '6', '12', '18', '24', '30+'] },
+    { slug: 'papers', value: '4', label: 'Research Papers', sub: 'Springer & IEEE tracks', icon: 'lu:file-text', steps: ['0', '1', '2', '3', '4'] },
+    { slug: 'cases', value: '20+', label: 'Case Studies', sub: 'Applied ML deep-dives', icon: 'lu:book-open', steps: ['0', '4', '8', '12', '16', '20+'] },
+    { slug: 'reviews', value: '2', label: 'Literature Reviews', sub: 'Surveys & benchmarks', icon: 'lu:search', steps: ['0', '1', '2'] },
+    { slug: 'internships', value: '4', label: 'Industry Internships', sub: 'Caterpillar · NETIX · Plasmid', icon: 'lu:briefcase', steps: ['0', '1', '2', '3', '4'] },
+    { slug: 'certs', value: '20+', label: 'Certifications', sub: 'AI, Cloud & MLOps', icon: 'lu:award', steps: ['0', '4', '8', '12', '16', '20+'] },
+    { slug: 'achievements', value: '3', label: 'Achievements', sub: 'Hackathons & honors', icon: 'lu:trophy', steps: ['0', '1', '2', '3'] },
   ],
   focus: [
     'Machine Learning',
@@ -597,6 +597,67 @@ function buildGlance(themeName) {
   });
 }
 
+function buildGlanceSubPanel(m, idx, themeName) {
+  const th = DS[themeName];
+  const id = `gs-${m.slug}-${themeName}`;
+  const defs = cardDefs(id, th, { sweep: false });
+  // 220x118 with 4px transparent margin -> card is 212x110
+  const surf = cardSurface({ id, x: 4.5, y: 4.5, w: 211, h: 109, th, r: 14, sweep: false });
+
+  // Icon well (top-right)
+  const well = `  <rect x="168" y="18" width="32" height="32" rx="8" fill="${th.wellBg}" stroke="${th.wellBorder}" stroke-width="1"/>`;
+  const icon = renderGlyph(m.icon, 18, 175, 25, th.accent, id);
+
+  // Count-up number (top-left)
+  const durSec = 10;
+  const startSec = idx * 0.16;
+  const stepSec = 0.22;
+  const steps = m.steps || [m.value];
+  const cssParts = [];
+  const stepGroups = steps
+    .map((val, sIdx) => {
+      const isLast = sIdx === steps.length - 1;
+      const animName = `${id}-s${sIdx}`;
+      const startPct = (((startSec + sIdx * stepSec) / durSec) * 100).toFixed(2);
+      const endPct = (((startSec + (sIdx + 1) * stepSec) / durSec) * 100).toFixed(2);
+      if (isLast) {
+        cssParts.push(
+          `    @keyframes ${animName} { 0% { opacity: 0; } ${startPct}% { opacity: 1; } 98% { opacity: 1; } 100% { opacity: 0; } }`,
+          `    .${animName} { animation: ${animName} ${durSec}s step-end infinite; }`
+        );
+      } else if (sIdx === 0) {
+        cssParts.push(
+          `    @keyframes ${animName} { 0% { opacity: 1; } ${endPct}% { opacity: 0; } 100% { opacity: 0; } }`,
+          `    .${animName} { animation: ${animName} ${durSec}s step-end infinite; }`
+        );
+      } else {
+        cssParts.push(
+          `    @keyframes ${animName} { 0% { opacity: 0; } ${startPct}% { opacity: 1; } ${endPct}% { opacity: 0; } 100% { opacity: 0; } }`,
+          `    .${animName} { animation: ${animName} ${durSec}s step-end infinite; }`
+        );
+      }
+      const numPath = textToPath(FONTS.inter600, val, 30, 20, 44, { fill: th.textPrimary });
+      return `  <g class="${animName}" opacity="${isLast ? '1' : '0'}">${numPath}</g>`;
+    })
+    .join('\n');
+
+  const title = textToPath(FONTS.inter600, m.label, 14, 20, 69, { fill: th.textPrimary });
+  const sub = textToPath(FONTS.inter400, m.sub, 10.5, 20, 87, { fill: th.textSecondary });
+  const bar = `  <rect x="20" y="98" width="24" height="2" rx="1" fill="${th.accent}" opacity="0.55">
+    <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="${(idx * 0.4).toFixed(1)}s" repeatCount="indefinite"/>
+  </rect>`;
+
+  return wrapSvg({
+    width: 220,
+    height: 118,
+    title: `${m.value} ${m.label}`,
+    desc: `${m.value} ${m.label} — ${m.sub}`,
+    defs,
+    extraCss: cssParts.join('\n'),
+    body: `${surf}\n${well}\n  ${icon}\n${stepGroups}\n  ${title}\n  ${sub}\n${bar}`,
+  });
+}
+
 // ---------------------------------------------------------------------------
 // Component F: Section Headings (900x84) & Divider (900x16)
 // ---------------------------------------------------------------------------
@@ -680,6 +741,9 @@ for (const theme of ['dark', 'light']) {
     write(`about-opento-${theme}.svg`, buildFocusRowSvg('OPEN TO', CONFIG.openTo, true, theme));
     write(`now-strip-${theme}.svg`, buildNowStrip(theme));
     write(`glance-${theme}.svg`, buildGlance(theme));
+    CONFIG.metrics.forEach((m, idx) => {
+      write(`glance-sub-${m.slug}-${theme}.svg`, buildGlanceSubPanel(m, idx, theme));
+    });
     write(`divider-${theme}.svg`, buildDivider(theme));
     for (const h of CONFIG.headings) {
       write(`h-${h.slug}-${theme}.svg`, buildHeading(h, theme));
