@@ -281,40 +281,29 @@ function renderGlyph(spec, size, x, y, color, prefix) {
   return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
 }
 
-function glowingBorderWave(W, H, rx, th, dur = 4.5) {
-  const perim = Math.round(2 * (W - 4 + (H - 4)) - 8 * rx + 2 * Math.PI * rx);
-  const dash1 = Math.round(perim * 0.16);
-  const gap1 = perim - dash1;
-  const dash2 = Math.round(perim * 0.10);
-  const gap2 = perim - dash2;
-  const dash3 = Math.round(perim * 0.05);
-  const gap3 = perim - dash3;
-  const coreColor = th === DS.dark ? '#ffffff' : th.accent;
-  return `  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="5" stroke-opacity="0.28" stroke-dasharray="${dash1} ${gap1}" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-${perim}" dur="${dur}s" repeatCount="indefinite"/>
+function glowingBorderWave(W, H, rx, th, dur = 3.6) {
+  return `  <rect x="1.5" y="1.5" width="${W - 3}" height="${H - 3}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="4" stroke-opacity="0.18">
+    <animate attributeName="stroke-opacity" values="0.06;0.38;0.06" dur="${dur}s" repeatCount="indefinite"/>
   </rect>
-  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="2.4" stroke-opacity="0.78" stroke-dasharray="${dash2} ${gap2}" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-${perim}" dur="${dur}s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${rx}" fill="none" stroke="${coreColor}" stroke-width="1.2" stroke-opacity="0.88" stroke-dasharray="${dash3} ${gap3}" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="0;-${perim}" dur="${dur}s" repeatCount="indefinite"/>
+  <rect x="1.5" y="1.5" width="${W - 3}" height="${H - 3}" rx="${rx}" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.22;0.88;0.22" dur="${dur}s" repeatCount="indefinite"/>
   </rect>`;
 }
 
 // ---------------------------------------------------------------------------
-// Component A: Portfolio Card (900x228)
+// Component A: Portfolio Card (900x194)
 // ---------------------------------------------------------------------------
 function buildPortfolioCard(themeName) {
   const th = DS[themeName];
   const id = `pf-${themeName}`;
   const W = 900;
-  const H = 228;
+  const H = 194;
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
   const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, cornerGlow: true, sweep: true });
 
   // Live AI/graph neural message-passing constellation on right-of-center
   const nodes = [
-    [520, 34], [568, 58], [542, 102], [608, 38], [634, 82], [590, 114], [672, 50],
+    [520, 26], [568, 48], [542, 86], [608, 30], [634, 68], [590, 94], [672, 42],
   ];
   const edges = [
     [0, 1], [1, 2], [0, 3], [1, 3], [1, 4], [2, 5], [4, 5], [3, 6], [4, 6],
@@ -361,66 +350,66 @@ function buildPortfolioCard(themeName) {
   </g>`;
 
   // Left block: PORTFOLIO eyebrow + LIVE pill
-  const eyebrow = textToPath(FONTS.mono500, 'PORTFOLIO', 10.5, 32, 37, {
+  const eyebrow = textToPath(FONTS.mono500, 'PORTFOLIO', 10.5, 32, 31, {
     letterSpacing: 0.16,
     fill: th.textTertiary,
   });
-  const liveText = textToPath(FONTS.mono500, 'LIVE', 9.5, 134, 36.5, {
+  const liveText = textToPath(FONTS.mono500, 'LIVE', 9.5, 134, 30.5, {
     letterSpacing: 0.14,
     fill: th.green,
   });
-  const livePill = `  <rect x="114" y="23" width="58" height="20" rx="10" fill="${th.green}" fill-opacity="0.10" stroke="${th.green}" stroke-opacity="0.30" stroke-width="1"/>
-  <circle cx="125" cy="33" r="3" fill="${th.green}"/>
-  <circle cx="125" cy="33" r="3" fill="none" stroke="${th.green}" stroke-width="1.2">
+  const livePill = `  <rect x="114" y="17" width="58" height="20" rx="10" fill="${th.green}" fill-opacity="0.10" stroke="${th.green}" stroke-opacity="0.30" stroke-width="1"/>
+  <circle cx="125" cy="27" r="3" fill="${th.green}"/>
+  <circle cx="125" cy="27" r="3" fill="none" stroke="${th.green}" stroke-width="1.2">
     <animate attributeName="r" values="3;7;3" dur="3s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;0;0.7" dur="3s" repeatCount="indefinite"/>
   </circle>
   ${liveText}`;
 
-  const headline = textToPath(FONTS.inter600, 'Explore my AI/ML projects & experience', 26, 32, 78, {
+  const headline = textToPath(FONTS.inter600, 'Explore my AI/ML projects & experience', 25, 32, 66, {
     fill: th.textPrimary,
   });
-  const urlLine = textToPath(FONTS.mono500, 'akash-aiml-engineer.vercel.app', 11.5, 32, 108, {
+  const urlLine = textToPath(FONTS.mono500, 'akash-aiml-engineer.vercel.app', 11, 32, 91, {
     letterSpacing: 0.04,
     fill: th.textTertiary,
   });
 
   // Right block: pill CTA button
   const btnX = 708;
-  const btnY = 48;
+  const btnY = 36;
   const btnW = 160;
-  const btnH = 42;
-  const btnText = textToPath(FONTS.inter500, 'Visit website', 14, btnX + 22, btnY + 26, {
+  const btnH = 38;
+  const btnText = textToPath(FONTS.inter500, 'Visit website', 13.5, btnX + 22, btnY + 23.5, {
     fill: th.accent,
   });
   const btnArrow = `<g>
     <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
-    <path d="M${btnX + 124} ${btnY + 21}h14m-5-5 5 5-5 5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M${btnX + 124} ${btnY + 19}h14m-5-5 5 5-5 5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>`;
-  const cta = `  <rect x="${btnX}" y="${btnY}" width="${btnW}" height="${btnH}" rx="21" fill="none" stroke="${th.accent}" stroke-opacity="0.75" stroke-width="1"/>
+  const cta = `  <rect x="${btnX}" y="${btnY}" width="${btnW}" height="${btnH}" rx="19" fill="none" stroke="${th.accent}" stroke-opacity="0.75" stroke-width="1"/>
   ${btnText}
   ${btnArrow}`;
 
   // Bottom row inside Portfolio card: LinkedIn | Résumé | Email | Credly (compact 4-card row)
-  const sep = `  <line x1="32" y1="130" x2="868" y2="130" stroke="${th.hairline}" stroke-width="1"/>`;
+  const sep = `  <line x1="32" y1="108" x2="868" y2="108" stroke="${th.hairline}" stroke-width="1"/>`;
   const subW = 200;
-  const subH = 66;
+  const subH = 58;
   const subGap = 12;
   const startX = 32;
-  const subY = 144;
+  const subY = 120;
 
   const linkCards = CONFIG.links
     .map((lk, idx) => {
       const lx = startX + idx * (subW + subGap);
       const lid = `${id}-${lk.slug}`;
-      const box = `  <rect x="${lx + 0.5}" y="${subY + 0.5}" width="${subW - 1}" height="${subH - 1}" rx="12" fill="${th.surfTop}" fill-opacity="0.82" stroke="url(#${id}-bdr)" stroke-width="1"/>
-  <line x1="${lx + 12}" y1="${subY + 1.5}" x2="${lx + subW - 12}" y2="${subY + 1.5}" stroke="${th.topHighlight}" stroke-width="1"/>`;
-      const well = `  <rect x="${lx + 12}" y="${subY + 17}" width="32" height="32" rx="8" fill="${lk.brandColor}" fill-opacity="0.14" stroke="${lk.brandColor}" stroke-opacity="0.35" stroke-width="1"/>`;
-      const glyph = renderGlyph(lk.icon, 16, lx + 20, subY + 25, lk.brandColor, lid);
-      const title = textToPath(FONTS.inter600, lk.title, 14.5, lx + 54, subY + 31, { fill: th.textPrimary });
-      const sub = textToPath(FONTS.inter400, lk.sub, 9.8, lx + 54, subY + 47, { fill: th.textSecondary });
-      const ax = lx + subW - 18;
-      const ay = subY + 11;
+      const box = `  <rect x="${lx + 0.5}" y="${subY + 0.5}" width="${subW - 1}" height="${subH - 1}" rx="11" fill="${th.surfTop}" fill-opacity="0.82" stroke="url(#${id}-bdr)" stroke-width="1"/>
+  <line x1="${lx + 11}" y1="${subY + 1.5}" x2="${lx + subW - 11}" y2="${subY + 1.5}" stroke="${th.topHighlight}" stroke-width="1"/>`;
+      const well = `  <rect x="${lx + 12}" y="${subY + 14}" width="30" height="30" rx="8" fill="${lk.brandColor}" fill-opacity="0.14" stroke="${lk.brandColor}" stroke-opacity="0.35" stroke-width="1"/>`;
+      const glyph = renderGlyph(lk.icon, 15, lx + 19.5, subY + 21.5, lk.brandColor, lid);
+      const title = textToPath(FONTS.inter600, lk.title, 14, lx + 52, subY + 27, { fill: th.textPrimary });
+      const sub = textToPath(FONTS.inter400, lk.sub, 9.5, lx + 52, subY + 42, { fill: th.textSecondary });
+      const ax = lx + subW - 17;
+      const ay = subY + 10;
       const arrow = `<g>
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="${lk.delay}s" repeatCount="indefinite"/>
     <path d="M${ax} ${ay + 6}L${ax + 6} ${ay}m-4.5 0H${ax + 6}v4.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
