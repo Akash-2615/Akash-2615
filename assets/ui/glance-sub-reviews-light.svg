@@ -20,11 +20,6 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
-    @keyframes borderPulse {
-      0%, 100% { opacity: 0.12; }
-      50% { opacity: 1; }
-    }
-    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
     @keyframes gs-reviews-light-s0 { 0% { opacity: 1; } 7.00% { opacity: 0; } 100% { opacity: 0; } }
     .gs-reviews-light-s0 { animation: gs-reviews-light-s0 10s step-end infinite; }
     @keyframes gs-reviews-light-s1 { 0% { opacity: 0; } 7.00% { opacity: 1; } 9.20% { opacity: 0; } 100% { opacity: 0; } }

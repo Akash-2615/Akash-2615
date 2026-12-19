@@ -20,11 +20,6 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
-    @keyframes borderPulse {
-      0%, 100% { opacity: 0.12; }
-      50% { opacity: 1; }
-    }
-    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -52,12 +47,6 @@
   <rect x="0.5" y="0.5" width="899" height="193" rx="16" fill="url(#pf-light-surf)" stroke="url(#pf-light-bdr)" stroke-width="1"/>
   <rect x="0.5" y="0.5" width="899" height="193" rx="16" fill="url(#pf-light-glow)"/>
   <line x1="16.5" y1="1.5" x2="883.5" y2="1.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
-  <clipPath id="pf-light-clip"><rect x="1.5" y="0.5" width="897" height="3" rx="1"/></clipPath>
-  <g clip-path="url(#pf-light-clip)">
-    <rect x="-179.5" y="1" width="180" height="1.5" fill="url(#pf-light-swp)">
-      <animateTransform attributeName="transform" type="translate" values="0 0;1079 0;1079 0" keyTimes="0;0.25;1" dur="8s" repeatCount="indefinite"/>
-    </rect>
-  </g>
   <g>
     <line x1="520" y1="26" x2="568" y2="48" stroke="#0969da" stroke-opacity="0.18" stroke-width="1"/>
     <line x1="568" y1="48" x2="542" y2="86" stroke="#0969da" stroke-opacity="0.18" stroke-width="1"/>

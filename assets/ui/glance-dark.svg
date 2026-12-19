@@ -20,11 +20,6 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
-    @keyframes borderPulse {
-      0%, 100% { opacity: 0.12; }
-      50% { opacity: 1; }
-    }
-    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
     @keyframes gl-dark-c0-s0 { 0% { opacity: 1; } 2.40% { opacity: 0; } 100% { opacity: 0; } }
     .gl-dark-c0-s0 { animation: gl-dark-c0-s0 10s step-end infinite; }
     @keyframes gl-dark-c0-s1 { 0% { opacity: 0; } 2.40% { opacity: 1; } 4.80% { opacity: 0; } 100% { opacity: 0; } }
@@ -101,12 +96,6 @@
   <rect x="0.5" y="0.5" width="899" height="329" rx="16" fill="url(#gl-dark-surf)" stroke="url(#gl-dark-bdr)" stroke-width="1"/>
   <rect x="0.5" y="0.5" width="899" height="329" rx="16" fill="url(#gl-dark-glow)"/>
   <line x1="16.5" y1="1.5" x2="883.5" y2="1.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
-  <clipPath id="gl-dark-clip"><rect x="1.5" y="0.5" width="897" height="3" rx="1"/></clipPath>
-  <g clip-path="url(#gl-dark-clip)">
-    <rect x="-179.5" y="1" width="180" height="1.5" fill="url(#gl-dark-swp)">
-      <animateTransform attributeName="transform" type="translate" values="0 0;1079 0;1079 0" keyTimes="0;0.25;1" dur="8s" repeatCount="indefinite"/>
-    </rect>
-  </g>
   <g clip-path="url(#gl-dark-outer-clip)">
     <path d="M-120 268 Q 120 233 360 268 T 840 268 T 1320 268" fill="none" stroke="#58b6ff" stroke-width="1.5" stroke-opacity="0.12">
       <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>

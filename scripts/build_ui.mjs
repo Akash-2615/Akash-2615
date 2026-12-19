@@ -206,12 +206,7 @@ function wrapSvg({ width, height, title, desc, defs = '', extraCss = '', body })
       86.67% { filter: hue-rotate(312deg); }
       93.33% { filter: hue-rotate(336deg); }
     }
-    .accent-cycle { animation: cycle15 24s linear infinite; }
-    @keyframes borderPulse {
-      0%, 100% { opacity: 0.12; }
-      50% { opacity: 1; }
-    }
-    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }${extraCss ? `\n${extraCss}` : ''}
+    .accent-cycle { animation: cycle15 24s linear infinite; }${extraCss ? `\n${extraCss}` : ''}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -252,22 +247,13 @@ function cardDefs(id, th, { cornerGlow = false, sweep = false } = {}) {
   return d;
 }
 
-function cardSurface({ id, x, y, w, h, rx = DS.radius.card, th, cornerGlow = false, sweep = false }) {
-  const clipId = `${id}-clip`;
+function cardSurface({ id, x, y, w, h, rx = DS.radius.card, th, cornerGlow = false }) {
   let out = `  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`;
   if (cornerGlow) {
     out += `\n  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="url(#${id}-glow)"/>`;
   }
   // Inner top highlight (1px line inside top edge)
   out += `\n  <line x1="${x + rx}" y1="${y + 1}" x2="${x + w - rx}" y2="${y + 1}" stroke="${th.topHighlight}" stroke-width="1"/>`;
-  if (sweep) {
-    out += `\n  <clipPath id="${clipId}"><rect x="${x + 1}" y="${y}" width="${w - 2}" height="3" rx="1"/></clipPath>
-  <g clip-path="url(#${clipId})">
-    <rect x="${x - 180}" y="${y + 0.5}" width="180" height="1.5" fill="url(#${id}-swp)">
-      <animateTransform attributeName="transform" type="translate" values="0 0;${w + 180} 0;${w + 180} 0" keyTimes="0;0.25;1" dur="8s" repeatCount="indefinite"/>
-    </rect>
-  </g>`;
-  }
   return out;
 }
 
