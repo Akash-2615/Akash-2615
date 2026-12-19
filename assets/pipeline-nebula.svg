@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56" role="img" aria-label="Pipeline: Gmail + Pub/Sub to Prisma Sync to Tool-Calling LLM to Draft/Search to Human Confirm to Send">
+  <style>
+    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; }
+    .flow { animation: march 2.2s linear infinite; }
+    @keyframes march { to { stroke-dashoffset: -16; } }
+    @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+  </style>
+  <rect x="12" y="12" width="149" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="86.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Gmail + Pub/Sub</text>
+  <line class="flow" x1="163" y1="28" x2="177" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="179" y="12" width="109" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="233.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Prisma Sync</text>
+  <line class="flow" x1="290" y1="28" x2="304" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="306" y="12" width="159" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="385.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Tool-Calling LLM</text>
+  <line class="flow" x1="467" y1="28" x2="481" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="483" y="12" width="119" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="542.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Draft/Search</text>
+  <line class="flow" x1="604" y1="28" x2="618" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="620" y="12" width="129" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="684.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Human Confirm</text>
+  <line class="flow" x1="751" y1="28" x2="765" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="767" y="12" width="61" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="797.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Send</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56" role="img" aria-label="Pipeline: Prompt to Thought DAG to Score &amp; Prune to Multi-Parent Merge to SSE to React Flow">
+  <style>
+    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; }
+    .flow { animation: march 2.2s linear infinite; }
+    @keyframes march { to { stroke-dashoffset: -16; } }
+    @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+  </style>
+  <rect x="12" y="12" width="68" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="46.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Prompt</text>
+  <line class="flow" x1="82" y1="28" x2="96" y2="28" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="98" y="12" width="124" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="160.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Thought DAG</text>
+  <line class="flow" x1="224" y1="28" x2="238" y2="28" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="240" y="12" width="147" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="313.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Score &amp; Prune</text>
+  <line class="flow" x1="389" y1="28" x2="403" y2="28" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="405" y="12" width="204" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="507.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Multi-Parent Merge</text>
+  <line class="flow" x1="611" y1="28" x2="625" y2="28" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="627" y="12" width="68" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="661.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">SSE</text>
+  <line class="flow" x1="697" y1="28" x2="711" y2="28" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="713" y="12" width="115" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="770.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">React Flow</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="40" viewBox="0 0 900 40" role="img" aria-label="Thanks for visiting  ·  Let&#x27;s build something intelligent">
+  <style>
+    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; font-size: 13.5px; font-weight: 600; }
+    @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+  </style>
+  <defs>
+    <linearGradient id="footShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b949e"/>
+      <stop offset="45%" stop-color="#4fc3f7">
+        <animate attributeName="offset" values="0.1;0.8;0.1" dur="4.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#e6edf3">
+        <animate attributeName="offset" values="0.2;0.9;0.2" dur="4.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#8b949e"/>
+    </linearGradient>
+  </defs>
+  <text x="450" y="25" text-anchor="middle" fill="url(#footShimmer)">Thanks for visiting  ·  Let&#x27;s build something intelligent</text>
+</svg>

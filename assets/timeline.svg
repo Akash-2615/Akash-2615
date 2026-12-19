@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="268" viewBox="0 0 900 268" role="img" aria-label="Experience timeline: Caterpillar, NETIX.AI, Plasmid, Novitech">
+  <style>
+    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; }
+    .stem { stroke-dasharray: 200; stroke-dashoffset: 200; animation: draw 1.6s ease-out forwards; }
+    .node { opacity: 0; animation: pop 0.6s ease-out forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes pop { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: translateX(0); } }
+    @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+    @media (prefers-reduced-motion: reduce) { .stem { stroke-dashoffset: 0 !important; } .node { opacity: 1 !important; transform: none !important; } }
+  </style>
+  <rect x="1" y="1" width="898" height="266" rx="12" fill="#0d1117" stroke="#1f2a3a" stroke-width="1.2"/>
+  <line class="stem" x1="48" y1="40" x2="48" y2="226" stroke="#4fc3f7" stroke-width="2" stroke-opacity="0.6"/>
+  <g class="node" style="animation-delay:0.00s">
+    <circle cx="48" cy="40" r="10" fill="#10b981" fill-opacity="0.18"/>
+    <circle cx="48" cy="40" r="5" fill="#10b981"/>
+    <rect x="78" y="18" width="798" height="46" rx="8" fill="#111827" stroke="#1f2a3a" stroke-width="1"/>
+    <text x="96" y="38" font-size="13" font-weight="700" fill="#e6edf3">CATERPILLAR INC.</text>
+    <text x="96" y="55" font-size="11.5" fill="#8b949e">Student &amp; Graduate Intern</text>
+    <text x="858" y="38" text-anchor="end" font-size="11.5" fill="#10b981">Jan 2027 – Present</text>
+    <text x="858" y="55" text-anchor="end" font-size="11" fill="#8b949e">Bengaluru, India</text>
+  </g>
+  <g class="node" style="animation-delay:0.25s">
+    <circle cx="48" cy="102" r="10" fill="#4fc3f7" fill-opacity="0.18"/>
+    <circle cx="48" cy="102" r="5" fill="#4fc3f7"/>
+    <rect x="78" y="80" width="798" height="46" rx="8" fill="#111827" stroke="#1f2a3a" stroke-width="1"/>
+    <text x="96" y="100" font-size="13" font-weight="700" fill="#e6edf3">NETIX.AI</text>
+    <text x="96" y="117" font-size="11.5" fill="#8b949e">Machine Learning Engineer Intern</text>
+    <text x="858" y="100" text-anchor="end" font-size="11.5" fill="#4fc3f7">Jun 2025 – Dec 2025</text>
+    <text x="858" y="117" text-anchor="end" font-size="11" fill="#8b949e">Coimbatore, India</text>
+  </g>
+  <g class="node" style="animation-delay:0.50s">
+    <circle cx="48" cy="164" r="10" fill="#7c3aed" fill-opacity="0.18"/>
+    <circle cx="48" cy="164" r="5" fill="#7c3aed"/>
+    <rect x="78" y="142" width="798" height="46" rx="8" fill="#111827" stroke="#1f2a3a" stroke-width="1"/>
+    <text x="96" y="162" font-size="13" font-weight="700" fill="#e6edf3">PLASMID INNOVATION LTD.</text>
+    <text x="96" y="179" font-size="11.5" fill="#8b949e">Machine Learning Intern</text>
+    <text x="858" y="162" text-anchor="end" font-size="11.5" fill="#7c3aed">Mar 2025 – May 2025</text>
+    <text x="858" y="179" text-anchor="end" font-size="11" fill="#8b949e">Remote</text>
+  </g>
+  <g class="node" style="animation-delay:0.75s">
+    <circle cx="48" cy="226" r="10" fill="#f59e0b" fill-opacity="0.18"/>
+    <circle cx="48" cy="226" r="5" fill="#f59e0b"/>
+    <rect x="78" y="204" width="798" height="46" rx="8" fill="#111827" stroke="#1f2a3a" stroke-width="1"/>
+    <text x="96" y="224" font-size="13" font-weight="700" fill="#e6edf3">NOVITECH R&amp;D PRIVATE LIMITED</text>
+    <text x="96" y="241" font-size="11.5" fill="#8b949e">ML, AI &amp; Data Analytics Intern</text>
+    <text x="858" y="224" text-anchor="end" font-size="11.5" fill="#f59e0b">Dec 2024 – Apr 2025</text>
+    <text x="858" y="241" text-anchor="end" font-size="11" fill="#8b949e">Remote</text>
+  </g>
+</svg>

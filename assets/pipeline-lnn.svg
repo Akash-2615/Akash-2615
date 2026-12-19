@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56" role="img" aria-label="Pipeline: Telemetry to Liquid ODE to 30-min Predictor to Simulator">
+  <style>
+    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; }
+    .flow { animation: march 2.2s linear infinite; }
+    @keyframes march { to { stroke-dashoffset: -16; } }
+    @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+  </style>
+  <rect x="12" y="12" width="155" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="89.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Telemetry</text>
+  <line class="flow" x1="169" y1="28" x2="183" y2="28" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="185" y="12" width="173" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="271.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Liquid ODE</text>
+  <line class="flow" x1="360" y1="28" x2="374" y2="28" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="376" y="12" width="277" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="514.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">30-min Predictor</text>
+  <line class="flow" x1="655" y1="28" x2="669" y2="28" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="671" y="12" width="157" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="749.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Simulator</text>
+</svg>

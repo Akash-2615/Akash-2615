@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56" role="img" aria-label="Pipeline: 3 BS / 6 Slices to SAC xApps 10ms to Attention FedAvg to SHAP to Three.js Twin">
+  <style>
+    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; }
+    .flow { animation: march 2.2s linear infinite; }
+    @keyframes march { to { stroke-dashoffset: -16; } }
+    @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+  </style>
+  <rect x="12" y="12" width="174" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="99.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">3 BS / 6 Slices</text>
+  <line class="flow" x1="188" y1="28" x2="202" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="204" y="12" width="162" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="285.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">SAC xApps 10ms</text>
+  <line class="flow" x1="368" y1="28" x2="382" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="384" y="12" width="186" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="477.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Attention FedAvg</text>
+  <line class="flow" x1="572" y1="28" x2="586" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="588" y="12" width="69" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="622.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">SHAP</text>
+  <line class="flow" x1="659" y1="28" x2="673" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="675" y="12" width="153" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="751.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Three.js Twin</text>
+</svg>

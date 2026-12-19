@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56" role="img" aria-label="Pipeline: Camera to YOLOv8 Pose to Temporal Rule to MJPEG + WS to Dashboard">
+  <style>
+    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; }
+    .flow { animation: march 2.2s linear infinite; }
+    @keyframes march { to { stroke-dashoffset: -16; } }
+    @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+  </style>
+  <rect x="12" y="12" width="91" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="57.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Camera</text>
+  <line class="flow" x1="105" y1="28" x2="119" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="121" y="12" width="167" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="204.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">YOLOv8 Pose</text>
+  <line class="flow" x1="290" y1="28" x2="304" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="306" y="12" width="197" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="404.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Temporal Rule</text>
+  <line class="flow" x1="505" y1="28" x2="519" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="521" y="12" width="151" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="596.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">MJPEG + WS</text>
+  <line class="flow" x1="674" y1="28" x2="688" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="690" y="12" width="138" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="759.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Dashboard</text>
+</svg>

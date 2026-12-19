@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56" role="img" aria-label="Pipeline: SEC Filings to OCR Router to Dual-Lane Embed to Qdrant to Cohere Rerank to Anomaly Report">
+  <style>
+    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; }
+    .flow { animation: march 2.2s linear infinite; }
+    @keyframes march { to { stroke-dashoffset: -16; } }
+    @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+  </style>
+  <rect x="12" y="12" width="115" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="69.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">SEC Filings</text>
+  <line class="flow" x1="129" y1="28" x2="143" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="145" y="12" width="105" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="197.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">OCR Router</text>
+  <line class="flow" x1="252" y1="28" x2="266" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="268" y="12" width="157" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="346.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Dual-Lane Embed</text>
+  <line class="flow" x1="427" y1="28" x2="441" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="443" y="12" width="63" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="474.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Qdrant</text>
+  <line class="flow" x1="508" y1="28" x2="522" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="524" y="12" width="136" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="592.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Cohere Rerank</text>
+  <line class="flow" x1="662" y1="28" x2="676" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="678" y="12" width="150" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="753.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Anomaly Report</text>
+</svg>

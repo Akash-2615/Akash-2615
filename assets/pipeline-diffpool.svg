@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56" role="img" aria-label="Pipeline: Graph (A,X) to GNN Embed+Pool to Coarsened Graph to Stacked Pool to Readout to Classify">
+  <style>
+    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; }
+    .flow { animation: march 2.2s linear infinite; }
+    @keyframes march { to { stroke-dashoffset: -16; } }
+    @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+  </style>
+  <rect x="12" y="12" width="119" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="71.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Graph (A,X)</text>
+  <line class="flow" x1="133" y1="28" x2="147" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="149" y="12" width="151" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="224.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">GNN Embed+Pool</text>
+  <line class="flow" x1="302" y1="28" x2="316" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="318" y="12" width="162" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="399.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Coarsened Graph</text>
+  <line class="flow" x1="482" y1="28" x2="496" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="498" y="12" width="130" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="563.0" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Stacked Pool</text>
+  <line class="flow" x1="630" y1="28" x2="644" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="646" y="12" width="75" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="683.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Readout</text>
+  <line class="flow" x1="723" y1="28" x2="737" y2="28" stroke="#4fc3f7" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <rect x="739" y="12" width="89" height="32" rx="6" fill="#111827" stroke="#1f2a3a" stroke-width="1.2"/><text x="783.5" y="32" text-anchor="middle" font-size="10.5" fill="#e6edf3">Classify</text>
+</svg>
