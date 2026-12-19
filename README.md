@@ -39,9 +39,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-dark.svg?v=10">
-    <img alt="At a glance: 30+ AIML Projects, 4 Research Papers, 20+ Case Studies, 2 Literature Reviews, 4 Industry Internships, 20+ Certifications, 3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-light.svg?v=10" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-dark.svg?v=11">
+    <img alt="At a glance: 30+ AIML Projects, 4 Research Papers, 20+ Case Studies, 2 Literature Reviews, 4 Industry Internships, 20+ Certifications, 3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-light.svg?v=11" width="100%">
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://akash-aiml-engineer.vercel.app/#projects">AIML Projects ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#research/papers">Research Papers ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#research/case-studies">Case Studies ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#research/reviews">Literature Reviews ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#experience">Industry Internships ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#certifications">Certifications ↗</a> · <a href="https://akash-aiml-engineer.vercel.app/#recognition">Achievements ↗</a>
 </p>
 
 <p align="center">

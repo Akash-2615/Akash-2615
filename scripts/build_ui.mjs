@@ -780,8 +780,14 @@ function buildGlance(themeName) {
       const bar = `  <rect x="${x + 16}" y="${y + 94}" width="24" height="2" rx="1" fill="${th.accent}" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="${(idx * 0.4).toFixed(1)}s" repeatCount="indefinite"/>
   </rect>`;
+      const ax = x + cardW - 21;
+      const ay = y + 90;
+      const arrow = `  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="${(idx * 0.4).toFixed(1)}s" repeatCount="indefinite"/>
+    <path d="M${ax} ${ay + 6}L${ax + 6} ${ay}m-4.5 0H${ax + 6}v4.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>`;
 
-      return `${cardBox}\n${well}\n  ${icon}\n${stepGroups}\n  ${title}\n  ${sub}\n${bar}`;
+      return `${cardBox}\n${well}\n  ${icon}\n${stepGroups}\n  ${title}\n  ${sub}\n${bar}\n${arrow}`;
     })
     .join('\n');
 

@@ -128,6 +128,10 @@
   <rect x="41" y="116" width="24" height="2" rx="1" fill="#58b6ff" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
   </rect>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="0.0s" repeatCount="indefinite"/>
+    <path d="M206 118L212 112m-4.5 0H212v4.5" fill="none" stroke="#6b7685" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   <rect x="241.5" y="22.5" width="201" height="109" rx="14" fill="#131a24" fill-opacity="0.78" stroke="url(#gl-dark-bdr)" stroke-width="1"/>
   <line x1="255" y1="23.5" x2="429" y2="23.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
   <rect x="399" y="36" width="30" height="30" rx="8" fill="#192230" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
@@ -140,6 +144,10 @@
   <rect x="257" y="116" width="24" height="2" rx="1" fill="#58b6ff" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="0.4s" repeatCount="indefinite"/>
   </rect>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="0.4s" repeatCount="indefinite"/>
+    <path d="M422 118L428 112m-4.5 0H428v4.5" fill="none" stroke="#6b7685" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   <rect x="457.5" y="22.5" width="201" height="109" rx="14" fill="#131a24" fill-opacity="0.78" stroke="url(#gl-dark-bdr)" stroke-width="1"/>
   <line x1="471" y1="23.5" x2="645" y2="23.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
   <rect x="615" y="36" width="30" height="30" rx="8" fill="#192230" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
@@ -153,6 +161,10 @@
   <rect x="473" y="116" width="24" height="2" rx="1" fill="#58b6ff" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="0.8s" repeatCount="indefinite"/>
   </rect>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="0.8s" repeatCount="indefinite"/>
+    <path d="M638 118L644 112m-4.5 0H644v4.5" fill="none" stroke="#6b7685" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   <rect x="673.5" y="22.5" width="201" height="109" rx="14" fill="#131a24" fill-opacity="0.78" stroke="url(#gl-dark-bdr)" stroke-width="1"/>
   <line x1="687" y1="23.5" x2="861" y2="23.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
   <rect x="831" y="36" width="30" height="30" rx="8" fill="#192230" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
@@ -165,6 +177,10 @@
   <rect x="689" y="116" width="24" height="2" rx="1" fill="#58b6ff" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
   </rect>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="1.2s" repeatCount="indefinite"/>
+    <path d="M854 118L860 112m-4.5 0H860v4.5" fill="none" stroke="#6b7685" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   <rect x="133.5" y="148.5" width="201" height="109" rx="14" fill="#131a24" fill-opacity="0.78" stroke="url(#gl-dark-bdr)" stroke-width="1"/>
   <line x1="147" y1="149.5" x2="321" y2="149.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
   <rect x="291" y="162" width="30" height="30" rx="8" fill="#192230" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
@@ -177,6 +193,10 @@
   <rect x="149" y="242" width="24" height="2" rx="1" fill="#58b6ff" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="1.6s" repeatCount="indefinite"/>
   </rect>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="1.6s" repeatCount="indefinite"/>
+    <path d="M314 244L320 238m-4.5 0H320v4.5" fill="none" stroke="#6b7685" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   <rect x="349.5" y="148.5" width="201" height="109" rx="14" fill="#131a24" fill-opacity="0.78" stroke="url(#gl-dark-bdr)" stroke-width="1"/>
   <line x1="363" y1="149.5" x2="537" y2="149.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
   <rect x="507" y="162" width="30" height="30" rx="8" fill="#192230" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
@@ -190,6 +210,10 @@
   <rect x="365" y="242" width="24" height="2" rx="1" fill="#58b6ff" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="2.0s" repeatCount="indefinite"/>
   </rect>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="2.0s" repeatCount="indefinite"/>
+    <path d="M530 244L536 238m-4.5 0H536v4.5" fill="none" stroke="#6b7685" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   <rect x="565.5" y="148.5" width="201" height="109" rx="14" fill="#131a24" fill-opacity="0.78" stroke="url(#gl-dark-bdr)" stroke-width="1"/>
   <line x1="579" y1="149.5" x2="753" y2="149.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
   <rect x="723" y="162" width="30" height="30" rx="8" fill="#192230" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
@@ -202,6 +226,10 @@
   <rect x="581" y="242" width="24" height="2" rx="1" fill="#58b6ff" opacity="0.55">
     <animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="2.4s" repeatCount="indefinite"/>
   </rect>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="2.4s" repeatCount="indefinite"/>
+    <path d="M746 244L752 238m-4.5 0H752v4.5" fill="none" stroke="#6b7685" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   <g class="border-glow">
     <rect x="2" y="2" width="896" height="278" rx="18" fill="none" stroke="#58b6ff" stroke-width="6" stroke-opacity="0.38"/>
     <rect x="2" y="2" width="896" height="278" rx="18" fill="none" stroke="#58b6ff" stroke-width="2" stroke-opacity="0.95"/>
