@@ -50,9 +50,9 @@
 
 ## 🧬 About Me
 
-👋 Hi, I'm **Akash S** — an AI Engineer and Researcher who builds at the intersection of **cutting-edge research** and **production-grade systems**, based in India 🇮🇳.
+👋 Hi, I'm **Akash S** — an **AI / ML Engineer & Researcher** specializing in **Agentic AI**, **Generative AI**, **RAG & LLM Security**, **Computer Vision**, and **Deep Reinforcement Learning**.
 
-My expertise spans the full spectrum of modern AI: from **orchestrating networks of LLM agents** that debate and self-critique, to training **Graph Neural Networks** for hierarchical learning, to deploying **autonomous deep RL controllers** for next-generation wireless networks. I don't just implement — I architect.
+From multi-agent debate and reasoning engines to physics-informed diagnostics, real-time digital twins, and applied ML research, I focus on turning complex AI models into grounded, explainable, and reliable systems.
 
 <br/>
 
