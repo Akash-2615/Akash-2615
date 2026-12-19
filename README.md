@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-cursive-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="header-cursive-light.svg" />
-  <img alt="Akash S" src="header-cursive-dark.svg" width="100%" />
-</picture>
+<img alt="Akash S" src="header-cursive.gif" width="100%" />
 
 </div>
 
