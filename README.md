@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="AKASH — AIML Engineer" src="header-akash-smooth.svg" width="100%" />
+<img alt="AKASH — AIML Engineer &amp; Researcher" src="header-akash-v2.svg" width="100%" />
 
 </div>
 
@@ -50,7 +50,7 @@
 
 ## 🧬 About Me
 
-👋 Hi, I'm **Akash S** — an **AI / ML Engineer & Researcher** specializing in **Agentic AI**, **Generative AI**, **RAG & LLM Security**, **Computer Vision**, and **Deep Reinforcement Learning**.
+Hi, I'm **Akash S** — an **AI / ML Engineer & Researcher** specializing in **Agentic AI**, **Generative AI**, **RAG & LLM Security**, **Computer Vision**, and **Deep Reinforcement Learning**.
 
 From multi-agent debate and reasoning engines to physics-informed diagnostics, real-time digital twins, and applied ML research, I focus on turning complex AI models into grounded, explainable, and reliable systems.
 
