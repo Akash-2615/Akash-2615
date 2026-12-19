@@ -75,15 +75,15 @@
     }
     .banner-cycle { animation: cycle15 24s linear infinite; }
     @keyframes borderPulse {
-      0%, 100% { opacity: 0.12; }
+      0%, 100% { opacity: 0.04; }
       50% { opacity: 1; }
     }
-    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
+    .border-glow { animation: borderPulse 1.8s ease-in-out infinite; }
     @keyframes borderPulse {
-      0%, 100% { opacity: 0.12; }
+      0%, 100% { opacity: 0.04; }
       50% { opacity: 1; }
     }
-    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
+    .border-glow { animation: borderPulse 1.8s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
       .banner-cycle { animation: none !important; }
     }
