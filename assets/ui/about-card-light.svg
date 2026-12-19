@@ -120,9 +120,14 @@
   <circle cx="267" cy="223" r="3" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle><text x="277" y="227.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Research</text>
   <rect x="353" y="208" width="118" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
   <circle cx="367" cy="223" r="3" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle><text x="377" y="227.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Collaborations</text>
-  <g class="border-glow">
-    <rect x="2" y="2" width="896" height="256" rx="16" fill="none" stroke="#0969da" stroke-width="6" stroke-opacity="0.38"/>
-    <rect x="2" y="2" width="896" height="256" rx="16" fill="none" stroke="#0969da" stroke-width="2" stroke-opacity="0.95"/>
-  </g>
+  <rect x="2" y="2" width="896" height="256" rx="16" fill="none" stroke="#0969da" stroke-width="5" stroke-opacity="0.28" stroke-dasharray="364 1913" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2277" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="896" height="256" rx="16" fill="none" stroke="#0969da" stroke-width="2.4" stroke-opacity="0.78" stroke-dasharray="228 2049" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2277" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="896" height="256" rx="16" fill="none" stroke="#0969da" stroke-width="1.2" stroke-opacity="0.88" stroke-dasharray="114 2163" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-2277" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
   </g>
 </svg>

@@ -75,9 +75,14 @@
   <text x="144" y="77.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Computer Vision</text>
   <rect x="256" y="58" width="134" height="30" rx="15" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
   <text x="270" y="77.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="12.5" font-weight="500" fill="#59636e">Predictive Analytics</text>
-  <g class="border-glow">
-    <rect x="2" y="2" width="896" height="104" rx="16" fill="none" stroke="#0969da" stroke-width="6" stroke-opacity="0.38"/>
-    <rect x="2" y="2" width="896" height="104" rx="16" fill="none" stroke="#0969da" stroke-width="2" stroke-opacity="0.95"/>
-  </g>
+  <rect x="2" y="2" width="896" height="104" rx="16" fill="none" stroke="#0969da" stroke-width="5" stroke-opacity="0.28" stroke-dasharray="316 1657" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-1973" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="896" height="104" rx="16" fill="none" stroke="#0969da" stroke-width="2.4" stroke-opacity="0.78" stroke-dasharray="197 1776" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-1973" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="896" height="104" rx="16" fill="none" stroke="#0969da" stroke-width="1.2" stroke-opacity="0.88" stroke-dasharray="99 1874" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-1973" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
   </g>
 </svg>
