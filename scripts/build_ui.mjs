@@ -472,19 +472,19 @@ function buildAboutCard(themeName) {
   const hiW = Math.ceil(measureText(FONTS.inter600, 'Hi there!', 26));
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
     <clipPath id="${id}-hi-clip"><rect x="28" y="14" width="${hiW + 4}" height="38">
-      <animate attributeName="width" values="0;${hiW + 4};${hiW + 4};0" keyTimes="0;0.10;0.96;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;${hiW + 4};${hiW + 4};0" keyTimes="0;0.04;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
     <clipPath id="${id}-l1-clip"><rect x="28" y="64" width="844" height="30">
-      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.08;0.20;0.96;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.03;0.07;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
     <clipPath id="${id}-l2-clip"><rect x="28" y="91" width="844" height="30">
-      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.18;0.30;0.96;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.065;0.105;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
     <clipPath id="${id}-l3-clip"><rect x="28" y="118" width="844" height="30">
-      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.28;0.38;0.96;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.10;0.14;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
     <clipPath id="${id}-l4-clip"><rect x="28" y="145" width="844" height="30">
-      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.36;0.44;0.96;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.135;0.17;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
     <linearGradient id="${id}-shimmer" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
       <stop offset="0%" stop-color="${th.textSecondary}"/>
@@ -511,7 +511,7 @@ function buildAboutCard(themeName) {
   // Typing cursor tracking "Hi there!"
   const cursorXEnd = 28 + hiW + 5;
   const cursor = `  <rect x="${cursorXEnd}" y="20" width="2.2" height="25" rx="1" fill="${th.accent}">
-    <animate attributeName="x" values="28;${cursorXEnd};${cursorXEnd};28" keyTimes="0;0.10;0.96;1" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="28;${cursorXEnd};${cursorXEnd};28" keyTimes="0;0.04;0.97;1" dur="12s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="12s" repeatCount="indefinite"/>
   </rect>`;
 

@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=12">
-    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. NOW: Student &amp; Graduate Intern at Caterpillar Inc. Open to Job Opportunities, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=12" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=13">
+    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. NOW: Student &amp; Graduate Intern at Caterpillar Inc. Open to Job Opportunities, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=13" width="100%">
   </picture>
 </p>
 
