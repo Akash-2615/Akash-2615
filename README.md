@@ -12,10 +12,17 @@
 <p align="center">
   <a href="https://akash-aiml-engineer.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=16">
-      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app. LinkedIn, Résumé, Email, Credly." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=16" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=17">
+      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=17" width="100%">
     </picture>
   </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/akash-s-778194275/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-linkedin-dark.svg?v=6"><img alt="LinkedIn: in/akash-s-778194275" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-linkedin-light.svg?v=6" width="24%"></picture></a>
+  <a href="https://akash-2615.github.io/Akash-Resume/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-resume-dark.svg?v=6"><img alt="Résumé: View my CV" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-resume-light.svg?v=6" width="24%"></picture></a>
+  <a href="mailto:akash2612005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-email-dark.svg?v=6"><img alt="Email: akash2612005@gmail.com" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-email-light.svg?v=6" width="24%"></picture></a>
+  <a href="https://www.credly.com/users/akash-s.a1f9fca3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-credly-dark.svg?v=1"><img alt="Credly: credly.com/users/akash-s" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-credly-light.svg?v=1" width="24%"></picture></a>
 </p>
 
 <p align="center">

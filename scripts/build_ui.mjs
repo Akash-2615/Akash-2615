@@ -277,19 +277,19 @@ function glowingBorderWave() {
 }
 
 // ---------------------------------------------------------------------------
-// Component A: Portfolio Card (900x194)
+// Component A: Portfolio Card (900x126, top banner only)
 // ---------------------------------------------------------------------------
 function buildPortfolioCard(themeName) {
   const th = DS[themeName];
   const id = `pf-${themeName}`;
   const W = 900;
-  const H = 194;
-  const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
-  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, cornerGlow: true, sweep: true });
+  const H = 126;
+  const defs = cardDefs(id, th, { cornerGlow: true });
+  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, cornerGlow: true });
 
   // Live AI/graph neural message-passing constellation on right-of-center
   const nodes = [
-    [520, 26], [568, 48], [542, 86], [608, 30], [634, 68], [590, 94], [672, 42],
+    [520, 28], [568, 50], [542, 88], [608, 32], [634, 70], [590, 96], [672, 44],
   ];
   const edges = [
     [0, 1], [1, 2], [0, 3], [1, 3], [1, 4], [2, 5], [4, 5], [3, 6], [4, 6],
@@ -336,33 +336,33 @@ function buildPortfolioCard(themeName) {
   </g>`;
 
   // Left block: PORTFOLIO eyebrow + LIVE pill
-  const eyebrow = textToPath(FONTS.mono500, 'PORTFOLIO', 10.5, 32, 31, {
+  const eyebrow = textToPath(FONTS.mono500, 'PORTFOLIO', 10.5, 32, 34, {
     letterSpacing: 0.16,
     fill: th.textTertiary,
   });
-  const liveText = textToPath(FONTS.mono500, 'LIVE', 9.5, 134, 30.5, {
+  const liveText = textToPath(FONTS.mono500, 'LIVE', 9.5, 134, 33.5, {
     letterSpacing: 0.14,
     fill: th.green,
   });
-  const livePill = `  <rect x="114" y="17" width="58" height="20" rx="10" fill="${th.green}" fill-opacity="0.10" stroke="${th.green}" stroke-opacity="0.30" stroke-width="1"/>
-  <circle cx="125" cy="27" r="3" fill="${th.green}"/>
-  <circle cx="125" cy="27" r="3" fill="none" stroke="${th.green}" stroke-width="1.2">
+  const livePill = `  <rect x="114" y="20" width="58" height="20" rx="10" fill="${th.green}" fill-opacity="0.10" stroke="${th.green}" stroke-opacity="0.30" stroke-width="1"/>
+  <circle cx="125" cy="30" r="3" fill="${th.green}"/>
+  <circle cx="125" cy="30" r="3" fill="none" stroke="${th.green}" stroke-width="1.2">
     <animate attributeName="r" values="3;7;3" dur="3s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;0;0.7" dur="3s" repeatCount="indefinite"/>
   </circle>
   ${liveText}`;
 
-  const headline = textToPath(FONTS.inter600, 'Explore my AI/ML projects & experience', 25, 32, 66, {
+  const headline = textToPath(FONTS.inter600, 'Explore my AI/ML projects & experience', 25, 32, 70, {
     fill: th.textPrimary,
   });
-  const urlLine = textToPath(FONTS.mono500, 'akash-aiml-engineer.vercel.app', 11, 32, 91, {
+  const urlLine = textToPath(FONTS.mono500, 'akash-aiml-engineer.vercel.app', 11, 32, 97, {
     letterSpacing: 0.04,
     fill: th.textTertiary,
   });
 
   // Right block: pill CTA button
   const btnX = 708;
-  const btnY = 36;
+  const btnY = 44;
   const btnW = 160;
   const btnH = 38;
   const btnText = textToPath(FONTS.inter500, 'Visit website', 13.5, btnX + 22, btnY + 23.5, {
@@ -376,70 +376,45 @@ function buildPortfolioCard(themeName) {
   ${btnText}
   ${btnArrow}`;
 
-  // Bottom row inside Portfolio card: LinkedIn | Résumé | Email | Credly (compact 4-card row)
-  const sep = `  <line x1="32" y1="108" x2="868" y2="108" stroke="${th.hairline}" stroke-width="1"/>`;
-  const subW = 200;
-  const subH = 58;
-  const subGap = 12;
-  const startX = 32;
-  const subY = 120;
-
-  const linkCards = CONFIG.links
-    .map((lk, idx) => {
-      const lx = startX + idx * (subW + subGap);
-      const lid = `${id}-${lk.slug}`;
-      const box = `  <rect x="${lx + 0.5}" y="${subY + 0.5}" width="${subW - 1}" height="${subH - 1}" rx="11" fill="${th.surfTop}" fill-opacity="0.82" stroke="url(#${id}-bdr)" stroke-width="1"/>
-  <line x1="${lx + 11}" y1="${subY + 1.5}" x2="${lx + subW - 11}" y2="${subY + 1.5}" stroke="${th.topHighlight}" stroke-width="1"/>`;
-      const well = `  <rect x="${lx + 12}" y="${subY + 14}" width="30" height="30" rx="8" fill="${lk.brandColor}" fill-opacity="0.14" stroke="${lk.brandColor}" stroke-opacity="0.35" stroke-width="1"/>`;
-      const glyph = renderGlyph(lk.icon, 15, lx + 19.5, subY + 21.5, lk.brandColor, lid);
-      const title = textToPath(FONTS.inter600, lk.title, 14, lx + 52, subY + 27, { fill: th.textPrimary });
-      const sub = textToPath(FONTS.inter400, lk.sub, 9.5, lx + 52, subY + 42, { fill: th.textSecondary });
-      const ax = lx + subW - 17;
-      const ay = subY + 10;
-      const arrow = `<g>
-    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.12;0.24;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="${lk.delay}s" repeatCount="indefinite"/>
-    <path d="M${ax} ${ay + 6}L${ax + 6} ${ay}m-4.5 0H${ax + 6}v4.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>`;
-      return `${box}\n${well}\n  ${glyph}\n  ${title}\n  ${sub}\n  ${arrow}`;
-    })
-    .join('\n');
-
-  const borderWave = glowingBorderWave(W, H, 16, th);
-
   return wrapSvg({
     width: W,
     height: H,
     title: 'Portfolio — Akash S',
-    desc: 'Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app. LinkedIn, Résumé, Email, Credly.',
+    desc: 'Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app.',
     defs,
-    body: `${surf}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}\n${sep}\n${linkCards}\n${borderWave}`,
+    body: `${surf}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}`,
   });
 }
 
 // ---------------------------------------------------------------------------
-// Component B: Link Blocks (300x120 with 4px transparent margin)
+// Component B: Link Blocks (220x74 compact 4-per-row cards)
 // ---------------------------------------------------------------------------
 function buildLinkBlock(item, themeName) {
   const th = DS[themeName];
   const id = `lk-${item.slug}-${themeName}`;
+  const W = 220;
+  const H = 74;
   const defs = cardDefs(id, th, { cornerGlow: false, sweep: false });
-  const surf = cardSurface({ id, x: 4.5, y: 4.5, w: 291, h: 111, th });
+  const surf = cardSurface({ id, x: 3.5, y: 3.5, w: W - 7, h: H - 7, rx: 12, th });
 
-  const well = `  <rect x="20" y="20" width="40" height="40" rx="${DS.radius.well}" fill="${th.wellBg}" stroke="${th.wellBorder}" stroke-width="1"/>
-  ${renderGlyph(item.icon, 20, 30, 30, th.accent, id + '-ic')}`;
+  const bc = item.brandColor || th.accent;
+  const well = `  <rect x="16" y="19" width="36" height="36" rx="9" fill="${bc}" fill-opacity="0.14" stroke="${bc}" stroke-opacity="0.35" stroke-width="1"/>
+  ${renderGlyph(item.icon, 17, 25.5, 28.5, bc, id + '-ic')}`;
 
   // Diagonal arrow ↗ in top-right corner, nudges 2px every 5s (staggered)
+  const ax = W - 22;
+  const ay = 13;
   const arrow = `  <g>
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.14;0.28;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="${item.delay}s" repeatCount="indefinite"/>
-    <path d="M266 29l9-9m-7 0h7v7" fill="none" stroke="${th.textTertiary}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M${ax} ${ay + 6}L${ax + 6} ${ay}m-4.5 0H${ax + 6}v4.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
   </g>`;
 
-  const title = textToPath(FONTS.inter600, item.title, 20, 20, 82, { fill: th.textPrimary });
-  const sub = textToPath(FONTS.inter400, item.sub, 12, 20, 102, { fill: th.textSecondary });
+  const title = textToPath(FONTS.inter600, item.title, 15, 62, 34, { fill: th.textPrimary });
+  const sub = textToPath(FONTS.inter400, item.sub, 10, 62, 51, { fill: th.textSecondary });
 
   return wrapSvg({
-    width: 300,
-    height: 120,
+    width: W,
+    height: H,
     title: item.title,
     desc: `${item.title}: ${item.sub}`,
     defs,
