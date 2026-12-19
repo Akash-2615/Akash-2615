@@ -1,0 +1,580 @@
+/**
+ * build_ui.mjs — Generates editorial, restrained SVG UI assets in assets/ui/
+ * using opentype.js vector text outlines (Inter + JetBrains Mono).
+ *
+ * Usage:
+ *   node scripts/build_ui.mjs             # build all assets
+ *   node scripts/build_ui.mjs --phase=1   # build only portfolio-card & link-* blocks
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import opentype from 'opentype.js';
+import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
+import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
+import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
+const OUT_DIR = path.join(ROOT, 'assets', 'ui');
+fs.mkdirSync(OUT_DIR, { recursive: true });
+
+// ---------------------------------------------------------------------------
+// Design System Constants
+// ---------------------------------------------------------------------------
+const DS = {
+  radius: { card: 16, pill: 999, well: 10 },
+  space: [0, 8, 12, 16, 24, 32],
+  dark: {
+    pageBg: '#0d1117',
+    surfTop: '#131a24',
+    surfBot: '#0e131b',
+    wellBg: '#192230',
+    wellBorder: 'rgba(255,255,255,0.08)',
+    borderTop: 'rgba(255,255,255,0.14)',
+    borderBot: 'rgba(255,255,255,0.04)',
+    topHighlight: 'rgba(255,255,255,0.07)',
+    pillBorder: 'rgba(255,255,255,0.14)',
+    hairline: 'rgba(255,255,255,0.10)',
+    textPrimary: '#e6edf3',
+    textSecondary: '#9aa4b2',
+    textTertiary: '#6b7685',
+    accent: '#58b6ff',
+    green: '#3fb950',
+    sweepColor: '#ffffff',
+    sweepOpacity: 0.14,
+    constellationOpacity: 0.06,
+  },
+  light: {
+    pageBg: '#ffffff',
+    surfTop: '#ffffff',
+    surfBot: '#f6f8fa',
+    wellBg: '#eef2f6',
+    wellBorder: 'rgba(31,35,40,0.08)',
+    borderTop: 'rgba(31,35,40,0.14)',
+    borderBot: 'rgba(31,35,40,0.05)',
+    topHighlight: 'rgba(255,255,255,0.9)',
+    pillBorder: 'rgba(31,35,40,0.14)',
+    hairline: 'rgba(31,35,40,0.10)',
+    textPrimary: '#1f2328',
+    textSecondary: '#59636e',
+    textTertiary: '#818b98',
+    accent: '#0969da',
+    green: '#1a7f37',
+    sweepColor: '#0969da',
+    sweepOpacity: 0.18,
+    constellationOpacity: 0.06,
+  },
+};
+
+// ---------------------------------------------------------------------------
+// Load .woff fonts via opentype.js
+// ---------------------------------------------------------------------------
+function loadFont(relPath) {
+  const full = path.join(__dirname, 'node_modules', relPath);
+  const buf = fs.readFileSync(full);
+  return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
+}
+
+const FONTS = {
+  inter400: loadFont('@fontsource/inter/files/inter-latin-400-normal.woff'),
+  inter500: loadFont('@fontsource/inter/files/inter-latin-500-normal.woff'),
+  inter600: loadFont('@fontsource/inter/files/inter-latin-600-normal.woff'),
+  mono500: loadFont('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff'),
+};
+
+/**
+ * Converts text into a crisp SVG <path> using opentype.js.
+ * Supports anchor: 'start' | 'middle' | 'end', letterSpacing (in em, e.g. 0.16), kerning: true.
+ */
+function measureText(font, text, size, { letterSpacing = 0, kerning = true } = {}) {
+  const scale = size / font.unitsPerEm;
+  const glyphs = font.stringToGlyphs(text);
+  let width = 0;
+  for (let i = 0; i < glyphs.length; i++) {
+    width += glyphs[i].advanceWidth * scale;
+    if (kerning && i < glyphs.length - 1) {
+      width += font.getKerningValue(glyphs[i], glyphs[i + 1]) * scale;
+    }
+    if (i < glyphs.length - 1 && letterSpacing) {
+      width += letterSpacing * size;
+    }
+  }
+  return width;
+}
+
+function textToPath(font, text, size, x, y, opts = {}) {
+  const { anchor = 'start', letterSpacing = 0, kerning = true, fill = '#e6edf3', opacity = null } = opts;
+  const totalW = measureText(font, text, size, { letterSpacing, kerning });
+  let startX = x;
+  if (anchor === 'middle') startX = x - totalW / 2;
+  else if (anchor === 'end') startX = x - totalW;
+
+  const p = font.getPath(text, startX, y, size, {
+    kerning,
+    letterSpacing: letterSpacing || 0,
+  });
+  const d = p.toPathData(0);
+  if (!d) return '';
+  const opAttr = opacity !== null ? ` opacity="${opacity}"` : '';
+  return `<path d="${d}" fill="${fill}"${opAttr}/>`;
+}
+
+// ---------------------------------------------------------------------------
+// Config
+// ---------------------------------------------------------------------------
+export const CONFIG = {
+  links: [
+    { slug: 'linkedin', title: 'LinkedIn', sub: 'in/akash-s-778194275', icon: 'si:linkedin', delay: 0.0 },
+    { slug: 'resume', title: 'Résumé', sub: 'View my CV', icon: 'lu:file-text', delay: 0.8 },
+    { slug: 'email', title: 'Email', sub: 'akash2612005@gmail.com', icon: 'lu:mail', delay: 1.6 },
+  ],
+  metrics: [
+    { value: '18', label: 'Projects' },
+    { value: '4', label: 'Research Papers' },
+    { value: '21', label: 'Case Studies' },
+    { value: '2', label: 'Literature Reviews' },
+    { value: '4', label: 'Internship Orgs' },
+    { value: '3', label: 'Achievements' },
+  ],
+  focus: [
+    'Machine Learning',
+    'Deep Learning',
+    'Generative AI',
+    'Agentic AI',
+    'RAG',
+    'Multi-Agent Systems',
+    'Computer Vision',
+    'Predictive Analytics',
+  ],
+  openTo: ['Internships', 'Research', 'Collaborations'],
+  headings: [
+    { slug: 'about', eyebrow: '01 / ABOUT', title: 'About' },
+    { slug: 'glance', eyebrow: '02 / AT A GLANCE', title: 'At a glance' },
+    { slug: 'expertise', eyebrow: '03 / CORE EXPERTISE', title: 'Core expertise' },
+    { slug: 'arsenal', eyebrow: '04 / TECH ARSENAL', title: 'Tech arsenal' },
+    { slug: 'projects', eyebrow: '05 / FLAGSHIP PROJECTS', title: 'Flagship projects' },
+    { slug: 'research', eyebrow: '06 / RESEARCH & PUBLICATIONS', title: 'Research & publications' },
+    { slug: 'experience', eyebrow: '07 / EXPERIENCE', title: 'Experience timeline' },
+    { slug: 'achievements', eyebrow: '08 / ACHIEVEMENTS', title: 'Achievements' },
+    { slug: 'education', eyebrow: '09 / EDUCATION', title: 'Education' },
+    { slug: 'telemetry', eyebrow: '10 / TELEMETRY', title: 'GitHub telemetry' },
+    { slug: 'connect', eyebrow: '11 / CONNECT', title: 'Connect & contact' },
+  ],
+};
+
+// ---------------------------------------------------------------------------
+// Helpers
+// ---------------------------------------------------------------------------
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function wrapSvg({ width, height, title, desc, defs = '', body }) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img">
+  <title>${esc(title)}</title>
+  <desc>${esc(desc)}</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+${defs}
+  </defs>
+${body}
+</svg>\n`;
+}
+
+function cardDefs(id, th, { cornerGlow = false, sweep = false } = {}) {
+  let d = `    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.surfTop}"/>
+      <stop offset="100%" stop-color="${th.surfBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.borderTop}"/>
+      <stop offset="100%" stop-color="${th.borderBot}"/>
+    </linearGradient>`;
+  if (cornerGlow) {
+    d += `\n    <radialGradient id="${id}-glow" cx="0.88" cy="0.18" r="0.55">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </radialGradient>`;
+  }
+  if (sweep) {
+    d += `\n    <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.sweepColor}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.sweepColor}" stop-opacity="${th.sweepOpacity}"/>
+      <stop offset="100%" stop-color="${th.sweepColor}" stop-opacity="0"/>
+    </linearGradient>`;
+  }
+  return d;
+}
+
+function cardSurface({ id, x, y, w, h, rx = DS.radius.card, th, cornerGlow = false, sweep = false }) {
+  const clipId = `${id}-clip`;
+  let out = `  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`;
+  if (cornerGlow) {
+    out += `\n  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="url(#${id}-glow)"/>`;
+  }
+  // Inner top highlight (1px line inside top edge)
+  out += `\n  <line x1="${x + rx}" y1="${y + 1}" x2="${x + w - rx}" y2="${y + 1}" stroke="${th.topHighlight}" stroke-width="1"/>`;
+  if (sweep) {
+    out += `\n  <clipPath id="${clipId}"><rect x="${x + 1}" y="${y}" width="${w - 2}" height="3" rx="1"/></clipPath>
+  <g clip-path="url(#${clipId})">
+    <rect x="${x - 180}" y="${y + 0.5}" width="180" height="1.5" fill="url(#${id}-swp)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;${w + 180} 0;${w + 180} 0" keyTimes="0;0.25;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+  </g>`;
+  }
+  return out;
+}
+
+function renderGlyph(spec, size, x, y, color, prefix) {
+  if (spec.startsWith('si:')) {
+    const data = getIconData(simpleIconsJson, spec.slice(3));
+    const r = iconToSVG(data, { height: size });
+    const body = replaceIDs(r.body, prefix).replace(/currentColor/g, color);
+    return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="${r.attributes.viewBox || '0 0 24 24'}" fill="${color}">${body}</svg>`;
+  }
+  const data = getIconData(lucideJson, spec.slice(3));
+  const r = iconToSVG(data, { height: size });
+  const body = replaceIDs(r.body, prefix)
+    .replace(/stroke="currentColor"/g, `stroke="${color}"`)
+    .replace(/stroke-width="2"/g, 'stroke-width="1.65"');
+  return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
+}
+
+// ---------------------------------------------------------------------------
+// Component A: Portfolio Card (900x150)
+// ---------------------------------------------------------------------------
+function buildPortfolioCard(themeName) {
+  const th = DS[themeName];
+  const id = `pf-${themeName}`;
+  const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
+  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: 899, h: 149, th, cornerGlow: true, sweep: true });
+
+  // Faint AI/graph constellation on right-of-center (static, 6% opacity)
+  const nodes = [
+    [520, 38], [568, 62], [542, 108], [608, 42], [634, 88], [590, 122], [672, 54],
+  ];
+  const edges = [
+    [0, 1], [1, 2], [0, 3], [1, 3], [1, 4], [2, 5], [4, 5], [3, 6], [4, 6],
+  ];
+  const constellation = `  <g opacity="${th.constellationOpacity}" stroke="${th.textPrimary}" fill="${th.textPrimary}">
+    ${edges.map(([a, b]) => `<line x1="${nodes[a][0]}" y1="${nodes[a][1]}" x2="${nodes[b][0]}" y2="${nodes[b][1]}" stroke-width="1"/>`).join('\n    ')}
+    ${nodes.map(([nx, ny]) => `<circle cx="${nx}" cy="${ny}" r="2.5"/>`).join('\n    ')}
+  </g>`;
+
+  // Left block: PORTFOLIO eyebrow + LIVE pill
+  const eyebrow = textToPath(FONTS.mono500, 'PORTFOLIO', 10.5, 32, 39, {
+    letterSpacing: 0.16,
+    fill: th.textTertiary,
+  });
+  const liveText = textToPath(FONTS.mono500, 'LIVE', 9.5, 134, 38.5, {
+    letterSpacing: 0.14,
+    fill: th.green,
+  });
+  const livePill = `  <rect x="114" y="25" width="58" height="20" rx="10" fill="${th.green}" fill-opacity="0.10" stroke="${th.green}" stroke-opacity="0.30" stroke-width="1"/>
+  <circle cx="125" cy="35" r="3" fill="${th.green}"/>
+  <circle cx="125" cy="35" r="3" fill="none" stroke="${th.green}" stroke-width="1.2">
+    <animate attributeName="r" values="3;7;3" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0;0.7" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  ${liveText}`;
+
+  const headline = textToPath(FONTS.inter600, 'Explore my AI/ML projects & experience', 26, 32, 82, {
+    fill: th.textPrimary,
+  });
+  const urlLine = textToPath(FONTS.mono500, 'akash-aiml-engineer.vercel.app', 11.5, 32, 114, {
+    letterSpacing: 0.04,
+    fill: th.textTertiary,
+  });
+
+  // Right block: pill CTA button
+  const btnX = 708;
+  const btnY = 54;
+  const btnW = 160;
+  const btnH = 42;
+  const btnText = textToPath(FONTS.inter500, 'Visit website', 14, btnX + 22, btnY + 26, {
+    fill: th.accent,
+  });
+  // Arrow path -> nudges 3px right every 4s
+  const btnArrow = `<g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
+    <path d="M${btnX + 124} ${btnY + 21}h14m-5-5 5 5-5 5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>`;
+  const cta = `  <rect x="${btnX}" y="${btnY}" width="${btnW}" height="${btnH}" rx="21" fill="none" stroke="${th.accent}" stroke-opacity="0.75" stroke-width="1"/>
+  ${btnText}
+  ${btnArrow}`;
+
+  return wrapSvg({
+    width: 900,
+    height: 150,
+    title: 'Portfolio — Akash S',
+    desc: 'Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app',
+    defs,
+    body: `${surf}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}`,
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Component B: Link Blocks (300x120 with 4px transparent margin)
+// ---------------------------------------------------------------------------
+function buildLinkBlock(item, themeName) {
+  const th = DS[themeName];
+  const id = `lk-${item.slug}-${themeName}`;
+  const defs = cardDefs(id, th, { cornerGlow: false, sweep: false });
+  const surf = cardSurface({ id, x: 4.5, y: 4.5, w: 291, h: 111, th });
+
+  const well = `  <rect x="20" y="20" width="40" height="40" rx="${DS.radius.well}" fill="${th.wellBg}" stroke="${th.wellBorder}" stroke-width="1"/>
+  ${renderGlyph(item.icon, 20, 30, 30, th.accent, id + '-ic')}`;
+
+  // Diagonal arrow ↗ in top-right corner, nudges 2px every 5s (staggered)
+  const arrow = `  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.14;0.28;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="5s" begin="${item.delay}s" repeatCount="indefinite"/>
+    <path d="M266 29l9-9m-7 0h7v7" fill="none" stroke="${th.textTertiary}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>`;
+
+  const title = textToPath(FONTS.inter600, item.title, 20, 20, 82, { fill: th.textPrimary });
+  const sub = textToPath(FONTS.inter400, item.sub, 12, 20, 102, { fill: th.textSecondary });
+
+  return wrapSvg({
+    width: 300,
+    height: 120,
+    title: item.title,
+    desc: `${item.title}: ${item.sub}`,
+    defs,
+    body: `${surf}\n${well}\n${arrow}\n  ${title}\n  ${sub}`,
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Component C: About Headline (900x46) & Focus/Open-To (900x112)
+// ---------------------------------------------------------------------------
+function buildAboutHeadline(themeName) {
+  const th = DS[themeName];
+  const path = textToPath(FONTS.inter600, 'Building intelligent systems that hold up in the real world.', 26, 0, 30, {
+    fill: th.textPrimary,
+  });
+  return wrapSvg({
+    width: 900,
+    height: 44,
+    title: 'Building intelligent systems that hold up in the real world.',
+    desc: 'Editorial headline for About section',
+    body: `  ${path}`,
+  });
+}
+
+function buildFocusRowSvg(label, items, withGreenDot, themeName) {
+  const th = DS[themeName];
+  const eyebrow = textToPath(FONTS.mono500, label, 10.5, 0, 22, {
+    letterSpacing: 0.16,
+    fill: th.textTertiary,
+  });
+  let curX = 96;
+  let curY = 2;
+  const pills = items
+    .map((item, idx) => {
+      const tw = measureText(FONTS.inter500, item, 12.5);
+      const pw = Math.round((withGreenDot ? 28 : 16) + tw + 16);
+      if (curX + pw > 900) {
+        curX = 96;
+        curY += 38;
+      }
+      const px = curX;
+      const py = curY;
+      curX += pw + 8;
+      const dot = withGreenDot
+        ? `<circle cx="${px + 14}" cy="${py + 15}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`
+        : '';
+      const tx = withGreenDot ? px + 24 : px + 14;
+      const txt = textToPath(FONTS.inter500, item, 12.5, tx, py + 19.5, { fill: th.textSecondary });
+      return `  <rect x="${px}" y="${py}" width="${pw}" height="30" rx="15" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>
+  ${dot}${txt}`;
+    })
+    .join('\n');
+  const totalH = curY + 36;
+
+  return wrapSvg({
+    width: 900,
+    height: totalH,
+    title: label,
+    desc: `${label}: ${items.join(', ')}`,
+    body: `  ${eyebrow}\n${pills}`,
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Component D: NOW Strip (900x56)
+// ---------------------------------------------------------------------------
+function buildNowStrip(themeName) {
+  const th = DS[themeName];
+  const id = `now-${themeName}`;
+  const defs = cardDefs(id, th);
+  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: 899, h: 55, rx: 14, th });
+
+  const dot = `  <circle cx="26" cy="28" r="3.5" fill="${th.green}"/>
+  <circle cx="26" cy="28" r="3.5" fill="none" stroke="${th.green}" stroke-width="1.2">
+    <animate attributeName="r" values="3.5;8;3.5" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0;0.7" dur="3.2s" repeatCount="indefinite"/>
+  </circle>`;
+  const eyebrow = textToPath(FONTS.mono500, 'NOW', 10.5, 42, 32, {
+    letterSpacing: 0.16,
+    fill: th.textTertiary,
+  });
+  const sep = `  <line x1="88" y1="16" x2="88" y2="40" stroke="${th.hairline}" stroke-width="1"/>`;
+  const text = textToPath(FONTS.inter500, 'Student & Graduate Intern at Caterpillar Inc., Bengaluru', 14, 106, 33, {
+    fill: th.textPrimary,
+  });
+
+  return wrapSvg({
+    width: 900,
+    height: 56,
+    title: 'Current Status',
+    desc: 'NOW: Student & Graduate Intern at Caterpillar Inc., Bengaluru',
+    defs,
+    body: `${surf}\n${dot}\n  ${eyebrow}\n${sep}\n  ${text}`,
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Component E: At a Glance Metrics Bar (900x140)
+// ---------------------------------------------------------------------------
+function buildGlance(themeName) {
+  const th = DS[themeName];
+  const id = `gl-${themeName}`;
+  const defs = cardDefs(id, th, { sweep: true });
+  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: 899, h: 139, th, sweep: true });
+
+  const cellW = 900 / 6; // 150
+  const dividers = [1, 2, 3, 4, 5]
+    .map((i) => `  <line x1="${i * cellW}" y1="28" x2="${i * cellW}" y2="112" stroke="${th.hairline}" stroke-width="1"/>`)
+    .join('\n');
+
+  const cells = CONFIG.metrics
+    .map((m, idx) => {
+      const cx = idx * cellW + cellW / 2;
+      const num = textToPath(FONTS.inter600, m.value, 44, cx, 76, { anchor: 'middle', fill: th.textPrimary });
+      const lbl = textToPath(FONTS.inter500, m.label, 12, cx, 108, { anchor: 'middle', fill: th.textSecondary });
+      return `  ${num}\n  ${lbl}`;
+    })
+    .join('\n');
+
+  // Single 2px accent marker traveling left-to-right across the 6 cells (2s per cell = 12s loop)
+  const barW = 36;
+  const x0 = cellW / 2 - barW / 2;
+  const values = [0, 1, 2, 3, 4, 5, 0].map((i) => `${i * cellW} 0`).join(';');
+  const keyTimes = [0, 1 / 6, 2 / 6, 3 / 6, 4 / 6, 5 / 6, 1].map((k) => k.toFixed(4)).join(';');
+  const activeMarker = `  <rect x="${x0}" y="86" width="${barW}" height="2" rx="1" fill="${th.accent}">
+    <animateTransform attributeName="transform" type="translate" values="${values}" keyTimes="${keyTimes}" calcMode="discrete" dur="12s" repeatCount="indefinite"/>
+  </rect>`;
+
+  return wrapSvg({
+    width: 900,
+    height: 140,
+    title: 'At a glance',
+    desc: CONFIG.metrics.map((m) => `${m.value} ${m.label}`).join(', '),
+    defs,
+    body: `${surf}\n${dividers}\n${cells}\n${activeMarker}`,
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Component F: Section Headings (900x84) & Divider (900x16)
+// ---------------------------------------------------------------------------
+function buildHeading(h, themeName) {
+  const th = DS[themeName];
+  const id = `hd-${h.slug}-${themeName}`;
+  const defs = `    <linearGradient id="${id}-base" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
+      <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="82%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="${id}-clip"><rect x="120" y="71" width="660" height="3"/></clipPath>`;
+
+  const eyebrow = textToPath(FONTS.mono500, h.eyebrow, 10.5, 450, 22, {
+    anchor: 'middle',
+    letterSpacing: 0.16,
+    fill: th.textTertiary,
+  });
+  const title = textToPath(FONTS.inter600, h.title, 30, 450, 56, {
+    anchor: 'middle',
+    fill: th.textPrimary,
+  });
+  const line = `  <line x1="120" y1="72" x2="780" y2="72" stroke="url(#${id}-base)" stroke-width="1"/>
+  <g clip-path="url(#${id}-clip)">
+    <rect x="-40" y="71.25" width="160" height="1.5" fill="url(#${id}-swp)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>`;
+
+  return wrapSvg({
+    width: 900,
+    height: 84,
+    title: h.title,
+    desc: `${h.eyebrow} — ${h.title}`,
+    defs,
+    body: `  ${eyebrow}\n  ${title}\n${line}`,
+  });
+}
+
+function buildDivider(themeName) {
+  const th = DS[themeName];
+  const id = `div-${themeName}`;
+  const defs = `    <linearGradient id="${id}" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.textTertiary}" stop-opacity="0"/>
+      <stop offset="20%" stop-color="${th.textTertiary}" stop-opacity="0.4"/>
+      <stop offset="80%" stop-color="${th.textTertiary}" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="${th.textTertiary}" stop-opacity="0"/>
+    </linearGradient>`;
+  return wrapSvg({
+    width: 900,
+    height: 16,
+    title: 'Section divider',
+    desc: 'Subtle horizontal rule',
+    defs,
+    body: `  <line x1="60" y1="8" x2="840" y2="8" stroke="url(#${id})" stroke-width="1"/>`,
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Execute
+// ---------------------------------------------------------------------------
+const phaseArg = process.argv.find((a) => a.startsWith('--phase='));
+const phase1Only = phaseArg === '--phase=1';
+
+const written = [];
+function write(name, content) {
+  const p = path.join(OUT_DIR, name);
+  fs.writeFileSync(p, content, 'utf8');
+  written.push({ name, bytes: fs.statSync(p).size });
+}
+
+for (const theme of ['dark', 'light']) {
+  write(`portfolio-card-${theme}.svg`, buildPortfolioCard(theme));
+  for (const lk of CONFIG.links) {
+    write(`link-${lk.slug}-${theme}.svg`, buildLinkBlock(lk, theme));
+  }
+  if (!phase1Only) {
+    write(`about-headline-${theme}.svg`, buildAboutHeadline(theme));
+    write(`about-focus-${theme}.svg`, buildFocusRowSvg('FOCUS', CONFIG.focus, false, theme));
+    write(`about-opento-${theme}.svg`, buildFocusRowSvg('OPEN TO', CONFIG.openTo, true, theme));
+    write(`now-strip-${theme}.svg`, buildNowStrip(theme));
+    write(`glance-${theme}.svg`, buildGlance(theme));
+    write(`divider-${theme}.svg`, buildDivider(theme));
+    for (const h of CONFIG.headings) {
+      write(`h-${h.slug}-${theme}.svg`, buildHeading(h, theme));
+    }
+  }
+}
+
+console.log(`Generated ${written.length} SVGs in assets/ui/:`);
+for (const w of written) {
+  console.log(`  ${w.name.padEnd(32)} ${w.bytes} bytes`);
+}
