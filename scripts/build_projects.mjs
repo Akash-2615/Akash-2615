@@ -403,7 +403,7 @@ function buildProjectCard(proj, themeName) {
   const isDark = themeName === 'dark';
   const id = `pj-${proj.slug}-${themeName}`;
   const W = 442;
-  const H = 258;
+  const H = 286;
   const padX = 18;
   const innerW = W - padX * 2;
 
@@ -447,12 +447,12 @@ function buildProjectCard(proj, themeName) {
       <path d="M${btnX + 60} ${btnY + 11}h11m-4-4 4 4-4 4" fill="none" stroke="${th.accent}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     </g>`;
 
-  // Description: thick (fontBold), horizontally & vertically centered between y=66 and y=146
-  const descSize = 12.8;
-  const descLineH = 18.5;
-  const descLines = wrapWords(fontBold, proj.desc, descSize, innerW).slice(0, 3);
+  // Description: big & thick (15.5px fontBold), horizontally & vertically centered between y=66 and y=172
+  const descSize = 15.5;
+  const descLineH = 21;
+  const descLines = wrapWords(fontBold, proj.desc, descSize, innerW).slice(0, 4);
   const blockSpan = (descLines.length - 1) * descLineH;
-  const descBaseY = Math.round(109 - blockSpan / 2);
+  const descBaseY = Math.round(122 - blockSpan / 2);
   const descPaths = descLines
     .map((ln, idx) => {
       const lw = Math.ceil(fontBold.getAdvanceWidth(ln, descSize, { kerning: true }));
@@ -482,7 +482,7 @@ function buildProjectCard(proj, themeName) {
     }
   }
 
-  const stackStartY = 160;
+  const stackStartY = 186;
   const stackMarkup = stackRows
     .map((row, rIdx) => {
       const totalRowW = row.reduce((s, item) => s + item.pw, 0) + (row.length - 1) * gapX;
@@ -547,7 +547,7 @@ ${CYCLE_CSS}
 ${catPill}${awardPill}
 ${cta}
 ${descPaths}
-    <line x1="${padX}" y1="146" x2="${W - padX}" y2="146" stroke="${th.hairline}" stroke-width="1"/>
+    <line x1="${padX}" y1="172" x2="${W - padX}" y2="172" stroke="${th.hairline}" stroke-width="1"/>
   </g>
 ${stackMarkup}
 </svg>\n`;
