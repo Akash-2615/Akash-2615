@@ -510,31 +510,26 @@ function buildHeading(h, themeName) {
       <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="${id}-clip"><rect x="120" y="71" width="660" height="3"/></clipPath>`;
+    <clipPath id="${id}-clip"><rect x="120" y="49" width="660" height="3"/></clipPath>`;
 
-  const eyebrow = textToPath(FONTS.mono500, h.eyebrow, 10.5, 450, 22, {
-    anchor: 'middle',
-    letterSpacing: 0.16,
-    fill: th.textTertiary,
-  });
-  const title = textToPath(FONTS.inter600, h.title, 30, 450, 56, {
+  const title = textToPath(FONTS.inter600, h.title, 28, 450, 34, {
     anchor: 'middle',
     fill: th.textPrimary,
   });
-  const line = `  <line x1="120" y1="72" x2="780" y2="72" stroke="url(#${id}-base)" stroke-width="1"/>
+  const line = `  <line x1="120" y1="50" x2="780" y2="50" stroke="url(#${id}-base)" stroke-width="1"/>
   <g clip-path="url(#${id}-clip)">
-    <rect x="-40" y="71.25" width="160" height="1.5" fill="url(#${id}-swp)">
+    <rect x="-40" y="49.25" width="160" height="1.5" fill="url(#${id}-swp)">
       <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
     </rect>
   </g>`;
 
   return wrapSvg({
     width: 900,
-    height: 84,
+    height: 62,
     title: h.title,
-    desc: `${h.eyebrow} — ${h.title}`,
+    desc: h.title,
     defs,
-    body: `  ${eyebrow}\n  ${title}\n${line}`,
+    body: `  ${title}\n${line}`,
   });
 }
 
