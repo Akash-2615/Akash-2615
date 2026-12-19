@@ -4,24 +4,24 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=14">
-    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. NOW: Student &amp; Graduate Intern at Caterpillar Inc. Open to Job Opportunities, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=14" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-dark.svg?v=13">
+    <img alt="Hi there! I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. NOW: Student &amp; Graduate Intern at Caterpillar Inc. Open to Job Opportunities, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-card-light.svg?v=13" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://akash-aiml-engineer.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=17">
-      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app. LinkedIn, Résumé, Email, Credly." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=17" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=16">
+      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app. LinkedIn, Résumé, Email, Credly." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=16" width="100%">
     </picture>
   </a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=12">
-    <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=12" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=11">
+    <img alt="Expert in: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=11" width="100%">
   </picture>
 </p>
 
@@ -29,22 +29,22 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-header-dark.svg?v=4">
-    <img alt="At a glance" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-header-light.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-header-dark.svg?v=3">
+    <img alt="At a glance" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-header-light.svg?v=3" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://akash-aiml-engineer.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-projects-dark.svg?v=5"><img alt="30+ AIML Projects — AI, RAG &amp; Agentic systems" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-projects-light.svg?v=5" width="24%"></picture></a>
-  <a href="https://akash-aiml-engineer.vercel.app/#research/papers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-papers-dark.svg?v=5"><img alt="4 Research Papers — Springer &amp; IEEE tracks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-papers-light.svg?v=5" width="24%"></picture></a>
-  <a href="https://akash-aiml-engineer.vercel.app/#research/case-studies"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-cases-dark.svg?v=5"><img alt="20+ Case Studies — Applied ML deep-dives" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-cases-light.svg?v=5" width="24%"></picture></a>
-  <a href="https://akash-aiml-engineer.vercel.app/#research/reviews"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-reviews-dark.svg?v=5"><img alt="2 Literature Reviews — Surveys &amp; benchmarks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-reviews-light.svg?v=5" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-projects-dark.svg?v=4"><img alt="30+ AIML Projects — AI, RAG &amp; Agentic systems" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-projects-light.svg?v=4" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#research/papers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-papers-dark.svg?v=4"><img alt="4 Research Papers — Springer &amp; IEEE tracks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-papers-light.svg?v=4" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#research/case-studies"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-cases-dark.svg?v=4"><img alt="20+ Case Studies — Applied ML deep-dives" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-cases-light.svg?v=4" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#research/reviews"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-reviews-dark.svg?v=4"><img alt="2 Literature Reviews — Surveys &amp; benchmarks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-reviews-light.svg?v=4" width="24%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://akash-aiml-engineer.vercel.app/#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-internships-dark.svg?v=5"><img alt="4 Industry Internships — Caterpillar · NETIX · Plasmid" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-internships-light.svg?v=5" width="24%"></picture></a>
-  <a href="https://akash-aiml-engineer.vercel.app/#certifications"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-dark.svg?v=5"><img alt="20+ Certifications — AI, Cloud &amp; MLOps" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-light.svg?v=5" width="24%"></picture></a>
-  <a href="https://akash-aiml-engineer.vercel.app/#recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-dark.svg?v=5"><img alt="3 Achievements — Hackathons &amp; honors" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-light.svg?v=5" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-internships-dark.svg?v=4"><img alt="4 Industry Internships — Caterpillar · NETIX · Plasmid" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-internships-light.svg?v=4" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#certifications"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-dark.svg?v=4"><img alt="20+ Certifications — AI, Cloud &amp; MLOps" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-light.svg?v=4" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-dark.svg?v=4"><img alt="3 Achievements — Hackathons &amp; honors" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-light.svg?v=4" width="24%"></picture></a>
 </p>
 
 <p align="center">
