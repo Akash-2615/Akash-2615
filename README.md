@@ -65,140 +65,84 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-projects-dark.svg?v=6"><img alt="05 / FLAGSHIP PROJECTS — Flagship projects" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-projects-light.svg?v=6" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-dark.svg?v=1"><img alt="FEATURED PROJECTS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-light.svg?v=1" width="100%"></picture></h2>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>01 · <a href="https://github.com/Akash-2615/Architect-AI">ArchitectAI</a></strong><br/>
-      <img src="https://img.shields.io/badge/Agentic%20AI-111827?style=flat-square" alt="Agentic AI" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" /><br/>
-      19-agent architecture debate engine: architects propose, devil's advocate critiques, analysts score cost/carbon/ML-readiness, agents cross-vote, final PDF/DOCX.<br/>
-      <code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>Claude API</code> <code>PostgreSQL</code> <code>Docker Compose</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-architectai.svg?v=4" alt="ArchitectAI pipeline: Spec -> 19 Agents -> Debate -> Cross-Vote -> PDF/DOCX" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/Architect-AI"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View ArchitectAI on GitHub" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>02 · <a href="https://github.com/Akash-2615/VYRON">VYRON: Intelligent Face Tracker</a></strong><br/>
-      <img src="https://img.shields.io/badge/Computer%20Vision-111827?style=flat-square" alt="Computer Vision" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" /><br/>
-      Real-time visitor counter, one ENTRY/EXIT per visit via 2-step ArcFace re-ID.<br/>
-      <code>Python</code> <code>FastAPI</code> <code>React</code> <code>YOLOv8-face</code> <code>OpenCV</code> <code>PostgreSQL</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-vyron.svg?v=4" alt="VYRON pipeline: RTSP/Cam -> YOLOv8-face -> ArcFace 512-d -> Line Cross -> ENTRY/EXIT" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/VYRON"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View VYRON on GitHub" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>03 · <a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM">SENTINEX AI</a></strong><br/>
-      <img src="https://img.shields.io/badge/Industrial%20%2F%20Physics--ML-111827?style=flat-square" alt="Industrial / Physics-ML" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" />
-      <img src="https://img.shields.io/badge/%F0%9F%8F%86%20Caterpillar%20Top%2010-f59e0b?style=flat-square" alt="Caterpillar Top 10" /><br/>
-      Diesel engine leak detection, 42-sensor telemetry, physics-informed features, XGBoost/RF/NN, SHAP, digital twin.<br/>
-      <code>Python</code> <code>FastAPI</code> <code>React</code> <code>XGBoost</code> <code>SHAP</code> <code>AWS</code> <code>Supabase</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-sentinex.svg?v=4" alt="SENTINEX pipeline: 42 Sensors -> Physics Feat -> Ensemble -> SHAP" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View SENTINEX AI on GitHub" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>04 · <a href="https://github.com/Akash-2615/Forensic_Financial_Suite">Forensic Financial Suite</a></strong><br/>
-      <img src="https://img.shields.io/badge/RAG%20%26%20FinTech-111827?style=flat-square" alt="RAG &amp; FinTech" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" /><br/>
-      Longitudinal SEC-filing auditor, dual-lane prose/table embeddings, Cohere Rerank, promise-vs-delivery divergence.<br/>
-      <code>Python</code> <code>FastAPI</code> <code>LangChain</code> <code>Qdrant</code> <code>Redis</code> <code>Celery</code> <code>PostgreSQL</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-forensic.svg?v=4" alt="Forensic Financial Suite pipeline: SEC 10-K/Q -> Dual-Lane -> Qdrant -> Rerank -> Audit" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/Forensic_Financial_Suite"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View Forensic Financial Suite on GitHub" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>05 · <a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-">6G SAGIN AI Command Center</a></strong><br/>
-      <img src="https://img.shields.io/badge/Autonomous%20Networks%20%26%20RL-111827?style=flat-square" alt="Autonomous Networks &amp; RL" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" />
-      <img src="https://img.shields.io/badge/Research-4fc3f7?style=flat-square" alt="Research" /><br/>
-      6G digital twin (LEO/HAP/ground), CNN-Transformer, GA-NAS, MAML, SAC slicing, PSO+JPTA.<br/>
-      <code>Python</code> <code>PyTorch</code> <code>WebGL</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-6g-sagin.svg?v=4" alt="6G SAGIN pipeline: LEO/HAP/Ground -> GA-NAS/MAML -> SAC Slice -> PSO+JPTA" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View 6G SAGIN AI Command Center on GitHub" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>06 · <a href="https://github.com/Akash-2615/O-RAN_ARCHITECTURE">5G O-RAN Federated DRL</a></strong><br/>
-      <img src="https://img.shields.io/badge/Autonomous%20Networks%20%26%20RL-111827?style=flat-square" alt="Autonomous Networks &amp; RL" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" />
-      <img src="https://img.shields.io/badge/Research-4fc3f7?style=flat-square" alt="Research" /><br/>
-      Multi-agent federated DRL on Near-RT RIC xApps, PRB/power allocation across eMBB/URLLC/mMTC, 10 ms TTI.<br/>
-      <code>Python</code> <code>PyTorch</code> <code>FastAPI</code> <code>Three.js</code> <code>SHAP</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-5g-oran.svg?v=4" alt="5G O-RAN pipeline: E2 Nodes -> xApp Agents -> FedAvg -> PRB/Power" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/O-RAN_ARCHITECTURE"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View 5G O-RAN Federated DRL on GitHub" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>07 · <a href="https://github.com/Akash-2615/Graph-of-Thoughts">Graph of Thoughts</a></strong><br/>
-      <img src="https://img.shields.io/badge/Agentic%20AI-111827?style=flat-square" alt="Agentic AI" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" /><br/>
-      LLM reasoning as a live DAG, scored thoughts, multi-parent merges.<br/>
-      <code>Python</code> <code>FastAPI</code> <code>React 19</code> <code>React Flow</code> <code>Groq Llama 3.3 70B</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-got.svg?v=4" alt="Graph of Thoughts pipeline: Prompt -> Generate -> Score -> Merge DAG -> Answer" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/Graph-of-Thoughts"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View Graph of Thoughts on GitHub" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <!-- TODO: verify nebula-mail repo visibility/URL (returned 404 during curl check) -->
-      <strong>08 · <a href="https://github.com/Akash-2615/nebula-mail">Nebula Mail</a></strong><br/>
-      <img src="https://img.shields.io/badge/Agentic%20AI-111827?style=flat-square" alt="Agentic AI" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" /><br/>
-      Local-first AI Gmail client, tool-calling assistant, human confirmation before send, voice input.<br/>
-      <code>TypeScript</code> <code>Next.js</code> <code>Tailwind</code> <code>Prisma</code> <code>SQLite</code> <code>Groq</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-nebula.svg?v=4" alt="Nebula Mail pipeline: Gmail Sync -> SQLite -> AI Agent -> Confirm -> Send" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/nebula-mail"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View Nebula Mail on GitHub" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>09 · <a href="https://github.com/Akash-2615/SECURE-RAG-AGENT">Secure RAG Agent</a></strong><br/>
-      <img src="https://img.shields.io/badge/RAG%20%26%20AI%20Security-111827?style=flat-square" alt="RAG &amp; AI Security" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" />
-      <img src="https://img.shields.io/badge/Research-4fc3f7?style=flat-square" alt="Research" /><br/>
-      Indirect prompt-injection defense: XML escaping + deterministic tool-call policy + audit logs.<br/>
-      <code>Python</code> <code>FastAPI</code> <code>ChromaDB</code> <code>Groq</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-secure-rag.svg?v=4" alt="Secure RAG Agent pipeline: Docs -> ChromaDB -> XML Escape -> Policy Gate -> Verified Out" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/SECURE-RAG-AGENT"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View Secure RAG Agent on GitHub" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>11 · <a href="https://github.com/Akash-2615/cineguard-ai">CineGuard AI</a></strong><br/>
-      <img src="https://img.shields.io/badge/Computer%20Vision-111827?style=flat-square" alt="Computer Vision" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" /><br/>
-      In-theatre phone-recording detection via YOLOv8 Pose + temporal heuristics, MJPEG + WebSocket alerts.<br/>
-      <code>Python</code> <code>FastAPI</code> <code>YOLOv8 Pose</code> <code>OpenCV</code> <code>Docker</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-cineguard.svg?v=4" alt="CineGuard AI pipeline: Theatre Cam -> YOLOv8 Pose -> Heuristics -> WS Alert" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/cineguard-ai"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View CineGuard AI on GitHub" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>13 · <a href="https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting">Liquid Neural Networks</a></strong><br/>
-      <img src="https://img.shields.io/badge/Deep%20Learning%20%26%20Time--Series-111827?style=flat-square" alt="Deep Learning &amp; Time-Series" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" /><br/>
-      Neural ODE HVAC temperature forecasting 30 min ahead, 97.61% R².<br/>
-      <code>Python</code> <code>PyTorch</code> <code>torchdiffeq</code> <code>FastAPI</code> <code>React</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-lnn.svg?v=4" alt="Liquid Neural Networks pipeline: HVAC Stream -> LTC ODE -> 30m Forecast" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View Liquid Neural Networks on GitHub" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>17 · <a href="https://github.com/Akash-2615/DiffPool-3D-Lens">DiffPool-3D-Lens</a></strong><br/>
-      <img src="https://img.shields.io/badge/Graph%20Neural%20Networks-111827?style=flat-square" alt="Graph Neural Networks" />
-      <img src="https://img.shields.io/badge/%E2%98%85%20Priority-7c3aed?style=flat-square" alt="Priority" /><br/>
-      Differentiable pooling, hierarchical graph classification, 3D visualization.<br/>
-      <code>Python</code> <code>PyTorch</code> <code>PyTorch Geometric</code> <code>NetworkX</code><br/>
-      <img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/pipeline-diffpool.svg?v=4" alt="DiffPool-3D-Lens pipeline: Graph -> GNN -> DiffPool -> Coarsen -> 3D Lens" width="100%" /><br/>
-      <a href="https://github.com/Akash-2615/DiffPool-3D-Lens"><img src="https://img.shields.io/badge/View%20on%20GitHub-111827?style=flat-square&logo=github" alt="View DiffPool-3D-Lens on GitHub" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Akash-2615/VYRON">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-dark.svg?v=1">
+      <img alt="01 · VYRON: Intelligent Face Tracker — Python, FastAPI, React, YOLOv8, OpenCV, PostgreSQL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-light.svg?v=1" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615/Architect-AI">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-architectai-dark.svg?v=1">
+      <img alt="02 · ArchitectAI — Python, FastAPI, React, TypeScript, Claude, PostgreSQL, Docker" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-architectai-light.svg?v=1" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sentinex-dark.svg?v=1">
+      <img alt="03 · SENTINEX AI — Python, FastAPI, React, XGBoost, SHAP, AWS, Supabase" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sentinex-light.svg?v=1" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615/Forensic_Financial_Suite">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-finsuite-dark.svg?v=1">
+      <img alt="04 · Forensic Financial Suite — Python, FastAPI, LangChain, Qdrant, Redis, Celery, PostgreSQL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-finsuite-light.svg?v=1" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615/O-RAN_ARCHITECTURE">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-oran-5g-dark.svg?v=1">
+      <img alt="05 · 5G O-RAN Federated DRL — Python, PyTorch, FastAPI, Three.js, SHAP" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-oran-5g-light.svg?v=1" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sagin-6g-dark.svg?v=1">
+      <img alt="06 · 6G SAGIN AI Command Center — Python, PyTorch, WebGL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sagin-6g-light.svg?v=1" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615/Graph-of-Thoughts">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-got-dark.svg?v=1">
+      <img alt="07 · Graph of Thoughts — Python, FastAPI, React 19, React Flow, Groq" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-got-light.svg?v=1" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-liquid-nn-dark.svg?v=1">
+      <img alt="08 · Liquid Neural Networks — Python, PyTorch, torchdiffeq, FastAPI, React" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-liquid-nn-light.svg?v=1" width="100%">
+    </picture>
+  </a>
+</p>
 
 <br/>
 
 <details>
-<summary><strong>6 more featured projects</strong></summary>
+<summary><strong>10 more projects</strong></summary>
 
 <br/>
 
@@ -212,7 +156,39 @@
     <th>Repo</th>
   </tr>
   <tr>
+    <td>09</td>
+    <td><strong>Nebula Mail</strong></td>
+    <td>Agentic AI</td>
+    <td>Local-first AI Gmail client, tool-calling assistant, human confirmation before send, voice input.</td>
+    <td><code>TypeScript</code> <code>Next.js</code> <code>Tailwind</code> <code>Prisma</code> <code>SQLite</code> <code>Groq</code></td>
+    <td><a href="https://github.com/Akash-2615/nebula-mail">GitHub</a></td>
+  </tr>
+  <tr>
     <td>10</td>
+    <td><strong>Secure RAG Agent</strong><br/><img src="https://img.shields.io/badge/Research-4fc3f7?style=flat-square" alt="Research" /></td>
+    <td>RAG &amp; AI Security</td>
+    <td>Indirect prompt-injection defense: XML escaping + deterministic tool-call policy + audit logs.</td>
+    <td><code>Python</code> <code>FastAPI</code> <code>ChromaDB</code> <code>Groq</code></td>
+    <td><a href="https://github.com/Akash-2615/SECURE-RAG-AGENT">GitHub</a></td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td><strong>CineGuard AI</strong></td>
+    <td>Computer Vision</td>
+    <td>In-theatre phone-recording detection via YOLOv8 Pose + temporal heuristics, MJPEG + WebSocket alerts.</td>
+    <td><code>Python</code> <code>FastAPI</code> <code>YOLOv8 Pose</code> <code>OpenCV</code> <code>Docker</code></td>
+    <td><a href="https://github.com/Akash-2615/cineguard-ai">GitHub</a></td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td><strong>DiffPool-3D-Lens</strong></td>
+    <td>Graph Neural Networks</td>
+    <td>Differentiable pooling, hierarchical graph classification, 3D visualization.</td>
+    <td><code>Python</code> <code>PyTorch</code> <code>PyTorch Geometric</code> <code>NetworkX</code></td>
+    <td><a href="https://github.com/Akash-2615/DiffPool-3D-Lens">GitHub</a></td>
+  </tr>
+  <tr>
+    <td>13</td>
     <td><strong>CrediSense AI</strong><br/><img src="https://img.shields.io/badge/%F0%9F%A5%87%20HackRush%202025-10b981?style=flat-square" alt="HackRush 2025 1st Place" /></td>
     <td>Explainable ML &amp; FinTech</td>
     <td>Credit scoring with SHAP/LIME + GenAI advisory; HackRush 2025 1st place.</td>
@@ -220,7 +196,7 @@
     <td><a href="https://github.com/Akash-2615/CREDIT_RISK_PREDICTION">GitHub</a></td>
   </tr>
   <tr>
-    <td>12</td>
+    <td>14</td>
     <td><strong>Deepfake Detector</strong></td>
     <td>Computer Vision</td>
     <td>3D CNN + ResNet + BiLSTM video forensics with Gemini explanations.</td>
@@ -228,7 +204,7 @@
     <td><a href="https://github.com/Akash-2615/Deep_Fake_Detector">GitHub</a></td>
   </tr>
   <tr>
-    <td>14</td>
+    <td>15</td>
     <td><strong>Stepwise AI</strong></td>
     <td>Agentic AI</td>
     <td>Goal decomposition and sequential execution agent planner.</td>
@@ -236,7 +212,7 @@
     <td><a href="https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-">GitHub</a></td>
   </tr>
   <tr>
-    <td>15</td>
+    <td>16</td>
     <td><strong>Image Colorization GAN</strong></td>
     <td>Generative Vision</td>
     <td>CIE LAB, ResNet34 Attention U-Net, PatchGAN, VGG16 perceptual loss.</td>
@@ -244,7 +220,7 @@
     <td><a href="https://github.com/Akash-2615/Automatic_Image_Colourization">GitHub</a></td>
   </tr>
   <tr>
-    <td>16</td>
+    <td>17</td>
     <td><strong>Parkinson's Speech AI</strong></td>
     <td>Healthcare AI</td>
     <td>40 MFCC + 66 telemetry features, CNN-LSTM, 5 Hoehn &amp; Yahr stages, Gemini summaries.</td>
@@ -262,13 +238,6 @@
 </table>
 
 </details>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=12">
-    <img alt="My Core Domain: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=12" width="100%">
-  </picture>
-</p>
 
 <br/>
 
