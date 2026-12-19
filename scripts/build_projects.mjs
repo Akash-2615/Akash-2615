@@ -77,7 +77,7 @@ export const FEATURED_PROJECTS = [
     name: 'VYRON: Intelligent Face Tracker',
     category: 'Computer Vision',
     badge: null,
-    desc: 'Real-time multi-camera visitor analytics & people counter guaranteeing one ENTRY/EXIT per visit via 2-step ArcFace 512-d re-ID & ByteTrack.',
+    desc: 'Real-time visitor counter, one ENTRY/EXIT per visit via 2-step ArcFace re-ID.',
     repo: 'https://github.com/Akash-2615/VYRON',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -94,7 +94,7 @@ export const FEATURED_PROJECTS = [
     name: 'ArchitectAI',
     category: 'Agentic AI',
     badge: null,
-    desc: '19-agent architecture debate engine where specialist architects propose, devil\'s advocate critiques, analysts score cost/carbon & agents cross-vote.',
+    desc: '19-agent architecture debate engine: architects propose, devil\'s advocate critiques, analysts score cost/carbon/ML-readiness, agents cross-vote, final PDF/DOCX.',
     repo: 'https://github.com/Akash-2615/Architect-AI',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -112,7 +112,7 @@ export const FEATURED_PROJECTS = [
     name: 'SENTINEX AI',
     category: 'Industrial / Physics-ML',
     badge: { text: 'Caterpillar Top 10', tone: 'gold' },
-    desc: 'Industrial diesel engine leak detection across 42-sensor telemetry combining physics-informed features, XGBoost/RF/NN ensembles & SHAP.',
+    desc: 'Diesel engine leak detection, 42-sensor telemetry, physics-informed features, XGBoost/RF/NN, SHAP, digital twin.',
     repo: 'https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -130,7 +130,7 @@ export const FEATURED_PROJECTS = [
     name: 'Forensic Financial Suite',
     category: 'RAG & FinTech',
     badge: null,
-    desc: 'Longitudinal SEC 10-K/10-Q auditor using dual-lane prose/table embeddings, Qdrant vector search, Cohere Rerank & divergence detection.',
+    desc: 'Longitudinal SEC-filing auditor, dual-lane prose/table embeddings, Cohere Rerank, promise-vs-delivery divergence.',
     repo: 'https://github.com/Akash-2615/Forensic_Financial_Suite',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -148,7 +148,7 @@ export const FEATURED_PROJECTS = [
     name: '5G O-RAN Federated DRL',
     category: 'Autonomous Networks & RL',
     badge: { text: 'Research', tone: 'accent' },
-    desc: 'Multi-agent federated DRL on Near-RT RIC xApps for dynamic PRB & power allocation across eMBB, URLLC & mMTC slices at 10 ms TTI.',
+    desc: 'Multi-agent federated DRL on Near-RT RIC xApps, PRB/power allocation across eMBB/URLLC/mMTC, 10 ms TTI.',
     repo: 'https://github.com/Akash-2615/O-RAN_ARCHITECTURE',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -164,7 +164,7 @@ export const FEATURED_PROJECTS = [
     name: '6G SAGIN AI Command Center',
     category: 'Autonomous Networks & RL',
     badge: { text: 'Research', tone: 'accent' },
-    desc: 'Synergistic 6G LEO/HAP/ground digital twin uniting CNN-Transformer, GA-NAS, MAML meta-learning, SAC slicing & PSO+JPTA optimization.',
+    desc: '6G digital twin (LEO/HAP/ground), CNN-Transformer, GA-NAS, MAML, SAC slicing, PSO+JPTA.',
     repo: 'https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -178,7 +178,7 @@ export const FEATURED_PROJECTS = [
     name: 'Graph of Thoughts',
     category: 'Agentic AI',
     badge: null,
-    desc: 'Non-linear LLM reasoning engine modeling thoughts as a live interactive DAG with automated scoring, pruning & multi-parent merges.',
+    desc: 'LLM reasoning as a live DAG, scored thoughts, multi-parent merges.',
     repo: 'https://github.com/Akash-2615/Graph-of-Thoughts',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
@@ -194,7 +194,7 @@ export const FEATURED_PROJECTS = [
     name: 'Liquid Neural Networks',
     category: 'Deep Learning & Time-Series',
     badge: null,
-    desc: 'Continuous-time Liquid Neural Network (Neural ODE) forecasting HVAC building temperatures 30 minutes ahead with 97.61% R² accuracy.',
+    desc: 'Neural ODE HVAC temperature forecasting 30 min ahead, 97.61% R².',
     repo: 'https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting',
     stack: [
       { name: 'Python', icon: 'sk:python-dark' },
