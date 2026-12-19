@@ -274,17 +274,17 @@ function renderGlyph(spec, size, x, y, color, prefix) {
 }
 
 // ---------------------------------------------------------------------------
-// Component A: Portfolio Card (900x150)
+// Component A: Portfolio Card (900x192, includes OPEN TO row)
 // ---------------------------------------------------------------------------
 function buildPortfolioCard(themeName) {
   const th = DS[themeName];
   const id = `pf-${themeName}`;
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
-  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: 899, h: 149, th, cornerGlow: true, sweep: true });
+  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: 899, h: 191, th, cornerGlow: true, sweep: true });
 
   // Faint AI/graph constellation on right-of-center (static, 6% opacity)
   const nodes = [
-    [520, 38], [568, 62], [542, 108], [608, 42], [634, 88], [590, 122], [672, 54],
+    [520, 34], [568, 58], [542, 102], [608, 38], [634, 82], [590, 114], [672, 50],
   ];
   const edges = [
     [0, 1], [1, 2], [0, 3], [1, 3], [1, 4], [2, 5], [4, 5], [3, 6], [4, 6],
@@ -295,39 +295,38 @@ function buildPortfolioCard(themeName) {
   </g>`;
 
   // Left block: PORTFOLIO eyebrow + LIVE pill
-  const eyebrow = textToPath(FONTS.mono500, 'PORTFOLIO', 10.5, 32, 39, {
+  const eyebrow = textToPath(FONTS.mono500, 'PORTFOLIO', 10.5, 32, 37, {
     letterSpacing: 0.16,
     fill: th.textTertiary,
   });
-  const liveText = textToPath(FONTS.mono500, 'LIVE', 9.5, 134, 38.5, {
+  const liveText = textToPath(FONTS.mono500, 'LIVE', 9.5, 134, 36.5, {
     letterSpacing: 0.14,
     fill: th.green,
   });
-  const livePill = `  <rect x="114" y="25" width="58" height="20" rx="10" fill="${th.green}" fill-opacity="0.10" stroke="${th.green}" stroke-opacity="0.30" stroke-width="1"/>
-  <circle cx="125" cy="35" r="3" fill="${th.green}"/>
-  <circle cx="125" cy="35" r="3" fill="none" stroke="${th.green}" stroke-width="1.2">
+  const livePill = `  <rect x="114" y="23" width="58" height="20" rx="10" fill="${th.green}" fill-opacity="0.10" stroke="${th.green}" stroke-opacity="0.30" stroke-width="1"/>
+  <circle cx="125" cy="33" r="3" fill="${th.green}"/>
+  <circle cx="125" cy="33" r="3" fill="none" stroke="${th.green}" stroke-width="1.2">
     <animate attributeName="r" values="3;7;3" dur="3s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;0;0.7" dur="3s" repeatCount="indefinite"/>
   </circle>
   ${liveText}`;
 
-  const headline = textToPath(FONTS.inter600, 'Explore my AI/ML projects & experience', 26, 32, 82, {
+  const headline = textToPath(FONTS.inter600, 'Explore my AI/ML projects & experience', 26, 32, 78, {
     fill: th.textPrimary,
   });
-  const urlLine = textToPath(FONTS.mono500, 'akash-aiml-engineer.vercel.app', 11.5, 32, 114, {
+  const urlLine = textToPath(FONTS.mono500, 'akash-aiml-engineer.vercel.app', 11.5, 32, 108, {
     letterSpacing: 0.04,
     fill: th.textTertiary,
   });
 
   // Right block: pill CTA button
   const btnX = 708;
-  const btnY = 54;
+  const btnY = 48;
   const btnW = 160;
   const btnH = 42;
   const btnText = textToPath(FONTS.inter500, 'Visit website', 14, btnX + 22, btnY + 26, {
     fill: th.accent,
   });
-  // Arrow path -> nudges 3px right every 4s
   const btnArrow = `<g>
     <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
     <path d="M${btnX + 124} ${btnY + 21}h14m-5-5 5 5-5 5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -336,13 +335,33 @@ function buildPortfolioCard(themeName) {
   ${btnText}
   ${btnArrow}`;
 
+  // Bottom OPEN TO row inside Portfolio card
+  const openSep = `  <line x1="32" y1="132" x2="868" y2="132" stroke="${th.hairline}" stroke-width="1"/>`;
+  const openLabel = textToPath(FONTS.mono500, 'OPEN TO', 10.5, 32, 166, {
+    letterSpacing: 0.16,
+    fill: th.textTertiary,
+  });
+  let curX = 114;
+  const openPills = CONFIG.openTo
+    .map((item, idx) => {
+      const tw = measureText(FONTS.inter500, item, 12.5);
+      const pw = Math.round(28 + tw + 16);
+      const px = curX;
+      const py = 147;
+      curX += pw + 10;
+      const dot = `<circle cx="${px + 14}" cy="${py + 15}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`;
+      const txt = textToPath(FONTS.inter500, item, 12.5, px + 24, py + 19.5, { fill: th.textSecondary });
+      return `  <rect x="${px}" y="${py}" width="${pw}" height="30" rx="15" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>\n  ${dot}${txt}`;
+    })
+    .join('\n');
+
   return wrapSvg({
     width: 900,
-    height: 150,
+    height: 192,
     title: 'Portfolio — Akash S',
-    desc: 'Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app',
+    desc: 'Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app. Open to Internships, Research, Collaborations.',
     defs,
-    body: `${surf}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}`,
+    body: `${surf}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}\n${openSep}\n  ${openLabel}\n${openPills}`,
   });
 }
 

@@ -11,10 +11,6 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-dark.svg?v=4">
     <img alt="Focus: Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, Multi-Agent Systems, Computer Vision, Predictive Analytics" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-focus-light.svg?v=4" width="100%">
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-opento-dark.svg?v=4">
-    <img alt="Open to: Internships, Research, Collaborations" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/about-opento-light.svg?v=4" width="100%">
-  </picture>
 </p>
 
 <!-- VERIFY: Caterpillar Inc. start date in Experience is Jan 2027 (future relative to Dec 2026); confirm if NOW strip should reflect current or upcoming status -->
@@ -25,28 +21,11 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
   </picture>
 </p>
 
-<br/>
-
 <p align="center">
   <a href="https://akash-aiml-engineer.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=4">
-      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=4" width="100%">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/akash-s-778194275/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-linkedin-dark.svg?v=4"><img alt="LinkedIn: in/akash-s-778194275" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-linkedin-light.svg?v=4" width="32%"></picture></a> <a href="https://akash-2615.github.io/Akash-Resume/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-resume-dark.svg?v=4"><img alt="Résumé: View my CV" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-resume-light.svg?v=4" width="32%"></picture></a> <a href="mailto:akash2612005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-email-dark.svg?v=4"><img alt="Email: akash2612005@gmail.com" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-email-light.svg?v=4" width="32%"></picture></a>
-</p>
-
-<br/>
-
-<p align="center">
-  <a href="https://akash-aiml-engineer.vercel.app/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=4">
-      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=4" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=5">
+      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app. Open to Internships, Research, Collaborations." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=5" width="100%">
     </picture>
   </a>
 </p>
@@ -74,55 +53,6 @@ I'm an **AI/ML Engineer** building intelligent systems with machine learning, de
 </p>
 
 <div align="center">
-
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-expertise-dark.svg?v=4"><img alt="03 / CORE EXPERTISE — Core expertise" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-expertise-light.svg?v=4" width="100%"></picture></h2>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🤖 Agentic AI</strong><br/>
-      Goal decomposition, constraint reasoning, output validation, dependable orchestration.
-    </td>
-    <td width="50%" valign="top">
-      <strong>🕸️ Multi-Agent Systems</strong><br/>
-      Collaborative specialist agents that propose, critique, validate trade-offs and converge.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>📚 RAG &amp; Document AI</strong><br/>
-      Grounded retrieval with traceable evidence and protection against unsafe retrieved content.
-    </td>
-    <td width="50%" valign="top">
-      <strong>👁️ Computer Vision</strong><br/>
-      Video analysis, deepfake/manipulation detection, real-world event recognition, privacy-conscious monitoring.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>📈 Machine Learning</strong><br/>
-      Sensor streams, time-series, dynamic environments, explainable predictions and adaptive control.
-    </td>
-    <td width="50%" valign="top">
-      <strong>✨ Generative AI</strong><br/>
-      LLMs for context-aware reasoning, technical explanation, structured planning, human-readable guidance.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🔬 Data Science</strong><br/>
-      High-dimensional exploration for patterns, anomalies, risk signals, decision support.
-    </td>
-    <td width="50%" valign="top">
-      <strong>⚙️ Intelligent AI Systems</strong><br/>
-      End-to-end products uniting perception, retrieval, learning, optimization, explainability, deployment.
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=4"><img alt="" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=4" width="100%"></picture>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-arsenal-dark.svg?v=4"><img alt="04 / TECH ARSENAL — Tech arsenal" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-arsenal-light.svg?v=4" width="100%"></picture></h2>
 
