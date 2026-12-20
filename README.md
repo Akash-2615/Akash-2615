@@ -128,47 +128,30 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-dark.svg?v=4">
-    <img alt="GitHub Stats (483 Commits, 39 Repositories, 13 Stars, 1 Follower) &amp; Languages Waffle Grid" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-light.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-dark.svg?v=5">
+    <img alt="GitHub Stats (522 Contributions, 39 Repositories, 13 Stars, 1 Follower) &amp; Languages Waffle Grid" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-light.svg?v=5" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/git-log-dark.svg?v=4">
-    <img alt="$ git log --graph --oneline -n 4" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/git-log-light.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/git-log-dark.svg?v=5">
+    <img alt="$ git log --graph --oneline -n 4" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/git-log-light.svg?v=5" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-dark.svg?v=4">
-    <img alt="Contribution Streak — 354 Total Contributions, 3 days Current Streak, 4 days Longest Streak" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-light.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-dark.svg?v=5">
+    <img alt="Contribution Streak — 522 Total Contributions, 4 days Current Streak, 5 days Longest Streak" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-light.svg?v=5" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/metrics-insights-dark.svg?v=4">
-    <img alt="PageSpeed Insights &amp; Isometric Contributions Calendar" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/metrics-insights-light.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/metrics-insights-dark.svg?v=5">
+    <img alt="PageSpeed Insights &amp; Isometric Contributions Calendar" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/metrics-insights-light.svg?v=5" width="100%">
   </picture>
-</p>
-
-<!-- Self-hosting tip: Public github-readme-stats.vercel.app can hit rate limits. If any stats card fails to load, fork anuraghazra/github-readme-stats, deploy to Vercel with a personal access token (PAT_1), and replace github-readme-stats.vercel.app with your Vercel URL. -->
-
-<table>
-  <tr>
-    <td align="center" width="54%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Akash-2615&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Akash-2615 GitHub Stats" width="100%" />
-    </td>
-    <td align="center" width="46%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-2615&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Akash-2615 Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=Akash-2615&theme=tokyonight&hide_border=true&background=0d1117" alt="Akash-2615 GitHub Streak" />
 </p>
 
 <picture>

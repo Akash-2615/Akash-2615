@@ -15,8 +15,8 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'assets', 'telemetry');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
-const SANS = "'Times New Roman',Times,Georgia,serif";
-const fontBoldBuf = fs.readFileSync('/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf');
+const SANS = "'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif";
+const fontBoldBuf = fs.readFileSync(path.join(__dirname, 'node_modules/@fontsource/inter/files/inter-latin-600-normal.woff'));
 const fontBold = opentype.parse(fontBoldBuf.buffer.slice(fontBoldBuf.byteOffset, fontBoldBuf.byteOffset + fontBoldBuf.byteLength));
 
 const THEMES = {
@@ -44,11 +44,134 @@ const THEMES = {
   },
 };
 
+// Live GitHub Telemetry Fetcher (with graceful fallback)
+async function fetchLiveTelemetry(username = 'Akash-2615') {
+  const headers = { 'User-Agent': 'Akash-2615-Telemetry-Builder' };
+  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+
+  let totalContribs = 522;
+  let publicRepos = 39;
+  let totalStars = 13;
+  let followers = 1;
+  let curStreak = 4;
+  let curRange = '2026-12-17 — 2026-12-20';
+  let longStreak = 5;
+  let longRange = '2026-08-22 — 2026-08-26';
+  let totalRange = '2025-12-21 — 2026-12-20';
+  let grid = Array.from({ length: 53 }, () => Array(7).fill(0));
+
+  try {
+    const [uRes, rRes, cRes] = await Promise.all([
+      fetch(`https://api.github.com/users/${username}`, { headers }),
+      fetch(`https://api.github.com/users/${username}/repos?per_page=100`, { headers }),
+      fetch(`https://github.com/users/${username}/contributions`, { headers }),
+    ]);
+
+    if (uRes.ok) {
+      const u = await uRes.json();
+      if (typeof u.public_repos === 'number') publicRepos = u.public_repos;
+      if (typeof u.followers === 'number') followers = u.followers;
+    }
+    if (rRes.ok) {
+      const repos = await rRes.json();
+      if (Array.isArray(repos)) {
+        totalStars = repos.reduce((s, x) => s + (x.stargazers_count || 0), 0);
+      }
+    }
+    if (cRes.ok) {
+      const html = await cRes.text();
+      const mTotal = html.match(/([0-9,]+)\s+contributions\s+in\s+the\s+last\s+year/i);
+      if (mTotal) totalContribs = parseInt(mTotal[1].replace(/,/g, ''), 10);
+
+      const cells = [...html.matchAll(/data-date="([^"]+)"[^>]*data-level="([0-4])"/g)]
+        .map((m) => ({ date: m[1], level: Number(m[2]) }))
+        .sort((a, b) => a.date.localeCompare(b.date));
+
+      if (cells.length > 0) {
+        totalRange = `${cells[0].date} — ${cells[cells.length - 1].date}`;
+        // Build 53x7 grid aligned by UTC day-of-week
+        const firstDow = new Date(cells[0].date + 'T00:00:00Z').getUTCDay();
+        const freshGrid = Array.from({ length: 53 }, () => Array(7).fill(0));
+        let bestRun = 0, run = 0, runStart = '', bestStart = '', bestEnd = '';
+        let bestCoords = [], curCoords = [];
+
+        cells.forEach((c, idx) => {
+          const offset = firstDow + idx;
+          const col = Math.floor(offset / 7);
+          const row = offset % 7;
+          if (col < 53) freshGrid[col][row] = c.level;
+
+          if (c.level > 0) {
+            if (run === 0) { runStart = c.date; curCoords = []; }
+            run++;
+            curCoords.push([col, row]);
+            if (run >= bestRun) {
+              bestRun = run;
+              bestStart = runStart;
+              bestEnd = c.date;
+              bestCoords = curCoords.slice();
+            }
+          } else {
+            run = 0;
+          }
+        });
+
+        // Highlight longest streak cells with level 9
+        for (const [c, r] of bestCoords) {
+          if (c < 53 && r < 7) freshGrid[c][r] = 9;
+        }
+        grid = freshGrid;
+        longStreak = bestRun;
+        longRange = `${bestStart} — ${bestEnd}`;
+
+        // Current streak (allow today if 0 and yesterday > 0)
+        let i = cells.length - 1;
+        if (i >= 0 && cells[i].level === 0) i--;
+        let cStreak = 0, cStart = '', cEnd = '';
+        while (i >= 0 && cells[i].level > 0) {
+          if (cStreak === 0) cEnd = cells[i].date;
+          cStart = cells[i].date;
+          cStreak++;
+          i--;
+        }
+        curStreak = cStreak;
+        curRange = cStreak > 0 ? `${cStart} — ${cEnd}` : `${cells[cells.length - 1].date}`;
+      }
+    }
+  } catch (err) {
+    console.warn('Live fetch failed, using fallback:', err.message);
+  }
+
+  return {
+    totalContribs,
+    publicRepos,
+    totalStars,
+    followers,
+    curStreak,
+    curRange,
+    longStreak,
+    longRange,
+    totalRange,
+    commitsPerDay: (totalContribs / 365).toFixed(2),
+    grid,
+  };
+}
+
+const LIVE = await fetchLiveTelemetry('Akash-2615');
+console.log('Live telemetry:', {
+  totalContribs: LIVE.totalContribs,
+  publicRepos: LIVE.publicRepos,
+  totalStars: LIVE.totalStars,
+  followers: LIVE.followers,
+  curStreak: LIVE.curStreak,
+  longStreak: LIVE.longStreak,
+});
+
 const STATS = [
-  { label: 'Commits (1Y)', value: '483', lit: 10 },
-  { label: 'Repositories', value: '39', lit: 8 },
-  { label: 'Stars', value: '13', lit: 5 },
-  { label: 'Followers', value: '1', lit: 2 },
+  { label: 'Contribs (1Y)', value: String(LIVE.totalContribs), lit: 10 },
+  { label: 'Repositories', value: String(LIVE.publicRepos), lit: Math.min(10, Math.max(2, Math.round(LIVE.publicRepos / 5))) },
+  { label: 'Stars', value: String(LIVE.totalStars), lit: Math.min(10, Math.max(2, Math.round(LIVE.totalStars / 3))) },
+  { label: 'Followers', value: String(LIVE.followers), lit: Math.min(10, Math.max(2, LIVE.followers + 1)) },
 ];
 
 const LANGS = [
@@ -136,7 +259,7 @@ ${segments.join('\n')}
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>GitHub Stats &amp; Languages — Akash-2615</title>
-  <desc>483 Commits (1Y), 39 Repositories, 13 Stars, 1 Follower · Languages: Jupyter Notebook 48%, Python 40%, JavaScript 10%, TypeScript 2%</desc>
+  <desc>${LIVE.totalContribs} Contributions (1Y), ${LIVE.publicRepos} Repositories, ${LIVE.totalStars} Stars, ${LIVE.followers} Follower · Languages: Jupyter Notebook 48%, Python 40%, JavaScript 10%, TypeScript 2%</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
@@ -273,41 +396,12 @@ ${rowsMarkup}
 </svg>\n`;
 }
 
-// 53 weeks x 7 days contribution heatmap (2025-12-14 -> 2026-12-19)
-// Levels: 0 = none, 1..4 = intensity, 9 = longest streak highlight (2026-07-21..24)
-const STREAK_CELLS = (() => {
-  const cols = 53;
-  const rows = 7;
-  const grid = Array.from({ length: cols }, () => Array(rows).fill(0));
-  const active = [
-    // Early sparse activity (cols 16..30)
-    [16, 6, 1], [17, 0, 3], [18, 0, 3], [18, 3, 4], [18, 4, 4], [19, 2, 1], [19, 3, 2],
-    [25, 6, 1], [26, 0, 1], [26, 6, 1], [28, 2, 2], [29, 4, 1],
-    [30, 0, 1], [30, 5, 1], [31, 0, 2],
-    // Longest streak: 2026-07-21 (Tue, row 2) .. 2026-07-24 (Fri, row 5) in col 31
-    [31, 2, 9], [31, 3, 9], [31, 4, 9], [31, 5, 9],
-    // Mid-year builds (cols 33..45)
-    [33, 6, 1], [34, 1, 1], [34, 2, 1], [34, 3, 1], [34, 4, 1], [34, 5, 1], [34, 6, 1],
-    [35, 1, 1], [35, 2, 1], [35, 3, 1], [35, 6, 1], [38, 0, 1],
-    [40, 3, 1], [40, 4, 1], [43, 5, 1], [44, 4, 1],
-    // Recent surge & current 3-day streak (cols 45..52)
-    [45, 0, 2], [45, 1, 3], [46, 0, 4], [46, 4, 1], [46, 6, 2],
-    [47, 0, 3], [47, 4, 1], [48, 0, 2], [49, 0, 2], [49, 3, 1], [49, 4, 1], [49, 5, 1], [49, 6, 1],
-    [50, 0, 2], [50, 1, 2], [50, 2, 2], [50, 3, 4], [50, 4, 1], [50, 5, 1], [50, 6, 1],
-    [51, 0, 2], [51, 1, 2],
-    // Current streak: 2026-12-17..2026-12-19 (Thu..Sat, rows 4..6 in col 52)
-    [52, 2, 2], [52, 4, 2], [52, 5, 2], [52, 6, 2],
-  ];
-  for (const [c, r, lvl] of active) {
-    if (c < cols && r < rows) grid[c][r] = lvl;
-  }
-  return grid;
-})();
+const STREAK_CELLS = LIVE.grid;
 
 const STREAK_STATS = [
-  { label: 'TOTAL CONTRIBUTIONS', value: '354', range: '2025-12-14 — 2026-12-19' },
-  { label: 'CURRENT STREAK', value: '3 days', range: '2026-12-17 — 2026-12-19' },
-  { label: 'LONGEST STREAK', value: '4 days', range: '2026-07-21 — 2026-07-24' },
+  { label: 'TOTAL CONTRIBUTIONS', value: String(LIVE.totalContribs), range: LIVE.totalRange },
+  { label: 'CURRENT STREAK', value: `${LIVE.curStreak} days`, range: LIVE.curRange },
+  { label: 'LONGEST STREAK', value: `${LIVE.longStreak} days`, range: LIVE.longRange },
 ];
 
 function buildContributionStreakCard(themeName) {
@@ -361,7 +455,7 @@ function buildContributionStreakCard(themeName) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>Contribution Streak — Akash-2615</title>
-  <desc>354 total contributions (2025-12-14 to 2026-12-19), 3 days current streak, 4 days longest streak</desc>
+  <desc>${LIVE.totalContribs} total contributions (${LIVE.totalRange}), ${LIVE.curStreak} days current streak, ${LIVE.longStreak} days longest streak</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
@@ -451,7 +545,7 @@ function buildMetricsInsightsCard(themeName) {
 
   // Right card: 3D Isometric Contributions Calendar (last 26 weeks: cols 27..52)
   const isoHead = fontBold.getPath('CONTRIBUTIONS CALENDAR', rightX + 34, 29, 12, { kerning: true }).toPathData(2);
-  const subStats = `  <text x="${rightX + 34}" y="47" font-family="${MONO}" font-size="10" fill="${th.muted}">Current streak: 3 days  ·  ~1.32 commits/day</text>`;
+  const subStats = `  <text x="${rightX + 34}" y="47" font-family="${MONO}" font-size="10" fill="${th.muted}">Current streak: ${LIVE.curStreak} days  ·  ~${LIVE.commitsPerDay} commits/day</text>`;
 
   const isoCols = 26;
   const isoRows = 7;

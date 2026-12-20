@@ -7,7 +7,6 @@ on:
   push:
     paths:
       - scripts/build_telemetry.mjs
-      - scripts/lib/telemetry_live.mjs
 
 permissions:
   contents: write
@@ -30,10 +29,9 @@ jobs:
         working-directory: scripts
         run: npm ci
 
-      - name: Build live telemetry SVGs
+      - name: Build Telemetry SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
         run: node scripts/build_telemetry.mjs
 
       - name: Commit updated SVGs if changed
@@ -42,8 +40,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/telemetry/*.svg
           if git diff --cached --quiet; then
-            echo "No changes to telemetry SVGs."
+            echo "No changes to telemetry assets."
           else
-            git commit -m "chore: refresh live GitHub telemetry"
+            git commit -m "chore: refresh live github telemetry"
             git push
           fi
