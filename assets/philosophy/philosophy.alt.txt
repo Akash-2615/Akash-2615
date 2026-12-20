@@ -1,0 +1,3 @@
+principles: Four engineering principles — Invention (Alan Kay), First Principles (Richard Feynman), Multi-Agent Cognition, and Trust & Clarity.
+collab: Open to collaborate on 16 applied AI domains across Agentic & Reasoning, Learning Methods, Industrial & Connected Systems, and Trust & Domains.
+cta: If you are building something at the frontier of applied AI — let us talk. Get in touch via email.

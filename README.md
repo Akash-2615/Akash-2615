@@ -205,12 +205,49 @@
 
 <br/>
 
+<h2 align="center">Philosophy</h2>
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-dark.svg?v=1">
-    <img alt="Philosophy &amp; Open to Collaborate On — Akash S" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-principles-dark.svg?v=1">
+    <img alt="Four engineering principles — Invention (Alan Kay), First Principles (Richard Feynman), Multi-Agent Cognition, and Trust &amp; Clarity." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-principles-light.svg?v=1" width="100%">
   </picture>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-collab-dark.svg?v=1">
+    <img alt="Open to collaborate on 16 applied AI domains across Agentic &amp; Reasoning, Learning Methods, Industrial &amp; Connected Systems, and Trust &amp; Domains." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-collab-light.svg?v=1" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="mailto:akash2612005@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-cta-dark.svg?v=1">
+      <img alt="If you are building something at the frontier of applied AI — let us talk. Get in touch via email." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-cta-light.svg?v=1" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="mailto:akash2612005@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/akash-s-778194275/">LinkedIn</a>
+</p>
+
+<details>
+<summary>Text version</summary>
+
+- **01 · Invention:** “The best way to predict the future is to invent it.” — Alan Kay
+- **02 · First Principles:** “What I cannot create, I do not understand.” — Richard Feynman
+- **03 · Multi-Agent Cognition:** A single model answers. A system of agents **thinks**. I build AI that debates, critiques, revises — and explains every decision. *(Systems Architecture Principle)*
+- **04 · Trust &amp; Clarity:** Accuracy without interpretability is a liability. I build systems that are both. *(Applied AI Standard)*
+- **Open to collaborate on:**
+  - *Agentic &amp; Reasoning:* Agentic AI Systems, Multi-Agent Orchestration, RAG Systems
+  - *Learning Methods:* Generative Vision, Graph Neural Networks, Neural ODE &amp; LNNs, Bio-Inspired Optimizers
+  - *Industrial &amp; Connected Systems:* Industrial AI Systems, Sensor Fusion &amp; Anomaly Detection, Physics-ML Hybrid Systems, Predictive Maintenance, 6G SAGIN Digital Twins, O-RAN DRL Slicing
+  - *Trust &amp; Domains:* Model Interpretability, Healthcare AI, Financial Intelligence
+
+</details>
 
 <br/>
 
