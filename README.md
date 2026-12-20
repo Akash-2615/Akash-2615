@@ -90,7 +90,7 @@
 <br/>
 
 <details>
-<summary><strong>10 more projects</strong></summary>
+<summary><strong>More Featured Projects</strong></summary>
 
 <br/>
 
@@ -108,45 +108,6 @@
 </div>
 
 </details>
-
-<br/>
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/Akash-2615/Architect-AI">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Akash-2615&repo=Architect-AI&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Architect-AI repo card" width="100%" />
-      </a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/Akash-2615/VYRON">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Akash-2615&repo=VYRON&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="VYRON repo card" width="100%" />
-      </a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Akash-2615&repo=SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="SENTINEX AI repo card" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/Akash-2615/Forensic_Financial_Suite">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Akash-2615&repo=Forensic_Financial_Suite&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Forensic Financial Suite repo card" width="100%" />
-      </a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Akash-2615&repo=6G-SAGIN-AI-Synergistic-optimisation-&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="6G SAGIN AI repo card" width="100%" />
-      </a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/Akash-2615/O-RAN_ARCHITECTURE">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Akash-2615&repo=O-RAN_ARCHITECTURE&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="5G O-RAN Federated DRL repo card" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
 
 <br/>
 
