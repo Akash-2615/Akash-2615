@@ -541,6 +541,39 @@ function buildExperienceSvg(themeName, state) {
 </svg>\n`;
 }
 
+function buildExperiencePill(themeName) {
+  const th = THEMES[themeName];
+  const id = `expp-${themeName}`;
+  const W = 252;
+  const H = 36;
+  const tr = createTextRenderer(FONTS, `xp${themeName[0]}`);
+  const labelSvg = tr.render('inter600', 'View full experience', 34, 22.5, 13, { fill: th.textPrimary });
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>View full experience on portfolio</title>
+  <desc>Open full experience timeline and certificates on portfolio</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.surfTop}"/>
+      <stop offset="100%" stop-color="${th.surfBot}"/>
+    </linearGradient>
+    ${tr.defsMarkup()}
+  </defs>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-surf)" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="20" cy="18" r="3" fill="${th.accent}">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  ${labelSvg}
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 0;0 0;0 0" keyTimes="0;0.18;0.36;1" dur="4s" repeatCount="indefinite"/>
+    <path d="M${W - 26} 18h9m-3.5-3.5L${W - 17} 18l-3.5 3.5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>\n`;
+}
+
 // ---------------------------------------------------------------------------
 // Main Execution
 // ---------------------------------------------------------------------------
@@ -553,6 +586,10 @@ for (const theme of ['dark', 'light']) {
   const outPath = path.join(OUT_DIR, `experience-timeline-${theme}.svg`);
   fs.writeFileSync(outPath, buildExperienceSvg(theme, state), 'utf8');
   console.log(`  wrote ${path.relative(ROOT, outPath)} (${fs.statSync(outPath).size} bytes)`);
+
+  const pillPath = path.join(OUT_DIR, `experience-pill-${theme}.svg`);
+  fs.writeFileSync(pillPath, buildExperiencePill(theme), 'utf8');
+  console.log(`  wrote ${path.relative(ROOT, pillPath)} (${fs.statSync(pillPath).size} bytes)`);
 }
 
 const altParts = state.items.map((i) => `${i.shortOrg} (${i.dateLabel}${i.status === 'upcoming' ? ', upcoming' : ''})`);

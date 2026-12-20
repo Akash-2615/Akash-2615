@@ -125,16 +125,13 @@
   </picture>
 </p>
 
-<details><summary>Certificates (7)</summary>
-
-**NETIX.AI:** [Internship certificate](https://akash-aiml-engineer.vercel.app/images/experience/certificates/netix-certificate.png)  
-**Plasmid Innovation:** [1](https://akash-aiml-engineer.vercel.app/images/experience/certificates/plasmid-certificate-1.png) · [2](https://akash-aiml-engineer.vercel.app/images/experience/certificates/plasmid-certificate-2.png) · [3](https://akash-aiml-engineer.vercel.app/images/experience/certificates/plasmid-certificate-3.png)  
-**Novitech R&amp;D:** [Machine Learning](https://akash-aiml-engineer.vercel.app/images/experience/certificates/novitech-certificate-3.png) · [Artificial Intelligence](https://akash-aiml-engineer.vercel.app/images/experience/certificates/novitech-certificate-2.png) · [Data Analytics](https://akash-aiml-engineer.vercel.app/images/experience/certificates/novitech-certificate-1.png)
-
-</details>
-
 <p align="center">
-  <a href="https://akash-aiml-engineer.vercel.app/#experience">Full experience on my portfolio ↗</a>
+  <a href="https://akash-aiml-engineer.vercel.app/#experience">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-pill-dark.svg?v=1">
+      <img alt="View full experience on portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-pill-light.svg?v=1" width="252">
+    </picture>
+  </a>
 </p>
 
 <br/><br/>
