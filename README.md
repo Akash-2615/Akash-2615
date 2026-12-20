@@ -173,29 +173,29 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-dark.svg?v=1">
-    <img alt="GitHub Stats (483 Commits, 39 Repositories, 13 Stars, 1 Follower) &amp; Languages Waffle Grid" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-dark.svg?v=2">
+    <img alt="GitHub Stats (483 Commits, 39 Repositories, 13 Stars, 1 Follower) &amp; Languages Waffle Grid" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-light.svg?v=2" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/git-log-dark.svg?v=1">
-    <img alt="$ git log --graph --oneline -n 4" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/git-log-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/git-log-dark.svg?v=2">
+    <img alt="$ git log --graph --oneline -n 4" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/git-log-light.svg?v=2" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-dark.svg?v=1">
-    <img alt="Contribution Streak — 354 Total Contributions, 3 days Current Streak, 4 days Longest Streak" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-dark.svg?v=2">
+    <img alt="Contribution Streak — 354 Total Contributions, 3 days Current Streak, 4 days Longest Streak" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-light.svg?v=2" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/metrics-insights-dark.svg?v=1">
-    <img alt="PageSpeed Insights &amp; Isometric Contributions Calendar" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/metrics-insights-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/metrics-insights-dark.svg?v=2">
+    <img alt="PageSpeed Insights &amp; Isometric Contributions Calendar" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/metrics-insights-light.svg?v=2" width="100%">
   </picture>
 </p>
 
