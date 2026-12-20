@@ -176,17 +176,15 @@ function buildAchievementCard(item, idx, themeName) {
   const isDark = themeName === 'dark';
   const id = `ac-${item.slug}-${themeName}`;
   const W = 290;
-  const H = 412;
+  const H = 204;
   const color = item.tone === 'gold' ? th.gold : item.tone === 'emerald' ? th.emerald : th.accent;
   const mat = matrixGrid(W, H, color, 15, isDark ? 0.18 : 0.12);
 
-  const titlePath = fontBold.getPath(item.title, 18, 84, 17.5, { kerning: true }).toPathData(2);
+  const titlePath = fontBold.getPath(item.title, 18, 86, 17.5, { kerning: true }).toPathData(2);
   const tagW = Math.ceil(fontBold.getAdvanceWidth(item.tag, 9.5, { kerning: true })) + 18;
   const projW = Math.ceil(fontBold.getAdvanceWidth(item.target, 10.5, { kerning: true })) + 20;
   const icon = lucideGlyph(item.icon, 20, W - 47, 22, color, `${id}-ic`);
   const beginDelay = (idx * 0.7).toFixed(1);
-  const imgBuf = fs.readFileSync(`/tmp/certs/${item.slug}_sm.jpg`);
-  const b64 = imgBuf.toString('base64');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>${esc(item.title)} — ${esc(item.rank)}</title>
@@ -205,7 +203,6 @@ ${CYCLE_CSS}
       <stop offset="100%" stop-color="${color}" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="${id}-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="14"/></clipPath>
-    <clipPath id="${id}-imgclip"><rect x="15" y="226" width="260" height="170" rx="8"/></clipPath>
     <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="140" y2="0">
       <stop offset="0%" stop-color="${th.title}"/>
       <stop offset="35%" stop-color="${th.title}"/>
@@ -216,14 +213,14 @@ ${CYCLE_CSS}
     </linearGradient>
   </defs>
   <g class="accent-cycle">
-    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#${id}-bg)" stroke="${color}" stroke-opacity="0.40" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#${id}-bg)" stroke="${color}" stroke-opacity="0.38" stroke-width="1"/>
     <g clip-path="url(#${id}-clip)">
 ${mat}
       <rect x="0" y="-30" width="${W}" height="28" fill="url(#${id}-scan)">
-        <animateTransform attributeName="transform" type="translate" values="0 0;0 ${H + 40}" dur="5s" begin="${beginDelay}s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 ${H + 40}" dur="4.5s" begin="${beginDelay}s" repeatCount="indefinite"/>
       </rect>
     </g>
-${hudBrackets(W, H, color, 12, 6)}
+${hudBrackets(W, H, color, 11, 6)}
     <rect x="18" y="18" width="${tagW}" height="20" rx="4" fill="${color}" fill-opacity="0.14" stroke="${color}" stroke-opacity="0.55" stroke-width="1"/>
     <text x="${18 + tagW / 2}" y="31.5" text-anchor="middle" font-family="${SANS}" font-size="9.5" font-weight="700" fill="${color}">${esc(item.tag)}</text>
     <rect x="${W - 56}" y="14" width="36" height="36" rx="8" fill="${color}" fill-opacity="0.10" stroke="${color}" stroke-opacity="0.45" stroke-width="1"/>
@@ -237,34 +234,20 @@ ${hudBrackets(W, H, color, 12, 6)}
       <animateTransform attributeName="transform" type="translate" values="0 0;2.5 0;-2 0;0 0" keyTimes="0;0.45;0.47;1" dur="4.8s" begin="${beginDelay}s" repeatCount="indefinite"/>
     </path>
     <path d="${titlePath}" fill="url(#${id}-shim)"/>
-    <text x="18" y="106" font-family="${SANS}" font-size="12.5" font-weight="700" fill="${color}">${esc(item.rank)}</text>
-    <text x="18" y="124" font-family="${SANS}" font-size="11.5" font-weight="500" fill="${th.sub}">${esc(item.org)}</text>
-    <rect x="18" y="136" width="${projW}" height="22" rx="6" fill="${th.pillBg}" stroke="${th.pillBdr}" stroke-width="1"/>
-    <text x="${18 + projW / 2}" y="150.5" text-anchor="middle" font-family="${SANS}" font-size="10.5" font-weight="700" fill="${th.title}">${esc(item.target)}</text>
-    <line x1="18" y1="168" x2="${W - 18}" y2="168" stroke="${th.hairline}" stroke-width="1"/>
-    <circle cx="24" cy="184" r="3" fill="${color}">
+    <text x="18" y="108" font-family="${SANS}" font-size="12.5" font-weight="700" fill="${color}">${esc(item.rank)}</text>
+    <text x="18" y="126" font-family="${SANS}" font-size="11.5" font-weight="500" fill="${th.sub}">${esc(item.org)}</text>
+    <rect x="18" y="138" width="${projW}" height="22" rx="6" fill="${th.pillBg}" stroke="${th.pillBdr}" stroke-width="1"/>
+    <text x="${18 + projW / 2}" y="152.5" text-anchor="middle" font-family="${SANS}" font-size="10.5" font-weight="700" fill="${th.title}">${esc(item.target)}</text>
+    <line x1="18" y1="170" x2="${W - 18}" y2="170" stroke="${th.hairline}" stroke-width="1"/>
+    <circle cx="24" cy="186" r="3" fill="${color}">
       <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="34" y="187.5" font-family="${SANS}" font-size="11" font-weight="700" fill="${th.sub}">${esc(item.date)}</text>
-    <text x="${W - 102}" y="187.5" font-family="${SANS}" font-size="11" font-weight="700" fill="${color}">LinkedIn Post</text>
+    <text x="34" y="189.5" font-family="${SANS}" font-size="11" font-weight="700" fill="${th.sub}">${esc(item.date)}</text>
+    <text x="${W - 102}" y="189.5" font-family="${SANS}" font-size="11" font-weight="700" fill="${color}">LinkedIn Post</text>
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" begin="${beginDelay}s" repeatCount="indefinite"/>
-      <path d="M${W - 28} 184h9m-3-3 3 3-3 3" fill="none" stroke="${color}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M${W - 28} 186h9m-3-3 3 3-3 3" fill="none" stroke="${color}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <line x1="15" y1="200" x2="${W - 15}" y2="200" stroke="${color}" stroke-opacity="0.30" stroke-width="1" stroke-dasharray="4 3"/>
-    <circle cx="15" cy="200" r="2.2" fill="${color}" opacity="0.7"/>
-    <circle cx="${W - 15}" cy="200" r="2.2" fill="${color}" opacity="0.7"/>
-    <circle cx="21" cy="215" r="2.5" fill="${color}">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="${beginDelay}s" repeatCount="indefinite"/>
-    </circle>
-    <text x="30" y="218.5" font-family="${SANS}" font-size="9.5" font-weight="700" fill="${color}">VERIFIED CERTIFICATE</text>
-    <text x="${W - 16}" y="218.5" text-anchor="end" font-family="${SANS}" font-size="9.5" font-weight="700" fill="${th.sub}">${esc(item.date)}</text>
-  </g>
-  <g clip-path="url(#${id}-imgclip)">
-    <image href="data:image/jpeg;base64,${b64}" x="15" y="226" width="260" height="170" preserveAspectRatio="xMidYMid slice"/>
-  </g>
-  <g class="accent-cycle">
-    <rect x="15" y="226" width="260" height="170" rx="8" fill="none" stroke="${color}" stroke-opacity="0.50" stroke-width="1.2"/>
   </g>
 </svg>\n`;
 }
