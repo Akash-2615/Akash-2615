@@ -159,7 +159,7 @@ export const CONFIG = {
     'RAG',
     'Multi-Agent Systems',
     'Computer Vision',
-    'Predictive Analytics',
+    'Data Science',
   ],
   openTo: ['Job Opportunities', 'Research', 'Collaborations'],
   headings: [
@@ -587,21 +587,14 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
     const titleStartX = Math.round(450 - titleW / 2);
     const titleEndX = titleStartX + titleW + 4;
 
-    const maxRowW = 844;
-    const rows = [[]];
-    let curRowW = 0;
-    for (const item of items) {
-      const tw = measureText(FONTS.inter500, item, 12.5);
-      const pw = Math.round((withGreenDot ? 28 : 16) + tw + 16);
-      const addW = rows[rows.length - 1].length === 0 ? pw : pw + 8;
-      if (curRowW + addW > maxRowW && rows[rows.length - 1].length > 0) {
-        rows.push([{ item, pw }]);
-        curRowW = pw;
-      } else {
-        rows[rows.length - 1].push({ item, pw });
-        curRowW += addW;
-      }
-    }
+    const pillFontSize = 11.5;
+    const pillGap = 6;
+    const rowItems = items.map((item) => {
+      const tw = measureText(FONTS.inter500, item, pillFontSize);
+      const pw = Math.round((withGreenDot ? 22 : 11) + tw + 11);
+      return { item, pw };
+    });
+    const rows = [rowItems];
 
     const pillColors = isDark
       ? ['#38bdf8', '#a78bfa', '#34d399', '#fbbf24', '#fb7185', '#818cf8', '#2dd4bf', '#fb923c']
@@ -612,7 +605,7 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
     let globalIdx = 0;
     const pills = rows
       .map((row, rIdx) => {
-        const totalRowW = row.reduce((s, p) => s + p.pw, 0) + (row.length - 1) * 8;
+        const totalRowW = row.reduce((s, p) => s + p.pw, 0) + (row.length - 1) * pillGap;
         let cx = Math.round((W - totalRowW) / 2);
         const py = pillsStartY + rIdx * rowStepY;
         return row
@@ -621,17 +614,17 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
             const pCol = pillColors[idx % pillColors.length];
             const begin = (idx * 0.45).toFixed(2);
             const px = cx;
-            cx += p.pw + 8;
+            cx += p.pw + pillGap;
             const dot = withGreenDot
-              ? `<circle cx="${px + 14}" cy="${py + 15}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${begin}s" repeatCount="indefinite"/></circle>`
+              ? `<circle cx="${px + 12}" cy="${py + 14}" r="3" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${begin}s" repeatCount="indefinite"/></circle>`
               : '';
-            const tx = withGreenDot ? px + 24 : px + 14;
-            const txt = textToPath(FONTS.inter500, p.item, 12.5, tx, py + 19.5, { fill: isDark ? '#f1f5f9' : '#1f2328' });
+            const tx = withGreenDot ? px + 21 : px + 11;
+            const txt = textToPath(FONTS.inter500, p.item, pillFontSize, tx, py + 18.5, { fill: isDark ? '#f1f5f9' : '#1f2328' });
             return `  <g class="domain-pill">
-    <rect x="${px - 1}" y="${py - 1}" width="${p.pw + 2}" height="32" rx="16" fill="none" stroke="${pCol}" stroke-width="1.5" stroke-opacity="0">
+    <rect x="${px - 1}" y="${py - 1}" width="${p.pw + 2}" height="30" rx="15" fill="none" stroke="${pCol}" stroke-width="1.5" stroke-opacity="0">
       <animate attributeName="stroke-opacity" values="0;0.55;0;0" keyTimes="0;0.15;0.35;1" dur="4.8s" begin="${begin}s" repeatCount="indefinite"/>
     </rect>
-    <rect x="${px}" y="${py}" width="${p.pw}" height="30" rx="15" fill="${pCol}" fill-opacity="${isDark ? '0.12' : '0.09'}" stroke="${pCol}" stroke-opacity="0.55" stroke-width="1.1">
+    <rect x="${px}" y="${py}" width="${p.pw}" height="28" rx="14" fill="${pCol}" fill-opacity="${isDark ? '0.12' : '0.09'}" stroke="${pCol}" stroke-opacity="0.55" stroke-width="1.1">
       <animate attributeName="fill-opacity" values="${isDark ? '0.10;0.24;0.10;0.10' : '0.08;0.18;0.08;0.08'}" keyTimes="0;0.15;0.35;1" dur="4.8s" begin="${begin}s" repeatCount="indefinite"/>
       <animate attributeName="stroke-opacity" values="0.48;0.95;0.48;0.48" keyTimes="0;0.15;0.35;1" dur="4.8s" begin="${begin}s" repeatCount="indefinite"/>
     </rect>
@@ -642,7 +635,7 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
       })
       .join('\n');
 
-    const totalH = pillsStartY + rows.length * rowStepY + 14;
+    const totalH = pillsStartY + rows.length * rowStepY + 12;
     const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
     <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${totalH - 2}" rx="16"/></clipPath>
     <clipPath id="${id}-clip"><rect x="${titleStartX - 2}" y="12" width="${titleW + 6}" height="34">
