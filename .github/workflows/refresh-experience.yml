@@ -2,7 +2,7 @@ name: Refresh Experience Timeline
 
 on:
   schedule:
-    - cron: "0 3 * * 1"
+    - cron: "0 3 * * *"
   workflow_dispatch:
   push:
     paths:
@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/experience/experience-timeline-dark.svg assets/experience/experience-timeline-light.svg assets/experience/experience.alt.txt
+          git add assets/experience/experience-timeline-dark.svg assets/experience/experience-timeline-light.svg assets/experience/heading-experience-dark.svg assets/experience/heading-experience-light.svg assets/experience/experience.alt.txt
           if git diff --cached --quiet; then
             echo "No changes to experience assets."
           else
