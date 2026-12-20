@@ -153,42 +153,6 @@
 
 <br/><br/>
 
-<details>
-<summary><strong>Caterpillar Inc. · Student &amp; Graduate Intern (Jan 2027 – Present · Bengaluru, India)</strong></summary>
-<p align="left">
-Contributing to engineering and technology initiatives across AI/ML and industrial systems.<br/>
-Portfolio: <a href="https://akash-aiml-engineer.vercel.app/#experience">Experience Overview</a>
-</p>
-</details>
-
-<details>
-<summary><strong>NETIX.AI · Machine Learning Engineer Intern (Jun 2025 – Dec 2025 · Coimbatore, India)</strong></summary>
-<p align="left">
-ML/AI engineering initiatives, model development, data processing, and workflow integration.<br/>
-<a href="https://akash-aiml-engineer.vercel.app/images/experience/certificates/netix-certificate.png">📜 Certificate</a>
-</p>
-</details>
-
-<details>
-<summary><strong>Plasmid Innovation Ltd. · Machine Learning Intern (Mar 2025 – May 2025 · Remote)</strong></summary>
-<p align="left">
-Applied ML to industrial projects and practical engineering problems.<br/>
-<a href="https://akash-aiml-engineer.vercel.app/images/experience/certificates/plasmid-certificate-1.png">📜 Certificate 1</a> ·
-<a href="https://akash-aiml-engineer.vercel.app/images/experience/certificates/plasmid-certificate-2.png">📜 Certificate 2</a> ·
-<a href="https://akash-aiml-engineer.vercel.app/images/experience/certificates/plasmid-certificate-3.png">📜 Certificate 3</a>
-</p>
-</details>
-
-<details>
-<summary><strong>Novitech R&amp;D Private Limited · ML, AI &amp; Data Analytics Intern (Dec 2024 – Apr 2025 · Remote)</strong></summary>
-<p align="left">
-Three industry-focused internships across Machine Learning, Artificial Intelligence, and Data Analytics.<br/>
-<a href="https://akash-aiml-engineer.vercel.app/images/experience/certificates/novitech-certificate-3.png">📜 Certificate — ML (Dec 2024–Feb 2025)</a> ·
-<a href="https://akash-aiml-engineer.vercel.app/images/experience/certificates/novitech-certificate-2.png">📜 Certificate — AI (Mar–Apr 2025)</a> ·
-<a href="https://akash-aiml-engineer.vercel.app/images/experience/certificates/novitech-certificate-1.png">📜 Certificate — Data Analytics (Mar–Apr 2025)</a>
-</p>
-</details>
-
 <br/>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
