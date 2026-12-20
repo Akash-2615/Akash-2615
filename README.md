@@ -68,7 +68,7 @@
 <br/>
 
 <details>
-<summary><strong>More Featured Projects</strong></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-dark.svg?v=1"><img alt="More Featured Projects (10)" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-light.svg?v=1" width="276"></picture></summary>
 
 <br/>
 
