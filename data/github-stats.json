@@ -1,13 +1,13 @@
 {
   "meta": {
-    "syncedAt": "2026-12-20T15:00:00.000Z",
-    "syncedAtIST": "Synced 20 Dec 2026, 20:30 IST",
+    "syncedAt": "2026-12-20T15:39:39.866Z",
+    "syncedAtIST": "Synced 20 Dec 2026, 21:09 IST",
     "timezone": "Asia/Kolkata",
-    "durationMs": 1240,
-    "rateLimitRemaining": 4968,
-    "status": "sample",
-    "sample": true,
-    "contentHash": "018fba9abaa05a7b"
+    "durationMs": 21838,
+    "rateLimitRemaining": 4982,
+    "status": "ok",
+    "sample": false,
+    "contentHash": "6d21301e67f8005e"
   },
   "profile": {
     "login": "Akash-2615",
@@ -16,72 +16,72 @@
     "followers": 1,
     "following": 2,
     "publicRepos": 39,
-    "contributedTo": 2,
-    "createdAt": "2023-09-10T08:00:00Z"
+    "contributedTo": 0,
+    "createdAt": "2024-07-19T12:53:39Z"
   },
   "activity": {
     "last12m": {
-      "total": 222,
-      "commits": 194,
-      "prs": 14,
-      "issues": 8,
-      "reviews": 6,
-      "restricted": 12
+      "total": 524,
+      "commits": 480,
+      "prs": 1,
+      "issues": 0,
+      "reviews": 0,
+      "restricted": 0
     },
     "prev12m": {
-      "total": 158,
-      "commits": 141,
-      "prs": 8,
-      "issues": 5,
-      "reviews": 4,
-      "restricted": 4
+      "total": 25,
+      "commits": 20,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "restricted": 0
     },
     "calendar": {
-      "totalContributions": 222,
+      "totalContributions": 524,
       "weeks": [
         {
           "contributionDays": [
             {
               "date": "2025-12-21",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 0,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2025-12-22",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 1,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2025-12-23",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 2,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2025-12-24",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 3,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2025-12-25",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2025-12-26",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 5,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2025-12-27",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 6,
-              "level": 1
+              "level": 0
             }
           ]
         },
@@ -273,45 +273,45 @@
           "contributionDays": [
             {
               "date": "2026-01-25",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 0,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-01-26",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 1,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-01-27",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 2,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-01-28",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 3,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-01-29",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-01-30",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 5,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-01-31",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 6,
-              "level": 3
+              "level": 0
             }
           ]
         },
@@ -503,45 +503,45 @@
           "contributionDays": [
             {
               "date": "2026-03-01",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 0,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-03-02",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 1,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-03-03",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 2,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-03-04",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 3,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-03-05",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-03-06",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 5,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-03-07",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 6,
-              "level": 2
+              "level": 0
             }
           ]
         },
@@ -733,39 +733,39 @@
           "contributionDays": [
             {
               "date": "2026-04-05",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 0,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-04-06",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 1,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-04-07",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 2,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-04-08",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 3,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-04-09",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-04-10",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 5,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-04-11",
@@ -779,9 +779,9 @@
           "contributionDays": [
             {
               "date": "2026-04-12",
-              "contributionCount": 0,
+              "contributionCount": 9,
               "weekday": 0,
-              "level": 0
+              "level": 3
             },
             {
               "date": "2026-04-13",
@@ -803,9 +803,9 @@
             },
             {
               "date": "2026-04-16",
-              "contributionCount": 0,
+              "contributionCount": 6,
               "weekday": 4,
-              "level": 0
+              "level": 3
             },
             {
               "date": "2026-04-17",
@@ -825,9 +825,9 @@
           "contributionDays": [
             {
               "date": "2026-04-19",
-              "contributionCount": 0,
+              "contributionCount": 15,
               "weekday": 0,
-              "level": 0
+              "level": 4
             },
             {
               "date": "2026-04-20",
@@ -843,15 +843,15 @@
             },
             {
               "date": "2026-04-22",
-              "contributionCount": 0,
+              "contributionCount": 27,
               "weekday": 3,
-              "level": 0
+              "level": 4
             },
             {
               "date": "2026-04-23",
-              "contributionCount": 0,
+              "contributionCount": 29,
               "weekday": 4,
-              "level": 0
+              "level": 4
             },
             {
               "date": "2026-04-24",
@@ -883,15 +883,15 @@
             },
             {
               "date": "2026-04-28",
-              "contributionCount": 0,
+              "contributionCount": 3,
               "weekday": 2,
-              "level": 0
+              "level": 2
             },
             {
               "date": "2026-04-29",
-              "contributionCount": 0,
+              "contributionCount": 2,
               "weekday": 3,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-04-30",
@@ -963,45 +963,45 @@
           "contributionDays": [
             {
               "date": "2026-05-10",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 0,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-05-11",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 1,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-05-12",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 2,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-05-13",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 3,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-05-14",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-05-15",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 5,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-05-16",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 6,
-              "level": 1
+              "level": 0
             }
           ]
         },
@@ -1193,45 +1193,45 @@
           "contributionDays": [
             {
               "date": "2026-06-14",
-              "contributionCount": 4,
+              "contributionCount": 2,
               "weekday": 0,
-              "level": 3
+              "level": 1
             },
             {
               "date": "2026-06-15",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 1,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-06-16",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 2,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-06-17",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 3,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-06-18",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-06-19",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 5,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-06-20",
-              "contributionCount": 4,
+              "contributionCount": 1,
               "weekday": 6,
-              "level": 3
+              "level": 1
             }
           ]
         },
@@ -1275,9 +1275,9 @@
             },
             {
               "date": "2026-06-27",
-              "contributionCount": 0,
+              "contributionCount": 7,
               "weekday": 6,
-              "level": 0
+              "level": 3
             }
           ]
         },
@@ -1297,9 +1297,9 @@
             },
             {
               "date": "2026-06-30",
-              "contributionCount": 0,
+              "contributionCount": 13,
               "weekday": 2,
-              "level": 0
+              "level": 4
             },
             {
               "date": "2026-07-01",
@@ -1377,9 +1377,9 @@
           "contributionDays": [
             {
               "date": "2026-07-12",
-              "contributionCount": 0,
+              "contributionCount": 3,
               "weekday": 0,
-              "level": 0
+              "level": 2
             },
             {
               "date": "2026-07-13",
@@ -1401,9 +1401,9 @@
             },
             {
               "date": "2026-07-16",
-              "contributionCount": 0,
+              "contributionCount": 2,
               "weekday": 4,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-07-17",
@@ -1423,33 +1423,33 @@
           "contributionDays": [
             {
               "date": "2026-07-19",
-              "contributionCount": 3,
+              "contributionCount": 8,
               "weekday": 0,
-              "level": 2
+              "level": 3
             },
             {
               "date": "2026-07-20",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 1,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-07-21",
-              "contributionCount": 3,
+              "contributionCount": 12,
               "weekday": 2,
-              "level": 2
+              "level": 4
             },
             {
               "date": "2026-07-22",
-              "contributionCount": 1,
+              "contributionCount": 8,
               "weekday": 3,
-              "level": 1
+              "level": 3
             },
             {
               "date": "2026-07-23",
-              "contributionCount": 3,
+              "contributionCount": 8,
               "weekday": 4,
-              "level": 2
+              "level": 3
             },
             {
               "date": "2026-07-24",
@@ -1459,9 +1459,9 @@
             },
             {
               "date": "2026-07-25",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 6,
-              "level": 2
+              "level": 0
             }
           ]
         },
@@ -1567,15 +1567,15 @@
             },
             {
               "date": "2026-08-10",
-              "contributionCount": 0,
+              "contributionCount": 1,
               "weekday": 1,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-08-11",
-              "contributionCount": 0,
+              "contributionCount": 1,
               "weekday": 2,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-08-12",
@@ -1585,21 +1585,21 @@
             },
             {
               "date": "2026-08-13",
-              "contributionCount": 0,
+              "contributionCount": 2,
               "weekday": 4,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-08-14",
-              "contributionCount": 0,
+              "contributionCount": 2,
               "weekday": 5,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-08-15",
-              "contributionCount": 0,
+              "contributionCount": 3,
               "weekday": 6,
-              "level": 0
+              "level": 2
             }
           ]
         },
@@ -1619,33 +1619,33 @@
             },
             {
               "date": "2026-08-18",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 2,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-08-19",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 3,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-08-20",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-08-21",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 5,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-08-22",
-              "contributionCount": 4,
+              "contributionCount": 2,
               "weekday": 6,
-              "level": 3
+              "level": 1
             }
           ]
         },
@@ -1653,9 +1653,9 @@
           "contributionDays": [
             {
               "date": "2026-08-23",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 0,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-08-24",
@@ -1665,33 +1665,33 @@
             },
             {
               "date": "2026-08-25",
-              "contributionCount": 2,
+              "contributionCount": 1,
               "weekday": 2,
               "level": 1
             },
             {
               "date": "2026-08-26",
-              "contributionCount": 4,
+              "contributionCount": 1,
               "weekday": 3,
-              "level": 3
+              "level": 1
             },
             {
               "date": "2026-08-27",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-08-28",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 5,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-08-29",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 6,
-              "level": 1
+              "level": 0
             }
           ]
         },
@@ -1745,9 +1745,9 @@
           "contributionDays": [
             {
               "date": "2026-09-06",
-              "contributionCount": 0,
+              "contributionCount": 3,
               "weekday": 0,
-              "level": 0
+              "level": 2
             },
             {
               "date": "2026-09-07",
@@ -1855,15 +1855,15 @@
             },
             {
               "date": "2026-09-23",
-              "contributionCount": 0,
+              "contributionCount": 1,
               "weekday": 3,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-09-24",
-              "contributionCount": 0,
+              "contributionCount": 4,
               "weekday": 4,
-              "level": 0
+              "level": 3
             },
             {
               "date": "2026-09-25",
@@ -1883,45 +1883,45 @@
           "contributionDays": [
             {
               "date": "2026-09-27",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 0,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-09-28",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 1,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-09-29",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 2,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-09-30",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 3,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-10-01",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-10-02",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 5,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-10-03",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 6,
-              "level": 1
+              "level": 0
             }
           ]
         },
@@ -2005,9 +2005,9 @@
             },
             {
               "date": "2026-10-16",
-              "contributionCount": 0,
+              "contributionCount": 1,
               "weekday": 5,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-10-17",
@@ -2045,9 +2045,9 @@
             },
             {
               "date": "2026-10-22",
-              "contributionCount": 0,
+              "contributionCount": 2,
               "weekday": 4,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-10-23",
@@ -2067,15 +2067,15 @@
           "contributionDays": [
             {
               "date": "2026-10-25",
-              "contributionCount": 0,
+              "contributionCount": 13,
               "weekday": 0,
-              "level": 0
+              "level": 4
             },
             {
               "date": "2026-10-26",
-              "contributionCount": 0,
+              "contributionCount": 14,
               "weekday": 1,
-              "level": 0
+              "level": 4
             },
             {
               "date": "2026-10-27",
@@ -2113,33 +2113,33 @@
           "contributionDays": [
             {
               "date": "2026-11-01",
-              "contributionCount": 4,
+              "contributionCount": 27,
               "weekday": 0,
-              "level": 3
+              "level": 4
             },
             {
               "date": "2026-11-02",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 1,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-11-03",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 2,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-11-04",
-              "contributionCount": 2,
+              "contributionCount": 0,
               "weekday": 3,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-11-05",
-              "contributionCount": 4,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 3
+              "level": 0
             },
             {
               "date": "2026-11-06",
@@ -2149,7 +2149,7 @@
             },
             {
               "date": "2026-11-07",
-              "contributionCount": 4,
+              "contributionCount": 9,
               "weekday": 6,
               "level": 3
             }
@@ -2159,9 +2159,9 @@
           "contributionDays": [
             {
               "date": "2026-11-08",
-              "contributionCount": 0,
+              "contributionCount": 15,
               "weekday": 0,
-              "level": 0
+              "level": 4
             },
             {
               "date": "2026-11-09",
@@ -2183,9 +2183,9 @@
             },
             {
               "date": "2026-11-12",
-              "contributionCount": 0,
+              "contributionCount": 4,
               "weekday": 4,
-              "level": 0
+              "level": 3
             },
             {
               "date": "2026-11-13",
@@ -2205,9 +2205,9 @@
           "contributionDays": [
             {
               "date": "2026-11-15",
-              "contributionCount": 0,
+              "contributionCount": 9,
               "weekday": 0,
-              "level": 0
+              "level": 3
             },
             {
               "date": "2026-11-16",
@@ -2251,9 +2251,9 @@
           "contributionDays": [
             {
               "date": "2026-11-22",
-              "contributionCount": 0,
+              "contributionCount": 1,
               "weekday": 0,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-11-23",
@@ -2275,21 +2275,21 @@
             },
             {
               "date": "2026-11-26",
-              "contributionCount": 0,
+              "contributionCount": 2,
               "weekday": 4,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-11-27",
-              "contributionCount": 0,
+              "contributionCount": 5,
               "weekday": 5,
-              "level": 0
+              "level": 3
             },
             {
               "date": "2026-11-28",
-              "contributionCount": 0,
+              "contributionCount": 1,
               "weekday": 6,
-              "level": 0
+              "level": 1
             }
           ]
         },
@@ -2303,27 +2303,27 @@
             },
             {
               "date": "2026-11-30",
-              "contributionCount": 0,
+              "contributionCount": 11,
               "weekday": 1,
-              "level": 0
+              "level": 4
             },
             {
               "date": "2026-12-01",
-              "contributionCount": 0,
+              "contributionCount": 9,
               "weekday": 2,
-              "level": 0
+              "level": 3
             },
             {
               "date": "2026-12-02",
-              "contributionCount": 0,
+              "contributionCount": 29,
               "weekday": 3,
-              "level": 0
+              "level": 4
             },
             {
               "date": "2026-12-03",
-              "contributionCount": 0,
+              "contributionCount": 1,
               "weekday": 4,
-              "level": 0
+              "level": 1
             },
             {
               "date": "2026-12-04",
@@ -2343,45 +2343,45 @@
           "contributionDays": [
             {
               "date": "2026-12-06",
-              "contributionCount": 3,
+              "contributionCount": 2,
               "weekday": 0,
-              "level": 2
+              "level": 1
             },
             {
               "date": "2026-12-07",
-              "contributionCount": 1,
+              "contributionCount": 3,
               "weekday": 1,
-              "level": 1
+              "level": 2
             },
             {
               "date": "2026-12-08",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 2,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-12-09",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 3,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-12-10",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 4,
-              "level": 2
+              "level": 0
             },
             {
               "date": "2026-12-11",
-              "contributionCount": 1,
+              "contributionCount": 0,
               "weekday": 5,
-              "level": 1
+              "level": 0
             },
             {
               "date": "2026-12-12",
-              "contributionCount": 3,
+              "contributionCount": 0,
               "weekday": 6,
-              "level": 2
+              "level": 0
             }
           ]
         },
@@ -2401,9 +2401,9 @@
             },
             {
               "date": "2026-12-15",
-              "contributionCount": 0,
+              "contributionCount": 3,
               "weekday": 2,
-              "level": 0
+              "level": 2
             },
             {
               "date": "2026-12-16",
@@ -2413,21 +2413,21 @@
             },
             {
               "date": "2026-12-17",
-              "contributionCount": 3,
+              "contributionCount": 2,
               "weekday": 4,
-              "level": 2
+              "level": 1
             },
             {
               "date": "2026-12-18",
-              "contributionCount": 3,
+              "contributionCount": 1,
               "weekday": 5,
-              "level": 2
+              "level": 1
             },
             {
               "date": "2026-12-19",
-              "contributionCount": 3,
+              "contributionCount": 103,
               "weekday": 6,
-              "level": 2
+              "level": 4
             }
           ]
         },
@@ -2435,9 +2435,9 @@
           "contributionDays": [
             {
               "date": "2026-12-20",
-              "contributionCount": 3,
+              "contributionCount": 72,
               "weekday": 0,
-              "level": 2
+              "level": 4
             }
           ]
         }
@@ -2446,15 +2446,15 @@
   },
   "sources": [
     {
-      "nameWithOwner": "Akash-2615/Architect-AI",
-      "url": "https://github.com/Akash-2615/Architect-AI",
+      "nameWithOwner": "Akash-2615/Akash-2615",
+      "url": "https://github.com/Akash-2615/Akash-2615",
       "isPrivate": false,
       "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
+        "name": "JavaScript",
+        "color": "#f1e05a"
       },
-      "commits": 62,
-      "share": 32
+      "commits": 212,
+      "share": 44.2
     },
     {
       "nameWithOwner": "Akash-2615/VYRON",
@@ -2464,54 +2464,395 @@
         "name": "Python",
         "color": "#3572A5"
       },
-      "commits": 43,
-      "share": 22.2
+      "commits": 25,
+      "share": 5.2
     },
     {
-      "nameWithOwner": "Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-      "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+      "nameWithOwner": "Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting",
+      "url": "https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "commits": 14,
+      "share": 2.9
+    },
+    {
+      "nameWithOwner": "Akash-2615/O-RAN_ARCHITECTURE",
+      "url": "https://github.com/Akash-2615/O-RAN_ARCHITECTURE",
       "isPrivate": false,
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
       },
-      "commits": 31,
-      "share": 16
-    },
-    {
-      "nameWithOwner": "Private repositories",
-      "url": null,
-      "isPrivate": true,
-      "primaryLanguage": null,
-      "commits": 23,
-      "share": 11.9
+      "commits": 13,
+      "share": 2.7
     },
     {
       "nameWithOwner": "Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
       "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
       "isPrivate": false,
       "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "commits": 8,
+      "share": 1.7
+    },
+    {
+      "nameWithOwner": "Akash-2615/Neural-Jackal-Optimizer",
+      "url": "https://github.com/Akash-2615/Neural-Jackal-Optimizer",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "commits": 6,
+      "share": 1.3
+    },
+    {
+      "nameWithOwner": "Akash-2615/Diffpool-3d-lens",
+      "url": "https://github.com/Akash-2615/Diffpool-3d-lens",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "commits": 5,
+      "share": 1
+    },
+    {
+      "nameWithOwner": "Akash-2615/Forensic_Financial_Suite",
+      "url": "https://github.com/Akash-2615/Forensic_Financial_Suite",
+      "isPrivate": false,
+      "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
       },
-      "commits": 16,
-      "share": 8.2
+      "commits": 4,
+      "share": 0.8
+    },
+    {
+      "nameWithOwner": "Akash-2615/Torscope-",
+      "url": "https://github.com/Akash-2615/Torscope-",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "commits": 4,
+      "share": 0.8
+    },
+    {
+      "nameWithOwner": "Akash-2615/Phising-Mail-Detector-",
+      "url": "https://github.com/Akash-2615/Phising-Mail-Detector-",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "commits": 4,
+      "share": 0.8
+    },
+    {
+      "nameWithOwner": "Akash-2615/Malware-Scanner-AI",
+      "url": "https://github.com/Akash-2615/Malware-Scanner-AI",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "CSS",
+        "color": "#663399"
+      },
+      "commits": 4,
+      "share": 0.8
+    },
+    {
+      "nameWithOwner": "Akash-2615/Stepwise-AI-Agent-Planner-",
+      "url": "https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "commits": 4,
+      "share": 0.8
+    },
+    {
+      "nameWithOwner": "Akash-2615/credguard-ai",
+      "url": "https://github.com/Akash-2615/credguard-ai",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 3,
+      "share": 0.6
+    },
+    {
+      "nameWithOwner": "Akash-2615/facebench-vggface2",
+      "url": "https://github.com/Akash-2615/facebench-vggface2",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "HTML",
+        "color": "#e34c26"
+      },
+      "commits": 3,
+      "share": 0.6
+    },
+    {
+      "nameWithOwner": "Akash-2615/facenet-face-classifier",
+      "url": "https://github.com/Akash-2615/facenet-face-classifier",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "commits": 3,
+      "share": 0.6
+    },
+    {
+      "nameWithOwner": "Akash-2615/SatVision-Lab",
+      "url": "https://github.com/Akash-2615/SatVision-Lab",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 3,
+      "share": 0.6
+    },
+    {
+      "nameWithOwner": "Akash-2615/Chainsentinel-An-Agentic-AI-Driven-Cyber-Threat-Intelligence-Framework",
+      "url": "https://github.com/Akash-2615/Chainsentinel-An-Agentic-AI-Driven-Cyber-Threat-Intelligence-Framework",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 2,
+      "share": 0.4
+    },
+    {
+      "nameWithOwner": "Akash-2615/Architect-AI",
+      "url": "https://github.com/Akash-2615/Architect-AI",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "commits": 2,
+      "share": 0.4
+    },
+    {
+      "nameWithOwner": "Akash-2615/vehicle-distance-estimation-stereo3d",
+      "url": "https://github.com/Akash-2615/vehicle-distance-estimation-stereo3d",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "commits": 2,
+      "share": 0.4
+    },
+    {
+      "nameWithOwner": "Akash-2615/Nexora",
+      "url": "https://github.com/Akash-2615/Nexora",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Dart",
+        "color": "#00B4AB"
+      },
+      "commits": 2,
+      "share": 0.4
+    },
+    {
+      "nameWithOwner": "Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+      "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "commits": 2,
+      "share": 0.4
+    },
+    {
+      "nameWithOwner": "Akash-2615/computer-vision-implementations",
+      "url": "https://github.com/Akash-2615/computer-vision-implementations",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "commits": 2,
+      "share": 0.4
+    },
+    {
+      "nameWithOwner": "Akash-2615/behavioral-profiling-insider-threat",
+      "url": "https://github.com/Akash-2615/behavioral-profiling-insider-threat",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 2,
+      "share": 0.4
+    },
+    {
+      "nameWithOwner": "Akash-2615/twitter-spam-account-detector",
+      "url": "https://github.com/Akash-2615/twitter-spam-account-detector",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 2,
+      "share": 0.4
+    },
+    {
+      "nameWithOwner": "Akash-2615/Agent-Loop-Visualizer",
+      "url": "https://github.com/Akash-2615/Agent-Loop-Visualizer",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "CSS",
+        "color": "#663399"
+      },
+      "commits": 2,
+      "share": 0.4
+    },
+    {
+      "nameWithOwner": "Akash-2615/Parkinson_Disease_prediction",
+      "url": "https://github.com/Akash-2615/Parkinson_Disease_prediction",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 1,
+      "share": 0.2
+    },
+    {
+      "nameWithOwner": "Akash-2615/Automatic_Image_Colourization",
+      "url": "https://github.com/Akash-2615/Automatic_Image_Colourization",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 1,
+      "share": 0.2
+    },
+    {
+      "nameWithOwner": "Akash-2615/UEBA-Anomaly-Detection",
+      "url": "https://github.com/Akash-2615/UEBA-Anomaly-Detection",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 1,
+      "share": 0.2
+    },
+    {
+      "nameWithOwner": "Akash-2615/botnet-traffic-classifier",
+      "url": "https://github.com/Akash-2615/botnet-traffic-classifier",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 1,
+      "share": 0.2
+    },
+    {
+      "nameWithOwner": "Akash-2615/cti-sentinel",
+      "url": "https://github.com/Akash-2615/cti-sentinel",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 1,
+      "share": 0.2
+    },
+    {
+      "nameWithOwner": "Akash-2615/Threat-shield-ransomware-detector",
+      "url": "https://github.com/Akash-2615/Threat-shield-ransomware-detector",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 1,
+      "share": 0.2
+    },
+    {
+      "nameWithOwner": "Akash-2615/Resume",
+      "url": "https://github.com/Akash-2615/Resume",
+      "isPrivate": false,
+      "primaryLanguage": null,
+      "commits": 1,
+      "share": 0.2
+    },
+    {
+      "nameWithOwner": "Akash-2615/cineguard-ai",
+      "url": "https://github.com/Akash-2615/cineguard-ai",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 1,
+      "share": 0.2
+    },
+    {
+      "nameWithOwner": "Akash-2615/pedestrian-detection-optical-flow-surveillance",
+      "url": "https://github.com/Akash-2615/pedestrian-detection-optical-flow-surveillance",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "commits": 1,
+      "share": 0.2
+    },
+    {
+      "nameWithOwner": "Akash-2615/Graph-of-Thoughts",
+      "url": "https://github.com/Akash-2615/Graph-of-Thoughts",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 1,
+      "share": 0.2
+    },
+    {
+      "nameWithOwner": "Akash-2615/academic-assistant",
+      "url": "https://github.com/Akash-2615/academic-assistant",
+      "isPrivate": false,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "commits": 1,
+      "share": 0.2
     }
   ],
   "allTime": {
-    "total": 342,
-    "activeDays": 120,
-    "firstContributionDate": "2023-09-12",
-    "activeDays12mPct": 23.6,
+    "total": 550,
+    "activeDays": 61,
+    "firstContributionDate": "2024-07-19",
+    "activeDays12mPct": 15.3,
     "currentStreak": {
       "count": 4,
       "start": "2026-12-17",
       "end": "2026-12-20"
     },
     "longestStreak": {
-      "count": 12,
-      "start": "2026-08-18",
-      "end": "2026-08-29"
+      "count": 4,
+      "start": "2026-12-17",
+      "end": "2026-12-20"
     }
   },
   "weekday": {
@@ -2520,217 +2861,184 @@
         "weekday": 0,
         "name": "Sunday",
         "short": "Sun",
-        "total": 31,
-        "avg": 0.58
+        "total": 179,
+        "avg": 3.38
       },
       {
         "weekday": 1,
         "name": "Monday",
         "short": "Mon",
-        "total": 26,
-        "avg": 0.5
+        "total": 33,
+        "avg": 0.63
       },
       {
         "weekday": 2,
         "name": "Tuesday",
         "short": "Tue",
-        "total": 32,
-        "avg": 0.62
+        "total": 42,
+        "avg": 0.81
       },
       {
         "weekday": 3,
         "name": "Wednesday",
         "short": "Wed",
-        "total": 30,
-        "avg": 0.58
+        "total": 68,
+        "avg": 1.31
       },
       {
         "weekday": 4,
         "name": "Thursday",
         "short": "Thu",
-        "total": 35,
-        "avg": 0.67
+        "total": 62,
+        "avg": 1.19
       },
       {
         "weekday": 5,
         "name": "Friday",
         "short": "Fri",
-        "total": 33,
-        "avg": 0.63
+        "total": 12,
+        "avg": 0.23
       },
       {
         "weekday": 6,
         "name": "Saturday",
         "short": "Sat",
-        "total": 35,
-        "avg": 0.67
+        "total": 128,
+        "avg": 2.46
       }
     ],
-    "peakWeekday": "Thursday"
+    "peakWeekday": "Sunday"
   },
   "monthly": {
     "months": [
       {
         "ym": "2026-01",
         "label": "Jan '26",
-        "total": 22,
-        "prevTotal": 14,
-        "delta": 8
+        "total": 0,
+        "prevTotal": 0,
+        "delta": 0
       },
       {
         "ym": "2026-02",
         "label": "Feb '26",
         "total": 0,
-        "prevTotal": 12,
-        "delta": -12
+        "prevTotal": 0,
+        "delta": 0
       },
       {
         "ym": "2026-03",
         "label": "Mar '26",
-        "total": 15,
-        "prevTotal": 14,
-        "delta": 1
+        "total": 0,
+        "prevTotal": 2,
+        "delta": -2
       },
       {
         "ym": "2026-04",
         "label": "Apr '26",
-        "total": 20,
-        "prevTotal": 12,
-        "delta": 8
+        "total": 93,
+        "prevTotal": 21,
+        "delta": 72
       },
       {
         "ym": "2026-05",
         "label": "May '26",
-        "total": 13,
-        "prevTotal": 12,
-        "delta": 1
+        "total": 0,
+        "prevTotal": 2,
+        "delta": -2
       },
       {
         "ym": "2026-06",
         "label": "Jun '26",
-        "total": 22,
-        "prevTotal": 14,
-        "delta": 8
+        "total": 23,
+        "prevTotal": 0,
+        "delta": 23
       },
       {
         "ym": "2026-07",
         "label": "Jul '26",
-        "total": 15,
-        "prevTotal": 14,
-        "delta": 1
+        "total": 42,
+        "prevTotal": 0,
+        "delta": 42
       },
       {
         "ym": "2026-08",
         "label": "Aug '26",
-        "total": 40,
-        "prevTotal": 14,
-        "delta": 26
+        "total": 17,
+        "prevTotal": 0,
+        "delta": 17
       },
       {
         "ym": "2026-09",
         "label": "Sep '26",
         "total": 8,
-        "prevTotal": 12,
-        "delta": -4
+        "prevTotal": 0,
+        "delta": 8
       },
       {
         "ym": "2026-10",
         "label": "Oct '26",
-        "total": 5,
-        "prevTotal": 12,
-        "delta": -7
+        "total": 30,
+        "prevTotal": 0,
+        "delta": 30
       },
       {
         "ym": "2026-11",
         "label": "Nov '26",
-        "total": 22,
-        "prevTotal": 14,
-        "delta": 8
+        "total": 86,
+        "prevTotal": 0,
+        "delta": 86
       },
       {
         "ym": "2026-12",
         "label": "Dec '26",
-        "total": 27,
-        "prevTotal": 10,
-        "delta": 17
+        "total": 225,
+        "prevTotal": 0,
+        "delta": 225
       }
     ],
-    "peakMonth": "Aug '26",
-    "runningTotal": 209
+    "peakMonth": "Dec '26",
+    "runningTotal": 524
   },
   "repos": [
     {
-      "name": "Architect-AI",
-      "url": "https://github.com/Akash-2615/Architect-AI",
-      "description": "19-agent architecture debate engine with cost, carbon and ML-readiness scoring.",
-      "createdAt": "2025-11-10T10:00:00Z",
-      "pushedAt": "2026-12-20T12:00:00Z",
+      "name": "Akash-2615",
+      "url": "https://github.com/Akash-2615/Akash-2615",
+      "description": "Config files for my GitHub profile.",
+      "createdAt": "2025-04-10T07:08:40Z",
+      "pushedAt": "2026-12-20T15:39:11Z",
       "isArchived": false,
-      "stars": 4,
-      "forks": 1,
+      "stars": 1,
+      "forks": 0,
       "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
+        "name": "JavaScript",
+        "color": "#f1e05a"
       },
       "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "size": 185000
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "size": 142000
-        }
-      ],
-      "topics": [
-        "agentic-ai",
-        "multi-agent",
-        "llm"
-      ],
-      "ciState": "SUCCESS"
-    },
-    {
-      "name": "VYRON",
-      "url": "https://github.com/Akash-2615/VYRON",
-      "description": "Real-time YOLO + InsightFace visitor counter with ArcFace re-identification.",
-      "createdAt": "2025-08-04T10:00:00Z",
-      "pushedAt": "2026-12-18T14:30:00Z",
-      "isArchived": false,
-      "stars": 3,
-      "forks": 1,
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "size": 220000
-        },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "size": 64000
+          "size": 323505
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 15957
         }
       ],
       "topics": [
-        "computer-vision",
-        "yolo",
-        "insightface"
+        "config",
+        "github-config"
       ],
       "ciState": "SUCCESS"
     },
     {
-      "name": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-      "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-      "description": "Industrial sensor-fusion anomaly detection for diesel engine leak diagnostics.",
-      "createdAt": "2026-01-18T10:00:00Z",
-      "pushedAt": "2026-12-15T09:10:00Z",
+      "name": "Parkinson_Disease_prediction",
+      "url": "https://github.com/Akash-2615/Parkinson_Disease_prediction",
+      "description": null,
+      "createdAt": "2025-04-15T22:32:08Z",
+      "pushedAt": "2026-12-18T19:15:40Z",
       "isArchived": false,
-      "stars": 2,
+      "stars": 0,
       "forks": 0,
       "primaryLanguage": {
         "name": "Python",
@@ -2740,59 +3048,18 @@
         {
           "name": "Python",
           "color": "#3572A5",
-          "size": 168000
-        },
-        {
-          "name": "Jupyter Notebook",
-          "color": "#DA5B0B",
-          "size": 510000
+          "size": 13477
         }
       ],
-      "topics": [
-        "industrial-ai",
-        "anomaly-detection",
-        "predictive-maintenance"
-      ],
+      "topics": [],
       "ciState": "NONE"
     },
     {
-      "name": "6G-SAGIN-AI-Synergistic-optimisation-",
-      "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
-      "description": "Space-air-ground integrated network digital twin with deep reinforcement learning.",
-      "createdAt": "2026-03-02T10:00:00Z",
-      "pushedAt": "2026-12-10T18:20:00Z",
-      "isArchived": false,
-      "stars": 2,
-      "forks": 1,
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "size": 134000
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "size": 78000
-        }
-      ],
-      "topics": [
-        "6g",
-        "drl",
-        "digital-twin"
-      ],
-      "ciState": "PENDING"
-    },
-    {
-      "name": "Graph-of-Thoughts",
-      "url": "https://github.com/Akash-2615/Graph-of-Thoughts",
-      "description": "LLM reasoning as a live directed acyclic graph with scored thoughts and merges.",
-      "createdAt": "2025-05-12T10:00:00Z",
-      "pushedAt": "2026-11-28T11:00:00Z",
+      "name": "Automatic_Image_Colourization",
+      "url": "https://github.com/Akash-2615/Automatic_Image_Colourization",
+      "description": "Converts Greyscale Images Into Coloured Images by the hybrid model combined of GAN and U-Net",
+      "createdAt": "2025-04-15T22:20:16Z",
+      "pushedAt": "2026-12-18T19:09:06Z",
       "isArchived": false,
       "stars": 1,
       "forks": 0,
@@ -2804,55 +3071,19 @@
         {
           "name": "Python",
           "color": "#3572A5",
-          "size": 95000
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 42000
+          "size": 23202
         }
       ],
-      "topics": [
-        "agentic-ai",
-        "llm",
-        "graph"
-      ],
-      "ciState": "SUCCESS"
-    },
-    {
-      "name": "SECURE-RAG-AGENT",
-      "url": "https://github.com/Akash-2615/SECURE-RAG-AGENT",
-      "description": "Indirect prompt-injection defense using XML escaping and deterministic tool policies.",
-      "createdAt": "2024-09-20T10:00:00Z",
-      "pushedAt": "2026-11-12T16:45:00Z",
-      "isArchived": false,
-      "stars": 1,
-      "forks": 0,
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "size": 88000
-        }
-      ],
-      "topics": [
-        "rag",
-        "security",
-        "agentic-ai"
-      ],
+      "topics": [],
       "ciState": "NONE"
     },
     {
-      "name": "Neural-Jackal-Optimizer",
-      "url": "https://github.com/Akash-2615/Neural-Jackal-Optimizer",
-      "description": "Golden Jackal Optimization for high-dimensional feature selection.",
-      "createdAt": "2023-11-05T10:00:00Z",
-      "pushedAt": "2025-10-01T10:00:00Z",
-      "isArchived": true,
+      "name": "computer-vision-implementations",
+      "url": "https://github.com/Akash-2615/computer-vision-implementations",
+      "description": "End-to-end Computer Vision implementations with organized inputs, outputs, and documentation",
+      "createdAt": "2026-12-01T20:43:01Z",
+      "pushedAt": "2026-12-01T20:47:43Z",
+      "isArchived": false,
       "stars": 0,
       "forks": 0,
       "primaryLanguage": {
@@ -2863,104 +3094,1426 @@
         {
           "name": "Jupyter Notebook",
           "color": "#DA5B0B",
-          "size": 210000
+          "size": 35806178
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 61907
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 5
         }
       ],
-      "topics": [
-        "optimization",
-        "ml"
-      ],
+      "topics": [],
       "ciState": "NONE"
-    }
-  ],
-  "pinned": [
+    },
     {
-      "name": "Architect-AI",
-      "url": "https://github.com/Akash-2615/Architect-AI",
-      "description": "19-agent architecture debate engine with cost, carbon and ML-readiness scoring.",
+      "name": "UEBA-Anomaly-Detection",
+      "url": "https://github.com/Akash-2615/UEBA-Anomaly-Detection",
+      "description": null,
+      "createdAt": "2026-12-01T20:19:53Z",
+      "pushedAt": "2026-12-01T20:20:03Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
       "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
+        "name": "Python",
+        "color": "#3572A5"
       },
-      "stars": 4,
-      "forks": 1,
-      "pushedAt": "2026-12-20T12:00:00Z",
-      "ciState": "SUCCESS"
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 24191
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "botnet-traffic-classifier",
+      "url": "https://github.com/Akash-2615/botnet-traffic-classifier",
+      "description": null,
+      "createdAt": "2026-12-01T20:12:56Z",
+      "pushedAt": "2026-12-01T20:13:04Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 26641
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "cti-sentinel",
+      "url": "https://github.com/Akash-2615/cti-sentinel",
+      "description": null,
+      "createdAt": "2026-12-01T20:08:49Z",
+      "pushedAt": "2026-12-01T20:08:59Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 20097
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Threat-shield-ransomware-detector",
+      "url": "https://github.com/Akash-2615/Threat-shield-ransomware-detector",
+      "description": null,
+      "createdAt": "2026-12-01T19:59:03Z",
+      "pushedAt": "2026-12-01T19:59:12Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 23664
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 19068
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 16012
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 698
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "pedestrian-detection-optical-flow-surveillance",
+      "url": "https://github.com/Akash-2615/pedestrian-detection-optical-flow-surveillance",
+      "description": "Campus surveillance and human activity monitoring using HOG+SVM pedestrian detection and Farneback dense optical flow",
+      "createdAt": "2026-12-01T19:46:29Z",
+      "pushedAt": "2026-12-01T19:46:40Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "size": 6475993
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Stepwise-AI-Agent-Planner-",
+      "url": "https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-",
+      "description": "Break a goal into smaller steps",
+      "createdAt": "2026-07-19T09:55:14Z",
+      "pushedAt": "2026-12-01T19:25:29Z",
+      "isArchived": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 33371
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 30039
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 27632
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 697
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "twitter-spam-account-detector",
+      "url": "https://github.com/Akash-2615/twitter-spam-account-detector",
+      "description": "Classify Twitter/X profiles as Genuine or Spam with ML + live API monitoring",
+      "createdAt": "2026-08-13T13:46:11Z",
+      "pushedAt": "2026-12-01T19:06:35Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 136603
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 46372
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 11515
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 723
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 643
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
     },
     {
       "name": "VYRON",
       "url": "https://github.com/Akash-2615/VYRON",
-      "description": "Real-time YOLO + InsightFace visitor counter with ArcFace re-identification.",
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "stars": 3,
-      "forks": 1,
-      "pushedAt": "2026-12-18T14:30:00Z",
-      "ciState": "SUCCESS"
-    },
-    {
-      "name": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-      "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-      "description": "Industrial sensor-fusion anomaly detection for diesel engine leak diagnostics.",
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "stars": 2,
+      "description": "YOLO + InsightFace visitor counter with live dashboard, clothing tags, and away-walker tracking (Katomaran hackathon)",
+      "createdAt": "2026-11-06T09:13:33Z",
+      "pushedAt": "2026-11-14T13:35:48Z",
+      "isArchived": false,
+      "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-15T09:10:00Z",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 633655
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 171291
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 72254
+        },
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "size": 1394
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 1251
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 1136
+        }
+      ],
+      "topics": [],
       "ciState": "NONE"
     },
     {
-      "name": "6G-SAGIN-AI-Synergistic-optimisation-",
-      "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
-      "description": "Space-air-ground integrated network digital twin with deep reinforcement learning.",
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "stars": 2,
-      "forks": 1,
-      "pushedAt": "2026-12-10T18:20:00Z",
-      "ciState": "PENDING"
+      "name": "Resume",
+      "url": "https://github.com/Akash-2615/Resume",
+      "description": "My professional resume showcasing AI/ML expertise, technical skills, projects, internships, and achievements.",
+      "createdAt": "2026-10-25T20:19:36Z",
+      "pushedAt": "2026-10-25T20:20:37Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": null,
+      "languages": [],
+      "topics": [],
+      "ciState": "NONE"
     },
     {
-      "name": "Graph-of-Thoughts",
-      "url": "https://github.com/Akash-2615/Graph-of-Thoughts",
-      "description": "LLM reasoning as a live directed acyclic graph with scored thoughts and merges.",
+      "name": "cineguard-ai",
+      "url": "https://github.com/Akash-2615/cineguard-ai",
+      "description": "Proof of concept for spotting a phone held up in a cinema seat.",
+      "createdAt": "2026-10-21T19:25:59Z",
+      "pushedAt": "2026-10-21T19:26:16Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
       },
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-28T11:00:00Z",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 286532
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 54996
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 9115
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 2717
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "size": 1057
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "size": 696
+        },
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "size": 309
+        }
+      ],
+      "topics": [],
       "ciState": "SUCCESS"
     },
     {
       "name": "SECURE-RAG-AGENT",
       "url": "https://github.com/Akash-2615/SECURE-RAG-AGENT",
-      "description": "Indirect prompt-injection defense using XML escaping and deterministic tool policies.",
+      "description": "Secure RAG agent with deterministic tool-call validation",
+      "createdAt": "2026-10-15T20:09:04Z",
+      "pushedAt": "2026-10-15T20:09:13Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 384464
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 141073
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 4487
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 360
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Chainsentinel-An-Agentic-AI-Driven-Cyber-Threat-Intelligence-Framework",
+      "url": "https://github.com/Akash-2615/Chainsentinel-An-Agentic-AI-Driven-Cyber-Threat-Intelligence-Framework",
+      "description": "CROSS-CHAIN BRIDGE EXPLOITATION DETECTION USING GRAPH NEURAL NETWORKS AND AGENTIC AI",
+      "createdAt": "2026-09-06T15:38:32Z",
+      "pushedAt": "2026-09-06T15:39:56Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 102248
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 57566
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 44751
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 44327
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 1024
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "academic-assistant",
+      "url": "https://github.com/Akash-2615/academic-assistant",
+      "description": null,
+      "createdAt": "2026-08-23T20:21:27Z",
+      "pushedAt": "2026-08-23T20:21:33Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 151610
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 85876
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 28891
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 1825
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "size": 1151
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 305
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "vehicle-distance-estimation-stereo3d",
+      "url": "https://github.com/Akash-2615/vehicle-distance-estimation-stereo3d",
+      "description": "Vehicle distance estimation from stereo vision (KITTI) with disparity, depth maps, and 3D point clouds",
+      "createdAt": "2026-08-15T17:18:06Z",
+      "pushedAt": "2026-08-15T17:36:00Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "size": 5837080
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 19547
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Graph-of-Thoughts",
+      "url": "https://github.com/Akash-2615/Graph-of-Thoughts",
+      "description": "Graph of Thoughts: full-stack GoT engine with Python backend and React frontend",
+      "createdAt": "2026-08-14T10:02:29Z",
+      "pushedAt": "2026-08-14T10:04:18Z",
+      "isArchived": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 119442
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 44890
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 15701
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 673
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Malware-Scanner-AI",
+      "url": "https://github.com/Akash-2615/Malware-Scanner-AI",
+      "description": "PE FEATURE CLASSIFIER & REALTIME SCANNER",
+      "createdAt": "2026-07-21T19:17:18Z",
+      "pushedAt": "2026-07-24T06:49:32Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "CSS",
+        "color": "#663399"
+      },
+      "languages": [
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 45908
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 43946
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 43631
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 19063
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Torscope-",
+      "url": "https://github.com/Akash-2615/Torscope-",
+      "description": "Interactive Tor network visualization dashboard for learning onion routing, relay circuits, IP privacy, and anonymous communication.",
+      "createdAt": "2026-06-29T18:58:43Z",
+      "pushedAt": "2026-07-23T20:01:57Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 209676
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 5211
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 2214
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 993
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "SatVision-Lab",
+      "url": "https://github.com/Akash-2615/SatVision-Lab",
+      "description": "Local AI lab for satellite imagery — single-object recognition + multi-label scene annotation.  Repo / portfolio description:",
+      "createdAt": "2026-07-23T17:18:29Z",
+      "pushedAt": "2026-07-23T17:20:55Z",
+      "isArchived": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 123598
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 107302
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 1768
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 708
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 622
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "facenet-face-classifier",
+      "url": "https://github.com/Akash-2615/facenet-face-classifier",
+      "description": "FaceNet embeddings with MTCNN + cosine similarity for local face enrollment and recognition (FastAPI + React).",
+      "createdAt": "2026-07-22T18:50:29Z",
+      "pushedAt": "2026-07-22T18:56:29Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 38035
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 24944
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 1155
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 464
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "facebench-vggface2",
+      "url": "https://github.com/Akash-2615/facebench-vggface2",
+      "description": "Full-stack face recognition app using MTCNN and VGGFace2 embeddings for detection, 1:1 verification, and 1:N identification — with live camera, enroll gallery, and a FastAPI web UI.",
+      "createdAt": "2026-07-22T17:34:16Z",
+      "pushedAt": "2026-07-22T17:39:26Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "HTML",
+        "color": "#e34c26"
+      },
+      "languages": [
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 64579
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 28242
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "behavioral-profiling-insider-threat",
+      "url": "https://github.com/Akash-2615/behavioral-profiling-insider-threat",
+      "description": "A cybersecurity lab project that builds per-user behavioral baselines from synthetic access logs, trains an Isolation Forest model, then generates fresh test data and predicts compromised accounts, insider abuse, and privilege misuse via a Flask API + dashboard.",
+      "createdAt": "2026-07-21T13:46:58Z",
+      "pushedAt": "2026-07-21T15:14:22Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 41347
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 17880
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 13586
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 7824
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "credguard-ai",
+      "url": "https://github.com/Akash-2615/credguard-ai",
+      "description": " AI-powered credential stuffing detection using anomaly detection, risk scoring, and real-time security analytics.",
+      "createdAt": "2026-07-21T07:17:04Z",
+      "pushedAt": "2026-07-21T07:20:06Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 34089
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 16799
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 15438
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 8651
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Phising-Mail-Detector-",
+      "url": "https://github.com/Akash-2615/Phising-Mail-Detector-",
+      "description": "AI-powered email security that detects phishing before you click. Analyze Gmail, uncover hidden threats, and protect your inbox with real-time AI insights.",
+      "createdAt": "2026-07-21T06:30:17Z",
+      "pushedAt": "2026-07-21T06:53:56Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 22494
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 14716
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 6878
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 4951
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "6G-SAGIN-AI-Synergistic-optimisation-",
+      "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
+      "description": "AI-driven 6G Space-Air-Ground Integrated Network digital twin for real-time traffic forecasting, autonomous link optimization, beam scheduling, network slicing, and adaptive network management.",
+      "createdAt": "2026-04-15T19:44:18Z",
+      "pushedAt": "2026-07-19T17:00:05Z",
+      "isArchived": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 150890
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 127725
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 57571
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 21276
+        }
+      ],
+      "topics": [
+        "cnn",
+        "fso",
+        "metaheuristic-optimisation",
+        "networking",
+        "pso-algorithm",
+        "satellite-communications",
+        "transformers"
+      ],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Diffpool-3d-lens",
+      "url": "https://github.com/Akash-2615/Diffpool-3d-lens",
+      "description": null,
+      "createdAt": "2026-04-19T17:01:31Z",
+      "pushedAt": "2026-07-19T16:58:12Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "size": 2116047
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 37281
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Agent-Loop-Visualizer",
+      "url": "https://github.com/Akash-2615/Agent-Loop-Visualizer",
+      "description": "Demystifying AI Agents: A beautiful real-time UI that reveals how LLMs think, reason, and use external tools to solve complex prompts.",
+      "createdAt": "2026-07-12T08:18:06Z",
+      "pushedAt": "2026-07-12T08:21:04Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "CSS",
+        "color": "#663399"
+      },
+      "languages": [
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 29394
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 27808
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 17746
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "O-RAN_ARCHITECTURE",
+      "url": "https://github.com/Akash-2615/O-RAN_ARCHITECTURE",
+      "description": "Real-time 5G network slicing simulator using deep reinforcement learning and federated O-RAN coordination, with a live WebGL dashboard for resource allocation, metrics, and explainable AI.",
+      "createdAt": "2026-04-12T17:45:36Z",
+      "pushedAt": "2026-06-29T22:04:39Z",
+      "isArchived": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 86577
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 82588
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 28823
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 13435
+        }
+      ],
+      "topics": [
+        "5g",
+        "deep-reinforcement-learning",
+        "federated-learning",
+        "networkslicing",
+        "oran",
+        "sac"
+      ],
+      "ciState": "NONE"
+    },
+    {
+      "name": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+      "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+      "description": "SENTINEX is an AI-powered diesel engine leak detection platform for Caterpillar test cells — 42 sensors, sub-second ML inference, SHAP + physics RCA, 3D digital twin, sensor-fault isolation, and federated learning, with zero new hardware.",
+      "createdAt": "2026-06-27T13:18:49Z",
+      "pushedAt": "2026-06-27T13:22:48Z",
+      "isArchived": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 1615832
+        },
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "size": 1219309
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 600016
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 562688
+        },
+        {
+          "name": "PLpgSQL",
+          "color": "#336790",
+          "size": 21920
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 4951
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "size": 4562
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "size": 2162
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 861
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Nexora",
+      "url": "https://github.com/Akash-2615/Nexora",
+      "description": "Where Communities Come Alive",
+      "createdAt": "2026-04-28T08:11:43Z",
+      "pushedAt": "2026-04-28T08:12:18Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Dart",
+        "color": "#00B4AB"
+      },
+      "languages": [
+        {
+          "name": "Dart",
+          "color": "#00B4AB",
+          "size": 227811
+        },
+        {
+          "name": "Java",
+          "color": "#b07219",
+          "size": 4352
+        },
+        {
+          "name": "Swift",
+          "color": "#F05138",
+          "size": 3398
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 1727
+        },
+        {
+          "name": "Objective-C",
+          "color": "#438eff",
+          "size": 38
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Liquid_Neural_Networks-Temperature_Forecasting",
+      "url": "https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting",
+      "description": "A real-time thermodynamic simulation dashboard driven by a continuous-time Liquid Neural Network (LNN) using PyTorch ODE solvers to forecast complex HVAC environments.",
+      "createdAt": "2026-04-23T05:32:16Z",
+      "pushedAt": "2026-04-23T05:40:44Z",
+      "isArchived": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "size": 425942
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 11645
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 6978
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 5282
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 309
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Neural-Jackal-Optimizer",
+      "url": "https://github.com/Akash-2615/Neural-Jackal-Optimizer",
+      "description": null,
+      "createdAt": "2026-04-19T16:25:13Z",
+      "pushedAt": "2026-04-23T04:42:44Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 82123
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 47649
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 7150
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 2517
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Architect-AI",
+      "url": "https://github.com/Akash-2615/Architect-AI",
+      "description": "A multi-agent AI system where 19 LLM-powered architect personas debate, critique, and vote to synthesize the optimal software architecture for your project — generating a full PDF/DOCX report.",
+      "createdAt": "2026-04-22T08:28:31Z",
+      "pushedAt": "2026-04-22T08:29:09Z",
+      "isArchived": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 151888
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 134452
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 2796
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 1122
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 664
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 509
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Forensic_Financial_Suite",
+      "url": "https://github.com/Akash-2615/Forensic_Financial_Suite",
+      "description": "AI-powered forensic auditor for analyzing SEC filings, detecting financial anomalies, benchmarking entities, and tracking promises against results.",
+      "createdAt": "2026-04-11T09:30:46Z",
+      "pushedAt": "2026-04-12T06:42:13Z",
+      "isArchived": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 122302
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 97656
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 4439
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 1218
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 800
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "size": 545
+        }
+      ],
+      "topics": [
+        "celery",
+        "cohere",
+        "financial-analysis",
+        "fintech",
+        "rag",
+        "rag-chatbot",
+        "redis",
+        "vector-database"
+      ],
+      "ciState": "NONE"
+    },
+    {
+      "name": "Deep_Fake_Detector",
+      "url": "https://github.com/Akash-2615/Deep_Fake_Detector",
+      "description": "Detection of AI generated or Deepfake Videos by hybrid model of CNN,Bi-Directional LSTM,Restnet. ",
+      "createdAt": "2025-04-15T22:54:59Z",
+      "pushedAt": "2025-04-16T04:19:18Z",
+      "isArchived": false,
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 45478
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    },
+    {
+      "name": "CREDIT_RISK_PREDICTION",
+      "url": "https://github.com/Akash-2615/CREDIT_RISK_PREDICTION",
+      "description": null,
+      "createdAt": "2025-03-18T13:55:36Z",
+      "pushedAt": "2025-04-15T23:29:52Z",
+      "isArchived": false,
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "size": 282727
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 12714
+        }
+      ],
+      "topics": [],
+      "ciState": "NONE"
+    }
+  ],
+  "pinned": [
+    {
+      "name": "VYRON",
+      "url": "https://github.com/Akash-2615/VYRON",
+      "description": "YOLO + InsightFace visitor counter with live dashboard, clothing tags, and away-walker tracking (Katomaran hackathon)",
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
       },
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-12T16:45:00Z",
+      "pushedAt": "2026-11-14T13:35:48Z",
+      "ciState": "NONE"
+    },
+    {
+      "name": "Architect-AI",
+      "url": "https://github.com/Akash-2615/Architect-AI",
+      "description": "A multi-agent AI system where 19 LLM-powered architect personas debate, critique, and vote to synthesize the optimal software architecture for your project — generating a full PDF/DOCX report.",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-04-22T08:29:09Z",
+      "ciState": "NONE"
+    },
+    {
+      "name": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+      "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+      "description": "SENTINEX is an AI-powered diesel engine leak detection platform for Caterpillar test cells — 42 sensors, sub-second ML inference, SHAP + physics RCA, 3D digital twin, sensor-fault isolation, and federated learning, with zero new hardware.",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-06-27T13:22:48Z",
+      "ciState": "NONE"
+    },
+    {
+      "name": "6G-SAGIN-AI-Synergistic-optimisation-",
+      "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
+      "description": "AI-driven 6G Space-Air-Ground Integrated Network digital twin for real-time traffic forecasting, autonomous link optimization, beam scheduling, network slicing, and adaptive network management.",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-07-19T17:00:05Z",
+      "ciState": "NONE"
+    },
+    {
+      "name": "Forensic_Financial_Suite",
+      "url": "https://github.com/Akash-2615/Forensic_Financial_Suite",
+      "description": "AI-powered forensic auditor for analyzing SEC filings, detecting financial anomalies, benchmarking entities, and tracking promises against results.",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-04-12T06:42:13Z",
+      "ciState": "NONE"
+    },
+    {
+      "name": "O-RAN_ARCHITECTURE",
+      "url": "https://github.com/Akash-2615/O-RAN_ARCHITECTURE",
+      "description": "Real-time 5G network slicing simulator using deep reinforcement learning and federated O-RAN coordination, with a live WebGL dashboard for resource allocation, metrics, and explainable AI.",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-06-29T22:04:39Z",
       "ciState": "NONE"
     }
   ],
   "history": {
     "since90": "2026-09-22",
     "approx": true,
-    "totalCommits90": 39,
-    "additions90": 9408,
-    "deletions90": 2706,
-    "netChurn90": 6702,
-    "busiestWeek": "2026-12-14",
+    "totalCommits90": 202,
+    "additions90": 260770,
+    "deletions90": 38699,
+    "netChurn90": 222071,
+    "busiestWeek": "2026-11-30",
     "weekly": [
       {
         "weekStart": "2026-09-28",
@@ -2982,27 +4535,27 @@
       },
       {
         "weekStart": "2026-10-19",
-        "additions": 0,
+        "additions": 9705,
         "deletions": 0,
-        "commits": 0
+        "commits": 1
       },
       {
         "weekStart": "2026-10-26",
         "additions": 0,
         "deletions": 0,
-        "commits": 0
+        "commits": 1
       },
       {
         "weekStart": "2026-11-02",
-        "additions": 0,
-        "deletions": 0,
-        "commits": 0
+        "additions": 34358,
+        "deletions": 7351,
+        "commits": 24
       },
       {
         "weekStart": "2026-11-09",
-        "additions": 0,
-        "deletions": 0,
-        "commits": 0
+        "additions": 177,
+        "deletions": 31,
+        "commits": 1
       },
       {
         "weekStart": "2026-11-16",
@@ -3018,55 +4571,55 @@
       },
       {
         "weekStart": "2026-11-30",
-        "additions": 528,
-        "deletions": 192,
-        "commits": 6
+        "additions": 148035,
+        "deletions": 162,
+        "commits": 9
       },
       {
         "weekStart": "2026-12-07",
-        "additions": 840,
-        "deletions": 150,
-        "commits": 6
+        "additions": 0,
+        "deletions": 0,
+        "commits": 0
       },
       {
         "weekStart": "2026-12-14",
-        "additions": 8040,
-        "deletions": 2364,
-        "commits": 27
+        "additions": 68495,
+        "deletions": 31155,
+        "commits": 202
       }
     ],
     "hourlyIST": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      1,
-      0,
-      0,
-      1,
-      0,
+      19,
+      13,
       2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
       1,
-      0
+      4,
+      10,
+      21,
+      10,
+      8,
+      10,
+      1,
+      0,
+      4,
+      26,
+      9
     ],
-    "peakHourWindow": "21:00–23:00 IST",
+    "peakHourWindow": "22:00–00:00 IST",
     "perRepo": [
       {
-        "name": "Architect-AI",
-        "url": "https://github.com/Akash-2615/Architect-AI",
-        "commits90": 18,
+        "name": "Akash-2615",
+        "url": "https://github.com/Akash-2615/Akash-2615",
+        "commits90": 164,
         "weekly12": [
           0,
           0,
@@ -3078,37 +4631,58 @@
           0,
           0,
           0,
-          6,
-          12
+          0,
+          200
         ],
-        "pushedAt": "2026-12-20T12:00:00Z",
-        "share": 46.2
+        "pushedAt": "2026-12-20T15:39:11Z",
+        "share": 81.2
       },
       {
         "name": "VYRON",
         "url": "https://github.com/Akash-2615/VYRON",
-        "commits90": 12,
+        "commits90": 25,
         "weekly12": [
           0,
           0,
           0,
           0,
           0,
+          24,
+          1,
           0,
           0,
           0,
           0,
-          6,
-          0,
-          6
+          0
         ],
-        "pushedAt": "2026-12-18T14:30:00Z",
-        "share": 30.8
+        "pushedAt": "2026-11-14T13:35:48Z",
+        "share": 12.4
       },
       {
-        "name": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-        "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-        "commits90": 9,
+        "name": "computer-vision-implementations",
+        "url": "https://github.com/Akash-2615/computer-vision-implementations",
+        "commits90": 2,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "pushedAt": "2026-12-01T20:47:43Z",
+        "share": 1
+      },
+      {
+        "name": "Parkinson_Disease_prediction",
+        "url": "https://github.com/Akash-2615/Parkinson_Disease_prediction",
+        "commits90": 1,
         "weekly12": [
           0,
           0,
@@ -3121,16 +4695,225 @@
           0,
           0,
           0,
-          9
+          1
         ],
-        "pushedAt": "2026-12-15T09:10:00Z",
-        "share": 23.1
+        "pushedAt": "2026-12-18T19:15:40Z",
+        "share": 0.5
+      },
+      {
+        "name": "Automatic_Image_Colourization",
+        "url": "https://github.com/Akash-2615/Automatic_Image_Colourization",
+        "commits90": 1,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "pushedAt": "2026-12-18T19:09:06Z",
+        "share": 0.5
+      },
+      {
+        "name": "UEBA-Anomaly-Detection",
+        "url": "https://github.com/Akash-2615/UEBA-Anomaly-Detection",
+        "commits90": 1,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "pushedAt": "2026-12-01T20:20:03Z",
+        "share": 0.5
+      },
+      {
+        "name": "botnet-traffic-classifier",
+        "url": "https://github.com/Akash-2615/botnet-traffic-classifier",
+        "commits90": 1,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "pushedAt": "2026-12-01T20:13:04Z",
+        "share": 0.5
+      },
+      {
+        "name": "cti-sentinel",
+        "url": "https://github.com/Akash-2615/cti-sentinel",
+        "commits90": 1,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "pushedAt": "2026-12-01T20:08:59Z",
+        "share": 0.5
+      },
+      {
+        "name": "Threat-shield-ransomware-detector",
+        "url": "https://github.com/Akash-2615/Threat-shield-ransomware-detector",
+        "commits90": 1,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "pushedAt": "2026-12-01T19:59:12Z",
+        "share": 0.5
+      },
+      {
+        "name": "pedestrian-detection-optical-flow-surveillance",
+        "url": "https://github.com/Akash-2615/pedestrian-detection-optical-flow-surveillance",
+        "commits90": 1,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "pushedAt": "2026-12-01T19:46:40Z",
+        "share": 0.5
+      },
+      {
+        "name": "Stepwise-AI-Agent-Planner-",
+        "url": "https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-",
+        "commits90": 1,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "pushedAt": "2026-12-01T19:25:29Z",
+        "share": 0.5
+      },
+      {
+        "name": "twitter-spam-account-detector",
+        "url": "https://github.com/Akash-2615/twitter-spam-account-detector",
+        "commits90": 1,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "pushedAt": "2026-12-01T19:06:35Z",
+        "share": 0.5
+      },
+      {
+        "name": "Resume",
+        "url": "https://github.com/Akash-2615/Resume",
+        "commits90": 1,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pushedAt": "2026-10-25T20:20:37Z",
+        "share": 0.5
+      },
+      {
+        "name": "cineguard-ai",
+        "url": "https://github.com/Akash-2615/cineguard-ai",
+        "commits90": 1,
+        "weekly12": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pushedAt": "2026-10-21T19:26:16Z",
+        "share": 0.5
       },
       {
         "name": "6G-SAGIN-AI-Synergistic-optimisation-",
         "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
         "commits90": 0,
-        "share": 0,
         "weekly12": [
           0,
           0,
@@ -3145,13 +4928,13 @@
           0,
           0
         ],
-        "pushedAt": "2026-09-22"
+        "pushedAt": "2026-07-19T17:00:05Z",
+        "share": 0
       },
       {
-        "name": "Graph-of-Thoughts",
-        "url": "https://github.com/Akash-2615/Graph-of-Thoughts",
+        "name": "O-RAN_ARCHITECTURE",
+        "url": "https://github.com/Akash-2615/O-RAN_ARCHITECTURE",
         "commits90": 0,
-        "share": 0,
         "weekly12": [
           0,
           0,
@@ -3166,13 +4949,13 @@
           0,
           0
         ],
-        "pushedAt": "2026-09-22"
+        "pushedAt": "2026-06-29T22:04:39Z",
+        "share": 0
       },
       {
-        "name": "SECURE-RAG-AGENT",
-        "url": "https://github.com/Akash-2615/SECURE-RAG-AGENT",
+        "name": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+        "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
         "commits90": 0,
-        "share": 0,
         "weekly12": [
           0,
           0,
@@ -3187,141 +4970,136 @@
           0,
           0
         ],
-        "pushedAt": "2026-09-22"
+        "pushedAt": "2026-06-27T13:22:48Z",
+        "share": 0
+      },
+      {
+        "name": "Architect-AI",
+        "url": "https://github.com/Akash-2615/Architect-AI",
+        "commits90": 0,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pushedAt": "2026-04-22T08:29:09Z",
+        "share": 0
+      },
+      {
+        "name": "Forensic_Financial_Suite",
+        "url": "https://github.com/Akash-2615/Forensic_Financial_Suite",
+        "commits90": 0,
+        "weekly12": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pushedAt": "2026-04-12T06:42:13Z",
+        "share": 0
       }
     ],
     "latestCommits": [
       {
-        "sha7": "1a6b1ed",
-        "headline": "feat: add 19-agent cross-voting consensus scoring",
-        "repo": "Architect-AI",
-        "repoUrl": "https://github.com/Akash-2615/Architect-AI",
-        "url": "https://github.com/Akash-2615/Architect-AI/commit/1a6b1ed",
-        "committedDate": "2026-12-20T16:10:00+05:30"
+        "sha7": "23c3db4",
+        "headline": "chore(readme): remove text fallback links under Philosophy and Connect",
+        "repo": "Akash-2615",
+        "repoUrl": "https://github.com/Akash-2615/Akash-2615",
+        "url": "https://github.com/Akash-2615/Akash-2615/commit/23c3db45dfd15e2d2a5c4c519945ed751abc1a33",
+        "committedDate": "2026-12-20T14:23:32Z"
       },
       {
-        "sha7": "2378789",
-        "headline": "perf: optimize ArcFace embedding batching on GPU",
-        "repo": "VYRON",
-        "repoUrl": "https://github.com/Akash-2615/VYRON",
-        "url": "https://github.com/Akash-2615/VYRON/commit/2378789",
-        "committedDate": "2026-12-18T19:55:00+05:30"
+        "sha7": "86e3d50",
+        "headline": "feat(telemetry): fetch real-time GitHub stats/streaks and remove dupl…",
+        "repo": "Akash-2615",
+        "repoUrl": "https://github.com/Akash-2615/Akash-2615",
+        "url": "https://github.com/Akash-2615/Akash-2615/commit/86e3d507742e3e32a7b35afc23d34ccd7993a034",
+        "committedDate": "2026-12-20T13:23:07Z"
       },
       {
-        "sha7": "953b9f2",
-        "headline": "refactor: stream agent critiques in real time",
-        "repo": "Architect-AI",
-        "repoUrl": "https://github.com/Akash-2615/Architect-AI",
-        "url": "https://github.com/Akash-2615/Architect-AI/commit/953b9f2",
-        "committedDate": "2026-12-17T21:40:00+05:30"
+        "sha7": "f817cc6",
+        "headline": "feat(ui): wire synchronous 15-color cycle15 across all remaining SVG …",
+        "repo": "Akash-2615",
+        "repoUrl": "https://github.com/Akash-2615/Akash-2615",
+        "url": "https://github.com/Akash-2615/Akash-2615/commit/f817cc6d539a77d9556704e749e79e083c95fadc",
+        "committedDate": "2026-12-20T13:13:34Z"
       },
       {
-        "sha7": "b6d4596",
-        "headline": "feat: calibrate multi-sensor acoustic threshold",
-        "repo": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-        "repoUrl": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-        "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM/commit/b6d4596",
-        "committedDate": "2026-12-15T14:20:00+05:30"
+        "sha7": "ed3bc42",
+        "headline": "feat(projects): combine into More Projects on Portfolio pill and remo…",
+        "repo": "Akash-2615",
+        "repoUrl": "https://github.com/Akash-2615/Akash-2615",
+        "url": "https://github.com/Akash-2615/Akash-2615/commit/ed3bc42fa7550431c49a530c35819304706d1d3e",
+        "committedDate": "2026-12-20T13:10:14Z"
       },
       {
-        "sha7": "44c21a1",
-        "headline": "docs: document carbon and ML-readiness weights",
-        "repo": "Architect-AI",
-        "repoUrl": "https://github.com/Akash-2615/Architect-AI",
-        "url": "https://github.com/Akash-2615/Architect-AI/commit/44c21a1",
-        "committedDate": "2026-12-08T22:15:00+05:30"
+        "sha7": "cc505ce",
+        "headline": "fix(projects): remove <details> arrow and link More Featured Projects…",
+        "repo": "Akash-2615",
+        "repoUrl": "https://github.com/Akash-2615/Akash-2615",
+        "url": "https://github.com/Akash-2615/Akash-2615/commit/cc505ce4674c37694485b07318df228423782d40",
+        "committedDate": "2026-12-20T12:59:54Z"
       }
     ]
   },
   "stars": {
     "total": 13,
-    "last30d": 4,
+    "last30d": 0,
     "series": [
       {
-        "date": "2026-03-08",
-        "total": 1
-      },
-      {
-        "date": "2026-04-12",
-        "total": 2
-      },
-      {
-        "date": "2026-05-01",
-        "total": 3
-      },
-      {
-        "date": "2026-06-10",
-        "total": 4
-      },
-      {
-        "date": "2026-07-11",
-        "total": 5
-      },
-      {
-        "date": "2026-08-19",
-        "total": 6
-      },
-      {
-        "date": "2026-09-14",
-        "total": 7
-      },
-      {
-        "date": "2026-09-20",
-        "total": 8
-      },
-      {
-        "date": "2026-10-15",
-        "total": 9
-      },
-      {
-        "date": "2026-11-30",
-        "total": 10
-      },
-      {
-        "date": "2026-12-01",
-        "total": 11
-      },
-      {
-        "date": "2026-12-05",
-        "total": 12
-      },
-      {
-        "date": "2026-12-12",
+        "date": "2026-12-20",
         "total": 13
       }
     ],
     "topRepos": [
       {
-        "name": "Architect-AI",
-        "url": "https://github.com/Akash-2615/Architect-AI",
-        "stars": 4,
+        "name": "Akash-2615",
+        "url": "https://github.com/Akash-2615/Akash-2615",
+        "stars": 1,
         "primaryLanguage": {
-          "name": "TypeScript",
-          "color": "#3178c6"
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        }
+      },
+      {
+        "name": "Automatic_Image_Colourization",
+        "url": "https://github.com/Akash-2615/Automatic_Image_Colourization",
+        "stars": 1,
+        "primaryLanguage": {
+          "name": "Python",
+          "color": "#3572A5"
+        }
+      },
+      {
+        "name": "Stepwise-AI-Agent-Planner-",
+        "url": "https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-",
+        "stars": 1,
+        "primaryLanguage": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
         }
       },
       {
         "name": "VYRON",
         "url": "https://github.com/Akash-2615/VYRON",
-        "stars": 3,
-        "primaryLanguage": {
-          "name": "Python",
-          "color": "#3572A5"
-        }
-      },
-      {
-        "name": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-        "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
-        "stars": 2,
-        "primaryLanguage": {
-          "name": "Python",
-          "color": "#3572A5"
-        }
-      },
-      {
-        "name": "6G-SAGIN-AI-Synergistic-optimisation-",
-        "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
-        "stars": 2,
+        "stars": 1,
         "primaryLanguage": {
           "name": "Python",
           "color": "#3572A5"
@@ -3339,63 +5117,63 @@
     ]
   },
   "collaboration": {
-    "prsOpened12m": 3,
-    "prsMerged12m": 2,
-    "prsOpen12m": 1,
-    "mergeRatePct": 66.7,
-    "medianMergeHours": 9,
-    "issuesOpened12m": 2,
-    "issuesClosed12m": 1,
-    "reviewsGiven12m": 6,
-    "contributedRepos": 2
+    "prsOpened12m": 1,
+    "prsMerged12m": 1,
+    "prsOpen12m": 0,
+    "mergeRatePct": 100,
+    "medianMergeHours": 0,
+    "issuesOpened12m": 0,
+    "issuesClosed12m": 0,
+    "reviewsGiven12m": 0,
+    "contributedRepos": 0
   },
   "topics": [
     {
-      "name": "agentic-ai",
-      "count": 3
-    },
-    {
-      "name": "llm",
-      "count": 2
-    },
-    {
-      "name": "6g",
+      "name": "5g",
       "count": 1
     },
     {
-      "name": "anomaly-detection",
+      "name": "celery",
       "count": 1
     },
     {
-      "name": "computer-vision",
+      "name": "cnn",
       "count": 1
     },
     {
-      "name": "digital-twin",
+      "name": "cohere",
       "count": 1
     },
     {
-      "name": "drl",
+      "name": "config",
       "count": 1
     },
     {
-      "name": "graph",
+      "name": "deep-reinforcement-learning",
       "count": 1
     },
     {
-      "name": "industrial-ai",
+      "name": "federated-learning",
       "count": 1
     },
     {
-      "name": "insightface",
+      "name": "financial-analysis",
       "count": 1
     },
     {
-      "name": "ml",
+      "name": "fintech",
       "count": 1
     },
     {
-      "name": "multi-agent",
+      "name": "fso",
+      "count": 1
+    },
+    {
+      "name": "github-config",
+      "count": 1
+    },
+    {
+      "name": "metaheuristic-optimisation",
       "count": 1
     }
   ],
@@ -3407,47 +5185,105 @@
       {
         "name": "Python",
         "color": "#3572A5",
-        "bytes": 847000,
-        "pct": 69.7
-      },
-      {
-        "name": "TypeScript",
-        "color": "#3178c6",
-        "bytes": 263000,
-        "pct": 21.6
+        "bytes": 3583737,
+        "pct": 40.8
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "bytes": 106000,
-        "pct": 8.7
+        "bytes": 2532161,
+        "pct": 28.8
+      },
+      {
+        "name": "TypeScript",
+        "color": "#3178c6",
+        "bytes": 1090306,
+        "pct": 12.4
+      },
+      {
+        "name": "CSS",
+        "color": "#663399",
+        "bytes": 1005860,
+        "pct": 11.5
+      },
+      {
+        "name": "HTML",
+        "color": "#e34c26",
+        "bytes": 290517,
+        "pct": 3.3
+      },
+      {
+        "name": "Dart",
+        "color": "#00B4AB",
+        "bytes": 227811,
+        "pct": 2.6
+      },
+      {
+        "name": "Other",
+        "color": "#6b7685",
+        "bytes": 50621,
+        "pct": 0.6
       }
     ],
     "byRepoCount": [
       {
         "name": "Python",
         "color": "#3572A5",
-        "count": 5,
-        "pct": 71.4
-      },
-      {
-        "name": "TypeScript",
-        "color": "#3178c6",
-        "count": 1,
-        "pct": 14.3
+        "count": 19,
+        "pct": 50
       },
       {
         "name": "Jupyter Notebook",
         "color": "#DA5B0B",
+        "count": 6,
+        "pct": 15.8
+      },
+      {
+        "name": "JavaScript",
+        "color": "#f1e05a",
+        "count": 5,
+        "pct": 13.2
+      },
+      {
+        "name": "TypeScript",
+        "color": "#3178c6",
+        "count": 4,
+        "pct": 10.5
+      },
+      {
+        "name": "CSS",
+        "color": "#663399",
+        "count": 2,
+        "pct": 5.3
+      },
+      {
+        "name": "HTML",
+        "color": "#e34c26",
         "count": 1,
-        "pct": 14.3
+        "pct": 2.6
+      },
+      {
+        "name": "Dart",
+        "color": "#00B4AB",
+        "count": 1,
+        "pct": 2.6
       }
     ],
     "byYear": [
       {
-        "year": 2023,
-        "total": 1,
+        "year": 2025,
+        "total": 5,
         "segments": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "count": 3
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "count": 1
+          },
           {
             "name": "Jupyter Notebook",
             "color": "#DA5B0B",
@@ -3456,40 +5292,43 @@
         ]
       },
       {
-        "year": 2024,
-        "total": 1,
+        "year": 2026,
+        "total": 33,
         "segments": [
           {
             "name": "Python",
             "color": "#3572A5",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "year": 2025,
-        "total": 3,
-        "segments": [
+            "count": 16
+          },
           {
-            "name": "Python",
-            "color": "#3572A5",
-            "count": 2
+            "name": "Jupyter Notebook",
+            "color": "#DA5B0B",
+            "count": 5
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "count": 4
           },
           {
             "name": "TypeScript",
             "color": "#3178c6",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "year": 2026,
-        "total": 2,
-        "segments": [
+            "count": 4
+          },
           {
-            "name": "Python",
-            "color": "#3572A5",
+            "name": "CSS",
+            "color": "#663399",
             "count": 2
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "count": 1
+          },
+          {
+            "name": "Dart",
+            "color": "#00B4AB",
+            "count": 1
           }
         ]
       }
@@ -3498,14 +5337,14 @@
   "ci": {
     "items": [
       {
-        "name": "Architect-AI",
-        "url": "https://github.com/Akash-2615/Architect-AI",
-        "state": "SUCCESS"
-      },
-      {
         "name": "VYRON",
         "url": "https://github.com/Akash-2615/VYRON",
-        "state": "SUCCESS"
+        "state": "NONE"
+      },
+      {
+        "name": "Architect-AI",
+        "url": "https://github.com/Akash-2615/Architect-AI",
+        "state": "NONE"
       },
       {
         "name": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
@@ -3515,31 +5354,31 @@
       {
         "name": "6G-SAGIN-AI-Synergistic-optimisation-",
         "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
-        "state": "PENDING"
+        "state": "NONE"
       },
       {
-        "name": "Graph-of-Thoughts",
-        "url": "https://github.com/Akash-2615/Graph-of-Thoughts",
-        "state": "SUCCESS"
+        "name": "Forensic_Financial_Suite",
+        "url": "https://github.com/Akash-2615/Forensic_Financial_Suite",
+        "state": "NONE"
       },
       {
-        "name": "SECURE-RAG-AGENT",
-        "url": "https://github.com/Akash-2615/SECURE-RAG-AGENT",
+        "name": "O-RAN_ARCHITECTURE",
+        "url": "https://github.com/Akash-2615/O-RAN_ARCHITECTURE",
         "state": "NONE"
       }
     ],
     "counts": {
-      "passing": 3,
+      "passing": 0,
       "failing": 0,
-      "pending": 1,
-      "none": 2
+      "pending": 0,
+      "none": 6
     }
   },
   "skyline": {
-    "peakDay": "2026-01-25",
-    "peakCount": 4,
-    "activeDays": 86,
-    "avgPerActiveDay": 2.58,
+    "peakDay": "2026-12-19",
+    "peakCount": 103,
+    "activeDays": 56,
+    "avgPerActiveDay": 9.36,
     "heightMapping": {
       "hMin": 6,
       "k": 13.5,
