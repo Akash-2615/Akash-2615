@@ -56,26 +56,8 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-dark.svg?v=2"><img alt="FEATURED PROJECTS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-light.svg?v=2" width="100%"></picture></p>
-
 <p align="center">
-  <a href="https://github.com/Akash-2615/VYRON"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-dark.svg?v=7"><img alt="01 · VYRON: Intelligent Face Tracker — Python, FastAPI, React, YOLOv8, OpenCV, PostgreSQL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-light.svg?v=7" width="49%"></picture></a>
-  <a href="https://github.com/Akash-2615/Architect-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-architectai-dark.svg?v=7"><img alt="02 · ArchitectAI — Python, FastAPI, React, TypeScript, Claude, PostgreSQL, Docker" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-architectai-light.svg?v=7" width="49%"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sentinex-dark.svg?v=7"><img alt="03 · SENTINEX AI — Python, FastAPI, React, XGBoost, SHAP, AWS, Supabase" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sentinex-light.svg?v=7" width="49%"></picture></a>
-  <a href="https://github.com/Akash-2615/Forensic_Financial_Suite"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-finsuite-dark.svg?v=7"><img alt="04 · Forensic Financial Suite — Python, FastAPI, LangChain, Qdrant, Redis, Celery, PostgreSQL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-finsuite-light.svg?v=7" width="49%"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Akash-2615/O-RAN_ARCHITECTURE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-oran-5g-dark.svg?v=7"><img alt="05 · 5G O-RAN Federated DRL — Python, PyTorch, FastAPI, Three.js, SHAP" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-oran-5g-light.svg?v=7" width="49%"></picture></a>
-  <a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sagin-6g-dark.svg?v=7"><img alt="06 · 6G SAGIN AI Command Center — Python, PyTorch, WebGL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sagin-6g-light.svg?v=7" width="49%"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Akash-2615/Graph-of-Thoughts"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-got-dark.svg?v=7"><img alt="07 · Graph of Thoughts — Python, FastAPI, React 19, React Flow, Groq" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-got-light.svg?v=7" width="49%"></picture></a>
-  <a href="https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-liquid-nn-dark.svg?v=7"><img alt="08 · Liquid Neural Networks — Python, PyTorch, torchdiffeq, FastAPI, React" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-liquid-nn-light.svg?v=7" width="49%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/featured-projects-dark.svg?v=1"><img alt="FEATURED PROJECTS — VYRON, ArchitectAI, SENTINEX AI, Forensic Financial Suite, 5G O-RAN Federated DRL, 6G SAGIN AI Command Center, Graph of Thoughts, Liquid Neural Networks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/featured-projects-light.svg?v=1" width="100%"></picture></a>
 </p>
 
 <br/>

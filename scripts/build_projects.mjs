@@ -842,8 +842,223 @@ ${stackMarkup}
 </svg>\n`;
 }
 
+function buildFeaturedProjectsUnified(themeName) {
+  const th = THEMES[themeName];
+  const isDark = themeName === 'dark';
+  const id = `fp-${themeName}`;
+  const W = 900;
+  const headerH = 68;
+  const cardW = 423;
+  const cardH = 264;
+  const colGap = 14;
+  const rowGap = 12;
+  const rowsCount = Math.ceil(FEATURED_PROJECTS.length / 2);
+  const botPad = 20;
+  const H = headerH + rowsCount * cardH + (rowsCount - 1) * rowGap + botPad;
+
+  const titleText = 'FEATURED PROJECTS';
+  const titleSize = 24;
+  const titleW = Math.ceil(fontBold.getAdvanceWidth(titleText, titleSize, { kerning: true }));
+  const titleStartX = Math.round(450 - titleW / 2);
+  const titleEndX = titleStartX + titleW + 4;
+  const titlePath = fontBold.getPath(titleText, titleStartX, 38, titleSize, { kerning: true }).toPathData(2);
+
+  const subDefs = [];
+  const cardsMarkup = FEATURED_PROJECTS.map((proj, pIdx) => {
+    const row = Math.floor(pIdx / 2);
+    const col = pIdx % 2;
+    const cx = 20 + col * (cardW + colGap);
+    const cy = headerH + row * (cardH + rowGap);
+    const padX = 16;
+    const innerW = cardW - padX * 2;
+    const cid = `${id}-${proj.slug}`;
+
+    const numStr = `${proj.num} · `;
+    const cTitleSize = 15;
+    const numW = Math.ceil(fontBold.getAdvanceWidth(numStr, cTitleSize, { kerning: true }));
+    const nameW = Math.ceil(fontBold.getAdvanceWidth(proj.name, cTitleSize, { kerning: true }));
+    const totalTitleW = numW + nameW;
+    const cTitleEndX = cx + padX + totalTitleW + 3;
+    const numPath = fontBold.getPath(numStr, cx + padX, cy + 31, cTitleSize, { kerning: true }).toPathData(2);
+    const namePath = fontBold.getPath(proj.name, cx + padX + numW, cy + 31, cTitleSize, { kerning: true }).toPathData(2);
+
+    subDefs.push(`    <clipPath id="${cid}-tclip"><rect x="${cx + padX - 1}" y="${cy + 12}" width="${totalTitleW + 4}" height="26">
+      <animate attributeName="width" values="0;${totalTitleW + 4};${totalTitleW + 4};0" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <linearGradient id="${cid}-tshim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="160" y2="0">
+      <stop offset="0%" stop-color="${th.title}"/>
+      <stop offset="35%" stop-color="${th.title}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${th.title}"/>
+      <stop offset="100%" stop-color="${th.title}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="${cx + padX - 160} 0;${cTitleEndX + 40} 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>`);
+
+    let tagX = cx + padX;
+    const catTextW = Math.ceil(fontBold.getAdvanceWidth(proj.category, 10, { kerning: true }));
+    const catPillW = catTextW + 16;
+    const catPill = `    <rect x="${tagX}" y="${cy + 42}" width="${catPillW}" height="20" rx="10" fill="${th.badgeBg}" stroke="${th.badgeBdr}" stroke-width="1"/>
+    <text x="${tagX + catPillW / 2}" y="${cy + 55}" text-anchor="middle" font-family="${SANS}" font-size="10" font-weight="700" fill="${th.accent}">${esc(proj.category)}</text>`;
+    tagX += catPillW + 6;
+
+    let awardPill = '';
+    if (proj.badge) {
+      const isGold = proj.badge.tone === 'gold';
+      const bFill = isGold ? th.goldBg : th.badgeBg;
+      const bStroke = isGold ? th.goldBdr : th.badgeBdr;
+      const bTxt = isGold ? th.gold : th.accent;
+      const bW = Math.ceil(fontBold.getAdvanceWidth(proj.badge.text, 10, { kerning: true })) + 16;
+      awardPill = `\n    <rect x="${tagX}" y="${cy + 42}" width="${bW}" height="20" rx="10" fill="${bFill}" stroke="${bStroke}" stroke-width="1"/>
+    <text x="${tagX + bW / 2}" y="${cy + 55}" text-anchor="middle" font-family="${SANS}" font-size="10" font-weight="700" fill="${bTxt}">${esc(proj.badge.text)}</text>`;
+    }
+
+    const btnW = 78;
+    const btnH = 21;
+    const btnX = cx + cardW - padX - btnW;
+    const btnY = cy + 41.5;
+    const cta = `    <rect x="${btnX}" y="${btnY}" width="${btnW}" height="${btnH}" rx="10.5" fill="none" stroke="${th.accent}" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="${btnX + 10}" y="${btnY + 14}" font-family="${SANS}" font-size="10.5" font-weight="700" fill="${th.accent}">GitHub</text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
+      <path d="M${btnX + 54} ${btnY + 10.5}h10m-3.5-3.5 3.5 3.5-3.5 3.5" fill="none" stroke="${th.accent}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>`;
+
+    const descSize = 14.5;
+    const descLineH = 19.5;
+    const descLines = wrapWords(fontBold, proj.desc, descSize, innerW).slice(0, 4);
+    const blockSpan = (descLines.length - 1) * descLineH;
+    const descBaseY = Math.round(cy + 114 - blockSpan / 2);
+    const descPaths = descLines
+      .map((ln, idx) => {
+        const lw = Math.ceil(fontBold.getAdvanceWidth(ln, descSize, { kerning: true }));
+        const lx = Math.round(cx + (cardW - lw) / 2);
+        return fontBold.getPath(ln, lx, descBaseY + idx * descLineH, descSize, { kerning: true }).toPathData(2);
+      })
+      .map((d) => `    <path d="${d}" fill="${th.label}"/>`)
+      .join('\n');
+
+    const pillH = 27;
+    const iconSize = 16;
+    const gapX = 6;
+    const gapY = 6;
+    const stackRows = [[]];
+    let curRowW = 0;
+    for (const tech of proj.stack) {
+      const tw = Math.ceil(fontBold.getAdvanceWidth(tech.name, 10.5, { kerning: true }));
+      const pw = 7 + iconSize + 5 + tw + 9;
+      const addW = stackRows[stackRows.length - 1].length === 0 ? pw : pw + gapX;
+      if (curRowW + addW > innerW && stackRows[stackRows.length - 1].length > 0) {
+        stackRows.push([{ tech, pw }]);
+        curRowW = pw;
+      } else {
+        stackRows[stackRows.length - 1].push({ tech, pw });
+        curRowW += addW;
+      }
+    }
+
+    const stackStartY = cy + 174;
+    const stackMarkup = stackRows
+      .map((r, rIdx) => {
+        const totalRowW = r.reduce((s, item) => s + item.pw, 0) + (r.length - 1) * gapX;
+        let sx = Math.round(cx + (cardW - totalRowW) / 2);
+        const py = stackStartY + rIdx * (pillH + gapY);
+        return r
+          .map(({ tech, pw }) => {
+            const px = sx;
+            sx += pw + gapX;
+            const iconSvg = renderIcon(tech, iconSize, px + 7, py + 5.5, cid);
+            return `  <rect x="${px}" y="${py}" width="${pw}" height="${pillH}" rx="8" fill="${th.pillBg}" stroke="${th.pillBdr}" stroke-width="1"/>
+  ${iconSvg}
+  <text x="${px + 7 + iconSize + 5}" y="${py + 17}" font-family="${SANS}" font-size="10.5" font-weight="700" fill="${th.label}">${esc(tech.name)}</text>`;
+          })
+          .join('\n');
+      })
+      .join('\n');
+
+    return `  <g class="accent-cycle">
+    <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="${th.surfTop}" fill-opacity="0.78" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <line x1="${cx + 14}" y1="${cy + 1.5}" x2="${cx + cardW - 14}" y2="${cy + 1.5}" stroke="${th.hi}" stroke-width="1"/>
+    <g clip-path="url(#${cid}-tclip)">
+      <path d="${numPath}" fill="${th.accent}"/>
+      <path d="${namePath}" fill="url(#${cid}-tshim)"/>
+    </g>
+    <rect x="${cTitleEndX}" y="${cy + 17}" width="1.8" height="16" rx="0.9" fill="${th.accent}">
+      <animate attributeName="x" values="${cx + padX};${cTitleEndX};${cTitleEndX};${cx + padX}" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
+    </rect>
+${catPill}${awardPill}
+${cta}
+${descPaths}
+    <line x1="${cx + padX}" y1="${cy + 160}" x2="${cx + cardW - padX}" y2="${cy + 160}" stroke="${th.hairline}" stroke-width="1"/>
+  </g>
+${stackMarkup}`;
+  }).join('\n');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>FEATURED PROJECTS</title>
+  <desc>8 Featured AI/ML Projects: ${esc(FEATURED_PROJECTS.map((p) => p.name).join(', '))}</desc>
+  <style>
+${CYCLE_CSS}
+  </style>
+  <defs>
+    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.surfTop}"/>
+      <stop offset="100%" stop-color="${th.surfBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.bdrTop}"/>
+      <stop offset="100%" stop-color="${th.bdrBot}"/>
+    </linearGradient>
+    <radialGradient id="${id}-glow" cx="88%" cy="8%" r="45%">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="${isDark ? '0.09' : '0.05'}"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="18"/></clipPath>
+    <clipPath id="${id}-hclip"><rect x="${titleStartX - 2}" y="12" width="${titleW + 6}" height="34">
+      <animate attributeName="width" values="0;${titleW + 6};${titleW + 6};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <linearGradient id="${id}-hshim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="240" y2="0">
+      <stop offset="0%" stop-color="${th.title}"/>
+      <stop offset="35%" stop-color="${th.title}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${th.title}"/>
+      <stop offset="100%" stop-color="${th.title}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="${titleStartX - 240} 0;${titleEndX + 40} 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+${subDefs.join('\n')}
+  </defs>
+  <g class="accent-cycle">
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-glow)"/>
+    <line x1="18.5" y1="1.5" x2="${W - 18.5}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
+    <g clip-path="url(#${id}-outer-clip)">
+      <path d="M-120 ${H - 52} Q 120 ${H - 87} 360 ${H - 52} T 840 ${H - 52} T 1320 ${H - 52}" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.14">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-120 ${H - 34} Q 140 ${H - 67} 400 ${H - 34} T 920 ${H - 34} T 1440 ${H - 34}" fill="none" stroke="${th.accent}" stroke-width="1" stroke-opacity="0.09">
+        <animateTransform attributeName="transform" type="translate" values="-480 0;0 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g clip-path="url(#${id}-hclip)">
+      <path d="${titlePath}" fill="url(#${id}-hshim)"/>
+    </g>
+    <rect x="${titleEndX}" y="18" width="2.2" height="22" rx="1" fill="${th.accent}">
+      <animate attributeName="x" values="${titleStartX};${titleEndX};${titleEndX};${titleStartX}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="28" y1="54" x2="872" y2="54" stroke="${th.hairline}" stroke-width="1"/>
+  </g>
+${cardsMarkup}
+</svg>\n`;
+}
+
 const generated = [];
 for (const theme of ['dark', 'light']) {
+  const unifiedName = `featured-projects-${theme}.svg`;
+  const unifiedPath = path.join(OUT_DIR, unifiedName);
+  fs.writeFileSync(unifiedPath, buildFeaturedProjectsUnified(theme), 'utf8');
+  generated.push({ file: unifiedName, bytes: fs.statSync(unifiedPath).size });
+
   const hdrName = `projects-header-${theme}.svg`;
   const hdrPath = path.join(OUT_DIR, hdrName);
   fs.writeFileSync(hdrPath, buildProjectsHeader(theme), 'utf8');
