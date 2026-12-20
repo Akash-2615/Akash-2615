@@ -20,6 +20,7 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
+    .t { stroke-width: 2.2px; stroke-linejoin: round; paint-order: stroke; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -37,6 +38,6 @@
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="134" height="95" rx="14" fill="url(#t-kpi-prs-light-surf)" stroke="url(#t-kpi-prs-light-bdr)" stroke-width="1"/>
     <line x1="14" y1="1.5" x2="121" y2="1.5" stroke="rgba(255,255,255,0.90)" stroke-width="1"/>
-    <g fill="#1f2328" transform="scale(0.24)"><use href="#k2l0" x="58" y="167"/></g><g fill="#59636e" transform="scale(0.115)"><use href="#k2l1" x="122" y="522"/><use href="#k2l2" x="186" y="522"/><use href="#k2l3" x="246" y="522"/><use href="#k2l3" x="271" y="522"/><use href="#k2l4" x="323" y="522"/><use href="#k2l5" x="360" y="522"/><use href="#k2l6" x="419" y="522"/><use href="#k2l2" x="480" y="522"/><use href="#k2l5" x="541" y="522"/><use href="#k2l7" x="599" y="522"/><use href="#k2l8" x="653" y="522"/><use href="#k2l7" x="686" y="522"/></g><g fill="#818b98" transform="scale(0.1)"><use href="#k2l9" x="140" y="780"/><use href="#k2la" x="200" y="780"/><use href="#k2lb" x="320" y="780"/><use href="#k2lc" x="380" y="780"/></g><line x1="14" y1="86" x2="121" y2="86" stroke="rgba(31,35,40,0.10)" stroke-width="1.5"/><line x1="14" y1="86" x2="121" y2="86" stroke="#0969da" stroke-width="1.5" stroke-dasharray="28 160" opacity="0.85"><animate attributeName="stroke-dashoffset" values="28;-120" dur="6s" begin="1.2s" repeatCount="indefinite"/></line>
+    <g class="t" fill="#1f2328" stroke="#1f2328" transform="scale(0.24)"><use href="#k2l0" x="58" y="167"/></g><g class="t" fill="#59636e" stroke="#59636e" transform="scale(0.115)"><use href="#k2l1" x="122" y="522"/><use href="#k2l2" x="186" y="522"/><use href="#k2l3" x="246" y="522"/><use href="#k2l3" x="271" y="522"/><use href="#k2l4" x="323" y="522"/><use href="#k2l5" x="360" y="522"/><use href="#k2l6" x="419" y="522"/><use href="#k2l2" x="480" y="522"/><use href="#k2l5" x="541" y="522"/><use href="#k2l7" x="599" y="522"/><use href="#k2l8" x="653" y="522"/><use href="#k2l7" x="686" y="522"/></g><g class="t" fill="#818b98" stroke="#818b98" transform="scale(0.1)"><use href="#k2l9" x="140" y="780"/><use href="#k2la" x="200" y="780"/><use href="#k2lb" x="320" y="780"/><use href="#k2lc" x="380" y="780"/></g><line x1="14" y1="86" x2="121" y2="86" stroke="rgba(31,35,40,0.10)" stroke-width="1.5"/><line x1="14" y1="86" x2="121" y2="86" stroke="#0969da" stroke-width="1.5" stroke-dasharray="28 160" opacity="0.85"><animate attributeName="stroke-dashoffset" values="28;-120" dur="6s" begin="1.2s" repeatCount="indefinite"/></line>
   </g>
 </svg>

@@ -27,7 +27,8 @@ const CYCLE_CSS = `    @keyframes cycle15 {
       86.67% { filter: hue-rotate(312deg); }
       93.33% { filter: hue-rotate(336deg); }
     }
-    .accent-cycle { animation: cycle15 24s linear infinite; }`;
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    .t { stroke-width: 2.2px; stroke-linejoin: round; paint-order: stroke; }`;
 
 export function svgShell({ id, W, H, radius = 14, th, title, desc, defsExtra = '', body, tr }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">

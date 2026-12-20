@@ -126,7 +126,7 @@ export function createTextRenderer(prefix) {
       }
     }
     const opAttr = opacity < 1 ? ` opacity="${opacity}"` : '';
-    return `<g fill="${fill}"${opAttr} transform="scale(${normScale})">${uses.join('')}</g>`;
+    return `<g class="t" fill="${fill}" stroke="${fill}"${opAttr} transform="scale(${normScale})">${uses.join('')}</g>`;
   }
 
   function defsMarkup() {

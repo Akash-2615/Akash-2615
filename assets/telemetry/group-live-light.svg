@@ -5,6 +5,6 @@
   <defs><path id="grp-live-light0" d="M54 0L11 0L11-73L22-73L22-10L54-10"/><path id="grp-live-light1" d="M50 0L10 0L10-10L25-10L25-63L10-63L10-73L50-73L50-63L36-63L36-10L50-10"/><path id="grp-live-light2" d="M37 0L23 0L4-73L15-73L27-24Q28-20 29-16Q30-12 30-9Q31-12 31-16Q32-20 33-24L45-73L56-73"/><path id="grp-live-light3" d="M52 0L9 0L9-73L52-73L52-63L20-63L20-43L49-43L49-33L20-33L20-10L52-10"/></defs>
   
   <line x1="24" y1="22" x2="417.2" y2="22" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
-  <g fill="#818b98" transform="scale(0.11)"><use href="#grp-live-light0" x="3938" y="236"/><use href="#grp-live-light1" x="4020" y="236"/><use href="#grp-live-light2" x="4102" y="236"/><use href="#grp-live-light3" x="4184" y="236"/></g>
+  <g class="t" fill="#818b98" stroke="#818b98" transform="scale(0.11)"><use href="#grp-live-light0" x="3938" y="236"/><use href="#grp-live-light1" x="4020" y="236"/><use href="#grp-live-light2" x="4102" y="236"/><use href="#grp-live-light3" x="4184" y="236"/></g>
   <line x1="482.8" y1="22" x2="876" y2="22" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
 </svg>
