@@ -621,7 +621,7 @@ export const MORE_PROJECTS = [
     slug: 'credisense',
     name: 'CrediSense AI',
     category: 'Explainable ML & FinTech',
-    badge: { text: 'HackRush 2025 1st', tone: 'gold' },
+    badge: { text: 'HackRush 1st', tone: 'gold' },
     desc: 'Credit risk scoring with SHAP/LIME explainability & GenAI financial advisory (HackRush 2025 winner).',
     repo: 'https://github.com/Akash-2615/CREDIT_RISK_PREDICTION',
     stack: [
@@ -712,23 +712,23 @@ function buildMoreProjectRow(proj, themeName) {
   const th = THEMES[themeName];
   const isDark = themeName === 'dark';
   const id = `mp-${proj.slug}-${themeName}`;
-  const W = 900;
-  const H = 104;
-  const padX = 22;
+  const W = 290;
+  const H = 228;
+  const padX = 14;
+  const innerW = W - padX * 2;
 
   const numStr = `${proj.num} · `;
-  const titleSize = 15.5;
+  const titleSize = 13.5;
   const numW = Math.ceil(fontBold.getAdvanceWidth(numStr, titleSize, { kerning: true }));
-  const nameW = Math.ceil(fontBold.getAdvanceWidth(proj.name, titleSize, { kerning: true }));
-  const numPath = fontBold.getPath(numStr, padX, 29, titleSize, { kerning: true }).toPathData(2);
-  const namePath = fontBold.getPath(proj.name, padX + numW, 29, titleSize, { kerning: true }).toPathData(2);
+  const numPath = fontBold.getPath(numStr, padX, 27, titleSize, { kerning: true }).toPathData(2);
+  const namePath = fontBold.getPath(proj.name, padX + numW, 27, titleSize, { kerning: true }).toPathData(2);
 
-  let tagX = padX + numW + nameW + 12;
-  const catTextW = Math.ceil(fontBold.getAdvanceWidth(proj.category, 10.5, { kerning: true }));
-  const catPillW = catTextW + 18;
-  const catPill = `    <rect x="${tagX}" y="13" width="${catPillW}" height="21" rx="10.5" fill="${th.badgeBg}" stroke="${th.badgeBdr}" stroke-width="1"/>
-    <text x="${tagX + catPillW / 2}" y="27" text-anchor="middle" font-family="${SANS}" font-size="10.5" font-weight="700" fill="${th.accent}">${esc(proj.category)}</text>`;
-  tagX += catPillW + 6;
+  let tagX = padX;
+  const catTextW = Math.ceil(fontBold.getAdvanceWidth(proj.category, 8.8, { kerning: true }));
+  const catPillW = catTextW + 12;
+  const catPill = `    <rect x="${tagX}" y="37" width="${catPillW}" height="19" rx="9.5" fill="${th.badgeBg}" stroke="${th.badgeBdr}" stroke-width="1"/>
+    <text x="${tagX + catPillW / 2}" y="49.5" text-anchor="middle" font-family="${SANS}" font-size="8.8" font-weight="700" fill="${th.accent}">${esc(proj.category)}</text>`;
+  tagX += catPillW + 4;
 
   let awardPill = '';
   if (proj.badge) {
@@ -736,42 +736,74 @@ function buildMoreProjectRow(proj, themeName) {
     const bFill = isGold ? th.goldBg : th.badgeBg;
     const bStroke = isGold ? th.goldBdr : th.badgeBdr;
     const bTxt = isGold ? th.gold : th.accent;
-    const bW = Math.ceil(fontBold.getAdvanceWidth(proj.badge.text, 10.5, { kerning: true })) + 18;
-    awardPill = `\n    <rect x="${tagX}" y="13" width="${bW}" height="21" rx="10.5" fill="${bFill}" stroke="${bStroke}" stroke-width="1"/>
-    <text x="${tagX + bW / 2}" y="27" text-anchor="middle" font-family="${SANS}" font-size="10.5" font-weight="700" fill="${bTxt}">${esc(proj.badge.text)}</text>`;
+    const bW = Math.ceil(fontBold.getAdvanceWidth(proj.badge.text, 8.8, { kerning: true })) + 10;
+    awardPill = `\n    <rect x="${tagX}" y="37" width="${bW}" height="19" rx="9.5" fill="${bFill}" stroke="${bStroke}" stroke-width="1"/>
+    <text x="${tagX + bW / 2}" y="49.5" text-anchor="middle" font-family="${SANS}" font-size="8.8" font-weight="700" fill="${bTxt}">${esc(proj.badge.text)}</text>`;
   }
 
-  // Right CTA pill
-  const btnW = 84;
-  const btnH = 22;
+  // Compact right CTA pill
+  const btnW = 58;
+  const btnH = 19;
   const btnX = W - padX - btnW;
-  const btnY = 12.5;
-  const cta = `    <rect x="${btnX}" y="${btnY}" width="${btnW}" height="${btnH}" rx="11" fill="none" stroke="${th.accent}" stroke-opacity="0.6" stroke-width="1"/>
-    <text x="${btnX + 11}" y="${btnY + 14.5}" font-family="${SANS}" font-size="11" font-weight="700" fill="${th.accent}">GitHub</text>
+  const btnY = 37;
+  const cta = `    <rect x="${btnX}" y="${btnY}" width="${btnW}" height="${btnH}" rx="9.5" fill="none" stroke="${th.accent}" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="${btnX + 7}" y="${btnY + 12.5}" font-family="${SANS}" font-size="9" font-weight="700" fill="${th.accent}">GitHub</text>
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
-      <path d="M${btnX + 58} ${btnY + 11}h11m-4-4 4 4-4 4" fill="none" stroke="${th.accent}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;2 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
+      <path d="M${btnX + 41} ${btnY + 9.5}h8m-2.8-2.8 2.8 2.8-2.8 2.8" fill="none" stroke="${th.accent}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
     </g>`;
 
-  // Description on row 2 full width
-  const descPath = fontReg.getPath(proj.desc, padX, 53, 13, { kerning: true }).toPathData(2);
+  // Centered bold description (up to 3 lines) between y=62 and y=136
+  const descSize = 11.5;
+  const descLineH = 16.5;
+  const descLines = wrapWords(fontBold, proj.desc, descSize, innerW).slice(0, 3);
+  const blockSpan = (descLines.length - 1) * descLineH;
+  const descBaseY = Math.round(101 - blockSpan / 2);
+  const descPaths = descLines
+    .map((ln, idx) => {
+      const lw = Math.ceil(fontBold.getAdvanceWidth(ln, descSize, { kerning: true }));
+      const lx = Math.round((W - lw) / 2);
+      return fontBold.getPath(ln, lx, descBaseY + idx * descLineH, descSize, { kerning: true }).toPathData(2);
+    })
+    .map((d) => `    <path d="${d}" fill="${th.label}"/>`)
+    .join('\n');
 
-  // Stack pills on row 3 left-aligned cleanly below description
-  const pillH = 25;
-  const iconSize = 16;
-  const gapX = 7;
-  let sx = padX;
-  const sy = 67;
-  const stackMarkup = proj.stack
-    .map((tech) => {
-      const tw = Math.ceil(fontBold.getAdvanceWidth(tech.name, 10.8, { kerning: true }));
-      const pw = 7 + iconSize + 5 + tw + 9;
-      const px = sx;
-      sx += pw + gapX;
-      const iconSvg = renderIcon(tech, iconSize, px + 7, sy + 4.5, id);
-      return `  <rect x="${px}" y="${sy}" width="${pw}" height="${pillH}" rx="7.5" fill="${th.pillBg}" stroke="${th.pillBdr}" stroke-width="1"/>
+  // Centered tech stack pills (up to 2 rows)
+  const pillH = 24;
+  const iconSize = 14;
+  const gapX = 5;
+  const gapY = 6;
+  const stackRows = [[]];
+  let curRowW = 0;
+  for (const tech of proj.stack) {
+    const tw = Math.ceil(fontBold.getAdvanceWidth(tech.name, 9.8, { kerning: true }));
+    const pw = 6 + iconSize + 4 + tw + 7;
+    const addW = stackRows[stackRows.length - 1].length === 0 ? pw : pw + gapX;
+    if (curRowW + addW > innerW && stackRows[stackRows.length - 1].length > 0) {
+      stackRows.push([{ tech, pw }]);
+      curRowW = pw;
+    } else {
+      stackRows[stackRows.length - 1].push({ tech, pw });
+      curRowW += addW;
+    }
+  }
+
+  const stackStartY = 152;
+  const stackMarkup = stackRows
+    .map((row, rIdx) => {
+      const totalRowW = row.reduce((s, item) => s + item.pw, 0) + (row.length - 1) * gapX;
+      let sx = Math.round((W - totalRowW) / 2);
+      const py = stackStartY + rIdx * (pillH + gapY);
+      return row
+        .map(({ tech, pw }) => {
+          const px = sx;
+          sx += pw + gapX;
+          const iconSvg = renderIcon(tech, iconSize, px + 6, py + 5, id);
+          return `  <rect x="${px}" y="${py}" width="${pw}" height="${pillH}" rx="7" fill="${th.pillBg}" stroke="${th.pillBdr}" stroke-width="1"/>
   ${iconSvg}
-  <text x="${px + 7 + iconSize + 5}" y="${sy + 16}" font-family="${SANS}" font-size="10.8" font-weight="700" fill="${th.label}">${esc(tech.name)}</text>`;
+  <text x="${px + 6 + iconSize + 4}" y="${py + 15}" font-family="${SANS}" font-size="9.8" font-weight="700" fill="${th.label}">${esc(tech.name)}</text>`;
+        })
+        .join('\n');
     })
     .join('\n');
 
@@ -790,15 +822,21 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
+    <radialGradient id="${id}-glow" cx="92%" cy="15%" r="45%">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="${isDark ? '0.08' : '0.05'}"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <g class="accent-cycle">
-    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="13" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#${id}-glow)"/>
     <line x1="14" y1="1.5" x2="${W - 14}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
     <path d="${numPath}" fill="${th.accent}"/>
     <path d="${namePath}" fill="${th.title}"/>
 ${catPill}${awardPill}
 ${cta}
-    <path d="${descPath}" fill="${th.desc}"/>
+${descPaths}
+    <line x1="${padX}" y1="140" x2="${W - padX}" y2="140" stroke="${th.hairline}" stroke-width="1"/>
   </g>
 ${stackMarkup}
 </svg>\n`;
