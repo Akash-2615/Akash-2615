@@ -49,6 +49,7 @@ const CYCLE_CSS = `    @keyframes cycle15 {
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }`;
 
 const SECTIONS = [
+  { slug: 'overview', label: 'Overview' },
   { slug: 'research', label: 'Research & Publications' },
   { slug: 'achievements', label: 'Achievements & Recognition' },
   { slug: 'education', label: 'Education' },

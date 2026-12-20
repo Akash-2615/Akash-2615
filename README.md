@@ -25,10 +25,12 @@
   <a href="https://www.credly.com/users/akash-s.a1f9fca3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-credly-dark.svg?v=1"><img alt="Credly: credly.com/users/akash-s" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-credly-light.svg?v=1" width="24%"></picture></a>
 </p>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/overview-top-dark.svg?v=1"><img alt="Overview panel top" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/overview-top-light.svg?v=1" width="100%"></picture></p>
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-header-dark.svg?v=1">
-    <img alt="Overview" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-header-light.svg?v=1" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-header-dark.svg?v=2">
+    <img alt="OVERVIEW" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-header-light.svg?v=2" width="100%">
   </picture>
 </p>
 
@@ -44,6 +46,8 @@
   <a href="https://www.credly.com/users/akash-s.a1f9fca3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-dark.svg?v=1"><img alt="20+ Certifications" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-light.svg?v=1" width="24%"></picture></a>
   <a href="https://akash-aiml-engineer.vercel.app/#recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-dark.svg?v=1"><img alt="3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-light.svg?v=1" width="24%"></picture></a>
 </p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/overview-bot-dark.svg?v=1"><img alt="Overview panel bottom" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/overview-bot-light.svg?v=1" width="100%"></picture></p>
 
 <p align="center">
   <picture>

@@ -972,15 +972,15 @@ function buildGlanceHeader(themeName) {
   const H = 56;
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
   const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, r: 16, cornerGlow: true, sweep: true });
-  const title = textToPath(FONTS.inter600, 'At a glance', 22, 28, 35, { fill: th.textPrimary });
-  const pill = `  <rect x="752" y="16" width="120" height="24" rx="12" fill="${th.accent}" fill-opacity="0.12" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1"/>
-  ${textToPath(FONTS.mono500, 'AT A GLANCE', 10, 812, 31.5, { anchor: 'middle', letterSpacing: 0.14, fill: th.accent })}`;
+  const title = textToPath(FONTS.inter600, 'OVERVIEW', 22, 450, 35, { anchor: 'middle', letterSpacing: 0.14, fill: th.textPrimary });
+  const pill = `  <rect x="764" y="16" width="108" height="24" rx="12" fill="${th.accent}" fill-opacity="0.12" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1"/>
+  ${textToPath(FONTS.mono500, 'OVERVIEW', 10, 818, 31.5, { anchor: 'middle', letterSpacing: 0.14, fill: th.accent })}`;
   const borderGlow = glowingBorderWave(W, H, 16, th);
   return wrapSvg({
     width: W,
     height: H,
-    title: 'At a glance',
-    desc: 'At a glance metrics',
+    title: 'OVERVIEW',
+    desc: 'Overview metrics',
     defs,
     body: `${surf}\n  ${title}\n${pill}\n${borderGlow}`,
   });
