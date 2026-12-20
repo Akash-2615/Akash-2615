@@ -345,6 +345,146 @@ ${statsMarkup}
 </svg>\n`;
 }
 
+const PAGESPEED = [
+  { label: 'Performance', score: 97 },
+  { label: 'Accessibility', score: 100 },
+  { label: 'Best Practices', score: 100 },
+  { label: 'SEO', score: 100 },
+];
+
+function buildMetricsInsightsCard(themeName) {
+  const th = THEMES[themeName];
+  const id = `mi-${themeName}`;
+  const W = 900;
+  const H = 250;
+  const cardW = 442;
+  const gap = 16;
+  const leftX = 0;
+  const rightX = cardW + gap;
+  const MONO = "ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,monospace";
+  const green = themeName === 'dark' ? '#34d399' : '#059669';
+  const greenTrack = themeName === 'dark' ? 'rgba(52,211,153,0.16)' : 'rgba(5,150,105,0.15)';
+
+  // Left card: PageSpeed Insights (2x2 gauges)
+  const psHead = fontBold.getPath('PAGESPEED INSIGHTS', leftX + 34, 29, 12, { kerning: true }).toPathData(2);
+  const urlText = `<text x="${leftX + 34}" y="47" font-family="${MONO}" font-size="10" fill="${th.muted}">https://akash-aiml-engineer.vercel.app</text>`;
+
+  const r = 24;
+  const circ = +(2 * Math.PI * r).toFixed(2);
+  const gaugesMarkup = PAGESPEED.map((m, idx) => {
+    const col = idx % 2;
+    const row = Math.floor(idx / 2);
+    const cx = leftX + 116 + col * 210;
+    const cy = 96 + row * 92;
+    const dashOffset = +(circ * (1 - m.score / 100)).toFixed(2);
+    const begin = (idx * 0.28).toFixed(2);
+    return `  <g>
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${greenTrack}" stroke-width="4.5"/>
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${green}" stroke-width="4.5" stroke-linecap="round"
+      stroke-dasharray="${circ}" stroke-dashoffset="${dashOffset}" transform="rotate(-90 ${cx} ${cy})">
+      <animate attributeName="opacity" values="0.78;1;0.78" dur="3.2s" begin="${begin}s" repeatCount="indefinite"/>
+    </circle>
+    <text x="${cx}" y="${cy + 5}" text-anchor="middle" font-family="${MONO}" font-size="14" font-weight="700" fill="${green}">${m.score}</text>
+    <text x="${cx}" y="${cy + 40}" text-anchor="middle" font-family="${MONO}" font-size="11" font-weight="600" fill="${th.muted}">${m.label}</text>
+  </g>`;
+  }).join('\n');
+
+  // Right card: 3D Isometric Contributions Calendar (last 26 weeks: cols 27..52)
+  const isoHead = fontBold.getPath('CONTRIBUTIONS CALENDAR', rightX + 34, 29, 12, { kerning: true }).toPathData(2);
+  const subStats = `  <text x="${rightX + 34}" y="47" font-family="${MONO}" font-size="10" fill="${th.muted}">Current streak: 3 days  ·  ~1.32 commits/day</text>`;
+
+  const isoCols = 26;
+  const isoRows = 7;
+  const startCol = 27;
+  const dx = 7.2;
+  const dy = 3.6;
+  const ox = rightX + 128;
+  const oy = 112;
+
+  const isoPal = themeName === 'dark'
+    ? {
+        0: { top: '#1e293b', left: '#0f172a', right: '#162032', h: 2 },
+        1: { top: '#166534', left: '#14532d', right: '#15803d', h: 7 },
+        2: { top: '#22c55e', left: '#15803d', right: '#16a34a', h: 13 },
+        3: { top: '#4ade80', left: '#16a34a', right: '#22c55e', h: 20 },
+        4: { top: '#86efac', left: '#22c55e', right: '#4ade80', h: 27 },
+        9: { top: '#ffffff', left: '#cbd5e1', right: '#e2e8f0', h: 32 },
+      }
+    : {
+        0: { top: '#e2e8f0', left: '#cbd5e1', right: '#dbe4ef', h: 2 },
+        1: { top: '#bbf7d0', left: '#86efac', right: '#9ae6b4', h: 7 },
+        2: { top: '#4ade80', left: '#22c55e', right: '#34d399', h: 13 },
+        3: { top: '#16a34a', left: '#15803d', right: '#15803d', h: 20 },
+        4: { top: '#15803d', left: '#14532d', right: '#166534', h: 27 },
+        9: { top: '#0f172a', left: '#334155', right: '#1e293b', h: 32 },
+      };
+
+  // Draw back-to-front (increasing c + r) for proper painter's order
+  const isoOrder = [];
+  for (let c = 0; c < isoCols; c++) {
+    for (let rIdx = 0; rIdx < isoRows; rIdx++) {
+      isoOrder.push({ c, r: rIdx, depth: c + rIdx });
+    }
+  }
+  isoOrder.sort((a, b) => a.depth - b.depth);
+
+  const isoBlocks = isoOrder.map(({ c, r: rIdx }) => {
+    const lvl = STREAK_CELLS[startCol + c][rIdx] || 0;
+    const p = isoPal[lvl] || isoPal[0];
+    const bx = ox + (c - rIdx) * dx;
+    const by = oy + (c + rIdx) * dy;
+    const h = p.h;
+    // Top diamond shifted up by h
+    const topPts = `${bx.toFixed(1)},${(by - h - dy).toFixed(1)} ${(bx + dx).toFixed(1)},${(by - h).toFixed(1)} ${bx.toFixed(1)},${(by - h + dy).toFixed(1)} ${(bx - dx).toFixed(1)},${(by - h).toFixed(1)}`;
+    // Left face
+    const leftPts = `${(bx - dx).toFixed(1)},${(by - h).toFixed(1)} ${bx.toFixed(1)},${(by - h + dy).toFixed(1)} ${bx.toFixed(1)},${(by + dy).toFixed(1)} ${(bx - dx).toFixed(1)},${by.toFixed(1)}`;
+    // Right face
+    const rightPts = `${bx.toFixed(1)},${(by - h + dy).toFixed(1)} ${(bx + dx).toFixed(1)},${(by - h).toFixed(1)} ${(bx + dx).toFixed(1)},${by.toFixed(1)} ${bx.toFixed(1)},${(by + dy).toFixed(1)}`;
+
+    if (lvl === 0) {
+      return `  <polygon points="${topPts}" fill="${p.top}" stroke="${th.surfBot}" stroke-width="0.4"/>`;
+    }
+    const begin = (((c + rIdx) * 0.14) % 3.2).toFixed(2);
+    return `  <g>
+    <polygon points="${leftPts}" fill="${p.left}"/>
+    <polygon points="${rightPts}" fill="${p.right}"/>
+    <polygon points="${topPts}" fill="${p.top}"/>
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="3.4s" begin="${begin}s" repeatCount="indefinite"/>
+  </g>`;
+  }).join('\n');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>PageSpeed Insights &amp; Isometric Contributions — Akash-2615</title>
+  <desc>Portfolio PageSpeed scores (97 Performance, 100 Accessibility, 100 Best Practices, 100 SEO) and 3D isometric contributions calendar</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.surfTop}"/>
+      <stop offset="100%" stop-color="${th.surfBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.bdrTop}"/>
+      <stop offset="100%" stop-color="${th.bdrBot}"/>
+    </linearGradient>
+  </defs>
+  <rect x="${leftX + 0.5}" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+  <line x1="${leftX + 14}" y1="1.5" x2="${leftX + cardW - 14}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
+  <rect x="${leftX + 18}" y="19" width="9" height="9" rx="2" fill="${th.accent}"/>
+  <path d="${psHead}" fill="${th.title}"/>
+  ${urlText}
+${gaugesMarkup}
+
+  <rect x="${rightX + 0.5}" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+  <line x1="${rightX + 14}" y1="1.5" x2="${rightX + cardW - 14}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
+  <rect x="${rightX + 18}" y="19" width="9" height="9" rx="2" fill="${th.accent}"/>
+  <path d="${isoHead}" fill="${th.title}"/>
+${subStats}
+${isoBlocks}
+</svg>\n`;
+}
+
 for (const theme of ['dark', 'light']) {
   const p = path.join(OUT_DIR, `github-stats-waffle-${theme}.svg`);
   fs.writeFileSync(p, buildTelemetryCard(theme), 'utf8');
@@ -357,4 +497,8 @@ for (const theme of ['dark', 'light']) {
   const sp = path.join(OUT_DIR, `contribution-streak-${theme}.svg`);
   fs.writeFileSync(sp, buildContributionStreakCard(theme), 'utf8');
   console.log(`contribution-streak-${theme}.svg: ${fs.statSync(sp).size} bytes`);
+
+  const mp = path.join(OUT_DIR, `metrics-insights-${theme}.svg`);
+  fs.writeFileSync(mp, buildMetricsInsightsCard(theme), 'utf8');
+  console.log(`metrics-insights-${theme}.svg: ${fs.statSync(mp).size} bytes`);
 }
