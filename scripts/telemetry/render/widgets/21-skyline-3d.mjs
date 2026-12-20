@@ -190,23 +190,15 @@ export function renderSkyline3D(data, th, themeName) {
       const dObj = new Date(`${peakCell.date}T00:00:00Z`);
       const dLbl = `${dObj.getUTCDate()} ${MONTHS[dObj.getUTCMonth()]}`;
       const peakStr = `Peak: ${peakCell.count} on ${dLbl}`;
-      const lx = Math.min(W - 140, Math.max(90, peakCell.tx));
-      const ly = Math.max(66, peakCell.ty - 18);
+      const lx = Math.min(W - 150, Math.max(90, peakCell.tx + 12));
+      const ly = Math.max(62, peakCell.ty - 28);
       parts.push(`<polyline points="${peakCell.tx},${peakCell.ty - 2} ${lx},${ly + 4}" fill="none" stroke="${th.accent}" stroke-width="1"/>`);
       parts.push(tr.render('mono500', peakStr, lx + 4, ly + 2, 9.5, { fill: th.accent }));
     }
   }
 
-  // Signature animation: translucent diagonal light band sweeping across the grid every 9s
   const defsExtra = `
     <clipPath id="${id}-clip"><rect x="4" y="4" width="${W - 8}" height="${H - 8}" rx="16"/></clipPath>`;
-  parts.push(
-    `<g clip-path="url(#${id}-clip)">` +
-      `<polygon points="-80,0 -30,0 140,${H} 90,${H}" fill="${th.accent}" opacity="0.09">` +
-        `<animateTransform attributeName="transform" type="translate" values="0 0;${W + 160} 0" dur="9s" repeatCount="indefinite"/>` +
-      `</polygon>` +
-    `</g>`
-  );
 
   // Mini legend bottom right
   const legX = W - 154;
