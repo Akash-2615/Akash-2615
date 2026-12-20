@@ -127,39 +127,22 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-achievements-dark.svg?v=6"><img alt="08 / ACHIEVEMENTS — Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-achievements-light.svg?v=6" width="100%"></picture></h2>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-header-dark.svg?v=1"><img alt="ACHIEVEMENTS &amp; RECOGNITION" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-header-light.svg?v=1" width="100%"></picture></p>
 
-<table>
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <strong>🥇 HackRush 2025</strong><br/>
-      <sub>1st Place Winner · Feb 2025</sub><br/>
-      <sub>Coimbatore Institute of Technology</sub><br/>
-      <sub>Project: <strong>CrediSense AI</strong></sub><br/><br/>
-      <img src="https://akash-aiml-engineer.vercel.app/images/achievements/hackrush-2025-winner.jpg" alt="HackRush 2025 1st Place Certificate" width="260" /><br/><br/>
-      <a href="https://www.linkedin.com/posts/akash-s-778194275_hackrush2025-fintech-ethicalai-ugcPost-7305482181714358273-UKOi/"><img src="https://img.shields.io/badge/LinkedIn%20Post-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="HackRush 2025 LinkedIn post" /></a>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <strong>🏆 Caterpillar Tech Challenge 2026</strong><br/>
-      <sub>Top 10 of 1,500+ national teams · Mar 2026</sub><br/>
-      <sub>Caterpillar Inc., Bengaluru</sub><br/>
-      <sub>Project: <strong>SENTINEX AI</strong></sub><br/><br/>
-      <img src="https://akash-aiml-engineer.vercel.app/images/achievements/caterpillar-tech-challenge-2026.jpg" alt="Caterpillar Tech Challenge 2026 Top 10 Certificate" width="260" /><br/><br/>
-      <a href="https://www.linkedin.com/posts/akash-s-778194275_caterpillartechchallenge2026-sentinex-decoderzz-ugcPost-7507758121822625792-Wso0/"><img src="https://img.shields.io/badge/LinkedIn%20Post-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Caterpillar Tech Challenge 2026 LinkedIn post" /></a>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <strong>📜 ICCSI 2026</strong><br/>
-      <sub>Certificate of Appreciation · Dec 2026</sub><br/>
-      <sub>S-VYASA · IFIP · Springer</sub><br/>
-      <sub>Paper: <strong>Agentic CTI-Hybrid</strong></sub><br/><br/>
-      <img src="https://akash-aiml-engineer.vercel.app/academic-works/01-research-papers/Agentic-CTI-Hybrid/iccsi-2026-certificate.jpg" alt="ICCSI 2026 Certificate of Appreciation" width="260" /><br/><br/>
-      <a href="https://www.linkedin.com/posts/akash-s-778194275_iccsi2026-springer-ifip-ugcPost-7536849928590094336-EoIo/"><img src="https://img.shields.io/badge/LinkedIn%20Post-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="ICCSI 2026 LinkedIn post" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.linkedin.com/posts/akash-s-778194275_hackrush2025-fintech-ethicalai-ugcPost-7305482181714358273-UKOi/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievement-hackrush-dark.svg?v=1"><img alt="HackRush 2025 — 1st Place National Hackathon Winner" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievement-hackrush-light.svg?v=1" width="32%"></picture></a>
+  <a href="https://www.linkedin.com/posts/akash-s-778194275_caterpillartechchallenge2026-sentinex-decoderzz-ugcPost-7507758121822625792-Wso0/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievement-caterpillar-dark.svg?v=1"><img alt="Caterpillar Tech Challenge 2026 — Top 10 of 1,500+ Teams" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievement-caterpillar-light.svg?v=1" width="32%"></picture></a>
+  <a href="https://www.linkedin.com/posts/akash-s-778194275_iccsi2026-springer-ifip-ugcPost-7536849928590094336-EoIo/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievement-iccsi-dark.svg?v=1"><img alt="ICCSI 2026 · Springer — Certificate of Appreciation" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievement-iccsi-light.svg?v=1" width="32%"></picture></a>
+</p>
 
-<p>
-  <a href="https://akash-aiml-engineer.vercel.app/#recognition"><img src="https://img.shields.io/badge/All%20Recognition-111827?style=flat-square" alt="All Recognition on Portfolio" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/posts/akash-s-778194275_hackrush2025-fintech-ethicalai-ugcPost-7305482181714358273-UKOi/"><img src="https://akash-aiml-engineer.vercel.app/images/achievements/hackrush-2025-winner.jpg" alt="HackRush 2025 1st Place Certificate" width="31%" /></a>
+  <a href="https://www.linkedin.com/posts/akash-s-778194275_caterpillartechchallenge2026-sentinex-decoderzz-ugcPost-7507758121822625792-Wso0/"><img src="https://akash-aiml-engineer.vercel.app/images/achievements/caterpillar-tech-challenge-2026.jpg" alt="Caterpillar Tech Challenge 2026 Top 10 Certificate" width="31%" /></a>
+  <a href="https://www.linkedin.com/posts/akash-s-778194275_iccsi2026-springer-ifip-ugcPost-7536849928590094336-EoIo/"><img src="https://akash-aiml-engineer.vercel.app/academic-works/01-research-papers/Agentic-CTI-Hybrid/iccsi-2026-certificate.jpg" alt="ICCSI 2026 Certificate of Appreciation" width="31%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://akash-aiml-engineer.vercel.app/#recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-more-dark.svg?v=1"><img alt="All Recognition on Portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-more-light.svg?v=1" width="100%"></picture></a>
 </p>
 
 <br/>
