@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="92" viewBox="0 0 150 92" role="img">
+  <title>Medium: Articles</title>
+  <desc>Medium link card</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="cb-medium-light-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="cb-medium-light-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(31,35,40,0.14)"/>
+      <stop offset="100%" stop-color="rgba(31,35,40,0.05)"/>
+    </linearGradient>
+    <path id="mel0" d="M3 0L1 0L1-12L4-12L7-6Q7-5 7-5Q7-4 7-4Q7-3 7-2Q7-2 7-2Q7-2 7-2Q8-3 8-4Q8-4 8-5Q8-5 8-6L10-12L14-12L14 0L12 0L12-6Q12-6 12-7Q12-7 12-8Q12-9 12-9Q12-9 12-10Q11-9 11-9Q11-8 11-8Q11-7 11-7Q11-6 10-6L8 0L6 0L4-6Q4-6 4-7Q4-7 4-8Q4-8 3-9Q3-9 3-10Q3-9 3-9Q3-9 3-8Q3-7 3-7Q3-6 3-6"/><path id="mel1" d="M5 0Q4 0 3 0Q2-1 1-2Q1-3 1-4Q1-6 1-7Q2-8 3-8Q4-9 5-9Q6-9 6-9Q7-8 8-8Q8-7 8-6Q9-6 9-4L9-4L3-4Q3-3 3-3Q3-2 4-2Q4-1 5-1Q5-1 6-2Q6-2 6-2Q7-2 7-3L9-2Q8-1 8-1Q7 0 7 0Q6 0 5 0M3-5L7-5Q7-6 7-6Q6-7 6-7Q5-7 5-7Q4-7 4-7Q3-7 3-6Q3-6 3-5"/><path id="mel2" d="M4 0Q3 0 2 0Q2-1 1-2Q1-3 1-4Q1-6 1-7Q2-8 2-8Q3-9 4-9Q5-9 6-9Q6-8 6-8Q7-8 7-7L7-7L7-12L9-12L9 0L7 0L7-1L7-1Q7-1 6-1Q6 0 6 0Q5 0 4 0M5-2Q6-2 6-2Q6-2 7-3Q7-4 7-4Q7-5 7-6Q6-6 6-7Q6-7 5-7Q4-7 4-7Q3-6 3-6Q3-5 3-4Q3-4 3-3Q3-2 4-2Q4-2 5-2"/><path id="mel3" d="M3 0L1 0L1-9L3-9L3 0M2-10Q2-10 1-10Q1-11 1-11Q1-12 1-12Q2-12 2-12Q3-12 3-12Q3-12 3-11Q3-11 3-10Q3-10 2-10"/><path id="mel4" d="M4 0Q3 0 2 0Q2-1 1-1Q1-2 1-3L1-9L3-9L3-3Q3-3 4-2Q4-2 5-2Q5-2 6-2Q6-2 6-3Q7-3 7-4L7-9L9-9L9 0L7 0L7-2Q6-1 6 0Q5 0 4 0"/><path id="mel5" d="M3 0L1 0L1-9L3-9L3-7Q3-8 4-8Q4-8 4-9Q5-9 6-9Q6-9 7-8Q8-8 8-7Q8-7 8-8Q9-8 9-9Q10-9 11-9Q11-9 12-9Q13-8 13-8Q13-7 13-6L13 0L11 0L11-6Q11-6 11-7Q10-7 10-7Q9-7 9-7Q9-7 8-6Q8-6 8-5L8 0L6 0L6-6Q6-6 6-7Q5-7 5-7Q4-7 4-7Q4-7 3-6Q3-6 3-5"/><path id="mel6" d="M2 0L0 0L5-12L6-12L11 0L9 0L8-3L3-3L2 0M4-5L7-5L7-7Q6-8 6-9Q6-9 5-10Q5-9 5-8Q5-7 4-7"/><path id="mel7" d="M3 0L1 0L1-9L3-9L3-7L3-7Q3-8 4-8Q4-9 5-9Q5-9 5-9Q6-9 6-9L6-7Q6-7 5-7Q5-7 5-7Q4-7 4-7Q3-7 3-7Q3-6 3-5"/><path id="mel8" d="M3-9L5-9L5-8L3-8L3-2Q3-2 3-1Q3-1 4-1Q4-1 4-1Q4-1 5-1L5 0Q5 0 4 0Q4 0 4 0Q3 0 2 0Q1-1 1-2L1-8L0-8L0-9L1-9L1-11L3-11"/><path id="mel9" d="M3 0L1 0L1-9L3-9L3 0M2-10Q2-10 1-10Q1-11 1-11Q1-11 1-12Q2-12 2-12Q2-12 3-12Q3-11 3-11Q3-11 3-10Q2-10 2-10"/><path id="mela" d="M5 0Q4 0 3 0Q2-1 1-2Q1-3 1-4Q1-6 1-7Q2-8 3-8Q4-9 5-9Q5-9 6-9Q7-9 7-8Q7-8 8-7Q8-7 8-6L7-6Q7-6 7-7Q6-7 6-7Q6-7 6-7Q5-8 5-8Q4-8 3-7Q3-7 3-6Q2-5 2-4Q2-3 3-3Q3-2 3-2Q4-1 5-1Q5-1 6-1Q6-1 6-2Q7-2 7-2Q7-2 7-3L8-2Q8-2 8-1Q8-1 7 0Q7 0 6 0Q5 0 5 0"/><path id="melb" d="M1-12L3-12L3 0L1 0"/><path id="melc" d="M5 0Q4 0 3 0Q2-1 1-2Q1-3 1-4Q1-6 1-7Q2-8 3-8Q4-9 5-9Q5-9 6-9Q7-8 7-8Q8-7 8-7Q9-6 9-4L9-4L2-4Q2-3 3-2Q3-2 4-1Q4-1 5-1Q5-1 6-1Q6-1 7-2Q7-2 7-2L8-2Q8-1 8-1Q7 0 7 0Q6 0 5 0M2-5L7-5Q7-6 7-6Q7-7 6-7Q6-8 5-8Q4-8 3-7Q3-7 3-6Q2-6 2-5"/><path id="meld" d="M4 0Q3 0 3 0Q2 0 1-1Q1-1 1-2L2-2Q2-2 3-1Q3-1 4-1Q5-1 6-1Q6-2 6-2Q6-3 6-3Q6-3 5-4L3-4Q2-4 2-5Q1-5 1-6Q1-7 2-8Q2-8 3-9Q3-9 4-9Q5-9 6-9Q7-8 7-8Q7-7 7-7L6-6Q6-7 6-7Q5-8 4-8Q4-8 3-7Q3-7 3-6Q3-6 3-6Q3-5 4-5L5-5Q7-5 7-4Q8-3 8-2Q8-2 7-1Q7 0 6 0Q5 0 4 0"/>
+  </defs>
+  <rect x="3.5" y="3.5" width="143" height="85" rx="14" fill="url(#cb-medium-light-surf)" stroke="url(#cb-medium-light-bdr)" stroke-width="1"/>
+  <rect x="3.5" y="3.5" width="143" height="85" rx="14" fill="none" stroke="#0969da" stroke-width="1" opacity="0.14">
+    <animate attributeName="opacity" values="0.14;0.50;0.14;0.14" keyTimes="0;0.043;0.086;1" dur="14s" begin="2.5s" repeatCount="indefinite"/>
+  </rect>
+  <line x1="16" y1="4.5" x2="134" y2="4.5" stroke="rgba(255,255,255,0.90)" stroke-width="1"/>
+  <rect x="14" y="12" width="32" height="32" rx="8" fill="#eef2f6" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
+  <svg x="21.5" y="19.5" width="17" height="17" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet" fill="rgba(31,35,40,0.90)"><path fill="rgba(31,35,40,0.90)" d="M4.21 0A4.2 4.2 0 0 0 0 4.21v15.58A4.2 4.2 0 0 0 4.21 24h15.58A4.2 4.2 0 0 0 24 19.79v-1.093a5 5 0 0 1-.422.02c-2.577 0-4.027-2.146-4.09-4.832a8 8 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.9 3.9 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023q.151 0 .303.01V4.211A4.2 4.2 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435l3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.4 1.4 0 0 0-.342-.047m-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"/></svg>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" repeatCount="indefinite"/>
+    <path d="M126 19l6-6m-4 0h4v4" fill="none" stroke="#59636e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#1f2328" transform="scale(0.8125)"><use href="#mel0" x="17" y="79"/><use href="#mel1" x="32" y="79"/><use href="#mel2" x="41" y="79"/><use href="#mel3" x="51" y="79"/><use href="#mel4" x="56" y="79"/><use href="#mel5" x="65" y="79"/></g>
+  <g fill="#59636e" transform="scale(0.6875)"><use href="#mel6" x="20" y="116"/><use href="#mel7" x="31" y="116"/><use href="#mel8" x="38" y="116"/><use href="#mel9" x="43" y="116"/><use href="#mela" x="47" y="116"/><use href="#melb" x="56" y="116"/><use href="#melc" x="60" y="116"/><use href="#meld" x="69" y="116"/></g>
+</svg>

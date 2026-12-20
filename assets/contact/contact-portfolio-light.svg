@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="92" viewBox="0 0 150 92" role="img">
+  <title>Portfolio: akash-aiml-engineer</title>
+  <desc>Portfolio link card</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="cb-portfolio-light-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="cb-portfolio-light-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(31,35,40,0.14)"/>
+      <stop offset="100%" stop-color="rgba(31,35,40,0.05)"/>
+    </linearGradient>
+    <path id="pol0" d="M3 0L1 0L1-12L6-12Q7-12 8-11Q9-11 9-10Q10-9 10-8Q10-7 9-6Q9-5 8-4Q7-4 5-4L3-4L3 0M3-10L3-6L5-6Q6-6 7-6Q7-6 7-7Q7-7 7-8Q7-8 7-9Q7-9 7-10Q6-10 5-10"/><path id="pol1" d="M5 0Q4 0 3 0Q2-1 1-2Q1-3 1-4Q1-6 1-7Q2-8 3-8Q4-9 5-9Q6-9 7-8Q8-8 9-7Q9-6 9-4Q9-3 9-2Q8-1 7 0Q6 0 5 0M5-1Q6-1 6-2Q7-2 7-3Q7-4 7-4Q7-5 7-6Q7-6 6-7Q6-7 5-7Q4-7 4-7Q3-6 3-6Q3-5 3-4Q3-4 3-3Q3-2 4-2Q4-1 5-1"/><path id="pol2" d="M3 0L1 0L1-9L3-9L3-7L3-7Q3-8 4-8Q5-9 5-9Q5-9 6-9Q6-9 6-9L6-7Q6-7 6-7Q5-7 5-7Q5-7 4-7Q4-7 3-6Q3-6 3-5"/><path id="pol3" d="M3-9L5-9L5-7L3-7L3-2Q3-2 4-2Q4-2 4-2Q4-2 5-2Q5-2 5-2L5 0Q5 0 5 0Q4 0 4 0Q3 0 2-1Q1-1 1-2L1-7L0-7L0-9L1-9L1-11L3-11"/><path id="pol4" d="M4-9L6-9L6-7L4-7L4 0L2 0L2-7L0-7L0-9L2-9L2-10Q2-10 2-11Q2-12 3-12Q4-12 4-12Q5-12 5-12Q6-12 6-12L6-10Q5-10 5-10Q5-10 5-10Q4-10 4-10Q4-10 4-9"/><path id="pol5" d="M1-12L3-12L3 0L1 0"/><path id="pol6" d="M3 0L1 0L1-9L3-9L3 0M2-10Q2-10 1-10Q1-11 1-11Q1-12 1-12Q2-12 2-12Q3-12 3-12Q3-12 3-11Q3-11 3-10Q3-10 2-10"/><path id="pol7" d="M4 0Q3 0 2 0Q2 0 1-1Q1-2 1-2Q1-3 1-4Q1-4 2-4Q2-5 3-5Q3-5 4-5Q5-5 5-5Q6-5 6-5Q6-6 6-6L6-6Q6-6 6-7Q6-7 6-7Q5-8 5-8Q4-8 3-7Q3-7 3-7Q2-7 2-6L1-7Q1-8 2-8Q2-8 3-9Q4-9 4-9Q5-9 5-9Q6-9 7-8Q7-8 7-7Q8-7 8-6L8 0L6 0L6-1L6-1Q6-1 6-1Q5 0 5 0Q4 0 4 0M4-1Q5-1 5-1Q6-2 6-2Q6-3 6-3L6-4Q6-4 6-4Q6-4 5-4Q5-4 5-4Q4-4 4-4Q4-4 3-4Q3-3 2-3Q2-3 2-2Q2-2 2-2Q3-1 3-1Q3-1 4-1"/><path id="pol8" d="M3 0L1 0L1-12L3-12L3-5L3-5L7-9L8-9L5-5L9 0L7 0L4-4L3-3"/><path id="pol9" d="M4 0Q3 0 3 0Q2 0 1-1Q1-1 1-2L2-2Q2-2 3-1Q3-1 4-1Q5-1 6-1Q6-2 6-2Q6-3 6-3Q6-3 5-4L3-4Q2-4 2-5Q1-5 1-6Q1-7 2-8Q2-8 3-9Q3-9 4-9Q5-9 6-9Q7-8 7-8Q7-7 7-7L6-6Q6-7 6-7Q5-8 4-8Q4-8 3-7Q3-7 3-6Q3-6 3-6Q3-5 4-5L5-5Q7-5 7-4Q8-3 8-2Q8-2 7-1Q7 0 6 0Q5 0 4 0"/><path id="pola" d="M3-5L3 0L1 0L1-12L3-12L3-7Q3-8 4-8Q4-9 5-9Q6-9 7-8Q7-8 8-7Q8-7 8-6L8 0L7 0L7-5Q7-6 6-7Q6-8 5-8Q4-8 4-7Q3-7 3-7Q3-6 3-5"/><path id="polb" d="M1-6L6-6L6-4L1-4"/><path id="polc" d="M3 0L1 0L1-9L3-9L3 0M2-10Q2-10 1-10Q1-11 1-11Q1-11 1-12Q2-12 2-12Q2-12 3-12Q3-11 3-11Q3-11 3-10Q2-10 2-10"/><path id="pold" d="M3 0L1 0L1-9L3-9L3-7Q3-8 3-8Q3-8 4-9Q4-9 5-9Q6-9 7-8Q7-8 7-7Q7-8 8-8Q8-8 9-9Q9-9 10-9Q11-9 11-9Q12-8 12-8Q13-7 13-6L13 0L11 0L11-6Q11-7 11-7Q10-8 10-8Q9-8 9-7Q8-7 8-7Q8-6 8-6L8 0L6 0L6-6Q6-7 6-7Q5-8 5-8Q4-8 4-7Q3-7 3-7Q3-6 3-5"/><path id="pole" d="M1-12L3-12L3 0L1 0"/><path id="polf" d="M5 0Q4 0 3 0Q2-1 1-2Q1-3 1-4Q1-6 1-7Q2-8 3-8Q4-9 5-9Q5-9 6-9Q7-8 7-8Q8-7 8-7Q9-6 9-4L9-4L2-4Q2-3 3-2Q3-2 4-1Q4-1 5-1Q5-1 6-1Q6-1 7-2Q7-2 7-2L8-2Q8-1 8-1Q7 0 7 0Q6 0 5 0M2-5L7-5Q7-6 7-6Q7-7 6-7Q6-8 5-8Q4-8 3-7Q3-7 3-6Q2-6 2-5"/><path id="polg" d="M3-5L3 0L1 0L1-9L3-9L3-7Q3-8 4-8Q4-9 5-9Q6-9 7-8Q7-8 8-7Q8-7 8-6L8 0L7 0L7-5Q7-6 6-7Q6-8 5-8Q4-8 4-7Q3-7 3-7Q3-6 3-5"/><path id="polh" d="M5 3Q4 3 3 3Q2 3 2 3Q1 2 1 2L2 1Q3 1 3 1Q3 2 4 2Q4 2 5 2Q6 2 6 2Q7 1 7 0L7-2L7-2Q7-1 7-1Q6-1 6 0Q5 0 5 0Q3 0 3-1Q2-1 1-2Q1-3 1-4Q1-6 1-7Q2-8 3-8Q3-9 5-9Q5-9 6-9Q6-8 7-8Q7-8 7-7L7-7L7-9L9-9L9 0Q9 1 8 2Q8 3 7 3Q6 3 5 3M5-1Q6-1 6-2Q7-2 7-3Q7-3 7-4Q7-5 7-6Q7-7 6-7Q6-8 5-8Q4-8 3-7Q3-7 3-6Q2-5 2-4Q2-4 3-3Q3-2 3-2Q4-1 5-1"/><path id="poli" d="M3 0L1 0L1-9L3-9L3-7L3-7Q3-8 4-8Q4-9 5-9Q5-9 5-9Q6-9 6-9L6-7Q6-7 5-7Q5-7 5-7Q4-7 4-7Q3-7 3-7Q3-6 3-5"/>
+  </defs>
+  <rect x="3.5" y="3.5" width="143" height="85" rx="14" fill="url(#cb-portfolio-light-surf)" stroke="url(#cb-portfolio-light-bdr)" stroke-width="1"/>
+  <rect x="3.5" y="3.5" width="143" height="85" rx="14" fill="none" stroke="#0969da" stroke-width="1" opacity="0.14">
+    <animate attributeName="opacity" values="0.14;0.50;0.14;0.14" keyTimes="0;0.043;0.086;1" dur="14s" begin="0.0s" repeatCount="indefinite"/>
+  </rect>
+  <line x1="16" y1="4.5" x2="134" y2="4.5" stroke="rgba(255,255,255,0.90)" stroke-width="1"/>
+  <rect x="14" y="12" width="32" height="32" rx="8" fill="#eef2f6" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
+  <svg x="21.5" y="19.5" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="rgba(31,35,40,0.90)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="rgba(31,35,40,0.90)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20a14.5 14.5 0 0 0 0-20M2 12h20"/></g></svg>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" repeatCount="indefinite"/>
+    <path d="M126 19l6-6m-4 0h4v4" fill="none" stroke="#59636e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#1f2328" transform="scale(0.8125)"><use href="#pol0" x="17" y="79"/><use href="#pol1" x="27" y="79"/><use href="#pol2" x="37" y="79"/><use href="#pol3" x="44" y="79"/><use href="#pol4" x="49" y="79"/><use href="#pol1" x="55" y="79"/><use href="#pol5" x="65" y="79"/><use href="#pol6" x="69" y="79"/><use href="#pol1" x="73" y="79"/></g>
+  <g fill="#59636e" transform="scale(0.6875)"><use href="#pol7" x="20" y="116"/><use href="#pol8" x="29" y="116"/><use href="#pol7" x="38" y="116"/><use href="#pol9" x="47" y="116"/><use href="#pola" x="56" y="116"/><use href="#polb" x="65" y="116"/><use href="#pol7" x="72" y="116"/><use href="#polc" x="81" y="116"/><use href="#pold" x="85" y="116"/><use href="#pole" x="99" y="116"/><use href="#polb" x="103" y="116"/><use href="#polf" x="110" y="116"/><use href="#polg" x="120" y="116"/><use href="#polh" x="129" y="116"/><use href="#polc" x="139" y="116"/><use href="#polg" x="143" y="116"/><use href="#polf" x="152" y="116"/><use href="#polf" x="162" y="116"/><use href="#poli" x="171" y="116"/></g>
+</svg>

@@ -1,0 +1,380 @@
+/**
+ * build_contact.mjs — Editorial, data-driven Connect & Contact SVG suite.
+ *
+ * Generates (dark & light themes) into assets/contact/:
+ *   contact-group-{career,writing,social}-{dark,light}.svg
+ *   contact-{portfolio,resume,github,linkedin,credly,medium,substack,orcid,x,instagram,email,whatsapp}-{dark,light}.svg
+ *   contact-footer-{dark,light}.svg
+ * Also writes scripts/icon-report.json.
+ *
+ * Usage:
+ *   node scripts/build_contact.mjs                # build all
+ *   node scripts/build_contact.mjs --only=linkedin # build only LinkedIn block
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import opentype from 'opentype.js';
+import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
+import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
+import logosJson from '@iconify-json/logos/icons.json' with { type: 'json' };
+import deviconJson from '@iconify-json/devicon/icons.json' with { type: 'json' };
+import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
+const OUT_DIR = path.join(ROOT, 'assets', 'contact');
+fs.mkdirSync(OUT_DIR, { recursive: true });
+
+const LINKS = JSON.parse(fs.readFileSync(path.join(__dirname, 'contact.links.json'), 'utf8'));
+const onlyArg = process.argv.find((a) => a.startsWith('--only='))?.split('=')[1] || null;
+
+// ---------------------------------------------------------------------------
+// Single Source of Truth Config
+// ---------------------------------------------------------------------------
+const CONTACT = {
+  groups: [
+    {
+      slug: 'career',
+      title: 'CAREER & CODE',
+      items: [
+        { key: 'portfolio', label: 'Portfolio', sub: 'akash-aiml-engineer', icon: { lucide: 'globe' } },
+        { key: 'resume', label: 'Résumé', sub: 'View my CV', icon: { lucide: 'file-text' } },
+        { key: 'github', label: 'GitHub', sub: '@Akash-2615', icon: { si: 'github' } },
+        { key: 'linkedin', label: 'LinkedIn', sub: 'in/akash-s-778194275', icon: { si: 'linkedin', logos: 'linkedin-icon', devicon: 'linkedin-plain', lucide: 'linkedin' } },
+        { key: 'credly', label: 'Credly', sub: 'Certifications & badges', subShort: 'Certifications', icon: { si: 'credly', lucide: 'award' } },
+      ],
+    },
+    {
+      slug: 'writing',
+      title: 'WRITING & PUBLICATIONS',
+      items: [
+        { key: 'medium', label: 'Medium', sub: 'Articles', icon: { si: 'medium', lucide: 'book-open' } },
+        { key: 'substack', label: 'Substack', sub: '@akash369129', icon: { si: 'substack', lucide: 'newspaper' } },
+        // <!-- ADDED: remove if unwanted -->
+        { key: 'orcid', label: 'ORCID', sub: '0009-0006-8048-0498', icon: { si: 'orcid', lucide: 'graduation-cap' }, optional: true },
+      ],
+    },
+    {
+      slug: 'social',
+      title: 'SOCIAL & DIRECT',
+      items: [
+        { key: 'x', label: 'X', sub: 'Follow', icon: { si: 'x' } },
+        { key: 'instagram', label: 'Instagram', sub: '@__akash._.___', icon: { si: 'instagram' } },
+        { key: 'email', label: 'Email', sub: 'Send a message', icon: { lucide: 'mail' } },
+        { key: 'whatsapp', label: 'WhatsApp', sub: 'Message me', icon: { si: 'whatsapp' } },
+      ],
+    },
+  ],
+  footer: 'Thanks for visiting · Let’s build something intelligent',
+};
+
+// ---------------------------------------------------------------------------
+// Design System Tokens (aligned with assets/ui)
+// ---------------------------------------------------------------------------
+const THEMES = {
+  dark: {
+    surfTop: '#131a24',
+    surfBot: '#0e131b',
+    wellBg: '#192230',
+    bdrTop: 'rgba(255,255,255,0.14)',
+    bdrBot: 'rgba(255,255,255,0.04)',
+    topHi: 'rgba(255,255,255,0.07)',
+    hairline: 'rgba(255,255,255,0.10)',
+    textPrimary: '#e6edf3',
+    textSecondary: '#9aa4b2',
+    textTertiary: '#6b7685',
+    glyph: 'rgba(230,237,243,0.90)',
+    accent: '#58b6ff',
+  },
+  light: {
+    surfTop: '#ffffff',
+    surfBot: '#f6f8fa',
+    wellBg: '#eef2f6',
+    bdrTop: 'rgba(31,35,40,0.14)',
+    bdrBot: 'rgba(31,35,40,0.05)',
+    topHi: 'rgba(255,255,255,0.90)',
+    hairline: 'rgba(31,35,40,0.10)',
+    textPrimary: '#1f2328',
+    textSecondary: '#59636e',
+    textTertiary: '#818b98',
+    glyph: 'rgba(31,35,40,0.90)',
+    accent: '#0969da',
+  },
+};
+
+// ---------------------------------------------------------------------------
+// Fonts (.woff from @fontsource via opentype.js)
+// ---------------------------------------------------------------------------
+function loadFont(relPath) {
+  const full = path.join(__dirname, 'node_modules', relPath);
+  const buf = fs.readFileSync(full);
+  return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
+}
+
+const FONTS = {
+  inter400: loadFont('@fontsource/inter/files/inter-latin-400-normal.woff'),
+  inter500: loadFont('@fontsource/inter/files/inter-latin-500-normal.woff'),
+  inter600: loadFont('@fontsource/inter/files/inter-latin-600-normal.woff'),
+  mono500: loadFont('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff'),
+};
+
+function measureText(font, text, size, { letterSpacing = 0, kerning = true } = {}) {
+  const scale = size / font.unitsPerEm;
+  const glyphs = font.stringToGlyphs(text);
+  let width = 0;
+  for (let i = 0; i < glyphs.length; i++) {
+    width += glyphs[i].advanceWidth * scale;
+    if (kerning && i < glyphs.length - 1) {
+      width += font.getKerningValue(glyphs[i], glyphs[i + 1]) * scale;
+    }
+    if (i < glyphs.length - 1 && letterSpacing) {
+      width += letterSpacing * size;
+    }
+  }
+  return width;
+}
+
+function createTextRenderer(fonts, prefix) {
+  const glyphMap = new Map();
+  let nextId = 0;
+
+  function render(fontKey, text, x, y, size, { anchor = 'start', letterSpacing = 0, kerning = true, fill = '#000' } = {}) {
+    const font = fonts[fontKey];
+    const totalW = measureText(font, text, size, { letterSpacing, kerning });
+    let curX = x;
+    if (anchor === 'middle') curX = x - totalW / 2;
+    else if (anchor === 'end') curX = x - totalW;
+
+    const scale = size / font.unitsPerEm;
+    const normScale = +(size / 16).toFixed(4);
+    const invScale = 16 / size;
+    const glyphs = font.stringToGlyphs(text);
+    const uses = [];
+    for (let i = 0; i < glyphs.length; i++) {
+      const g = glyphs[i];
+      if (g.index !== undefined) {
+        const key = `${fontKey}:${g.index}`;
+        let entry = glyphMap.get(key);
+        if (!entry) {
+          const d = g.getPath(0, 0, 16).toPathData(0);
+          entry = d ? { id: `${prefix}${(nextId++).toString(36)}`, d } : { id: null, d: '' };
+          glyphMap.set(key, entry);
+        }
+        if (entry.id) {
+          uses.push(`<use href="#${entry.id}" x="${Math.round(curX * invScale)}" y="${Math.round(y * invScale)}"/>`);
+        }
+      }
+      curX += g.advanceWidth * scale;
+      if (kerning && i < glyphs.length - 1) {
+        curX += font.getKerningValue(g, glyphs[i + 1]) * scale;
+      }
+      if (i < glyphs.length - 1 && letterSpacing) {
+        curX += letterSpacing * size;
+      }
+    }
+    return `<g fill="${fill}" transform="scale(${normScale})">${uses.join('')}</g>`;
+  }
+
+  function defsMarkup() {
+    const items = [];
+    for (const entry of glyphMap.values()) {
+      if (entry.id) items.push(`<path id="${entry.id}" d="${entry.d}"/>`);
+    }
+    return items.join('');
+  }
+
+  return { render, defsMarkup };
+}
+
+// ---------------------------------------------------------------------------
+// Single-tone Vector Icon Resolver (simple-icons -> logos -> devicon -> lucide)
+// ---------------------------------------------------------------------------
+const iconReport = {};
+
+function resolveIcon(itemKey, iconSpec, size, x, y, color, prefix) {
+  const candidates = [];
+  if (iconSpec.si) candidates.push({ set: 'simple-icons', json: simpleIconsJson, name: iconSpec.si, stroke: false });
+  if (iconSpec.logos) candidates.push({ set: 'logos', json: logosJson, name: iconSpec.logos, stroke: false });
+  if (iconSpec.devicon) candidates.push({ set: 'devicon', json: deviconJson, name: iconSpec.devicon, stroke: false });
+  if (iconSpec.lucide) candidates.push({ set: 'lucide', json: lucideJson, name: iconSpec.lucide, stroke: true });
+
+  for (const c of candidates) {
+    const data = getIconData(c.json, c.name);
+    if (data) {
+      iconReport[itemKey] = `${c.set}:${c.name}`;
+      const rendered = iconToSVG(data, { height: size });
+      const vb = rendered.attributes.viewBox || '0 0 24 24';
+      let body = replaceIDs(rendered.body, prefix);
+      if (c.stroke) {
+        body = body.replace(/currentColor/g, color);
+        return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="${vb}" fill="none" stroke="${color}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
+      }
+      // Force single-tone monochrome fill for brand glyphs
+      body = body
+        .replace(/fill="[^"]*"/g, `fill="${color}"`)
+        .replace(/currentColor/g, color);
+      if (!/fill=/.test(body)) {
+        body = `<g fill="${color}">${body}</g>`;
+      }
+      return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="${vb}" preserveAspectRatio="xMidYMid meet" fill="${color}">${body}</svg>`;
+    }
+  }
+  iconReport[itemKey] = 'MISSING';
+  return '';
+}
+
+function escapeXml(str) {
+  return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+// ---------------------------------------------------------------------------
+// Component Builders
+// ---------------------------------------------------------------------------
+function buildGroupLabelSvg(group, themeName) {
+  const th = THEMES[themeName];
+  const W = 900;
+  const H = 44;
+  const tr = createTextRenderer(FONTS, `g${group.slug[0]}${themeName[0]}`);
+  const tw = measureText(FONTS.mono500, group.title, 11, { letterSpacing: 0.16 });
+  const halfGap = Math.ceil(tw / 2) + 16;
+  const titleSvg = tr.render('mono500', group.title, 450, 27.5, 11, { anchor: 'middle', letterSpacing: 0.16, fill: th.textTertiary });
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>${escapeXml(group.title)}</title>
+  <desc>Contact section group heading: ${escapeXml(group.title)}</desc>
+  <defs>${tr.defsMarkup()}</defs>
+  <line x1="28" y1="24" x2="${450 - halfGap}" y2="24" stroke="${th.hairline}" stroke-width="1"/>
+  ${titleSvg}
+  <line x1="${450 + halfGap}" y1="24" x2="${W - 28}" y2="24" stroke="${th.hairline}" stroke-width="1"/>
+</svg>\n`;
+}
+
+function buildLinkBlockSvg(item, globalIndex, themeName) {
+  const th = THEMES[themeName];
+  const id = `cb-${item.key}-${themeName}`;
+  const W = 150;
+  const H = 92;
+  const tr = createTextRenderer(FONTS, `${item.key.slice(0, 2)}${themeName[0]}`);
+
+  let subText = item.sub;
+  if (measureText(FONTS.inter400, subText, 11) > 120 && item.subShort) {
+    subText = item.subShort;
+  }
+
+  const iconMarkup = resolveIcon(item.key, item.icon, 17, 21.5, 19.5, th.glyph, `${id}-ic`);
+  const waveBegin = (globalIndex * 0.5).toFixed(1);
+
+  const labelSvg = tr.render('inter600', item.label, 14, 64, 13, { fill: th.textPrimary });
+  const subSvg = tr.render('inter400', subText, 14, 80, 11, { fill: th.textSecondary });
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>${escapeXml(item.label)}: ${escapeXml(subText)}</title>
+  <desc>${escapeXml(item.label)} link card</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.surfTop}"/>
+      <stop offset="100%" stop-color="${th.surfBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.bdrTop}"/>
+      <stop offset="100%" stop-color="${th.bdrBot}"/>
+    </linearGradient>
+    ${tr.defsMarkup()}
+  </defs>
+  <rect x="3.5" y="3.5" width="${W - 7}" height="${H - 7}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+  <rect x="3.5" y="3.5" width="${W - 7}" height="${H - 7}" rx="14" fill="none" stroke="${th.accent}" stroke-width="1" opacity="0.14">
+    <animate attributeName="opacity" values="0.14;0.50;0.14;0.14" keyTimes="0;0.043;0.086;1" dur="14s" begin="${waveBegin}s" repeatCount="indefinite"/>
+  </rect>
+  <line x1="16" y1="4.5" x2="${W - 16}" y2="4.5" stroke="${th.topHi}" stroke-width="1"/>
+  <rect x="14" y="12" width="32" height="32" rx="8" fill="${th.wellBg}" stroke="${th.hairline}" stroke-width="1"/>
+  ${iconMarkup}
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" repeatCount="indefinite"/>
+    <path d="M126 19l6-6m-4 0h4v4" fill="none" stroke="${th.textSecondary}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  ${labelSvg}
+  ${subSvg}
+</svg>\n`;
+}
+
+function buildFooterSvg(themeName) {
+  const th = THEMES[themeName];
+  const id = `cf-${themeName}`;
+  const W = 900;
+  const H = 96;
+  const tr = createTextRenderer(FONTS, `ft${themeName[0]}`);
+  const textSvg = tr.render('inter500', CONTACT.footer, 450, 68, 14, { anchor: 'middle', fill: th.textSecondary });
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>Thanks for visiting</title>
+  <desc>${escapeXml(CONTACT.footer)}</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>${tr.defsMarkup()}</defs>
+  <line x1="300" y1="32" x2="600" y2="32" stroke="${th.hairline}" stroke-width="1"/>
+  <line x1="300" y1="32" x2="600" y2="32" stroke="${th.accent}" stroke-width="1.5" stroke-dasharray="36 400" opacity="0.8">
+    <animate attributeName="stroke-dashoffset" values="36;-300" dur="6s" repeatCount="indefinite"/>
+  </line>
+  <circle cx="300" cy="32" r="3" fill="${th.textTertiary}">
+    <animate attributeName="fill" values="${th.accent};${th.textTertiary};${th.textTertiary}" keyTimes="0;0.15;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="450" cy="32" r="3" fill="${th.textTertiary}">
+    <animate attributeName="fill" values="${th.textTertiary};${th.accent};${th.textTertiary};${th.textTertiary}" keyTimes="0;0.45;0.60;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="32" r="3" fill="${th.textTertiary}">
+    <animate attributeName="fill" values="${th.textTertiary};${th.textTertiary};${th.accent};${th.textTertiary}" keyTimes="0;0.80;0.92;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  ${textSvg}
+</svg>\n`;
+}
+
+// ---------------------------------------------------------------------------
+// Main Execution
+// ---------------------------------------------------------------------------
+let globalIdx = 0;
+for (const group of CONTACT.groups) {
+  if (!onlyArg) {
+    for (const theme of ['dark', 'light']) {
+      const gName = `contact-group-${group.slug}-${theme}.svg`;
+      const gPath = path.join(OUT_DIR, gName);
+      fs.writeFileSync(gPath, buildGroupLabelSvg(group, theme), 'utf8');
+      console.log(`${gName}: ${fs.statSync(gPath).size} bytes`);
+    }
+  }
+  for (const item of group.items) {
+    if (onlyArg && item.key !== onlyArg) {
+      globalIdx++;
+      continue;
+    }
+    for (const theme of ['dark', 'light']) {
+      const bName = `contact-${item.key}-${theme}.svg`;
+      const bPath = path.join(OUT_DIR, bName);
+      fs.writeFileSync(bPath, buildLinkBlockSvg(item, globalIdx, theme), 'utf8');
+      console.log(`${bName}: ${fs.statSync(bPath).size} bytes`);
+    }
+    globalIdx++;
+  }
+}
+
+if (!onlyArg) {
+  for (const theme of ['dark', 'light']) {
+    const fName = `contact-footer-${theme}.svg`;
+    const fPath = path.join(OUT_DIR, fName);
+    fs.writeFileSync(fPath, buildFooterSvg(theme), 'utf8');
+    console.log(`${fName}: ${fs.statSync(fPath).size} bytes`);
+  }
+}
+
+// Merge into scripts/icon-report.json
+const reportPath = path.join(__dirname, 'icon-report.json');
+let existingReport = {};
+if (fs.existsSync(reportPath)) {
+  try { existingReport = JSON.parse(fs.readFileSync(reportPath, 'utf8')); } catch {}
+}
+fs.writeFileSync(reportPath, JSON.stringify({ ...existingReport, contact: iconReport }, null, 2) + '\n', 'utf8');
