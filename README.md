@@ -118,7 +118,24 @@
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-experience-dark.svg?v=6"><img alt="07 / EXPERIENCE — Experience timeline" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-experience-light.svg?v=6" width="100%"></picture></h2>
 
-<img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/timeline.svg?v=4" alt="Experience timeline: Caterpillar Inc., NETIX.AI, Plasmid Innovation Ltd., Novitech R&amp;D Private Limited" width="100%" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-dark.svg?v=1">
+    <img alt="Experience timeline: Caterpillar (Jan 2027 – Present, upcoming), NETIX.AI (Jun 2025 – Dec 2025), Plasmid Innovation (Mar 2025 – May 2025), Novitech R&amp;D (Dec 2024 – Apr 2025). 13 months in industry." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-light.svg?v=1" width="100%">
+  </picture>
+</p>
+
+<details><summary>Certificates (7)</summary>
+
+**NETIX.AI:** [Internship certificate](https://akash-aiml-engineer.vercel.app/images/experience/certificates/netix-certificate.png)  
+**Plasmid Innovation:** [1](https://akash-aiml-engineer.vercel.app/images/experience/certificates/plasmid-certificate-1.png) · [2](https://akash-aiml-engineer.vercel.app/images/experience/certificates/plasmid-certificate-2.png) · [3](https://akash-aiml-engineer.vercel.app/images/experience/certificates/plasmid-certificate-3.png)  
+**Novitech R&amp;D:** [Machine Learning](https://akash-aiml-engineer.vercel.app/images/experience/certificates/novitech-certificate-3.png) · [Artificial Intelligence](https://akash-aiml-engineer.vercel.app/images/experience/certificates/novitech-certificate-2.png) · [Data Analytics](https://akash-aiml-engineer.vercel.app/images/experience/certificates/novitech-certificate-1.png)
+
+</details>
+
+<p align="center">
+  <a href="https://akash-aiml-engineer.vercel.app/#experience">Full experience on my portfolio ↗</a>
+</p>
 
 <br/><br/>
 
