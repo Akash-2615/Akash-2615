@@ -116,12 +116,12 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-experience-dark.svg?v=6"><img alt="07 / EXPERIENCE — Experience timeline" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-experience-light.svg?v=6" width="100%"></picture></h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/heading-experience-dark.svg?v=1"><img alt="07 / EXPERIENCE — Experience timeline" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/heading-experience-light.svg?v=1" width="100%"></picture></h2>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-dark.svg?v=4">
-    <img alt="Experience timeline: Caterpillar (Jan 2027 – Present, upcoming), NETIX.AI (Jun 2025 – Dec 2025), Plasmid Innovation (Mar 2025 – May 2025), Novitech R&amp;D (Dec 2024 – Apr 2025). 13 months in industry." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-light.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-dark.svg?v=5">
+    <img alt="Experience timeline: Caterpillar (From Jan 2027, Starts in 12 days), NETIX.AI (Jun 2025 – Dec 2025, 7 mo), Plasmid Innovation (Mar 2025 – May 2025, 3 mo), Novitech R&amp;D (Dec 2024 – Apr 2025, 5 mo). 13 months in industry." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-light.svg?v=5" width="100%">
   </picture>
 </p>
 
