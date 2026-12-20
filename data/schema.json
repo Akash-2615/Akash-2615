@@ -1,0 +1,477 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GitHub Telemetry Data Contract",
+  "type": "object",
+  "required": [
+    "meta",
+    "profile",
+    "activity",
+    "sources",
+    "allTime",
+    "weekday",
+    "monthly",
+    "repos",
+    "pinned",
+    "history",
+    "stars",
+    "collaboration",
+    "topics",
+    "languages",
+    "ci"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["syncedAt", "syncedAtIST", "timezone", "durationMs", "rateLimitRemaining", "status", "sample"],
+      "properties": {
+        "syncedAt": { "type": "string" },
+        "syncedAtIST": { "type": "string" },
+        "timezone": { "type": "string", "const": "Asia/Kolkata" },
+        "durationMs": { "type": "number", "minimum": 0 },
+        "rateLimitRemaining": { "type": "number", "minimum": 0 },
+        "status": { "type": "string", "enum": ["ok", "sample"] },
+        "sample": { "type": "boolean" },
+        "contentHash": { "type": "string" }
+      }
+    },
+    "profile": {
+      "type": "object",
+      "required": ["login", "name", "url", "followers", "following", "publicRepos", "contributedTo", "createdAt"],
+      "properties": {
+        "login": { "type": "string" },
+        "name": { "type": "string" },
+        "url": { "type": "string" },
+        "followers": { "type": "integer", "minimum": 0 },
+        "following": { "type": "integer", "minimum": 0 },
+        "publicRepos": { "type": "integer", "minimum": 0 },
+        "contributedTo": { "type": "integer", "minimum": 0 },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "activity": {
+      "type": "object",
+      "required": ["last12m", "prev12m", "calendar"],
+      "properties": {
+        "last12m": {
+          "type": "object",
+          "required": ["total", "commits", "prs", "issues", "reviews", "restricted"],
+          "properties": {
+            "total": { "type": "integer", "minimum": 0 },
+            "commits": { "type": "integer", "minimum": 0 },
+            "prs": { "type": "integer", "minimum": 0 },
+            "issues": { "type": "integer", "minimum": 0 },
+            "reviews": { "type": "integer", "minimum": 0 },
+            "restricted": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "prev12m": {
+          "type": "object",
+          "required": ["total", "commits", "prs", "issues", "reviews", "restricted"],
+          "properties": {
+            "total": { "type": "integer", "minimum": 0 },
+            "commits": { "type": "integer", "minimum": 0 },
+            "prs": { "type": "integer", "minimum": 0 },
+            "issues": { "type": "integer", "minimum": 0 },
+            "reviews": { "type": "integer", "minimum": 0 },
+            "restricted": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "calendar": {
+          "type": "object",
+          "required": ["totalContributions", "weeks"],
+          "properties": {
+            "totalContributions": { "type": "integer", "minimum": 0 },
+            "weeks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["contributionDays"],
+                "properties": {
+                  "contributionDays": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": ["date", "contributionCount", "weekday", "level"],
+                      "properties": {
+                        "date": { "type": "string" },
+                        "contributionCount": { "type": "integer", "minimum": 0 },
+                        "weekday": { "type": "integer", "minimum": 0, "maximum": 6 },
+                        "level": { "type": "integer", "minimum": 0, "maximum": 4 }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["nameWithOwner", "isPrivate", "commits", "share"],
+        "properties": {
+          "nameWithOwner": { "type": "string" },
+          "url": { "type": ["string", "null"] },
+          "isPrivate": { "type": "boolean" },
+          "primaryLanguage": {
+            "type": ["object", "null"],
+            "properties": {
+              "name": { "type": "string" },
+              "color": { "type": "string" }
+            }
+          },
+          "commits": { "type": "integer", "minimum": 0 },
+          "share": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "allTime": {
+      "type": "object",
+      "required": ["total", "activeDays", "firstContributionDate", "activeDays12mPct", "currentStreak", "longestStreak"],
+      "properties": {
+        "total": { "type": "integer", "minimum": 0 },
+        "activeDays": { "type": "integer", "minimum": 0 },
+        "firstContributionDate": { "type": ["string", "null"] },
+        "activeDays12mPct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "currentStreak": {
+          "type": "object",
+          "required": ["count", "start", "end"],
+          "properties": {
+            "count": { "type": "integer", "minimum": 0 },
+            "start": { "type": ["string", "null"] },
+            "end": { "type": ["string", "null"] }
+          }
+        },
+        "longestStreak": {
+          "type": "object",
+          "required": ["count", "start", "end"],
+          "properties": {
+            "count": { "type": "integer", "minimum": 0 },
+            "start": { "type": ["string", "null"] },
+            "end": { "type": ["string", "null"] }
+          }
+        }
+      }
+    },
+    "weekday": {
+      "type": "object",
+      "required": ["days", "peakWeekday"],
+      "properties": {
+        "days": {
+          "type": "array",
+          "minItems": 7,
+          "maxItems": 7,
+          "items": {
+            "type": "object",
+            "required": ["weekday", "name", "short", "total", "avg"],
+            "properties": {
+              "weekday": { "type": "integer", "minimum": 0, "maximum": 6 },
+              "name": { "type": "string" },
+              "short": { "type": "string" },
+              "total": { "type": "integer", "minimum": 0 },
+              "avg": { "type": "number", "minimum": 0 }
+            }
+          }
+        },
+        "peakWeekday": { "type": "string" }
+      }
+    },
+    "monthly": {
+      "type": "object",
+      "required": ["months", "peakMonth", "runningTotal"],
+      "properties": {
+        "months": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["ym", "label", "total", "prevTotal", "delta"],
+            "properties": {
+              "ym": { "type": "string" },
+              "label": { "type": "string" },
+              "total": { "type": "integer", "minimum": 0 },
+              "prevTotal": { "type": "integer", "minimum": 0 },
+              "delta": { "type": "integer" }
+            }
+          }
+        },
+        "peakMonth": { "type": "string" },
+        "runningTotal": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "repos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "url", "createdAt", "pushedAt", "isArchived", "stars", "forks", "topics"],
+        "properties": {
+          "name": { "type": "string" },
+          "url": { "type": "string" },
+          "description": { "type": ["string", "null"] },
+          "createdAt": { "type": "string" },
+          "pushedAt": { "type": "string" },
+          "isArchived": { "type": "boolean" },
+          "stars": { "type": "integer", "minimum": 0 },
+          "forks": { "type": "integer", "minimum": 0 },
+          "primaryLanguage": {
+            "type": ["object", "null"],
+            "properties": {
+              "name": { "type": "string" },
+              "color": { "type": "string" }
+            }
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "color", "size"],
+              "properties": {
+                "name": { "type": "string" },
+                "color": { "type": "string" },
+                "size": { "type": "integer", "minimum": 0 }
+              }
+            }
+          },
+          "topics": { "type": "array", "items": { "type": "string" } },
+          "ciState": { "type": "string", "enum": ["SUCCESS", "FAILURE", "PENDING", "ERROR", "NONE"] }
+        }
+      }
+    },
+    "pinned": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "url", "stars", "forks", "pushedAt", "ciState"],
+        "properties": {
+          "name": { "type": "string" },
+          "url": { "type": "string" },
+          "description": { "type": ["string", "null"] },
+          "primaryLanguage": {
+            "type": ["object", "null"],
+            "properties": {
+              "name": { "type": "string" },
+              "color": { "type": "string" }
+            }
+          },
+          "stars": { "type": "integer", "minimum": 0 },
+          "forks": { "type": "integer", "minimum": 0 },
+          "pushedAt": { "type": "string" },
+          "ciState": { "type": "string", "enum": ["SUCCESS", "FAILURE", "PENDING", "ERROR", "NONE"] }
+        }
+      }
+    },
+    "history": {
+      "type": "object",
+      "required": ["since90", "approx", "totalCommits90", "additions90", "deletions90", "netChurn90", "weekly", "hourlyIST", "peakHourWindow", "perRepo", "latestCommits"],
+      "properties": {
+        "since90": { "type": "string" },
+        "approx": { "type": "boolean" },
+        "totalCommits90": { "type": "integer", "minimum": 0 },
+        "additions90": { "type": "integer", "minimum": 0 },
+        "deletions90": { "type": "integer", "minimum": 0 },
+        "netChurn90": { "type": "integer" },
+        "busiestWeek": { "type": ["string", "null"] },
+        "weekly": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["weekStart", "additions", "deletions", "commits"],
+            "properties": {
+              "weekStart": { "type": "string" },
+              "additions": { "type": "integer", "minimum": 0 },
+              "deletions": { "type": "integer", "minimum": 0 },
+              "commits": { "type": "integer", "minimum": 0 }
+            }
+          }
+        },
+        "hourlyIST": {
+          "type": "array",
+          "minItems": 24,
+          "maxItems": 24,
+          "items": { "type": "integer", "minimum": 0 }
+        },
+        "peakHourWindow": { "type": "string" },
+        "perRepo": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "url", "commits90", "share", "weekly12", "pushedAt"],
+            "properties": {
+              "name": { "type": "string" },
+              "url": { "type": "string" },
+              "commits90": { "type": "integer", "minimum": 0 },
+              "share": { "type": "number", "minimum": 0 },
+              "weekly12": { "type": "array", "minItems": 12, "maxItems": 12, "items": { "type": "integer", "minimum": 0 } },
+              "pushedAt": { "type": "string" }
+            }
+          }
+        },
+        "latestCommits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["sha7", "headline", "repo", "repoUrl", "url", "committedDate"],
+            "properties": {
+              "sha7": { "type": "string" },
+              "headline": { "type": "string" },
+              "repo": { "type": "string" },
+              "repoUrl": { "type": "string" },
+              "url": { "type": "string" },
+              "committedDate": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "stars": {
+      "type": "object",
+      "required": ["total", "last30d", "series", "topRepos"],
+      "properties": {
+        "total": { "type": "integer", "minimum": 0 },
+        "last30d": { "type": "integer", "minimum": 0 },
+        "series": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["date", "total"],
+            "properties": {
+              "date": { "type": "string" },
+              "total": { "type": "integer", "minimum": 0 }
+            }
+          }
+        },
+        "topRepos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "url", "stars"],
+            "properties": {
+              "name": { "type": "string" },
+              "url": { "type": "string" },
+              "stars": { "type": "integer", "minimum": 0 },
+              "primaryLanguage": {
+                "type": ["object", "null"],
+                "properties": {
+                  "name": { "type": "string" },
+                  "color": { "type": "string" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "collaboration": {
+      "type": "object",
+      "required": ["prsOpened12m", "prsMerged12m", "prsOpen12m", "mergeRatePct", "medianMergeHours", "issuesOpened12m", "issuesClosed12m", "reviewsGiven12m", "contributedRepos"],
+      "properties": {
+        "prsOpened12m": { "type": "integer", "minimum": 0 },
+        "prsMerged12m": { "type": "integer", "minimum": 0 },
+        "prsOpen12m": { "type": "integer", "minimum": 0 },
+        "mergeRatePct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "medianMergeHours": { "type": ["number", "null"] },
+        "issuesOpened12m": { "type": "integer", "minimum": 0 },
+        "issuesClosed12m": { "type": "integer", "minimum": 0 },
+        "reviewsGiven12m": { "type": "integer", "minimum": 0 },
+        "contributedRepos": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "count"],
+        "properties": {
+          "name": { "type": "string" },
+          "count": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "languages": {
+      "type": "object",
+      "required": ["excluded", "byCodeSize", "byRepoCount", "byYear"],
+      "properties": {
+        "excluded": { "type": "array", "items": { "type": "string" } },
+        "byCodeSize": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "color", "bytes", "pct"],
+            "properties": {
+              "name": { "type": "string" },
+              "color": { "type": "string" },
+              "bytes": { "type": "integer", "minimum": 0 },
+              "pct": { "type": "number", "minimum": 0 }
+            }
+          }
+        },
+        "byRepoCount": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "color", "count", "pct"],
+            "properties": {
+              "name": { "type": "string" },
+              "color": { "type": "string" },
+              "count": { "type": "integer", "minimum": 0 },
+              "pct": { "type": "number", "minimum": 0 }
+            }
+          }
+        },
+        "byYear": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["year", "total", "segments"],
+            "properties": {
+              "year": { "type": "integer" },
+              "total": { "type": "integer", "minimum": 0 },
+              "segments": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["name", "color", "count"],
+                  "properties": {
+                    "name": { "type": "string" },
+                    "color": { "type": "string" },
+                    "count": { "type": "integer", "minimum": 0 }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ci": {
+      "type": "object",
+      "required": ["items", "counts"],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "url", "state"],
+            "properties": {
+              "name": { "type": "string" },
+              "url": { "type": "string" },
+              "state": { "type": "string", "enum": ["SUCCESS", "FAILURE", "PENDING", "ERROR", "NONE"] }
+            }
+          }
+        },
+        "counts": {
+          "type": "object",
+          "required": ["passing", "failing", "pending", "none"],
+          "properties": {
+            "passing": { "type": "integer", "minimum": 0 },
+            "failing": { "type": "integer", "minimum": 0 },
+            "pending": { "type": "integer", "minimum": 0 },
+            "none": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    }
+  }
+}

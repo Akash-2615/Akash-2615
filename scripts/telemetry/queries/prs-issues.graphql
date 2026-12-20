@@ -1,0 +1,22 @@
+query Collaboration($login: String!) {
+  rateLimit { cost remaining resetAt }
+  user(login: $login) {
+    pullRequests(first: 100, orderBy: { field: CREATED_AT, direction: DESC }) {
+      nodes {
+        state
+        createdAt
+        mergedAt
+        closedAt
+        repository { isPrivate }
+      }
+    }
+    issues(first: 100, orderBy: { field: CREATED_AT, direction: DESC }) {
+      nodes {
+        state
+        createdAt
+        closedAt
+        repository { isPrivate }
+      }
+    }
+  }
+}

@@ -127,31 +127,93 @@
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-telemetry-dark.svg?v=6"><img alt="10 / TELEMETRY — GitHub telemetry" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-telemetry-light.svg?v=6" width="100%"></picture></h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-dark.svg?v=5">
-    <img alt="GitHub Stats (522 Contributions, 39 Repositories, 13 Stars, 1 Follower) &amp; Languages Waffle Grid" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-light.svg?v=5" width="100%">
-  </picture>
+  <a href="https://github.com/Akash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/hero-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/hero-light.svg" alt="GitHub telemetry sync header" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/git-log-dark.svg?v=5">
-    <img alt="$ git log --graph --oneline -n 4" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/git-log-light.svg?v=5" width="100%">
-  </picture>
+  <a href="https://github.com/Akash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-contributions-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-contributions-light.svg" alt="12-month contributions" width="135"></picture></a>
+  <a href="https://github.com/search?q=author%3AAkash-2615&amp;type=commits"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-commits-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-commits-light.svg" alt="12-month commits" width="135"></picture></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3AAkash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-prs-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-prs-light.svg" alt="12-month pull requests" width="135"></picture></a>
+  <a href="https://github.com/Akash-2615?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-repos-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-repos-light.svg" alt="Owned public repositories" width="135"></picture></a>
+  <a href="https://github.com/Akash-2615?tab=repositories&amp;sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-stars-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-stars-light.svg" alt="Stars earned" width="135"></picture></a>
+  <a href="https://github.com/Akash-2615?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-followers-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/kpi-followers-light.svg" alt="GitHub followers" width="135"></picture></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-dark.svg?v=5">
-    <img alt="Contribution Streak — 522 Total Contributions, 4 days Current Streak, 5 days Longest Streak" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-light.svg?v=5" width="100%">
-  </picture>
+  <a href="https://github.com/Akash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/heatmap-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/heatmap-light.svg" alt="53-week contribution heatmap" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/metrics-insights-dark.svg?v=5">
-    <img alt="PageSpeed Insights &amp; Isometric Contributions Calendar" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/metrics-insights-light.svg?v=5" width="100%">
-  </picture>
+  <a href="https://github.com/Akash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/streak-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/streak-light.svg" alt="Current and longest contribution streak" width="410"></picture></a>
+  <a href="https://github.com/Akash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/activity-mix-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/activity-mix-light.svg" alt="12-month activity mix" width="410"></picture></a>
+</p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-rhythm-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-rhythm-light.svg" alt="RHYTHM" width="100%"></picture></p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/weekday-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/weekday-light.svg" alt="Average contributions by weekday" width="410"></picture></a>
+  <a href="https://github.com/Akash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/hourly-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/hourly-light.svg" alt="Commit hour-of-day histogram in IST" width="410"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/monthly-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/monthly-light.svg" alt="12-month contribution trend" width="100%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615?tab=repositories&amp;sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/sources-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/sources-light.svg" alt="Top commit sources" width="410"></picture></a>
+  <a href="https://github.com/Akash-2615?tab=repositories&amp;sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/code-churn-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/code-churn-light.svg" alt="Code churn over 90 days" width="410"></picture></a>
+</p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-stack-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-stack-light.svg" alt="STACK" width="100%"></picture></p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/languages-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/languages-light.svg" alt="Language breakdown" width="100%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/language-years-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/language-years-light.svg" alt="Repositories created per year" width="410"></picture></a>
+  <a href="https://github.com/Akash-2615?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/topics-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/topics-light.svg" alt="Top repository topics" width="410"></picture></a>
+</p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-projects-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-projects-light.svg" alt="PROJECTS" width="100%"></picture></p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615/Architect-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-1-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-1-light.svg" alt="Pinned repository 1" width="270"></picture></a>
+  <a href="https://github.com/Akash-2615/VYRON"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-2-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-2-light.svg" alt="Pinned repository 2" width="270"></picture></a>
+  <a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-3-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-3-light.svg" alt="Pinned repository 3" width="270"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-4-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-4-light.svg" alt="Pinned repository 4" width="270"></picture></a>
+  <a href="https://github.com/Akash-2615/Graph-of-Thoughts"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-5-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-5-light.svg" alt="Pinned repository 5" width="270"></picture></a>
+  <a href="https://github.com/Akash-2615/SECURE-RAG-AGENT"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-6-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/pinned-6-light.svg" alt="Pinned repository 6" width="270"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615?tab=repositories&amp;sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/repo-pulse-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/repo-pulse-light.svg" alt="90-day repository pulse" width="100%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615?tab=repositories&amp;sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/project-timeline-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/project-timeline-light.svg" alt="Project lifespan timeline" width="100%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615?tab=repositories&amp;sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/stars-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/stars-light.svg" alt="Cumulative stars earned" width="410"></picture></a>
+  <a href="https://github.com/Akash-2615?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/ci-status-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/ci-status-light.svg" alt="CI check status for pinned repositories" width="410"></picture></a>
+</p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-community-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-community-light.svg" alt="COMMUNITY" width="100%"></picture></p>
+
+<p align="center">
+  <a href="https://github.com/Akash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/commit-log-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/commit-log-light.svg" alt="Latest public commits" width="100%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/pulls?q=author%3AAkash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/collaboration-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/collaboration-light.svg" alt="Pull requests, issues, and code reviews" width="100%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://akash-2615.github.io/Akash-2615/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/dashboard-cta-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/dashboard-cta-light.svg" alt="Open the live interactive telemetry dashboard" width="100%"></picture></a>
 </p>
 
 <picture>
@@ -159,6 +221,17 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/output/github-snake.svg" />
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/output/github-snake-dark.svg" width="100%" />
 </picture>
+
+<details><summary>How these numbers are computed</summary>
+
+- **Single source of truth:** All telemetry widgets and the live dashboard read one `data/github-stats.json` file fetched exclusively from `api.github.com`.
+- **Timezone & windows:** Dates and hour-of-day histograms use `Asia/Kolkata` (`IST`, UTC+05:30). `last12m` is the rolling 365-day window ending today (IST); `prev12m` is the 365 days immediately before it.
+- **Streak rule:** Consecutive days with at least one contribution ending today (IST), or ending yesterday if today is still zero.
+- **Language exclusion:** Code-size share excludes `Jupyter Notebook` so generated notebook JSON does not skew source-code percentages; repository counts by primary language include all owned public non-fork repos.
+- **Public-only privacy:** Private repository names, descriptions, and commit messages are never published; private commit activity appears only as an anonymous `Private repositories` aggregate.
+- **Sync cadence & caching:** Scheduled every 30 minutes (GitHub Actions may delay scheduled runs by up to ~15 minutes) and published to the `telemetry` branch when metrics change or every 6 hours; GitHub's image proxy (`camo`) may cache SVGs for a few minutes.
+
+</details>
 
 </div>
 

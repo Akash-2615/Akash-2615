@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" role="img" aria-label="STACK">
+  <title>STACK</title>
+  <desc>Section divider for STACK</desc>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs><path id="grp-stack-light0" d="M30 1Q23 1 18-1Q12-4 9-8Q7-13 7-19L17-19Q17-14 21-11Q24-9 30-9Q36-9 40-11Q43-14 43-19Q43-23 41-26Q38-29 34-30L25-33Q17-35 13-41Q8-46 8-54Q8-60 11-65Q14-69 19-72Q24-74 30-74Q40-74 46-69Q53-63 53-54L42-54Q42-59 39-62Q36-64 30-64Q25-64 22-62Q19-59 19-55Q19-51 21-48Q23-45 28-43L37-41Q45-38 49-33Q54-27 54-19Q54-13 51-9Q48-4 43-2Q37 1 30 1"/><path id="grp-stack-light1" d="M35 0L25 0L25-63L5-63L5-73L55-73L55-63L35-63"/><path id="grp-stack-light2" d="M15 0L4 0L23-73L37-73L56 0L45 0L40-18L20-18L15 0M27-49L22-27L38-27L33-48Q32-54 31-58Q30-62 30-64Q30-62 29-58Q28-54 27-49"/><path id="grp-stack-light3" d="M30 1Q24 1 19-2Q14-4 11-9Q8-14 8-20L8-53Q8-59 11-64Q14-69 19-71Q24-74 30-74Q37-74 42-71Q47-69 50-64Q53-59 53-53L42-53Q42-58 39-61Q36-64 30-64Q25-64 22-61Q19-58 19-53L19-20Q19-15 22-12Q25-9 30-9Q36-9 39-12Q42-15 42-20L53-20Q53-14 50-9Q47-4 42-2Q37 1 30 1"/><path id="grp-stack-light4" d="M19 0L8 0L8-73L19-73L19-43L29-43L44-73L56-73L38-38L56 0L44 0L29-33L19-33"/></defs>
+  
+  <line x1="24" y1="22" x2="412.7" y2="22" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
+  <g fill="#000" transform="scale(0.11)"><use href="#grp-stack-light0" x="3897" y="236"/><use href="#grp-stack-light1" x="3979" y="236"/><use href="#grp-stack-light2" x="4061" y="236"/><use href="#grp-stack-light3" x="4143" y="236"/><use href="#grp-stack-light4" x="4225" y="236"/></g>
+  <line x1="487.3" y1="22" x2="876" y2="22" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
+</svg>

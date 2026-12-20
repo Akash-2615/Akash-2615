@@ -1,0 +1,231 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { THEMES } from './tokens.mjs';
+import { createTextRenderer, measureText } from './text.mjs';
+import { svgShell } from './svg.mjs';
+import { renderHero } from './widgets/01-hero.mjs';
+import { renderKpis } from './widgets/02-kpi.mjs';
+import { renderHeatmap } from './widgets/03-heatmap.mjs';
+import { renderStreak } from './widgets/04-streak.mjs';
+import { renderActivityMix } from './widgets/05-activity-mix.mjs';
+import { renderSources } from './widgets/06-sources.mjs';
+import { renderCodeChurn } from './widgets/07-code-churn.mjs';
+import { renderWeekday } from './widgets/08-weekday.mjs';
+import { renderHourly } from './widgets/09-hourly.mjs';
+import { renderMonthly } from './widgets/10-monthly.mjs';
+import { renderLanguages } from './widgets/11-languages.mjs';
+import { renderLanguageYears } from './widgets/12-language-years.mjs';
+import { renderTopics } from './widgets/13-topics.mjs';
+import { renderPinned } from './widgets/14-pinned.mjs';
+import { renderRepoPulse } from './widgets/15-repo-pulse.mjs';
+import { renderProjectTimeline } from './widgets/16-project-timeline.mjs';
+import { renderStars } from './widgets/17-stars.mjs';
+import { renderCIStatus } from './widgets/18-ci-status.mjs';
+import { renderCommitLog } from './widgets/19-commit-log.mjs';
+import { renderCollaboration } from './widgets/20-collaboration.mjs';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '../../..');
+
+function renderGroupLabel(slug, label, th, themeName) {
+  const W = 900;
+  const H = 44;
+  const tr = createTextRenderer(`grp-${slug}-${themeName}`);
+  const tw = measureText('mono500', label, 11, { letterSpacing: 0.22 });
+  const cx = W / 2;
+  const gap = 16;
+  const x1L = 24;
+  const x2L = Math.max(x1L + 20, cx - tw / 2 - gap);
+  const x1R = Math.min(W - 24 - 20, cx + tw / 2 + gap);
+  const x2R = W - 24;
+
+  const body = `
+  <line x1="${x1L}" y1="22" x2="${x2L.toFixed(1)}" y2="22" stroke="${th.hairline}" stroke-width="1"/>
+  ${tr.render('mono500', label, cx, 26, 11, { anchor: 'middle', letterSpacing: 0.22, fill: th.textTert })}
+  <line x1="${x1R.toFixed(1)}" y1="22" x2="${x2R}" y2="22" stroke="${th.hairline}" stroke-width="1"/>`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}">
+  <title>${label}</title>
+  <desc>Section divider for ${label}</desc>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs>${tr.defsMarkup()}</defs>
+  ${body}
+</svg>`;
+}
+
+function renderDashboardCta(th, themeName) {
+  const W = 900;
+  const H = 88;
+  const tr = createTextRenderer(`dashcta-${themeName}`);
+  const id = `dashcta-${themeName}`;
+  const pillLabel = 'Open dashboard';
+  const pw = Math.ceil(measureText('inter600', pillLabel, 13)) + 44;
+  const px = W - 26 - pw;
+
+  const defsExtra = `
+    <style>
+      @keyframes ${id}Dot { 0%,100% { transform: scale(1); opacity: 0.7; } 50% { transform: scale(1.6); opacity: 0.15; } }
+      @keyframes ${id}Arrow { 0%,75%,100% { transform: translate(0,0); } 85% { transform: translate(2px,-2px); } }
+      @keyframes ${id}Sweep { 0% { transform: translateX(-200px); opacity: 0; } 20% { opacity: 0.55; } 80% { opacity: 0.55; } 100% { transform: translateX(920px); opacity: 0; } }
+      #${id}-dot { transform-box: fill-box; transform-origin: center; animation: ${id}Dot 3s ease-in-out infinite; }
+      #${id}-arrow { animation: ${id}Arrow 4s ease-in-out infinite; }
+      #${id}-sweep { animation: ${id}Sweep 8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { #${id}-dot, #${id}-arrow, #${id}-sweep { animation: none; } }
+    </style>
+    <clipPath id="${id}-clip"><rect x="4" y="4" width="${W - 8}" height="${H - 8}" rx="16"/></clipPath>`;
+
+  const body = `
+  <g clip-path="url(#${id}-clip)">
+    <rect id="${id}-sweep" x="0" y="4" width="140" height="1.5" fill="${th.accent}" opacity="0.5"/>
+  </g>
+  <circle id="${id}-dot" cx="30" cy="44" r="6" fill="${th.green}"/>
+  <circle cx="30" cy="44" r="3.5" fill="${th.green}"/>
+  ${tr.render('inter600', 'Explore the live interactive dashboard', 50, 41, 17, { fill: th.textPrim })}
+  ${tr.render('inter500', 'Filterable range, sortable repository table, commit feed & hover tooltips', 50, 61, 12, { fill: th.textSec })}
+  <g transform="translate(${px}, 26)">
+    <rect width="${pw}" height="36" rx="18" fill="${th.accentSoft}" stroke="${th.accent}" stroke-opacity="0.45"/>
+    ${tr.render('inter600', pillLabel, 16, 22.5, 13, { fill: th.accent })}
+    <path id="${id}-arrow" d="M${pw - 24} 22 L${pw - 16} 14 M${pw - 22} 14 H${pw - 16} V20" fill="none" stroke="${th.accent}" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>`;
+
+  return svgShell({
+    id,
+    W,
+    H,
+    radius: 16,
+    th,
+    title: 'Explore the live GitHub telemetry dashboard',
+    desc: 'Link to interactive telemetry dashboard on GitHub Pages',
+    defsExtra,
+    body,
+    tr,
+  });
+}
+
+function buildAltTexts(data) {
+  const login = data.profile?.login || 'Akash-2615';
+  const a12 = data.activity?.last12m || {};
+  const at = data.allTime || {};
+  const langs = data.languages?.byBytes || [];
+  const topLang = langs[0] ? `${langs[0].name} (${langs[0].pct}%)` : 'N/A';
+  const collab = data.collaboration || {};
+  const starsTotal = data.stars?.total || 0;
+
+  return {
+    hero: `GitHub telemetry for ${login}, synced ${data.meta?.syncedAtIST || 'recently'}`,
+    'kpi-contributions': `12-month contributions: ${a12.total ?? 0}`,
+    'kpi-commits': `12-month commits: ${a12.commits ?? 0}`,
+    'kpi-prs': `12-month pull requests: ${a12.prs ?? 0}`,
+    'kpi-repos': `Owned public non-fork repositories: ${data.profile?.publicRepos ?? 0}`,
+    'kpi-stars': `Stars earned across owned public repositories: ${starsTotal}`,
+    'kpi-followers': `GitHub followers: ${data.profile?.followers ?? 0}`,
+    heatmap: `53-week contribution heatmap: ${a12.total ?? 0} contributions, current streak ${at.currentStreak?.count ?? 0} days, longest streak ${at.longestStreak?.count ?? 0} days`,
+    streak: `Contribution streak: current ${at.currentStreak?.count ?? 0} days, longest ${at.longestStreak?.count ?? 0} days, all-time ${at.total ?? 0} contributions`,
+    'activity-mix': `12-month activity mix: ${a12.commits ?? 0} commits, ${a12.prs ?? 0} PRs, ${a12.issues ?? 0} issues, ${a12.reviews ?? 0} reviews`,
+    sources: `Top commit sources over 12 months across ${data.sources?.length ?? 0} repositories`,
+    'code-churn': `90-day code churn: +${data.codeChurn?.additions ?? 0} additions, -${data.codeChurn?.deletions ?? 0} deletions`,
+    weekday: `Average contributions by weekday; peak day ${data.weekday?.peak ?? 'N/A'}`,
+    hourly: `Commit hour-of-day distribution in IST over last 90 days`,
+    monthly: `12-month contribution trend; peak month ${data.monthly?.peakMonth ?? 'N/A'}`,
+    languages: `Language breakdown excluding Jupyter Notebook; top language ${topLang}`,
+    'language-years': `Repositories created per year by primary language`,
+    topics: `Top repository topics across owned public repositories`,
+    'repo-pulse': `90-day commit activity across pinned repositories`,
+    'project-timeline': `Project lifespan timeline for recently pushed repositories`,
+    stars: `Cumulative stars earned over time: ${starsTotal} total`,
+    'ci-status': `Latest default-branch CI check states for pinned repositories`,
+    'commit-log': `Latest public commits across repositories`,
+    collaboration: `Pull requests, issues, and code reviews over 12 months (${collab.prsMerged ?? 0} PRs merged)`,
+    'dashboard-cta': `Open the live interactive GitHub telemetry dashboard`,
+  };
+}
+
+export async function renderAll({ inputPath, outDir } = {}) {
+  const srcPath = inputPath
+    ? path.resolve(ROOT, inputPath)
+    : path.join(ROOT, 'data/github-stats.json');
+  const destDir = outDir
+    ? path.resolve(ROOT, outDir)
+    : path.join(ROOT, 'assets/telemetry');
+
+  if (!fs.existsSync(srcPath)) {
+    throw new Error(`Input telemetry JSON not found: ${srcPath}`);
+  }
+  fs.mkdirSync(destDir, { recursive: true });
+
+  const data = JSON.parse(fs.readFileSync(srcPath, 'utf8'));
+  const groups = [
+    ['live', 'LIVE'],
+    ['rhythm', 'RHYTHM'],
+    ['stack', 'STACK'],
+    ['projects', 'PROJECTS'],
+    ['community', 'COMMUNITY'],
+  ];
+
+  const written = [];
+  const writeSvg = (name, themeName, svg) => {
+    const file = `${name}-${themeName}.svg`;
+    fs.writeFileSync(path.join(destDir, file), svg, 'utf8');
+    written.push(file);
+  };
+
+  for (const themeName of ['dark', 'light']) {
+    const th = THEMES[themeName];
+
+    for (const [slug, label] of groups) {
+      writeSvg(`group-${slug}`, themeName, renderGroupLabel(slug, label, th, themeName));
+    }
+
+    writeSvg('hero', themeName, renderHero(data, th, themeName));
+
+    const kpis = renderKpis(data, th, themeName);
+    for (const [k, svg] of Object.entries(kpis)) writeSvg(k, themeName, svg);
+
+    writeSvg('heatmap', themeName, renderHeatmap(data, th, themeName));
+    writeSvg('streak', themeName, renderStreak(data, th, themeName));
+    writeSvg('activity-mix', themeName, renderActivityMix(data, th, themeName));
+    writeSvg('sources', themeName, renderSources(data, th, themeName));
+    writeSvg('code-churn', themeName, renderCodeChurn(data, th, themeName));
+    writeSvg('weekday', themeName, renderWeekday(data, th, themeName));
+    writeSvg('hourly', themeName, renderHourly(data, th, themeName));
+    writeSvg('monthly', themeName, renderMonthly(data, th, themeName));
+    writeSvg('languages', themeName, renderLanguages(data, th, themeName));
+    writeSvg('language-years', themeName, renderLanguageYears(data, th, themeName));
+    writeSvg('topics', themeName, renderTopics(data, th, themeName));
+
+    const pinned = renderPinned(data, th, themeName);
+    for (const [k, svg] of Object.entries(pinned)) writeSvg(k, themeName, svg);
+
+    writeSvg('repo-pulse', themeName, renderRepoPulse(data, th, themeName));
+    writeSvg('project-timeline', themeName, renderProjectTimeline(data, th, themeName));
+    writeSvg('stars', themeName, renderStars(data, th, themeName));
+    writeSvg('ci-status', themeName, renderCIStatus(data, th, themeName));
+    writeSvg('commit-log', themeName, renderCommitLog(data, th, themeName));
+    writeSvg('collaboration', themeName, renderCollaboration(data, th, themeName));
+    writeSvg('dashboard-cta', themeName, renderDashboardCta(th, themeName));
+  }
+
+  const alt = buildAltTexts(data);
+  const pinnedList = data.pinned || [];
+  for (let i = 0; i < 6; i++) {
+    const r = pinnedList[i];
+    alt[`pinned-${i + 1}`] = r
+      ? `${r.name}: ${r.primaryLanguage?.name || 'Code'}, ${r.stars || 0} stars, ${r.forks || 0} forks`
+      : `Pinned repository slot ${i + 1}`;
+  }
+  fs.writeFileSync(path.join(destDir, 'telemetry.alt.json'), JSON.stringify(alt, null, 2), 'utf8');
+
+  return { count: written.length, destDir, files: written };
+}
+
+const isCli = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isCli) {
+  const inputArg = process.argv.find((a) => a.startsWith('--input='));
+  const outArg = process.argv.find((a) => a.startsWith('--out='));
+  const res = await renderAll({
+    inputPath: inputArg ? inputArg.slice('--input='.length) : undefined,
+    outDir: outArg ? outArg.slice('--out='.length) : undefined,
+  });
+  console.log(`[render] Generated ${res.count} SVGs in ${path.relative(ROOT, res.destDir)}`);
+}

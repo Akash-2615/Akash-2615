@@ -1,0 +1,17 @@
+query CalendarYear($login: String!, $from: DateTime!, $to: DateTime!) {
+  rateLimit { cost remaining resetAt }
+  user(login: $login) {
+    contributionsCollection(from: $from, to: $to) {
+      contributionCalendar {
+        totalContributions
+        weeks {
+          contributionDays {
+            date
+            contributionCount
+            weekday
+          }
+        }
+      }
+    }
+  }
+}

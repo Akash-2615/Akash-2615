@@ -1,0 +1,37 @@
+query OwnedRepos($login: String!, $after: String) {
+  rateLimit { cost remaining resetAt }
+  user(login: $login) {
+    repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 50, after: $after, orderBy: { field: PUSHED_AT, direction: DESC }) {
+      pageInfo { hasNextPage endCursor }
+      nodes {
+        name
+        url
+        description
+        createdAt
+        pushedAt
+        isArchived
+        stargazerCount
+        forkCount
+        primaryLanguage { name color }
+        languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
+          edges {
+            size
+            node { name color }
+          }
+        }
+        repositoryTopics(first: 20) {
+          nodes {
+            topic { name }
+          }
+        }
+        defaultBranchRef {
+          target {
+            ... on Commit {
+              statusCheckRollup { state }
+            }
+          }
+        }
+      }
+    }
+  }
+}
