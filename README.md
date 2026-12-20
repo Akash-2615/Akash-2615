@@ -64,6 +64,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/research-top-dark.svg?v=1"><img alt="Research &amp; Publications panel top" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/research-top-light.svg?v=1" width="100%"></picture></p>
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-header-dark.svg?v=1"><img alt="RESEARCH &amp; PUBLICATIONS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-header-light.svg?v=1" width="100%"></picture></p>
 
 <p align="center">
@@ -76,6 +78,8 @@
   <a href="https://akash-aiml-engineer.vercel.app/#research/papers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-featured-dark.svg?v=1"><img alt="Featured Paper: Agentic CTI-Hybrid — ICCSI-2026, Springer IFIP AICT" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-featured-light.svg?v=1" width="68%"></picture></a>
   <a href="https://orcid.org/0009-0006-8048-0498"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-orcid-dark.svg?v=1"><img alt="ORCID 0009-0006-8048-0498" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-orcid-light.svg?v=1" width="30%"></picture></a>
 </p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/research-bot-dark.svg?v=1"><img alt="Research &amp; Publications panel bottom" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/research-bot-light.svg?v=1" width="100%"></picture></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
@@ -99,6 +103,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/achievements-top-dark.svg?v=1"><img alt="Achievements panel top" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/achievements-top-light.svg?v=1" width="100%"></picture></p>
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-header-dark.svg?v=1"><img alt="ACHIEVEMENTS &amp; RECOGNITION" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-header-light.svg?v=1" width="100%"></picture></p>
 
 <p align="center">
@@ -111,9 +117,13 @@
   <a href="https://akash-aiml-engineer.vercel.app/#recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-more-dark.svg?v=1"><img alt="All Recognition on Portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-more-light.svg?v=1" width="100%"></picture></a>
 </p>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/achievements-bot-dark.svg?v=1"><img alt="Achievements panel bottom" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/achievements-bot-light.svg?v=1" width="100%"></picture></p>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-dark.svg?v=6"><img alt="09 / EDUCATION — Education" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-light.svg?v=6" width="100%"></picture></h2>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/education-top-dark.svg?v=1"><img alt="Education panel top" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/education-top-light.svg?v=1" width="100%"></picture></p>
 
 <p align="center">
   <picture>
@@ -122,9 +132,13 @@
   </picture>
 </p>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/education-bot-dark.svg?v=1"><img alt="Education panel bottom" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/education-bot-light.svg?v=1" width="100%"></picture></p>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-telemetry-dark.svg?v=6"><img alt="10 / TELEMETRY — GitHub telemetry" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-telemetry-light.svg?v=6" width="100%"></picture></h2>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/telemetry-top-dark.svg?v=1"><img alt="GitHub Telemetry panel top" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/telemetry-top-light.svg?v=1" width="100%"></picture></p>
 
 <p align="center">
   <picture>
@@ -160,9 +174,13 @@
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/output/github-snake-dark.svg" width="100%" />
 </picture>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/telemetry-bot-dark.svg?v=1"><img alt="GitHub Telemetry panel bottom" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/telemetry-bot-light.svg?v=1" width="100%"></picture></p>
+
 </div>
 
 <h2 align="center">Philosophy</h2>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/philosophy-top-dark.svg?v=1"><img alt="Philosophy panel top" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/philosophy-top-light.svg?v=1" width="100%"></picture></p>
 
 <p align="center">
   <picture>
@@ -187,9 +205,13 @@
   </a>
 </p>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/philosophy-bot-dark.svg?v=1"><img alt="Philosophy panel bottom" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/philosophy-bot-light.svg?v=1" width="100%"></picture></p>
+
 <div align="center">
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-connect-dark.svg?v=6"><img alt="11 / CONNECT — Connect &amp; contact" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-connect-light.svg?v=6" width="100%"></picture></h2>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/contact-top-dark.svg?v=1"><img alt="Connect &amp; Contact panel top" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/contact-top-light.svg?v=1" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-group-career-dark.svg?v=4"><img alt="Career &amp; Code" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-group-career-light.svg?v=4" width="100%"></picture></p>
 
@@ -216,5 +238,7 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-footer-dark.svg?v=4"><img alt="Thanks for visiting · Let's build something intelligent" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-footer-light.svg?v=4" width="100%"></picture>
 </p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/contact-bot-dark.svg?v=1"><img alt="Connect &amp; Contact panel bottom" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/contact-bot-light.svg?v=1" width="100%"></picture></p>
 
 </div>
