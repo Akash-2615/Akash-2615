@@ -177,8 +177,8 @@ function createTextRenderer(fonts, prefix) {
     else if (anchor === 'end') curX = x - totalW;
 
     const scale = size / font.unitsPerEm;
-    const normScale = +(size / 14).toFixed(4);
-    const invScale = 14 / size;
+    const normScale = +(size / 32).toFixed(4);
+    const invScale = 32 / size;
     const glyphs = font.stringToGlyphs(text);
     const uses = [];
     for (let i = 0; i < glyphs.length; i++) {
@@ -187,7 +187,7 @@ function createTextRenderer(fonts, prefix) {
         const key = `${fontKey}:${g.index}`;
         let entry = glyphMap.get(key);
         if (!entry) {
-          const d = g.getPath(0, 0, 14).toPathData(0);
+          const d = g.getPath(0, 0, 32).toPathData(0);
           entry = d ? { id: `${prefix}${(nextId++).toString(36)}`, d } : { id: null, d: '' };
           glyphMap.set(key, entry);
         }
@@ -217,8 +217,27 @@ function createTextRenderer(fonts, prefix) {
   return { render, defsMarkup };
 }
 
-function wrapLines(font, text, size, maxW) {
+function wrapBalanced(font, text, size, maxW) {
+  if (measureText(font, text, size) <= maxW) return [text];
   const words = text.split(/\s+/);
+  let best = null;
+  let bestDiff = Infinity;
+  // Never leave a single-word last line (k <= words.length - 2)
+  for (let k = 1; k <= words.length - 2; k++) {
+    const l1 = words.slice(0, k).join(' ');
+    const l2 = words.slice(k).join(' ');
+    const w1 = measureText(font, l1, size);
+    const w2 = measureText(font, l2, size);
+    if (w1 <= maxW && w2 <= maxW) {
+      const diff = Math.abs(w1 - w2);
+      if (diff < bestDiff) {
+        bestDiff = diff;
+        best = [l1, l2];
+      }
+    }
+  }
+  if (best) return best;
+  // Fallback greedy 2-line wrap
   const lines = [];
   let line = '';
   for (const w of words) {
@@ -231,7 +250,7 @@ function wrapLines(font, text, size, maxW) {
     }
   }
   if (line) lines.push(line);
-  return lines;
+  return lines.slice(0, 2);
 }
 
 function lucideGlyph(name, size, x, y, color, prefix) {
@@ -321,38 +340,38 @@ function buildExperienceSvg(themeName, state) {
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'e' : 'f');
   const parts = [];
 
-  // A. Stats Strip (900 x 84)
-  parts.push(`<rect x="0.5" y="0.5" width="${W - 1}" height="83" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
-  parts.push(`<line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>`);
-  parts.push(`<line x1="250" y1="16" x2="250" y2="68" stroke="${th.hairline}" stroke-width="1"/>`);
-  parts.push(`<line x1="520" y1="16" x2="520" y2="68" stroke="${th.hairline}" stroke-width="1"/>`);
+  // A. Stats Strip (12px outer edge padding)
+  parts.push(`<rect x="12.5" y="12.5" width="${W - 25}" height="83" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
+  parts.push(`<line x1="28" y1="13.5" x2="${W - 28}" y2="13.5" stroke="${th.topHi}" stroke-width="1"/>`);
+  parts.push(`<line x1="260" y1="28" x2="260" y2="80" stroke="${th.hairline}" stroke-width="1"/>`);
+  parts.push(`<line x1="524" y1="28" x2="524" y2="80" stroke="${th.hairline}" stroke-width="1"/>`);
 
   // Cell 1
-  parts.push(tr.render('inter600', String(state.organisations), 32, 46, 32, { fill: th.textPrimary }));
-  parts.push(tr.render('inter500', 'Organisations', 32, 66, 12, { fill: th.textSecondary }));
+  parts.push(tr.render('inter600', String(state.organisations), 42, 58, 32, { fill: th.textPrimary }));
+  parts.push(tr.render('inter500', 'Organisations', 42, 78, 12, { fill: th.textSecondary }));
   // Cell 2
-  parts.push(tr.render('inter600', String(state.monthsInIndustry), 282, 46, 32, { fill: th.textPrimary }));
-  parts.push(tr.render('inter500', 'Months in industry', 282, 66, 12, { fill: th.textSecondary }));
+  parts.push(tr.render('inter600', String(state.monthsInIndustry), 292, 58, 32, { fill: th.textPrimary }));
+  parts.push(tr.render('inter500', 'Months in industry', 292, 78, 12, { fill: th.textSecondary }));
   // Cell 3 (Status)
   if (state.statusCell.type === 'current') {
-    parts.push(`<circle cx="558" cy="42" r="5" fill="${th.green}"><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/></circle>`);
-    parts.push(tr.render('inter600', state.statusCell.text, 574, 47, 16, { fill: th.textPrimary }));
+    parts.push(`<circle cx="562" cy="54" r="5" fill="${th.green}"><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/></circle>`);
+    parts.push(tr.render('inter600', state.statusCell.text, 578, 59, 16, { fill: th.textPrimary }));
   } else if (state.statusCell.type === 'upcoming') {
-    parts.push(lucideGlyph('clock', 18, 550, 32, th.accent, `${id}-clk`));
-    parts.push(tr.render('inter600', state.statusCell.text, 576, 46, 15.5, { fill: th.textPrimary }));
+    parts.push(lucideGlyph('clock', 18, 554, 44, th.accent, `${id}-clk`));
+    parts.push(tr.render('inter600', state.statusCell.text, 580, 58, 15.5, { fill: th.textPrimary }));
   } else {
-    parts.push(tr.render('inter600', state.statusCell.text, 552, 46, 15.5, { fill: th.textPrimary }));
+    parts.push(tr.render('inter600', state.statusCell.text, 556, 58, 15.5, { fill: th.textPrimary }));
   }
-  parts.push(tr.render('inter500', 'Current status', 552, 66, 12, { fill: th.textSecondary }));
+  parts.push(tr.render('inter500', 'Current status', 556, 78, 12, { fill: th.textSecondary }));
 
-  // B. Time-Scale Axis Header (aligned to card right-hand range bar x=650..870, w=220)
-  const barX = 650;
+  // B. Time-Scale Axis Header (aligned to card right-hand range bar x=648..868, w=220)
+  const barX = 648;
   const barW = 220;
   const axStartMs = parseUtc(EXPERIENCE.axisStart);
   const axEndMs = parseUtc(EXPERIENCE.axisEnd);
   const xForMs = (ms) => barX + Math.max(0, Math.min(1, (ms - axStartMs) / (axEndMs - axStartMs))) * barW;
 
-  const axisY = 118;
+  const axisY = 128;
   parts.push(`<line x1="${barX}" y1="${axisY}" x2="${barX + barW}" y2="${axisY}" stroke="${th.hairline}" stroke-width="1"/>`);
   const ticks = [
     { d: '2025-01-01', lbl: '2025' },
@@ -369,13 +388,13 @@ function buildExperienceSvg(themeName, state) {
     }
   }
 
-  // C. Spine & Cards (newest first)
-  const spineX = 28;
-  const cardX = 58;
-  const cardW = 842;
+  // C. Spine & Cards (newest first, >=12px outer padding)
+  const spineX = 38;
+  const cardX = 68;
+  const cardW = 820;
   const cardH = 122;
   const cardGap = 14;
-  let curY = 136;
+  let curY = 146;
 
   const cardTops = [];
   const nodeYs = [];
@@ -415,7 +434,7 @@ function buildExperienceSvg(themeName, state) {
   // Today marker line + pill
   if (todayLineY !== null) {
     parts.push(
-      `<line x1="${cardX}" y1="${todayLineY}" x2="${W}" y2="${todayLineY}" stroke="${th.accent}" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="5 4">` +
+      `<line x1="${cardX}" y1="${todayLineY}" x2="${cardX + cardW}" y2="${todayLineY}" stroke="${th.accent}" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="5 4">` +
         `<animate attributeName="stroke-dashoffset" values="0;-18" dur="6s" repeatCount="indefinite"/>` +
       `</line>`
     );
@@ -423,6 +442,11 @@ function buildExperienceSvg(themeName, state) {
     parts.push(`<rect x="${cardX + 14}" y="${todayLineY - 10}" width="${pillW}" height="20" rx="10" fill="${th.surfTop}" stroke="${th.accent}" stroke-opacity="0.65" stroke-width="1"/>`);
     parts.push(tr.render('mono500', state.todayLabel, cardX + 23, todayLineY + 3.5, 10, { fill: th.accent }));
   }
+
+  // Pre-compute vertical Today marker x & gridline bottom
+  const lastCardBottom = cardTops[cardTops.length - 1] + cardH;
+  const gridOpacity = themeName === 'dark' ? '0.06' : '0.08';
+  const todayBarX = xForMs(state.buildMs).toFixed(1);
 
   // Render Cards & Nodes
   state.items.forEach((item, idx) => {
@@ -446,22 +470,28 @@ function buildExperienceSvg(themeName, state) {
     parts.push(`<rect x="${cardX + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
     parts.push(`<line x1="${cardX + 16}" y1="${cy + 1.5}" x2="${cardX + cardW - 16}" y2="${cy + 1.5}" stroke="${th.topHi}" stroke-width="1"/>`);
 
-    // Left block: Org, Role, Description, Chips (x = cardX + 20 .. 624)
-    const lx = cardX + 20;
+    // Faint vertical gridlines (6% dark / 8% light) & vertical Today marker inside bar column of this card
+    const gridD = ticks.map((t) => `M${xForMs(parseUtc(t.d)).toFixed(1)} ${cy + 1}v${cardH - 2}`).join('');
+    parts.push(`<path d="${gridD}" stroke="${th.textPrimary}" stroke-opacity="${gridOpacity}" stroke-width="1"/>`);
+    parts.push(`<line x1="${todayBarX}" y1="${cy + 1}" x2="${todayBarX}" y2="${cy + cardH - 1}" stroke="${th.accent}" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="5 4"/>`);
+
+    // Left block: Org, Role, Description (balanced 2-line wrap up to 24px before barX), Chips
+    const lx = cardX + 18;
+    const textMaxW = barX - 24 - lx;
     parts.push(tr.render('inter600', item.org, lx, cy + 28, 17, { fill: th.textPrimary }));
     parts.push(tr.render('inter500', item.role, lx, cy + 48, 13.5, { fill: th.textSecondary }));
 
-    const descLines = wrapLines(FONTS.inter500, item.description, 12.5, 530);
+    const descLines = wrapBalanced(FONTS.inter500, item.description, 12.5, textMaxW);
     descLines.slice(0, 2).forEach((line, lIdx) => {
       parts.push(tr.render('inter500', line, lx, cy + 68 + lIdx * 16.5, 12.5, { fill: th.textTertiary }));
     });
 
-    // Chips (static, checked against x < 626)
+    // Chips (static, checked against barX - 24)
     let chipX = lx;
     const chipY = cy + cardH - 28;
     for (const chip of item.chips) {
       const cw = Math.ceil(measureText(FONTS.inter500, chip, 11)) + 18;
-      if (chipX + cw > 626) break;
+      if (chipX + cw > barX - 24) break;
       parts.push(`<rect x="${chipX}" y="${chipY}" width="${cw}" height="21" rx="10.5" fill="none" stroke="${th.pillBdr}" stroke-width="1"/>`);
       parts.push(tr.render('inter500', chip, chipX + 9, chipY + 14, 11, { fill: th.textSecondary }));
       chipX += cw + 6;
@@ -518,7 +548,13 @@ function buildExperienceSvg(themeName, state) {
     }
   });
 
-  const totalH = curY + 18;
+  // Vertical Today marker & faint gridlines in gaps between axisY and lastCardBottom + axis dot
+  const topGridD = ticks.map((t) => `M${xForMs(parseUtc(t.d)).toFixed(1)} ${axisY}V${cardTops[0]}`).join('');
+  parts.push(`<path d="${topGridD}" stroke="${th.textPrimary}" stroke-opacity="${gridOpacity}" stroke-width="1"/>`);
+  parts.push(`<line x1="${todayBarX}" y1="${axisY}" x2="${todayBarX}" y2="${lastCardBottom}" stroke="${th.accent}" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="5 4"/>`);
+  parts.push(`<circle cx="${todayBarX}" cy="${axisY}" r="3" fill="${th.accent}"/>`);
+
+  const totalH = curY + 20;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${totalH}" viewBox="0 0 ${W} ${totalH}" role="img">
   <title>Experience Timeline — Akash S</title>
