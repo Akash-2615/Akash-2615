@@ -1,0 +1,11 @@
+query RepoStars($owner: String!, $name: String!, $after: String) {
+  rateLimit { cost remaining resetAt }
+  repository(owner: $owner, name: $name) {
+    stargazers(first: 100, after: $after, orderBy: { field: STARRED_AT, direction: ASC }) {
+      pageInfo { hasNextPage endCursor }
+      edges {
+        starredAt
+      }
+    }
+  }
+}

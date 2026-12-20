@@ -1,0 +1,81 @@
+query ProfileActivity($login: String!, $from12m: DateTime!, $to12m: DateTime!, $fromPrev: DateTime!, $toPrev: DateTime!) {
+  rateLimit { cost remaining resetAt }
+  user(login: $login) {
+    id
+    login
+    name
+    url
+    createdAt
+    followers { totalCount }
+    following { totalCount }
+    repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+      totalCount
+    }
+    repositoriesContributedTo(includeUserRepositories: false, contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, PULL_REQUEST_REVIEW]) {
+      totalCount
+    }
+    pinnedItems(first: 6, types: REPOSITORY) {
+      nodes {
+        ... on Repository {
+          name
+          url
+          description
+          pushedAt
+          stargazerCount
+          forkCount
+          primaryLanguage { name color }
+          defaultBranchRef {
+            target {
+              ... on Commit {
+                statusCheckRollup { state }
+              }
+            }
+          }
+        }
+      }
+    }
+    last12m: contributionsCollection(from: $from12m, to: $to12m) {
+      totalCommitContributions
+      totalPullRequestContributions
+      totalIssueContributions
+      totalPullRequestReviewContributions
+      restrictedContributionsCount
+      contributionCalendar {
+        totalContributions
+        weeks {
+          contributionDays {
+            date
+            contributionCount
+            weekday
+          }
+        }
+      }
+      commitContributionsByRepository(maxRepositories: 100) {
+        repository {
+          nameWithOwner
+          isPrivate
+          url
+          primaryLanguage { name color }
+        }
+        contributions { totalCount }
+      }
+    }
+    prev12m: contributionsCollection(from: $fromPrev, to: $toPrev) {
+      totalCommitContributions
+      totalPullRequestContributions
+      totalIssueContributions
+      totalPullRequestReviewContributions
+      restrictedContributionsCount
+      contributionCalendar {
+        totalContributions
+        weeks {
+          contributionDays {
+            date
+            contributionCount
+            weekday
+          }
+        }
+      }
+    }
+  }
+}

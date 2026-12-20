@@ -13,6 +13,8 @@
     "@iconify-json/skill-icons": "^1.2.4",
     "@iconify/utils": "^2.1.33",
     "@lobehub/icons": "^6.18.0",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
     "date-fns": "^4.4.0",
     "date-fns-tz": "^3.2.0",
     "lucide-react": "^1.61.0",

@@ -1,0 +1,23 @@
+# Template for batched 90-day commit history queries (aliased per repo in fetch.mjs)
+query HistoryBatch($owner: String!, $name: String!, $userId: ID!, $since: GitTimestamp!) {
+  rateLimit { cost remaining resetAt }
+  repository(owner: $owner, name: $name) {
+    defaultBranchRef {
+      target {
+        ... on Commit {
+          history(since: $since, author: { id: $userId }, first: 100) {
+            totalCount
+            nodes {
+              oid
+              messageHeadline
+              committedDate
+              additions
+              deletions
+              url
+            }
+          }
+        }
+      }
+    }
+  }
+}
