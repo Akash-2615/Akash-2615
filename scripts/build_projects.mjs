@@ -1131,6 +1131,41 @@ ${CYCLE_CSS}
 </svg>\n`;
 }
 
+function buildPortfolioProjectsPill(themeName) {
+  const th = THEMES[themeName];
+  const isDark = themeName === 'dark';
+  const id = `ppp-${themeName}`;
+  const W = 204;
+  const H = 36;
+  const label = 'View in Portfolio';
+  const labelPath = fontBold.getPath(label, 34, 22.5, 13, { kerning: true }).toPathData(2);
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>View in Portfolio</title>
+  <desc>Open all projects in interactive portfolio</desc>
+  <style>
+${CYCLE_CSS}
+  </style>
+  <defs>
+    <linearGradient id="${id}-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.surfTop}"/>
+      <stop offset="100%" stop-color="${th.surfBot}"/>
+    </linearGradient>
+  </defs>
+  <g class="accent-cycle">
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-bg)" stroke="${th.accent}" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="20" cy="18" r="3.2" fill="${th.accent}">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <path d="${labelPath}" fill="${isDark ? '#f1f5f9' : '#1f2328'}"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;2 0;0 0;0 0" keyTimes="0;0.18;0.36;1" dur="3.5s" repeatCount="indefinite"/>
+      <path d="M${W - 26} 18h9m-3.5-3.5L${W - 17} 18l-3.5 3.5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>\n`;
+}
+
 const generated = [];
 for (const theme of ['dark', 'light']) {
   const unifiedName = `featured-projects-${theme}.svg`;
@@ -1142,6 +1177,11 @@ for (const theme of ['dark', 'light']) {
   const pillPath = path.join(OUT_DIR, pillName);
   fs.writeFileSync(pillPath, buildMoreProjectsPill(theme), 'utf8');
   generated.push({ file: pillName, bytes: fs.statSync(pillPath).size });
+
+  const pPillName = `portfolio-projects-pill-${theme}.svg`;
+  const pPillPath = path.join(OUT_DIR, pPillName);
+  fs.writeFileSync(pPillPath, buildPortfolioProjectsPill(theme), 'utf8');
+  generated.push({ file: pPillName, bytes: fs.statSync(pPillPath).size });
 
   const hdrName = `projects-header-${theme}.svg`;
   const hdrPath = path.join(OUT_DIR, hdrName);

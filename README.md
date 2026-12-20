@@ -67,8 +67,11 @@
 
 <br/>
 
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-dark.svg?v=1"><img alt="More Featured Projects (10)" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-light.svg?v=1" width="276"></picture></summary>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-dark.svg?v=1"><img alt="More Featured Projects (10)" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-light.svg?v=1" width="276"></picture>
+  &nbsp;&nbsp;
+  <a href="https://akash-aiml-engineer.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/portfolio-projects-pill-dark.svg?v=1"><img alt="View in Portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/portfolio-projects-pill-light.svg?v=1" width="204"></picture></a>
+</p>
 
 <br/>
 
@@ -93,8 +96,6 @@
 <p align="center">
   <a href="https://github.com/Akash-2615/Neural-Jackal-Optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-gjo-dark.svg?v=2"><img alt="18 · Neural-Jackal-Optimizer (GJO) — Python, NumPy, ML Pipelines" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-gjo-light.svg?v=2" width="32%"></picture></a>
 </p>
-
-</details>
 
 <br/>
 
