@@ -54,55 +54,6 @@ function renderGroupLabel(slug, label, th, themeName) {
 </svg>`;
 }
 
-function renderDashboardCta(th, themeName) {
-  const W = 900;
-  const H = 88;
-  const tr = createTextRenderer(`dashcta-${themeName}`);
-  const id = `dashcta-${themeName}`;
-  const pillLabel = 'Open dashboard';
-  const pw = Math.ceil(measureText('inter600', pillLabel, 13)) + 44;
-  const px = W - 26 - pw;
-
-  const defsExtra = `
-    <style>
-      @keyframes ${id}Dot { 0%,100% { transform: scale(1); opacity: 0.7; } 50% { transform: scale(1.6); opacity: 0.15; } }
-      @keyframes ${id}Arrow { 0%,75%,100% { transform: translate(0,0); } 85% { transform: translate(2px,-2px); } }
-      @keyframes ${id}Sweep { 0% { transform: translateX(-200px); opacity: 0; } 20% { opacity: 0.55; } 80% { opacity: 0.55; } 100% { transform: translateX(920px); opacity: 0; } }
-      #${id}-dot { transform-box: fill-box; transform-origin: center; animation: ${id}Dot 3s ease-in-out infinite; }
-      #${id}-arrow { animation: ${id}Arrow 4s ease-in-out infinite; }
-      #${id}-sweep { animation: ${id}Sweep 8s ease-in-out infinite; }
-      @media (prefers-reduced-motion: reduce) { #${id}-dot, #${id}-arrow, #${id}-sweep { animation: none; } }
-    </style>
-    <clipPath id="${id}-clip"><rect x="4" y="4" width="${W - 8}" height="${H - 8}" rx="16"/></clipPath>`;
-
-  const body = `
-  <g clip-path="url(#${id}-clip)">
-    <rect id="${id}-sweep" x="0" y="4" width="140" height="1.5" fill="${th.accent}" opacity="0.5"/>
-  </g>
-  <circle id="${id}-dot" cx="30" cy="44" r="6" fill="${th.green}"/>
-  <circle cx="30" cy="44" r="3.5" fill="${th.green}"/>
-  ${tr.render('inter600', 'Explore the live interactive dashboard', 50, 41, 17, { fill: th.textPrim })}
-  ${tr.render('inter500', 'Filterable range, sortable repository table, commit feed & hover tooltips', 50, 61, 12, { fill: th.textSec })}
-  <g transform="translate(${px}, 26)">
-    <rect width="${pw}" height="36" rx="18" fill="${th.accentSoft}" stroke="${th.accent}" stroke-opacity="0.45"/>
-    ${tr.render('inter600', pillLabel, 16, 22.5, 13, { fill: th.accent })}
-    <path id="${id}-arrow" d="M${pw - 24} 22 L${pw - 16} 14 M${pw - 22} 14 H${pw - 16} V20" fill="none" stroke="${th.accent}" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>`;
-
-  return svgShell({
-    id,
-    W,
-    H,
-    radius: 16,
-    th,
-    title: 'Explore the live GitHub telemetry dashboard',
-    desc: 'Link to interactive telemetry dashboard on GitHub Pages',
-    defsExtra,
-    body,
-    tr,
-  });
-}
-
 function buildAltTexts(data) {
   const login = data.profile?.login || 'Akash-2615';
   const a12 = data.activity?.last12m || {};
@@ -137,7 +88,6 @@ function buildAltTexts(data) {
     'ci-status': `Latest default-branch CI check states for pinned repositories`,
     'commit-log': `Latest public commits across repositories`,
     collaboration: `Pull requests, issues, and code reviews over 12 months (${collab.prsMerged ?? 0} PRs merged)`,
-    'dashboard-cta': `Open the live interactive GitHub telemetry dashboard`,
   };
 }
 
@@ -203,7 +153,6 @@ export async function renderAll({ inputPath, outDir } = {}) {
     writeSvg('ci-status', themeName, renderCIStatus(data, th, themeName));
     writeSvg('commit-log', themeName, renderCommitLog(data, th, themeName));
     writeSvg('collaboration', themeName, renderCollaboration(data, th, themeName));
-    writeSvg('dashboard-cta', themeName, renderDashboardCta(th, themeName));
   }
 
   const alt = buildAltTexts(data);

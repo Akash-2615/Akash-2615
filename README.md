@@ -212,10 +212,6 @@
   <a href="https://github.com/pulls?q=author%3AAkash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/collaboration-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/collaboration-light.svg" alt="Pull requests, issues, and code reviews" width="100%"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://akash-2615.github.io/Akash-2615/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/dashboard-cta-dark.svg"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/dashboard-cta-light.svg" alt="Open the live interactive telemetry dashboard" width="100%"></picture></a>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/output/github-snake.svg" />
@@ -224,7 +220,7 @@
 
 <details><summary>How these numbers are computed</summary>
 
-- **Single source of truth:** All telemetry widgets and the live dashboard read one `data/github-stats.json` file fetched exclusively from `api.github.com`.
+- **Single source of truth:** All telemetry widgets read one `data/github-stats.json` file fetched exclusively from `api.github.com`.
 - **Timezone & windows:** Dates and hour-of-day histograms use `Asia/Kolkata` (`IST`, UTC+05:30). `last12m` is the rolling 365-day window ending today (IST); `prev12m` is the 365 days immediately before it.
 - **Streak rule:** Consecutive days with at least one contribution ending today (IST), or ending yesterday if today is still zero.
 - **Language exclusion:** Code-size share excludes `Jupyter Notebook` so generated notebook JSON does not skew source-code percentages; repository counts by primary language include all owned public non-fork repos.

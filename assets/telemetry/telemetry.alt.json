@@ -23,7 +23,6 @@
   "ci-status": "Latest default-branch CI check states for pinned repositories",
   "commit-log": "Latest public commits across repositories",
   "collaboration": "Pull requests, issues, and code reviews over 12 months (0 PRs merged)",
-  "dashboard-cta": "Open the live interactive GitHub telemetry dashboard",
   "pinned-1": "Architect-AI: TypeScript, 4 stars, 1 forks",
   "pinned-2": "VYRON: Python, 3 stars, 1 forks",
   "pinned-3": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM: Python, 2 stars, 0 forks",
