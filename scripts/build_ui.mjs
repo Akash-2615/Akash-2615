@@ -650,14 +650,27 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
       <animateTransform attributeName="gradientTransform" type="translate" values="${titleStartX - 220} 0;${titleEndX + 40} 0" dur="4s" repeatCount="indefinite"/>
     </linearGradient>`;
     const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: totalH - 1, th, r: 16, cornerGlow: true, sweep: true });
-    const bgWaves = `  <g clip-path="url(#${id}-outer-clip)">
-    <path d="M-120 ${totalH - 26} Q 120 ${totalH - 54} 360 ${totalH - 26} T 840 ${totalH - 26} T 1320 ${totalH - 26}" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.16">
-      <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>
-    </path>
-    <path d="M-120 ${totalH - 14} Q 140 ${totalH - 40} 400 ${totalH - 14} T 920 ${totalH - 14} T 1440 ${totalH - 14}" fill="none" stroke="${th.accent}" stroke-width="1" stroke-opacity="0.11">
-      <animateTransform attributeName="transform" type="translate" values="-480 0;0 0" dur="14s" repeatCount="indefinite"/>
-    </path>
-  </g>`;
+    const matrixCells = [];
+    const cellSize = 6;
+    const stepX = 12;
+    const stepY = 12;
+    const cols = Math.floor((W - 24) / stepX);
+    const rowsM = Math.floor((totalH - 12) / stepY);
+    for (let r = 0; r < rowsM; r++) {
+      for (let c = 0; c < cols; c++) {
+        const h = (c * 17 + r * 31 + c * r * 7) % 11;
+        if (h < 4) continue;
+        const mx = 14 + c * stepX;
+        const my = 7 + r * stepY;
+        const dur = (3.8 + (h % 4) * 0.9).toFixed(1);
+        const begin = (((c * 0.13 + r * 0.37) % 4.5)).toFixed(2);
+        const hiOp = isDark ? (0.14 + (h % 3) * 0.05).toFixed(2) : (0.10 + (h % 3) * 0.04).toFixed(2);
+        matrixCells.push(
+          `    <rect x="${mx}" y="${my}" width="${cellSize}" height="${cellSize}" rx="1.5" fill="${th.accent}" opacity="0.03"><animate attributeName="opacity" values="0.03;${hiOp};0.03" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/></rect>`
+        );
+      }
+    }
+    const bgWaves = `  <g clip-path="url(#${id}-outer-clip)">\n${matrixCells.join('\n')}\n  </g>`;
     const headTitle = textToPath(FONTS.inter600, label, titleSize, 450, 36, {
       anchor: 'middle',
       fill: `url(#${id}-shim)`,
