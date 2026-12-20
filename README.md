@@ -151,6 +151,13 @@
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-telemetry-dark.svg?v=6"><img alt="10 / TELEMETRY — GitHub telemetry" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-telemetry-light.svg?v=6" width="100%"></picture></h2>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-dark.svg?v=1">
+    <img alt="GitHub Stats (483 Commits, 39 Repositories, 13 Stars, 1 Follower) &amp; Languages Waffle Grid" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/github-stats-waffle-light.svg?v=1" width="100%">
+  </picture>
+</p>
+
 <!-- Self-hosting tip: Public github-readme-stats.vercel.app can hit rate limits. If any stats card fails to load, fork anuraghazra/github-readme-stats, deploy to Vercel with a personal access token (PAT_1), and replace github-readme-stats.vercel.app with your Vercel URL. -->
 
 <table>
