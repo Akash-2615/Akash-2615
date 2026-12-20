@@ -187,25 +187,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="mailto:akash2612005@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/akash-s-778194275/">LinkedIn</a>
-</p>
-
-<details>
-<summary>Text version</summary>
-
-- **01 · Invention:** “The best way to predict the future is to invent it.” — Alan Kay
-- **02 · First Principles:** “What I cannot create, I do not understand.” — Richard Feynman
-- **03 · Multi-Agent Cognition:** A single model answers. A system of agents **thinks**. I build AI that debates, critiques, revises — and explains every decision. *(Systems Architecture Principle)*
-- **04 · Trust &amp; Clarity:** Accuracy without interpretability is a liability. I build systems that are both. *(Applied AI Standard)*
-- **Open to collaborate on:**
-  - *Agentic &amp; Reasoning:* Agentic AI Systems, Multi-Agent Orchestration, RAG Systems
-  - *Learning Methods:* Generative Vision, Graph Neural Networks, Neural ODE &amp; LNNs, Bio-Inspired Optimizers
-  - *Industrial &amp; Connected Systems:* Industrial AI Systems, Sensor Fusion &amp; Anomaly Detection, Physics-ML Hybrid Systems, Predictive Maintenance, 6G SAGIN Digital Twins, O-RAN DRL Slicing
-  - *Trust &amp; Domains:* Model Interpretability, Healthcare AI, Financial Intelligence
-
-</details>
-
 <div align="center">
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-connect-dark.svg?v=6"><img alt="11 / CONNECT — Connect &amp; contact" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-connect-light.svg?v=6" width="100%"></picture></h2>
@@ -235,14 +216,5 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-footer-dark.svg?v=4"><img alt="Thanks for visiting · Let's build something intelligent" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-footer-light.svg?v=4" width="100%"></picture>
 </p>
-
-<details>
-<summary>All links (text)</summary>
-
-- **Career &amp; Code:** [Portfolio](https://akash-aiml-engineer.vercel.app) · [Résumé](https://akash-2615.github.io/Akash-Resume/) · [GitHub](https://github.com/Akash-2615) · [LinkedIn](https://www.linkedin.com/in/akash-s-778194275/) · [Credly](https://www.credly.com/users/akash-s.a1f9fca3)
-- **Writing &amp; Publications:** [Medium](https://medium.com/@akash2612005) · [Substack](https://substack.com/@akash369129) · [ORCID](https://orcid.org/0009-0006-8048-0498)
-- **Social &amp; Direct:** [X](https://x.com/akash2612005) · [Instagram](https://www.instagram.com/__akash._.___/) · [Email](mailto:akash2612005@gmail.com) · [WhatsApp](https://wa.me/918610340958)
-
-</details>
 
 </div>
