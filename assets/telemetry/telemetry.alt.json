@@ -23,6 +23,8 @@
   "ci-status": "Latest default-branch CI check states for pinned repositories",
   "commit-log": "Latest public commits across repositories",
   "collaboration": "Pull requests, issues, and code reviews over 12 months (0 PRs merged)",
+  "skyline-3d": "3D skyline of 222 contributions over the last 12 months, peak 4 on 2026-01-25, current streak 4 days",
+  "snake": "Snake animation eating the last 12 months of contributions",
   "pinned-1": "Architect-AI: TypeScript, 4 stars, 1 forks",
   "pinned-2": "VYRON: Python, 3 stars, 1 forks",
   "pinned-3": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM: Python, 2 stars, 0 forks",

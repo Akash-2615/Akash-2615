@@ -17,7 +17,8 @@
     "collaboration",
     "topics",
     "languages",
-    "ci"
+    "ci",
+    "skyline"
   ],
   "properties": {
     "meta": {
@@ -469,6 +470,26 @@
             "failing": { "type": "integer", "minimum": 0 },
             "pending": { "type": "integer", "minimum": 0 },
             "none": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "skyline": {
+      "type": "object",
+      "required": ["peakDay", "peakCount", "activeDays", "avgPerActiveDay", "heightMapping"],
+      "properties": {
+        "peakDay": { "type": ["string", "null"] },
+        "peakCount": { "type": "integer", "minimum": 0 },
+        "activeDays": { "type": "integer", "minimum": 0 },
+        "avgPerActiveDay": { "type": "number", "minimum": 0 },
+        "heightMapping": {
+          "type": "object",
+          "required": ["hMin", "k", "hMax", "formula"],
+          "properties": {
+            "hMin": { "type": "number" },
+            "k": { "type": "number" },
+            "hMax": { "type": "number" },
+            "formula": { "type": "string" }
           }
         }
       }

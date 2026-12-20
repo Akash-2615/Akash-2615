@@ -161,3 +161,56 @@ test('Schema validates sample.json and all fixtures', () => {
     }
   }
 });
+
+test('Skyline painter algorithm draws nearer pillars after farther pillars', async () => {
+  const { sortSkylineCells } = await import('../scripts/telemetry/render/widgets/21-skyline-3d.mjs');
+  const cells = [
+    { col: 10, row: 5, count: 3 },
+    { col: 2, row: 1, count: 2 },
+    { col: 10, row: 4, count: 1 },
+    { col: 52, row: 6, count: 5 },
+  ];
+  const sorted = sortSkylineCells(cells);
+  for (let i = 0; i < sorted.length; i++) {
+    for (let j = i + 1; j < sorted.length; j++) {
+      const depthI = sorted[i].col + sorted[i].row;
+      const depthJ = sorted[j].col + sorted[j].row;
+      assert.ok(depthI <= depthJ, `Farther cell (${depthI}) should precede nearer (${depthJ})`);
+    }
+  }
+});
+
+test('Skyline-3D uses only global design tokens and shaded variants', async () => {
+  const { THEMES } = await import('../scripts/telemetry/render/tokens.mjs');
+  const { renderSkyline3D, darkenHex } = await import('../scripts/telemetry/render/widgets/21-skyline-3d.mjs');
+  const sample = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/sample.json'), 'utf8'));
+
+  for (const themeName of ['dark', 'light']) {
+    const th = THEMES[themeName];
+    const allowed = new Set(
+      [th.surfTop, th.surfBot, th.textPrimary, th.textSecondary, th.textTertiary, th.accent, ...th.accentSteps]
+        .flatMap((c) => [c.toLowerCase(), darkenHex(c, 0.18).toLowerCase(), darkenHex(c, 0.34).toLowerCase()])
+    );
+    const svg = renderSkyline3D(sample, th, themeName);
+    const hexes = svg.match(/#[0-9a-fA-F]{6}\b/g) || [];
+    for (const hx of hexes) {
+      assert.ok(allowed.has(hx.toLowerCase()), `Unexpected hex ${hx} in skyline-3d-${themeName}.svg`);
+    }
+  }
+});
+
+test('inlineSnk prefixes classes, ids, keyframes, and :root cleanly', async () => {
+  const { inlineSnk, renderSnakeCard } = await import('../scripts/telemetry/render/snake-card.mjs');
+  const { THEMES } = await import('../scripts/telemetry/render/tokens.mjs');
+  const raw = fs.readFileSync(path.join(ROOT, 'tests/fixtures/snk-sample.svg'), 'utf8');
+  const sample = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/sample.json'), 'utf8'));
+
+  const inlined = inlineSnk(raw, 'snkd_');
+  assert.ok(!inlined.inner.includes(':root'), ':root should be scoped');
+  assert.ok(inlined.inner.includes('#snkd_wrap'), 'should scope to #snkd_wrap');
+  assert.ok(inlined.inner.includes('.snkd_s0') && inlined.inner.includes('snkd_s0a'), 'classes & keyframes should be prefixed');
+
+  const card = renderSnakeCard(raw, sample, THEMES.dark, 'dark');
+  assert.ok(card.includes('<title>Contribution Snake — 222 contributions</title>'));
+  assert.ok(card.includes('Eating the last 12 months of contributions') || card.includes('222 total'));
+});

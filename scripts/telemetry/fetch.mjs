@@ -30,6 +30,7 @@ import {
   aggregateStars,
   aggregateCollaboration,
   aggregateCI,
+  computeSkylineMetrics,
 } from './lib/stats.mjs';
 import { validateTelemetryData } from './lib/schema.mjs';
 import { computeContentHash, decidePublish, loadJsonSafe } from './lib/cache.mjs';
@@ -329,6 +330,7 @@ async function runLive() {
     topics: aggregateTopics(repos),
     languages: aggregateLanguages(repos),
     ci: aggregateCI(pinnedSource),
+    skyline: computeSkylineMetrics(last12Days),
   };
 
   statsJson.meta.contentHash = computeContentHash(statsJson);

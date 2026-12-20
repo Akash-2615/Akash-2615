@@ -29,11 +29,13 @@ jobs:
       - name: Restore cache and previous stats from telemetry branch
         shell: bash
         run: |
-          mkdir -p prev
+          mkdir -p prev/data prev/assets/telemetry
           if git ls-remote --exit-code --heads origin telemetry >/dev/null 2>&1; then
             git fetch --depth=1 origin telemetry
             git show origin/telemetry:data/cache.json > prev/cache.json 2>/dev/null || true
             git show origin/telemetry:data/github-stats.json > prev/github-stats.json 2>/dev/null || true
+            git show origin/telemetry:assets/telemetry/snake-dark.svg > prev/assets/telemetry/snake-dark.svg 2>/dev/null || rm -f prev/assets/telemetry/snake-dark.svg
+            git show origin/telemetry:assets/telemetry/snake-light.svg > prev/assets/telemetry/snake-light.svg 2>/dev/null || rm -f prev/assets/telemetry/snake-light.svg
           fi
 
       - name: Setup Node.js
@@ -53,10 +55,25 @@ jobs:
           set -o pipefail
           node scripts/telemetry/fetch.mjs --prev=prev/github-stats.json --cache=prev/cache.json 2>&1 | tee telemetry.log
 
-      - name: Render telemetry SVGs
+      - name: Render telemetry SVGs (widgets 1-21)
         run: |
           set -o pipefail
           node scripts/telemetry/render.mjs 2>&1 | tee -a telemetry.log
+
+      - name: Generate contribution snake (widget 22)
+        continue-on-error: true
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GH_STATS_TOKEN }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#e6edf3&color_dots=#161b22,#173854,#1f5e8c,#3589c9,#58b6ff
+            dist/snake-light.svg?palette=github-light&color_snake=#1f2328&color_dots=#ebedf0,#cce5ff,#80bdff,#2b82e3,#0969da
+
+      - name: Compose framed snake SVGs
+        run: node scripts/telemetry/render/snake-card.mjs --stats=data/github-stats.json --dark=dist/snake-dark.svg --light=dist/snake-light.svg --prev=prev/assets/telemetry --out=assets/telemetry 2>&1 | tee -a telemetry.log
 
       - name: Run unit tests
         run: node --test tests/telemetry.test.mjs 2>&1 | tee -a telemetry.log

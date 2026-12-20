@@ -29,3 +29,10 @@ All telemetry data is sourced exclusively from `api.github.com` (GraphQL) into a
   - *By code size:* Sum of byte sizes across owned public non-fork repos **excluding `Jupyter Notebook`** (`EXCLUDE_LANGUAGES`), top 6 + `Other`.
   - *By repositories:* Count of owned public non-fork repos by `primaryLanguage` (notebooks included).
 - **Privacy:** Private repository names, descriptions, and commit messages are never fetched or emitted.
+
+## Skyline (`skyline-3d`) & Snake (`snake`)
+- **`skyline.peakDay` / `skyline.peakCount`**: Calendar day in `last12m` with the maximum `contributionCount`.
+- **`skyline.activeDays`**: Count of days in `last12m` with `contributionCount > 0`.
+- **`skyline.avgPerActiveDay`**: `activity.last12m.total / skyline.activeDays` rounded to 2 decimal places (`0` if `activeDays === 0`).
+- **`skyline.heightMapping`**: Non-linear pillar height `min(hMax, hMin + k * sqrt(count))` with `hMin = 6`, `k = 13.5`, `hMax = 78` so high-activity outlier days do not dwarf normal active days.
+- **`snake`**: Generated each sync from the last 12 months of GitHub contributions using `Platane/snk` (`svg-only`) styled with the design-system accent ramp and framed inside `assets/telemetry/snake-{dark,light}.svg`.

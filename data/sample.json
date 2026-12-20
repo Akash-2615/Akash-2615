@@ -3534,5 +3534,17 @@
       "pending": 1,
       "none": 2
     }
+  },
+  "skyline": {
+    "peakDay": "2026-01-25",
+    "peakCount": 4,
+    "activeDays": 86,
+    "avgPerActiveDay": 2.58,
+    "heightMapping": {
+      "hMin": 6,
+      "k": 13.5,
+      "hMax": 78,
+      "formula": "min(hMax, hMin + k * sqrt(count))"
+    }
   }
 }

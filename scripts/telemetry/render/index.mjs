@@ -24,6 +24,7 @@ import { renderStars } from './widgets/17-stars.mjs';
 import { renderCIStatus } from './widgets/18-ci-status.mjs';
 import { renderCommitLog } from './widgets/19-commit-log.mjs';
 import { renderCollaboration } from './widgets/20-collaboration.mjs';
+import { renderSkyline3D } from './widgets/21-skyline-3d.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../../..');
@@ -42,7 +43,7 @@ function renderGroupLabel(slug, label, th, themeName) {
 
   const body = `
   <line x1="${x1L}" y1="22" x2="${x2L.toFixed(1)}" y2="22" stroke="${th.hairline}" stroke-width="1"/>
-  ${tr.render('mono500', label, cx, 26, 11, { anchor: 'middle', letterSpacing: 0.22, fill: th.textTert })}
+  ${tr.render('mono500', label, cx, 26, 11, { anchor: 'middle', letterSpacing: 0.22, fill: th.textTertiary })}
   <line x1="${x1R.toFixed(1)}" y1="22" x2="${x2R}" y2="22" stroke="${th.hairline}" stroke-width="1"/>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}">
@@ -88,6 +89,8 @@ function buildAltTexts(data) {
     'ci-status': `Latest default-branch CI check states for pinned repositories`,
     'commit-log': `Latest public commits across repositories`,
     collaboration: `Pull requests, issues, and code reviews over 12 months (${collab.prsMerged ?? 0} PRs merged)`,
+    'skyline-3d': `3D skyline of ${a12.total ?? 0} contributions over the last 12 months, peak ${data.skyline?.peakCount ?? 0} on ${data.skyline?.peakDay || 'N/A'}, current streak ${at.currentStreak?.count ?? 0} days`,
+    snake: `Snake animation eating the last 12 months of contributions`,
   };
 }
 
@@ -107,6 +110,7 @@ export async function renderAll({ inputPath, outDir } = {}) {
   const data = JSON.parse(fs.readFileSync(srcPath, 'utf8'));
   const groups = [
     ['live', 'LIVE'],
+    ['visuals', 'VISUALS'],
     ['rhythm', 'RHYTHM'],
     ['stack', 'STACK'],
     ['projects', 'PROJECTS'],
@@ -153,6 +157,7 @@ export async function renderAll({ inputPath, outDir } = {}) {
     writeSvg('ci-status', themeName, renderCIStatus(data, th, themeName));
     writeSvg('commit-log', themeName, renderCommitLog(data, th, themeName));
     writeSvg('collaboration', themeName, renderCollaboration(data, th, themeName));
+    writeSvg('skyline-3d', themeName, renderSkyline3D(data, th, themeName));
   }
 
   const alt = buildAltTexts(data);

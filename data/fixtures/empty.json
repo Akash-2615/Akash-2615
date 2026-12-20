@@ -2753,5 +2753,17 @@
       "pending": 0,
       "none": 0
     }
+  },
+  "skyline": {
+    "peakDay": null,
+    "peakCount": 0,
+    "activeDays": 0,
+    "avgPerActiveDay": 0,
+    "heightMapping": {
+      "hMin": 6,
+      "k": 13.5,
+      "hMax": 78,
+      "formula": "min(hMax, hMin + k * sqrt(count))"
+    }
   }
 }

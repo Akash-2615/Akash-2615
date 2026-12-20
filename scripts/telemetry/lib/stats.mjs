@@ -396,6 +396,37 @@ export function aggregateCollaboration(prs, issues, reviewsGiven12m, contributed
   };
 }
 
+export function computeSkylineMetrics(last12Days) {
+  let peakDay = null;
+  let peakCount = 0;
+  let activeDays = 0;
+  let total = 0;
+
+  for (const d of last12Days || []) {
+    const c = d.contributionCount || 0;
+    total += c;
+    if (c > 0) activeDays++;
+    if (c > peakCount) {
+      peakCount = c;
+      peakDay = d.date;
+    }
+  }
+
+  const avgPerActiveDay = activeDays > 0 ? +(total / activeDays).toFixed(2) : 0;
+  return {
+    peakDay,
+    peakCount,
+    activeDays,
+    avgPerActiveDay,
+    heightMapping: {
+      hMin: 6,
+      k: 13.5,
+      hMax: 78,
+      formula: 'min(hMax, hMin + k * sqrt(count))',
+    },
+  };
+}
+
 export function aggregateCI(pinnedRepos) {
   const counts = { passing: 0, failing: 0, pending: 0, none: 0 };
   const items = pinnedRepos.map((r) => {
