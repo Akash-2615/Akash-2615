@@ -113,34 +113,17 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-research-dark.svg?v=6"><img alt="06 / RESEARCH &amp; PUBLICATIONS — Research &amp; publications" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-research-light.svg?v=6" width="100%"></picture></h2>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-header-dark.svg?v=1"><img alt="RESEARCH &amp; PUBLICATIONS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-header-light.svg?v=1" width="100%"></picture></p>
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://akash-aiml-engineer.vercel.app/#research/papers">
-        <img src="https://img.shields.io/badge/Research%20Papers-4-7c3aed?style=flat-square" alt="4 Research Papers" />
-      </a><br/>
-      <sub>Peer-reviewed &amp; pre-print manuscripts</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://akash-aiml-engineer.vercel.app/#research/case-studies">
-        <img src="https://img.shields.io/badge/Case%20Studies-21-4fc3f7?style=flat-square" alt="21 Case Studies" />
-      </a><br/>
-      <sub>Applied ML &amp; systems deep dives</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://akash-aiml-engineer.vercel.app/#research/reviews">
-        <img src="https://img.shields.io/badge/Literature%20Reviews-2-10b981?style=flat-square" alt="2 Literature Reviews" />
-      </a><br/>
-      <sub>Structured domain surveys</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://akash-aiml-engineer.vercel.app/#research/papers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-papers-dark.svg?v=1"><img alt="4 Research Papers — Peer-reviewed &amp; pre-print manuscripts" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-papers-light.svg?v=1" width="32%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#research/case-studies"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-cases-dark.svg?v=1"><img alt="21 Case Studies — Applied ML &amp; systems deep dives" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-cases-light.svg?v=1" width="32%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#research/reviews"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-reviews-dark.svg?v=1"><img alt="2 Literature Reviews — Structured domain surveys" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-reviews-light.svg?v=1" width="32%"></picture></a>
+</p>
 
-<p>
-  <strong>Featured Paper:</strong> <em>Agentic CTI-Hybrid</em> — six-agent LLM cyber threat intelligence + cyber-physical correlation, ICCSI-2026 (S-VYASA Bengaluru), Springer IFIP AICT.<br/><br/>
-  <a href="https://orcid.org/0009-0006-8048-0498"><img src="https://img.shields.io/badge/ORCID-0009--0006--8048--0498-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID 0009-0006-8048-0498" /></a>
+<p align="center">
+  <a href="https://akash-aiml-engineer.vercel.app/#research/papers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-featured-dark.svg?v=1"><img alt="Featured Paper: Agentic CTI-Hybrid — ICCSI-2026, Springer IFIP AICT" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-featured-light.svg?v=1" width="68%"></picture></a>
+  <a href="https://orcid.org/0009-0006-8048-0498"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-orcid-dark.svg?v=1"><img alt="ORCID 0009-0006-8048-0498" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-orcid-light.svg?v=1" width="30%"></picture></a>
 </p>
 
 <br/>
