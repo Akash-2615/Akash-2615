@@ -143,16 +143,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-dark.svg?v=6"><img alt="09 / EDUCATION — Education" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-light.svg?v=6" width="100%"></picture></h2>
-
-<table>
-  <tr>
-    <td align="center">
-      <strong>Integrated M.Sc. Artificial Intelligence &amp; Machine Learning</strong><br/>
-      Coimbatore Institute of Technology (CIT), Coimbatore · Oct 2022 – Jun 2027
-    </td>
-  </tr>
-</table>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-dark.svg?v=1"><img alt="EDUCATION — Integrated M.Sc. Artificial Intelligence &amp; Machine Learning, Coimbatore Institute of Technology (CIT), Oct 2022 – Jun 2027" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-light.svg?v=1" width="100%"></picture></p>
 
 <br/>
 
