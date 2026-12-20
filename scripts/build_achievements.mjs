@@ -286,6 +286,55 @@ ${hudBrackets(W, H, th.accent, 9, 5)}
 </svg>\n`;
 }
 
+function buildCertFrame(item, idx, themeName) {
+  const th = THEMES[themeName];
+  const id = `cf-${item.slug}-${themeName}`;
+  const W = 290;
+  const H = 216;
+  const color = item.tone === 'gold' ? th.gold : item.tone === 'emerald' ? th.emerald : th.accent;
+  const imgBuf = fs.readFileSync(`/tmp/certs/${item.slug}_sm.jpg`);
+  const b64 = imgBuf.toString('base64');
+  const beginDelay = (idx * 0.7).toFixed(1);
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>${esc(item.title)} Certificate</title>
+  <desc>Framed certificate for ${esc(item.title)} — ${esc(item.rank)}</desc>
+  <style>
+${CYCLE_CSS}
+  </style>
+  <defs>
+    <linearGradient id="${id}-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.bgTop}"/>
+      <stop offset="100%" stop-color="${th.bgBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="${color}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${color}" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="${color}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="${id}-imgclip"><rect x="15" y="29" width="260" height="172" rx="8"/></clipPath>
+  </defs>
+  <g class="accent-cycle">
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#${id}-bg)" stroke="${color}" stroke-opacity="0.42" stroke-width="1"/>
+${hudBrackets(W, H, color, 11, 6)}
+    <circle cx="21" cy="16" r="2.6" fill="${color}">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="${beginDelay}s" repeatCount="indefinite"/>
+    </circle>
+    <text x="30" y="19.5" font-family="${SANS}" font-size="9.5" font-weight="700" fill="${color}">VERIFIED CERTIFICATE</text>
+    <text x="${W - 16}" y="19.5" text-anchor="end" font-family="${SANS}" font-size="9.5" font-weight="700" fill="${th.sub}">${esc(item.date)}</text>
+  </g>
+  <g clip-path="url(#${id}-imgclip)">
+    <image href="data:image/jpeg;base64,${b64}" x="15" y="29" width="260" height="172" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="15" y="-20" width="260" height="22" fill="url(#${id}-scan)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 230" dur="4.8s" begin="${beginDelay}s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g class="accent-cycle">
+    <rect x="15" y="29" width="260" height="172" rx="8" fill="none" stroke="${color}" stroke-opacity="0.55" stroke-width="1.2"/>
+  </g>
+</svg>\n`;
+}
+
 const ITEMS = [
   {
     slug: 'hackrush',
@@ -327,6 +376,7 @@ for (const theme of ['dark', 'light']) {
   const files = [
     [`achievements-header-${theme}.svg`, buildHeader(theme)],
     ...ITEMS.map((it, idx) => [`achievement-${it.slug}-${theme}.svg`, buildAchievementCard(it, idx, theme)]),
+    ...ITEMS.map((it, idx) => [`cert-${it.slug}-${theme}.svg`, buildCertFrame(it, idx, theme)]),
     [`achievements-more-${theme}.svg`, buildMoreRecognition(theme)],
   ];
   for (const [name, content] of files) {

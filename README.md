@@ -136,9 +136,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/posts/akash-s-778194275_hackrush2025-fintech-ethicalai-ugcPost-7305482181714358273-UKOi/"><img src="https://akash-aiml-engineer.vercel.app/images/achievements/hackrush-2025-winner.jpg" alt="HackRush 2025 1st Place Certificate" width="31%" /></a>
-  <a href="https://www.linkedin.com/posts/akash-s-778194275_caterpillartechchallenge2026-sentinex-decoderzz-ugcPost-7507758121822625792-Wso0/"><img src="https://akash-aiml-engineer.vercel.app/images/achievements/caterpillar-tech-challenge-2026.jpg" alt="Caterpillar Tech Challenge 2026 Top 10 Certificate" width="31%" /></a>
-  <a href="https://www.linkedin.com/posts/akash-s-778194275_iccsi2026-springer-ifip-ugcPost-7536849928590094336-EoIo/"><img src="https://akash-aiml-engineer.vercel.app/academic-works/01-research-papers/Agentic-CTI-Hybrid/iccsi-2026-certificate.jpg" alt="ICCSI 2026 Certificate of Appreciation" width="31%" /></a>
+  <a href="https://www.linkedin.com/posts/akash-s-778194275_hackrush2025-fintech-ethicalai-ugcPost-7305482181714358273-UKOi/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/cert-hackrush-dark.svg?v=1"><img alt="HackRush 2025 1st Place Certificate" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/cert-hackrush-light.svg?v=1" width="32%"></picture></a>
+  <a href="https://www.linkedin.com/posts/akash-s-778194275_caterpillartechchallenge2026-sentinex-decoderzz-ugcPost-7507758121822625792-Wso0/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/cert-caterpillar-dark.svg?v=1"><img alt="Caterpillar Tech Challenge 2026 Top 10 Certificate" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/cert-caterpillar-light.svg?v=1" width="32%"></picture></a>
+  <a href="https://www.linkedin.com/posts/akash-s-778194275_iccsi2026-springer-ifip-ugcPost-7536849928590094336-EoIo/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/cert-iccsi-dark.svg?v=1"><img alt="ICCSI 2026 Certificate of Appreciation" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/cert-iccsi-light.svg?v=1" width="32%"></picture></a>
 </p>
 
 <p align="center">
