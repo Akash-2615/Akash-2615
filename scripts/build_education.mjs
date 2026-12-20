@@ -212,8 +212,8 @@ function createTextRenderer(fonts, prefix) {
     else if (anchor === 'end') startX = x - totalW;
 
     const scale = size / font.unitsPerEm;
-    const normScale = +(size / 80).toFixed(4);
-    const invScale = 80 / size;
+    const normScale = +(size / 100).toFixed(4);
+    const invScale = 100 / size;
     const glyphs = font.stringToGlyphs(text);
     let curX = startX;
     const uses = [];
@@ -223,7 +223,7 @@ function createTextRenderer(fonts, prefix) {
         const key = `${fontKey}:${g.index}`;
         let entry = glyphMap.get(key);
         if (!entry) {
-          const d = g.getPath(0, 0, 80).toPathData(0);
+          const d = g.getPath(0, 0, 100).toPathData(1);
           entry = d ? { id: `g${(nextId++).toString(36)}`, d } : { id: null, d: '' };
           glyphMap.set(key, entry);
         }

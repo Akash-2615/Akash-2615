@@ -185,8 +185,8 @@ function createTextRenderer(fonts, prefix) {
     if (anchor === 'middle') curX = x - totalW / 2;
     else if (anchor === 'end') curX = x - totalW;
 
-    const normScale = +(size / 80).toFixed(4);
-    const invScale = 80 / size;
+    const normScale = +(size / 100).toFixed(4);
+    const invScale = 100 / size;
     const out = [];
 
     for (const seg of segments) {
@@ -200,7 +200,7 @@ function createTextRenderer(fonts, prefix) {
           const key = `${seg.fontKey}:${g.index}`;
           let entry = glyphMap.get(key);
           if (!entry) {
-            const d = g.getPath(0, 0, 80).toPathData(0);
+            const d = g.getPath(0, 0, 100).toPathData(1);
             entry = d ? { id: `${prefix}${(nextId++).toString(36)}`, d } : { id: null, d: '' };
             glyphMap.set(key, entry);
           }
