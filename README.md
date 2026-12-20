@@ -43,7 +43,7 @@
 
 <p align="center">
   <a href="https://akash-aiml-engineer.vercel.app/#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-internships-dark.svg?v=1"><img alt="4 Industry Internships" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-internships-light.svg?v=1" width="24%"></picture></a>
-  <a href="https://www.credly.com/users/akash-s.a1f9fca3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-dark.svg?v=1"><img alt="20+ Certifications" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-light.svg?v=1" width="24%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#certifications"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-dark.svg?v=1"><img alt="20+ Certifications" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-certs-light.svg?v=1" width="24%"></picture></a>
   <a href="https://akash-aiml-engineer.vercel.app/#recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-dark.svg?v=1"><img alt="3 Achievements" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-sub-achievements-light.svg?v=1" width="24%"></picture></a>
 </p>
 
