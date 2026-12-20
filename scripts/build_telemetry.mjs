@@ -233,6 +233,118 @@ ${rowsMarkup}
 </svg>\n`;
 }
 
+// 53 weeks x 7 days contribution heatmap (2025-12-14 -> 2026-12-19)
+// Levels: 0 = none, 1..4 = intensity, 9 = longest streak highlight (2026-07-21..24)
+const STREAK_CELLS = (() => {
+  const cols = 53;
+  const rows = 7;
+  const grid = Array.from({ length: cols }, () => Array(rows).fill(0));
+  const active = [
+    // Early sparse activity (cols 16..30)
+    [16, 6, 1], [17, 0, 3], [18, 0, 3], [18, 3, 4], [18, 4, 4], [19, 2, 1], [19, 3, 2],
+    [25, 6, 1], [26, 0, 1], [26, 6, 1], [28, 2, 2], [29, 4, 1],
+    [30, 0, 1], [30, 5, 1], [31, 0, 2],
+    // Longest streak: 2026-07-21 (Tue, row 2) .. 2026-07-24 (Fri, row 5) in col 31
+    [31, 2, 9], [31, 3, 9], [31, 4, 9], [31, 5, 9],
+    // Mid-year builds (cols 33..45)
+    [33, 6, 1], [34, 1, 1], [34, 2, 1], [34, 3, 1], [34, 4, 1], [34, 5, 1], [34, 6, 1],
+    [35, 1, 1], [35, 2, 1], [35, 3, 1], [35, 6, 1], [38, 0, 1],
+    [40, 3, 1], [40, 4, 1], [43, 5, 1], [44, 4, 1],
+    // Recent surge & current 3-day streak (cols 45..52)
+    [45, 0, 2], [45, 1, 3], [46, 0, 4], [46, 4, 1], [46, 6, 2],
+    [47, 0, 3], [47, 4, 1], [48, 0, 2], [49, 0, 2], [49, 3, 1], [49, 4, 1], [49, 5, 1], [49, 6, 1],
+    [50, 0, 2], [50, 1, 2], [50, 2, 2], [50, 3, 4], [50, 4, 1], [50, 5, 1], [50, 6, 1],
+    [51, 0, 2], [51, 1, 2],
+    // Current streak: 2026-12-17..2026-12-19 (Thu..Sat, rows 4..6 in col 52)
+    [52, 2, 2], [52, 4, 2], [52, 5, 2], [52, 6, 2],
+  ];
+  for (const [c, r, lvl] of active) {
+    if (c < cols && r < rows) grid[c][r] = lvl;
+  }
+  return grid;
+})();
+
+const STREAK_STATS = [
+  { label: 'TOTAL CONTRIBUTIONS', value: '354', range: '2025-12-14 — 2026-12-19' },
+  { label: 'CURRENT STREAK', value: '3 days', range: '2026-12-17 — 2026-12-19' },
+  { label: 'LONGEST STREAK', value: '4 days', range: '2026-07-21 — 2026-07-24' },
+];
+
+function buildContributionStreakCard(themeName) {
+  const th = THEMES[themeName];
+  const id = `cs-${themeName}`;
+  const W = 900;
+  const H = 206;
+  const MONO = "ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,monospace";
+  const headPath = fontBold.getPath('CONTRIBUTION STREAK', 36, 28.5, 12, { kerning: true }).toPathData(2);
+
+  const levels = themeName === 'dark'
+    ? { 0: th.unlit, 1: '#450a0a', 2: '#7f1d1d', 3: '#dc2626', 4: '#f87171', 9: '#ffffff' }
+    : { 0: th.unlit, 1: '#fee2e2', 2: '#fca5a5', 3: '#ef4444', 4: '#b91c1c', 9: '#1f2328' };
+
+  const gridX = 18;
+  const gridY = 64;
+  const cell = 9.5;
+  const gap = 2.5;
+  const step = cell + gap;
+
+  const cells = [];
+  for (let c = 0; c < 53; c++) {
+    for (let r = 0; r < 7; r++) {
+      const lvl = STREAK_CELLS[c][r];
+      const cx = (gridX + c * step).toFixed(1);
+      const cy = (gridY + r * step).toFixed(1);
+      const fill = levels[lvl];
+      if (lvl === 0) {
+        cells.push(`  <rect x="${cx}" y="${cy}" width="${cell}" height="${cell}" rx="2" fill="${fill}"/>`);
+      } else if (lvl === 9) {
+        const begin = (r * 0.15).toFixed(2);
+        cells.push(
+          `  <rect x="${cx}" y="${cy}" width="${cell}" height="${cell}" rx="2" fill="${fill}"><animate attributeName="opacity" values="0.82;1;0.82" dur="2.6s" begin="${begin}s" repeatCount="indefinite"/></rect>`
+        );
+      } else {
+        const begin = (((c + r) * 0.11) % 3.4).toFixed(2);
+        cells.push(
+          `  <rect x="${cx}" y="${cy}" width="${cell}" height="${cell}" rx="2" fill="${fill}" opacity="0.92"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.8s" begin="${begin}s" repeatCount="indefinite"/></rect>`
+        );
+      }
+    }
+  }
+
+  const statX = 684;
+  const statsMarkup = STREAK_STATS.map((st, idx) => {
+    const sy = 56 + idx * 52;
+    return `  <text x="${statX}" y="${sy}" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="0.4" fill="${th.muted}">${st.label}</text>
+  <text x="${statX}" y="${sy + 20}" font-family="${MONO}" font-size="17" font-weight="700" fill="${th.title}">${st.value}</text>
+  <text x="${statX}" y="${sy + 34}" font-family="${MONO}" font-size="10" font-weight="500" fill="${th.muted}">${st.range}</text>`;
+  }).join('\n');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>Contribution Streak — Akash-2615</title>
+  <desc>354 total contributions (2025-12-14 to 2026-12-19), 3 days current streak, 4 days longest streak</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.surfTop}"/>
+      <stop offset="100%" stop-color="${th.surfBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.bdrTop}"/>
+      <stop offset="100%" stop-color="${th.bdrBot}"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+  <line x1="14" y1="1.5" x2="${W - 14}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
+  <rect x="18" y="19" width="9" height="9" rx="2" fill="${th.accent}"/>
+  <path d="${headPath}" fill="${th.title}"/>
+${cells.join('\n')}
+  <line x1="668" y1="42" x2="668" y2="${H - 22}" stroke="${th.unlit}" stroke-width="1"/>
+${statsMarkup}
+</svg>\n`;
+}
+
 for (const theme of ['dark', 'light']) {
   const p = path.join(OUT_DIR, `github-stats-waffle-${theme}.svg`);
   fs.writeFileSync(p, buildTelemetryCard(theme), 'utf8');
@@ -241,4 +353,8 @@ for (const theme of ['dark', 'light']) {
   const gp = path.join(OUT_DIR, `git-log-${theme}.svg`);
   fs.writeFileSync(gp, buildGitLogCard(theme), 'utf8');
   console.log(`git-log-${theme}.svg: ${fs.statSync(gp).size} bytes`);
+
+  const sp = path.join(OUT_DIR, `contribution-streak-${theme}.svg`);
+  fs.writeFileSync(sp, buildContributionStreakCard(theme), 'utf8');
+  console.log(`contribution-streak-${theme}.svg: ${fs.statSync(sp).size} bytes`);
 }

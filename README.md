@@ -165,6 +165,13 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-dark.svg?v=1">
+    <img alt="Contribution Streak — 354 Total Contributions, 3 days Current Streak, 4 days Longest Streak" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/telemetry/contribution-streak-light.svg?v=1" width="100%">
+  </picture>
+</p>
+
 <!-- Self-hosting tip: Public github-readme-stats.vercel.app can hit rate limits. If any stats card fails to load, fork anuraghazra/github-readme-stats, deploy to Vercel with a personal access token (PAT_1), and replace github-readme-stats.vercel.app with your Vercel URL. -->
 
 <table>
