@@ -160,8 +160,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-dark.svg?v=3">
-    <img alt="Education: Integrated M.Sc. Artificial Intelligence and Machine Learning at Coimbatore Institute of Technology, Oct 2022 to Jun 2027, 89 percent complete, final year. Timeline of internships, recognitions and research." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-light.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-dark.svg?v=4">
+    <img alt="Education: Integrated M.Sc. Artificial Intelligence and Machine Learning at Coimbatore Institute of Technology, Oct 2022 to Jun 2027, 89 percent complete, final year." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-light.svg?v=4" width="100%">
   </picture>
 </p>
 

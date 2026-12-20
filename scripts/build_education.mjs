@@ -356,7 +356,7 @@ function buildEducationSvg(themeName, state) {
   const th = ACTIVE_PALETTE[themeName];
   const id = `edu-${themeName}`;
   const W = 900;
-  const H = 442;
+  const H = 224;
 
   const tr = createTextRenderer(FONTS, id);
   const textToPath = (fontKey, text, x, y, size, opts) => tr.render(fontKey, text, x, y, size, opts);
@@ -415,192 +415,6 @@ function buildEducationSvg(themeName, state) {
     chipX += cw + 8;
   }
 
-  // Divider into bottom timeline band
-  parts.push(`<line x1="28" y1="214" x2="${W - 28}" y2="214" stroke="${th.hairline}" stroke-width="1"/>`);
-  parts.push(textToPath('inter600', 'Academic & industry timeline', 28, 234, 13, { fill: th.textPrimary }));
-
-  // Timeline Geometry
-  const axLeft = 132;
-  const axRight = 862;
-  const axW = axRight - axLeft;
-  const axY = 264;
-  const xForMs = (ms) => axLeft + Math.max(0, Math.min(1, (ms - state.startMs) / (state.endMs - state.startMs))) * axW;
-  const xForDate = (d) => xForMs(parseUtc(d));
-
-  // Alternating Year Bands (Y1..Y5)
-  EDU.academicYears.forEach((ay, idx) => {
-    const x1 = xForDate(ay.start);
-    const x2 = xForDate(ay.end);
-    if (idx % 2 === 1) {
-      parts.push(`<rect x="${x1.toFixed(1)}" y="242" width="${(x2 - x1).toFixed(1)}" height="176" fill="${th.bandAlt}"/>`);
-    }
-    const midX = (x1 + x2) / 2;
-    parts.push(textToPath('mono500', ay.label, midX, 254, 10, { anchor: 'middle', fill: th.textSecondary }));
-    parts.push(textToPath('mono500', ay.span, midX, 412, 9.5, { anchor: 'middle', fill: th.textTertiary }));
-  });
-
-  // 3-month ticks along axis
-  for (let y = 2022; y <= 2027; y++) {
-    for (const m of [1, 4, 7, 10]) {
-      const ds = `${y}-${String(m).padStart(2, '0')}-01`;
-      const ms = parseUtc(ds);
-      if (ms >= state.startMs && ms <= state.endMs) {
-        const tx = xForMs(ms).toFixed(1);
-        parts.push(`<line x1="${tx}" y1="${axY - 3}" x2="${tx}" y2="${axY + 3}" stroke="${th.hairline}" stroke-width="1"/>`);
-      }
-    }
-  }
-
-  // Axis Track (completed up to Today + dashed remainder to Jun 2027 grad cap)
-  const todayX = xForMs(state.buildMs);
-  parts.push(`<line x1="${axLeft}" y1="${axY}" x2="${todayX.toFixed(1)}" y2="${axY}" stroke="url(#${id}-track)" stroke-width="3" stroke-linecap="round"/>`);
-  // Axis scan highlight every 8s
-  if (todayX > axLeft + 24) {
-    parts.push(
-      `<line x1="${axLeft}" y1="${axY}" x2="${todayX.toFixed(1)}" y2="${axY}" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-dasharray="36 900" opacity="0.75">` +
-        `<animate attributeName="stroke-dashoffset" values="36;-${(todayX - axLeft + 40).toFixed(1)}" dur="8s" repeatCount="indefinite"/>` +
-        `<animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.6;1" dur="8s" repeatCount="indefinite"/>` +
-      `</line>`
-    );
-  }
-  if (!state.graduated) {
-    parts.push(`<line x1="${todayX.toFixed(1)}" y1="${axY}" x2="${axRight}" y2="${axY}" stroke="${th.textTertiary}" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4"/>`);
-  }
-  // Graduation cap marker at Jun 2027
-  parts.push(lucideGlyph('graduation-cap', 14, axRight - 7, axY - 19, state.graduated ? th.accent : th.textTertiary, `${id}-endcap`));
-
-  // Today marker + 3s pulse
-  parts.push(`<line x1="${todayX.toFixed(1)}" y1="246" x2="${todayX.toFixed(1)}" y2="398" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="2 3"/>`);
-  parts.push(
-    `<circle cx="${todayX.toFixed(1)}" cy="${axY}" r="4" fill="none" stroke="${th.accent}" stroke-width="1.5">` +
-      `<animate attributeName="r" values="4;11;4" dur="3s" repeatCount="indefinite"/>` +
-      `<animate attributeName="opacity" values="0.85;0;0.85" dur="3s" repeatCount="indefinite"/>` +
-    `</circle>`
-  );
-  parts.push(`<circle cx="${todayX.toFixed(1)}" cy="${axY}" r="3.5" fill="${th.accent}"/>`);
-  const todayText = `Today · ${state.todayFormatted}`;
-  const todayAnchor = todayX > axRight - 95 ? 'end' : 'middle';
-  const todayLblX = todayAnchor === 'end' ? todayX - 6 : todayX;
-  parts.push(textToPath('mono500', todayText, todayLblX, 240, 10, { anchor: todayAnchor, fill: th.accent }));
-
-  // Chronological list for 20s milestone spotlight tour (2.5s each)
-  const tourItems = [
-    ...state.internships.map((it) => ({ id: it.id, sortMs: parseUtc(it.start), color: th.accent })),
-    ...state.recognitions.map((r) => ({ id: r.id, sortMs: parseUtc(r.date), color: th.amber })),
-    ...state.research.map((r) => ({ id: r.id, sortMs: parseUtc(r.date), color: th.violet })),
-  ].sort((a, b) => a.sortMs - b.sortMs);
-  const tourDur = 20;
-  const tourMap = new Map(tourItems.map((it, idx) => [it.id, idx]));
-
-  const spotlightAnim = (itemId) => {
-    const idx = tourMap.get(itemId);
-    const t0 = ((idx * 2.5) / tourDur).toFixed(3);
-    const t1 = ((idx * 2.5 + 0.4) / tourDur).toFixed(3);
-    const t2 = ((idx * 2.5 + 2.1) / tourDur).toFixed(3);
-    const t3 = ((idx * 2.5 + 2.5) / tourDur).toFixed(3);
-    return `<animate attributeName="opacity" values="0;0;0.95;0.95;0;0" keyTimes="0;${t0};${t1};${t2};${t3};1" dur="${tourDur}s" repeatCount="indefinite"/>`;
-  };
-
-  // Lane 1: INTERNSHIPS (auto-packed sublanes)
-  const intLaneY = 282;
-  parts.push(textToPath('mono500', 'INTERNSHIPS', 28, intLaneY + 14, 11, { letterSpacing: 0.04, fill: th.textSecondary }));
-  const sublaneEnds = [];
-  const packedInternships = state.internships.map((it) => {
-    const x1 = xForDate(it.start);
-    const x2 = xForDate(it.end);
-    let lane = 0;
-    while (sublaneEnds[lane] !== undefined && x1 < sublaneEnds[lane] + 4) {
-      lane++;
-    }
-    sublaneEnds[lane] = x2;
-    return { ...it, x1, x2, lane };
-  });
-
-  // Collision-checked outside label boxes for internships
-  const placedLabels = [];
-  for (const it of packedInternships) {
-    const barW = Math.max(16, it.x2 - it.x1);
-    const barY = intLaneY + it.lane * 26;
-    const isUp = it.status === 'upcoming';
-    const fullLabel = isUp ? `${it.label} (upcoming)` : it.label;
-    const lblW = measureText(FONTS.inter500, fullLabel, 11.5);
-    const fitsInside = lblW + 14 <= barW;
-
-    if (isUp) {
-      parts.push(
-        `<rect x="${it.x1.toFixed(1)}" y="${barY}" width="${barW.toFixed(1)}" height="20" rx="6" fill="${th.accentSoft}" stroke="${th.accent}" stroke-width="1.3" stroke-dasharray="5 3">` +
-          `<animate attributeName="stroke-dashoffset" values="0;-16" dur="6s" repeatCount="indefinite"/>` +
-        `</rect>`
-      );
-    } else {
-      parts.push(`<rect x="${it.x1.toFixed(1)}" y="${barY}" width="${barW.toFixed(1)}" height="20" rx="6" fill="${th.accentSoft}" stroke="${th.accent}" stroke-opacity="0.75" stroke-width="1.2"/>`);
-    }
-
-    // Spotlight tour glow ring around bar
-    parts.push(
-      `<rect x="${(it.x1 - 2).toFixed(1)}" y="${barY - 2}" width="${(barW + 4).toFixed(1)}" height="24" rx="7" fill="none" stroke="${th.accent}" stroke-width="1.6" opacity="0">` +
-        spotlightAnim(it.id) +
-      `</rect>`
-    );
-
-    if (it.status === 'in-progress') {
-      parts.push(
-        `<circle cx="${it.x2.toFixed(1)}" cy="${barY + 10}" r="3.5" fill="${th.accent}">` +
-          `<animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>` +
-        `</circle>`
-      );
-    }
-
-    if (fitsInside) {
-      parts.push(textToPath('inter500', fullLabel, it.x1 + barW / 2, barY + 14, 11.5, { anchor: 'middle', fill: th.textPrimary }));
-    } else {
-      // Check collision against both other bars in same sublane and already-placed labels
-      const collidesRight = (rx1, rx2) =>
-        packedInternships.some((other) => other.id !== it.id && other.lane === it.lane && rx1 < other.x2 + 6 && rx2 > other.x1 - 6) ||
-        placedLabels.some((b) => Math.abs(b.y - barY) < 16 && rx1 < b.x2 + 4 && rx2 > b.x1 - 4);
-
-      let lx = it.x2 + 12;
-      let anchor = 'start';
-      if (lx + lblW > axRight || collidesRight(lx - 4, lx + lblW)) {
-        lx = it.x1 - 12;
-        anchor = 'end';
-      }
-      const lineEnd = anchor === 'start' ? lx - 3 : lx + 3;
-      const lineStart = anchor === 'start' ? it.x2 : it.x1;
-      parts.push(`<line x1="${lineStart.toFixed(1)}" y1="${barY + 10}" x2="${lineEnd.toFixed(1)}" y2="${barY + 10}" stroke="${th.textTertiary}" stroke-width="1"/>`);
-      parts.push(textToPath('inter500', fullLabel, lx, barY + 14, 11.5, { anchor, fill: th.textPrimary }));
-      placedLabels.push({ x1: anchor === 'start' ? lx : lx - lblW, x2: anchor === 'start' ? lx + lblW : lx, y: barY });
-    }
-  }
-
-  // Lane 2: RECOGNITION (amber star markers)
-  const recY = 348;
-  parts.push(textToPath('mono500', 'RECOGNITION', 28, recY + 4, 11, { letterSpacing: 0.04, fill: th.textSecondary }));
-  for (const rec of state.recognitions) {
-    const rx = xForDate(rec.date);
-    const isUp = rec.status === 'upcoming';
-    const lbl = isUp ? `${rec.label} (upcoming)` : rec.label;
-    parts.push(`<circle cx="${rx.toFixed(1)}" cy="${recY}" r="11" fill="none" stroke="${th.amber}" stroke-width="1.5" opacity="0">${spotlightAnim(rec.id)}</circle>`);
-    parts.push(`<circle cx="${rx.toFixed(1)}" cy="${recY}" r="8" fill="${th.amberSoft}" stroke="${th.amber}" stroke-opacity="${isUp ? '0.6' : '0.8'}" stroke-width="1"${isUp ? ' stroke-dasharray="3 2"' : ''}/>`);
-    parts.push(lucideGlyph('star', 10, rx - 5, recY - 5, th.amber, `${id}-${rec.id}`));
-    parts.push(textToPath('inter500', lbl, rx + 13, recY + 4, 11.5, { fill: th.textPrimary }));
-  }
-
-  // Lane 3: RESEARCH (violet document markers)
-  const resY = 382;
-  parts.push(textToPath('mono500', 'RESEARCH', 28, resY + 4, 11, { letterSpacing: 0.04, fill: th.textSecondary }));
-  for (const res of state.research) {
-    const rx = xForDate(res.date);
-    const isUp = res.status === 'upcoming';
-    const lbl = isUp ? `${res.label} (upcoming)` : res.label;
-    const lblW = measureText(FONTS.inter500, lbl, 11.5);
-    const placeLeft = rx + 14 + lblW > axRight;
-    parts.push(`<circle cx="${rx.toFixed(1)}" cy="${resY}" r="11" fill="none" stroke="${th.violet}" stroke-width="1.5" opacity="0">${spotlightAnim(res.id)}</circle>`);
-    parts.push(`<circle cx="${rx.toFixed(1)}" cy="${resY}" r="8" fill="${th.violetSoft}" stroke="${th.violet}" stroke-opacity="${isUp ? '0.6' : '0.8'}" stroke-width="1"${isUp ? ' stroke-dasharray="3 2"' : ''}/>`);
-    parts.push(lucideGlyph('file-text', 10, rx - 5, resY - 5, th.violet, `${id}-${res.id}`));
-    parts.push(textToPath('inter500', lbl, placeLeft ? rx - 13 : rx + 13, resY + 4, 11.5, { anchor: placeLeft ? 'end' : 'start', fill: th.textPrimary }));
-  }
-
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>Education — ${EDU.degree.replace(/&/g, '&amp;')}, ${EDU.institution.replace(/&/g, '&amp;')}</title>
   <desc>${EDU.degree.replace(/&/g, '&amp;')} at ${EDU.institution.replace(/&/g, '&amp;')}, Oct 2022 – Jun 2027 (${state.percent}% complete, ${state.yearLabel}).</desc>
@@ -646,5 +460,5 @@ for (const theme of ['dark', 'light']) {
   console.log(`  wrote ${path.relative(ROOT, outPath)} (${fs.statSync(outPath).size} bytes)`);
 }
 
-const altText = `Education: Integrated M.Sc. Artificial Intelligence and Machine Learning at Coimbatore Institute of Technology, Oct 2022 to Jun 2027, ${state.percent} percent complete, ${state.graduated ? 'graduated' : 'final year'}. Timeline of internships, recognitions and research.`;
+const altText = `Education: Integrated M.Sc. Artificial Intelligence and Machine Learning at Coimbatore Institute of Technology, Oct 2022 to Jun 2027, ${state.percent} percent complete, ${state.graduated ? 'graduated' : 'final year'}.`;
 fs.writeFileSync(path.join(OUT_DIR, 'education.alt.txt'), altText + '\n', 'utf8');
