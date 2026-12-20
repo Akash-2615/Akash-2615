@@ -120,8 +120,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-dark.svg?v=3">
-    <img alt="Experience timeline: Caterpillar (Jan 2027 – Present, upcoming), NETIX.AI (Jun 2025 – Dec 2025), Plasmid Innovation (Mar 2025 – May 2025), Novitech R&amp;D (Dec 2024 – Apr 2025). 13 months in industry." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-light.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-dark.svg?v=4">
+    <img alt="Experience timeline: Caterpillar (Jan 2027 – Present, upcoming), NETIX.AI (Jun 2025 – Dec 2025), Plasmid Innovation (Mar 2025 – May 2025), Novitech R&amp;D (Dec 2024 – Apr 2025). 13 months in industry." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-light.svg?v=4" width="100%">
   </picture>
 </p>
 
