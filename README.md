@@ -43,16 +43,7 @@
 
 <div align="center">
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/tech-arsenal-dark.svg?v=12"><img alt="TECH ARSENAL — Tools &amp; Technologies" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/tech-arsenal-light.svg?v=12" width="100%"></picture></h2>
-
-<div align="center">
-  <a href="https://akash-aiml-engineer.vercel.app/#skills">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-more-dark.svg?v=8">
-      <img alt="See the complete stack on my portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/skills-more-light.svg?v=8" width="100%">
-    </picture>
-  </a>
-</div>
+<h2 align="center"><a href="https://akash-aiml-engineer.vercel.app/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/tech-arsenal-dark.svg?v=13"><img alt="TECH ARSENAL — Tools &amp; Technologies" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/skills/tech-arsenal-light.svg?v=13" width="100%"></picture></a></h2>
 
 <p align="center">
   <picture>

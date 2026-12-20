@@ -641,8 +641,7 @@ function buildTechArsenalSvg(themeName) {
     .map((category, cIdx) => {
       const row = Math.floor(cIdx / 2);
       const col = cIdx % 2;
-      const isLastOdd = cIdx === catCount - 1 && catCount % 2 === 1;
-      const cx = isLastOdd ? Math.round((width - cardW) / 2) : 20 + col * (cardW + colGap);
+      const cx = 20 + col * (cardW + colGap);
       const cy = headerH + row * (cardH + rowGap);
       const cardCenterX = Math.round(cx + cardW / 2);
 
@@ -705,6 +704,36 @@ function buildTechArsenalSvg(themeName) {
       return `  <g class="accent-cycle">\n${subCardBox}\n${catHeader}\n  </g>\n${tilesMarkup}`;
     })
     .join('\n');
+
+  // 8th slot (Row 4, Right column): "See the complete stack" sub-panel
+  const moreCx = 20 + (cardW + colGap);
+  const moreCy = headerH + (rowsCount - 1) * (cardH + rowGap);
+  const moreCenterX = Math.round(moreCx + cardW / 2);
+  const morePillTitle = 'Portfolio · Full Stack';
+  const morePillW = Math.ceil(inter600.getAdvanceWidth(morePillTitle, 11.5, { kerning: true })) + 24;
+  const morePillX = Math.round(moreCenterX - morePillW / 2);
+  const morePillPath = inter600.getPath(morePillTitle, Math.round(moreCenterX - (morePillW - 24) / 2), moreCy + 26, 11.5, { kerning: true }).toPathData(2);
+  const moreHeadW = Math.ceil(inter600.getAdvanceWidth('See the complete stack', 16.5, { kerning: true }));
+  const moreHeadPath = inter600.getPath('See the complete stack', Math.round(moreCenterX - moreHeadW / 2), moreCy + 58, 16.5, { kerning: true }).toPathData(2);
+  const moreBtnW = 148;
+  const moreBtnH = 30;
+  const moreBtnX = Math.round(moreCenterX - moreBtnW / 2);
+  const moreBtnY = moreCy + 86;
+
+  const moreBlock = `  <g class="accent-cycle">
+    <rect x="${moreCx + 0.5}" y="${moreCy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="${surfTop}" fill-opacity="0.78" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <line x1="${moreCx + 14}" y1="${moreCy + 1.5}" x2="${moreCx + cardW - 14}" y2="${moreCy + 1.5}" stroke="${hi}" stroke-width="1"/>
+    <rect x="${morePillX}" y="${moreCy + 11}" width="${morePillW}" height="22" rx="11" fill="${accent}" fill-opacity="${isDark ? '0.14' : '0.10'}" stroke="${accent}" stroke-opacity="0.48" stroke-width="1"/>
+    <path d="${morePillPath}" fill="${th.title}"/>
+    <path d="${moreHeadPath}" fill="${th.title}"/>
+    <text x="${moreCenterX}" y="${moreCy + 76}" text-anchor="middle" font-family="${SANS}" font-size="11.5" font-weight="500" fill="${th.label}">All tools, soft skills &amp; certifications on my portfolio</text>
+    <rect x="${moreBtnX}" y="${moreBtnY}" width="${moreBtnW}" height="${moreBtnH}" rx="15" fill="none" stroke="${accent}" stroke-opacity="0.75" stroke-width="1"/>
+    <text x="${moreBtnX + 18}" y="${moreBtnY + 19}" font-family="${SANS}" font-size="12" font-weight="700" fill="${accent}">View all skills</text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
+      <path d="M${moreBtnX + 114} ${moreBtnY + 15}h13m-4.5-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="${accent}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>`;
 
   const desc = `TECH ARSENAL — ${subText}: ${SKILLS.categories.map((c) => `${c.title} (${c.items.map((i) => i.name).join(', ')})`).join('; ')}`;
 
@@ -782,6 +811,7 @@ ${lineDefs.join('\n')}
     <line x1="28" y1="76" x2="872" y2="76" stroke="${th.lineBase}" stroke-width="1" stroke-opacity="0.65"/>
   </g>
 ${catBlocks}
+${moreBlock}
 </svg>\n`;
 }
 
