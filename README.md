@@ -25,8 +25,6 @@
   <a href="https://www.credly.com/users/akash-s.a1f9fca3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-credly-dark.svg?v=1"><img alt="Credly: credly.com/users/akash-s" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/link-credly-light.svg?v=1" width="24%"></picture></a>
 </p>
 
-<br/>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/glance-dark.svg?v=13">
@@ -60,15 +58,9 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-dark.svg?v=3"><img align="top" alt="FEATURED PROJECTS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-light.svg?v=3" width="100%"></picture><a href="https://github.com/Akash-2615/VYRON"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-dark.svg?v=8"><img align="top" alt="01 · VYRON: Intelligent Face Tracker" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-light.svg?v=8" width="50%"></picture></a><a href="https://github.com/Akash-2615/Architect-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-architectai-dark.svg?v=8"><img align="top" alt="02 · ArchitectAI" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-architectai-light.svg?v=8" width="50%"></picture></a><a href="https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sentinex-dark.svg?v=8"><img align="top" alt="03 · SENTINEX AI" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sentinex-light.svg?v=8" width="50%"></picture></a><a href="https://github.com/Akash-2615/Forensic_Financial_Suite"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-finsuite-dark.svg?v=8"><img align="top" alt="04 · Forensic Financial Suite" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-finsuite-light.svg?v=8" width="50%"></picture></a><a href="https://github.com/Akash-2615/O-RAN_ARCHITECTURE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-oran-5g-dark.svg?v=8"><img align="top" alt="05 · 5G O-RAN Federated DRL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-oran-5g-light.svg?v=8" width="50%"></picture></a><a href="https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sagin-6g-dark.svg?v=8"><img align="top" alt="06 · 6G SAGIN AI Command Center" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-sagin-6g-light.svg?v=8" width="50%"></picture></a><a href="https://github.com/Akash-2615/Graph-of-Thoughts"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-got-dark.svg?v=8"><img align="top" alt="07 · Graph of Thoughts" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-got-light.svg?v=8" width="50%"></picture></a><a href="https://github.com/Akash-2615/Liquid_Neural_Networks-Temperature_Forecasting"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-liquid-nn-dark.svg?v=8"><img align="top" alt="08 · Liquid Neural Networks" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-liquid-nn-light.svg?v=8" width="50%"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-footer-dark.svg?v=1"><img align="top" alt="Featured Projects footer" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-footer-light.svg?v=1" width="100%"></picture>
 </p>
 
-<br/>
-
 <p align="center">
-  <a href="https://akash-aiml-engineer.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-dark.svg?v=2"><img alt="More Featured Projects (10)" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-light.svg?v=2" width="252"></picture></a>
-  &nbsp;&nbsp;
-  <a href="https://akash-aiml-engineer.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/portfolio-projects-pill-dark.svg?v=1"><img alt="View in Portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/portfolio-projects-pill-light.svg?v=1" width="204"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-dark.svg?v=3"><img alt="More Projects on Portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-light.svg?v=3" width="280"></picture></a>
 </p>
-
-<br/>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
@@ -84,8 +76,6 @@
   <a href="https://akash-aiml-engineer.vercel.app/#research/papers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-featured-dark.svg?v=1"><img alt="Featured Paper: Agentic CTI-Hybrid — ICCSI-2026, Springer IFIP AICT" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-featured-light.svg?v=1" width="68%"></picture></a>
   <a href="https://orcid.org/0009-0006-8048-0498"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-orcid-dark.svg?v=1"><img alt="ORCID 0009-0006-8048-0498" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-orcid-light.svg?v=1" width="30%"></picture></a>
 </p>
-
-<br/>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
@@ -107,10 +97,6 @@
   </a>
 </p>
 
-<br/><br/>
-
-<br/>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-header-dark.svg?v=1"><img alt="ACHIEVEMENTS &amp; RECOGNITION" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-header-light.svg?v=1" width="100%"></picture></p>
@@ -125,8 +111,6 @@
   <a href="https://akash-aiml-engineer.vercel.app/#recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-more-dark.svg?v=1"><img alt="All Recognition on Portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/achievements/achievements-more-light.svg?v=1" width="100%"></picture></a>
 </p>
 
-<br/>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-dark.svg?v=6"><img alt="09 / EDUCATION — Education" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-light.svg?v=6" width="100%"></picture></h2>
@@ -137,8 +121,6 @@
     <img alt="Education: Integrated M.Sc. Artificial Intelligence and Machine Learning at Coimbatore Institute of Technology, Oct 2022 to Jun 2027, 89 percent complete, final year." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-light.svg?v=4" width="100%">
   </picture>
 </p>
-
-<br/>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
@@ -197,8 +179,6 @@
 
 </div>
 
-<br/>
-
 <h2 align="center">Philosophy</h2>
 
 <p align="center">
@@ -243,10 +223,6 @@
 
 </details>
 
-<br/>
-
----
-
 <div align="center">
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-connect-dark.svg?v=6"><img alt="11 / CONNECT — Connect &amp; contact" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-connect-light.svg?v=6" width="100%"></picture></h2>
@@ -268,8 +244,6 @@
 <p align="center">
   <a href="https://x.com/akash2612005"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-x-dark.svg?v=3"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-x-light.svg?v=3" width="150" alt="X: Follow"></picture></a> <a href="https://www.instagram.com/__akash._.___/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-instagram-dark.svg?v=3"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-instagram-light.svg?v=3" width="150" alt="Instagram: @__akash._.___"></picture></a> <a href="mailto:akash2612005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-email-dark.svg?v=3"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-email-light.svg?v=3" width="150" alt="Email: Send a message"></picture></a> <a href="https://wa.me/918610340958"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-whatsapp-dark.svg?v=3"><img src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/contact/contact-whatsapp-light.svg?v=3" width="150" alt="WhatsApp: Message me"></picture></a>
 </p>
-
-<br/>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Akash-2615&style=flat-square&color=58b6ff&label=PROFILE+VIEWS" alt="Profile Views" />

@@ -1100,14 +1100,14 @@ function buildMoreProjectsPill(themeName) {
   const th = THEMES[themeName];
   const isDark = themeName === 'dark';
   const id = `mpp-${themeName}`;
-  const W = 252;
+  const W = 280;
   const H = 36;
-  const label = 'More Featured Projects · 10';
+  const label = 'More Projects on Portfolio';
   const labelPath = fontBold.getPath(label, 34, 22.5, 13, { kerning: true }).toPathData(2);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
-  <title>More Featured Projects (10)</title>
-  <desc>Expand to view 10 more featured projects</desc>
+  <title>More Projects on Portfolio</title>
+  <desc>View all featured projects on portfolio</desc>
   <style>
 ${CYCLE_CSS}
   </style>
@@ -1123,6 +1123,10 @@ ${CYCLE_CSS}
       <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/>
     </circle>
     <path d="${labelPath}" fill="${isDark ? '#f1f5f9' : '#1f2328'}"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;2 0;0 0;0 0" keyTimes="0;0.18;0.36;1" dur="3.5s" repeatCount="indefinite"/>
+      <path d="M${W - 26} 18h9m-3.5-3.5L${W - 17} 18l-3.5 3.5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
   </g>
 </svg>\n`;
 }
