@@ -64,7 +64,7 @@
 
 <details>
 <summary align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-dark.svg?v=1"><img alt="More Featured Projects (10)" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-light.svg?v=1" width="276"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-dark.svg?v=2"><img alt="More Featured Projects (10)" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/more-projects-pill-light.svg?v=2" width="252"></picture>
   &nbsp;&nbsp;
   <a href="https://akash-aiml-engineer.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/portfolio-projects-pill-dark.svg?v=1"><img alt="View in Portfolio" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/portfolio-projects-pill-light.svg?v=1" width="204"></picture></a>
 </summary>

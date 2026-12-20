@@ -1100,7 +1100,7 @@ function buildMoreProjectsPill(themeName) {
   const th = THEMES[themeName];
   const isDark = themeName === 'dark';
   const id = `mpp-${themeName}`;
-  const W = 276;
+  const W = 252;
   const H = 36;
   const label = 'More Featured Projects · 10';
   const labelPath = fontBold.getPath(label, 34, 22.5, 13, { kerning: true }).toPathData(2);
@@ -1123,10 +1123,6 @@ ${CYCLE_CSS}
       <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/>
     </circle>
     <path d="${labelPath}" fill="${isDark ? '#f1f5f9' : '#1f2328'}"/>
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 2;0 0;0 0" keyTimes="0;0.18;0.36;1" dur="3.5s" repeatCount="indefinite"/>
-      <path d="M${W - 26} 15.5l4.5 4.5 4.5-4.5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
   </g>
 </svg>\n`;
 }
