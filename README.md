@@ -199,6 +199,15 @@
 
 <br/>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-dark.svg?v=1">
+    <img alt="Philosophy &amp; Open to Collaborate On — Akash S" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-light.svg?v=1" width="100%">
+  </picture>
+</p>
+
+<br/>
+
 ---
 
 <div align="center">
