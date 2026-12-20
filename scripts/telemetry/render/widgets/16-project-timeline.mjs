@@ -14,7 +14,7 @@ export function renderProjectTimeline(data, th, themeName) {
   const tr = createTextRenderer(`pt${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('mono500', 'PROJECT TIMELINE · CREATED TO LAST PUSH', 24, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'PROJECT TIMELINE · CREATED TO LAST PUSH', 24, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
 
   if (list.length === 0) {
     parts.push(tr.render('inter500', 'No public repositories to display.', 24, 96, 12.5, { fill: th.textSecondary }));

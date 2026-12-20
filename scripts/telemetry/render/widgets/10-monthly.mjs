@@ -13,7 +13,7 @@ export function renderMonthly(data, th, themeName) {
   const parts = [];
 
   const m = data.monthly;
-  parts.push(tr.render('mono500', 'MONTHLY TREND · 12 MONTHS', 24, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'MONTHLY TREND · 12 MONTHS', 24, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
   parts.push(tr.render('inter600', `Peak: ${m.peakMonth}`, 24, 52, 16, { fill: th.textPrimary }));
   parts.push(tr.render('mono500', `Running total: ${fmtNum(m.runningTotal)}`, W - 24, 50, 11, { anchor: 'end', fill: th.accent }));
 

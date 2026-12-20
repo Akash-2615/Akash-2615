@@ -32,23 +32,22 @@ const ROOT = path.resolve(__dirname, '../../..');
 
 function renderGroupLabel(slug, label, th, themeName) {
   const W = 900;
-  const H = 46;
+  const H = 56;
   const id = `grp-${slug}-${themeName}`;
   const tr = createTextRenderer(`grp-${slug}-${themeName}`);
-  const tw = measureText('mono500', label, 11, { letterSpacing: 0.22 });
+  const fontSize = 18;
+  const tw = measureText('inter600', label, fontSize, { letterSpacing: 0.18 });
   const cx = W / 2;
-  const gap = 16;
+  const gap = 22;
   const x1L = 24;
   const x2L = Math.max(x1L + 20, cx - tw / 2 - gap);
   const x1R = Math.min(W - 24 - 20, cx + tw / 2 + gap);
   const x2R = W - 24;
+  const txStart = cx - tw / 2 - 2;
   const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
   const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
 
-  const body = `
-  <line x1="${x1L}" y1="25" x2="${x2L.toFixed(1)}" y2="25" stroke="${th.hairline}" stroke-width="1"/>
-  ${tr.render('mono500', label, cx, 29, 11, { anchor: 'middle', letterSpacing: 0.22, fill: th.accent })}
-  <line x1="${x1R.toFixed(1)}" y1="25" x2="${x2R}" y2="25" stroke="${th.hairline}" stroke-width="1"/>`;
+  const titleMarkup = tr.render('inter600', label, cx, 35, fontSize, { anchor: 'middle', letterSpacing: 0.18, fill: th.textPrimary });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}">
   <title>${label}</title>
@@ -59,13 +58,24 @@ ${CYCLE_CSS}
   </style>
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 16 A 15 15 0 0 1 16 1 L ${W - 16} 1 A 15 15 0 0 1 ${W - 1} 16 L ${W - 1} ${H} Z"/></clipPath>
+    <clipPath id="${id}-tclip">
+      <rect x="${txStart.toFixed(1)}" y="14" width="${(tw + 6).toFixed(1)}" height="28">
+        <animate attributeName="width" values="0;${(tw + 6).toFixed(1)};${(tw + 6).toFixed(1)};0" keyTimes="0;0.16;0.92;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H} Z" fill="${panelBg}"/>
     ${matrixLayer(W, H, th.accent, { cols: 24, maxOpacity: themeName === 'dark' ? 0.22 : 0.14, clipId: `${id}-clip` })}
     <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
-    ${body}
+    <line x1="${x1L}" y1="29" x2="${x2L.toFixed(1)}" y2="29" stroke="${th.hairline}" stroke-width="1"/>
+    <g clip-path="url(#${id}-tclip)">${titleMarkup}</g>
+    <rect x="${txStart.toFixed(1)}" y="19" width="2" height="18" fill="${th.accent}">
+      <animate attributeName="x" values="${txStart.toFixed(1)};${(txStart + tw + 4).toFixed(1)};${(txStart + tw + 4).toFixed(1)};${txStart.toFixed(1)}" keyTimes="0;0.16;0.92;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="${x1R.toFixed(1)}" y1="29" x2="${x2R}" y2="29" stroke="${th.hairline}" stroke-width="1"/>
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H}" fill="none" stroke="${panelBdr}" stroke-width="1"/>
   </g>
 </svg>`;

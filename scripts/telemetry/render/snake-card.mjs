@@ -113,7 +113,7 @@ export function renderSnakeCard(rawSvg, data, th, themeName) {
   const ty = topY + (availH - scaledH) / 2 - vy * scale;
 
   const body = `
-  ${tr.render('mono500', 'CONTRIBUTION SNAKE', 24, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary })}
+  ${tr.render('inter600', 'CONTRIBUTION SNAKE', 24, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary })}
   ${tr.render('inter500', `Eating ${fmtNum(total12m)} contributions · last 12 months · restarts automatically`, 24, 46, 12, { fill: th.textSecondary })}
   <g id="${prefix}wrap" transform="translate(${tx.toFixed(2)},${ty.toFixed(2)}) scale(${scale.toFixed(5)})">
     ${inner}

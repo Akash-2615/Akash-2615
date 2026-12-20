@@ -12,7 +12,7 @@ export function renderStreak(data, th, themeName) {
   const tr = createTextRenderer(`st${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('mono500', 'STREAK & ALL-TIME', 22, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'STREAK & ALL-TIME', 22, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
 
   const cur = data.allTime.currentStreak.count;
   const longest = Math.max(1, data.allTime.longestStreak.count);

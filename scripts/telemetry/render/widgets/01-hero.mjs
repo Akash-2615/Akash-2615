@@ -12,7 +12,7 @@ export function renderHero(data, th, themeName) {
   const tr = createTextRenderer(`h${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('mono500', 'LIVE TELEMETRY', 24, 30, 10.5, { letterSpacing: 0.16, fill: th.accent }));
+  parts.push(tr.render('inter600', 'LIVE TELEMETRY', 24, 30, 13, { letterSpacing: 0.08, fill: th.accent }));
   parts.push(tr.render('inter600', 'GitHub telemetry', 24, 58, 22, { fill: th.textPrimary }));
   parts.push(tr.render('inter500', 'Refreshes every 30 minutes · public GitHub data', 24, 78, 12, { fill: th.textSecondary }));
 

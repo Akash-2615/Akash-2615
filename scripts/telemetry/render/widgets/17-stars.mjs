@@ -13,7 +13,7 @@ export function renderStars(data, th, themeName) {
   const parts = [];
 
   const s = data.stars;
-  parts.push(tr.render('mono500', 'STARS EARNED', 22, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'STARS EARNED', 22, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
 
   if (s.total === 0 || (s.series || []).length === 0) {
     parts.push(`<rect x="22" y="54" width="${W - 44}" height="156" rx="12" fill="${th.wellBg}" stroke="${th.hairline}" stroke-width="1" stroke-dasharray="4 4"/>`);

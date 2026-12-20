@@ -14,7 +14,7 @@ export function renderLanguages(data, th, themeName) {
   const tr = createTextRenderer(`lg${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('mono500', 'LANGUAGES · STACK BREAKDOWN', 24, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'LANGUAGES · STACK BREAKDOWN', 24, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
   parts.push(`<line x1="450" y1="24" x2="450" y2="${H - 22}" stroke="${th.hairline}" stroke-width="1"/>`);
 
   // Left: By code size (notebooks excluded)

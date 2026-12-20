@@ -12,7 +12,7 @@ export function renderCIStatus(data, th, themeName) {
   const tr = createTextRenderer(`ci${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('mono500', 'CI STATUS · PINNED REPOS', 22, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'CI STATUS · PINNED REPOS', 22, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
 
   const items = data.ci.items || [];
   const allNone = items.length === 0 || items.every((i) => i.state === 'NONE');

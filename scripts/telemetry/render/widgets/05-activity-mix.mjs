@@ -12,7 +12,7 @@ export function renderActivityMix(data, th, themeName) {
   const tr = createTextRenderer(`mx${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('mono500', 'ACTIVITY MIX · 12 MONTHS', 22, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'ACTIVITY MIX · 12 MONTHS', 22, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
 
   const a = data.activity.last12m;
   const items = [

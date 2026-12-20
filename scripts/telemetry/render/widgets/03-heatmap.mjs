@@ -14,7 +14,7 @@ export function renderHeatmap(data, th, themeName) {
   const tr = createTextRenderer(`hm${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('mono500', 'CONTRIBUTION CALENDAR · 12 MONTHS', 24, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'CONTRIBUTION CALENDAR · 12 MONTHS', 24, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
 
   const weeks = data.activity.calendar.weeks || [];
   const startX = 48;

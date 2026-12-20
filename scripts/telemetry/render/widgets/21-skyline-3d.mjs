@@ -57,7 +57,7 @@ export function renderSkyline3D(data, th, themeName) {
   const activeDays = data.skyline?.activeDays ?? 0;
   const avg = Number(data.skyline?.avgPerActiveDay ?? 0).toFixed(2);
 
-  parts.push(tr.render('mono500', 'CONTRIBUTIONS SKYLINE', 24, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'CONTRIBUTIONS SKYLINE', 24, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
   parts.push(
     tr.render(
       'inter500',

@@ -15,7 +15,7 @@ export function renderRepoPulse(data, th, themeName) {
   const parts = [];
   const now = new Date(data.meta.syncedAt);
 
-  parts.push(tr.render('mono500', 'WHERE MY TIME GOES · LAST 90 DAYS', 24, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'WHERE MY TIME GOES · LAST 90 DAYS', 24, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
   parts.push(tr.render('mono500', `${data.history.totalCommits90} commits across active repos`, W - 24, 28, 10.5, { anchor: 'end', fill: th.textSecondary }));
 
   if (rows.length === 0) {

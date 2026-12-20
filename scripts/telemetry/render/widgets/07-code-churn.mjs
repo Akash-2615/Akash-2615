@@ -13,7 +13,7 @@ export function renderCodeChurn(data, th, themeName) {
   const parts = [];
 
   const h = data.history;
-  parts.push(tr.render('mono500', `CODE CHURN · 90 DAYS${h.approx ? ' (APPROX)' : ''}`, 22, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', `CODE CHURN · 90 DAYS${h.approx ? ' (APPROX)' : ''}`, 22, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
 
   const netSign = h.netChurn90 >= 0 ? '+' : '';
   parts.push(tr.render('inter600', `${netSign}${fmtNum(h.netChurn90)} net lines`, 22, 56, 18, { fill: th.textPrimary }));

@@ -12,7 +12,7 @@ export function renderWeekday(data, th, themeName) {
   const tr = createTextRenderer(`wd${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('mono500', 'WEEKDAY RHYTHM · 12 MONTHS', 22, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'WEEKDAY RHYTHM · 12 MONTHS', 22, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
   parts.push(tr.render('inter600', `Most active: ${data.weekday.peakWeekday}`, 22, 54, 16, { fill: th.textPrimary }));
 
   const days = data.weekday.days || [];

@@ -12,7 +12,7 @@ export function renderSources(data, th, themeName) {
   const tr = createTextRenderer(`sr${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('mono500', 'TOP COMMIT SOURCES · 12 MONTHS', 22, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'TOP COMMIT SOURCES · 12 MONTHS', 22, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
 
   const list = (data.sources || []).slice(0, 8);
   if (list.length === 0) {

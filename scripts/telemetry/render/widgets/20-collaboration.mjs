@@ -13,7 +13,7 @@ export function renderCollaboration(data, th, themeName) {
   const parts = [];
 
   const c = data.collaboration;
-  parts.push(tr.render('mono500', 'COLLABORATION & REVIEWS · 12 MONTHS', 24, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'COLLABORATION & REVIEWS · 12 MONTHS', 24, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
 
   // Left: Merge rate ring
   const cx = 86;

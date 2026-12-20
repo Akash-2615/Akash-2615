@@ -12,7 +12,7 @@ export function renderHourly(data, th, themeName) {
   const tr = createTextRenderer(`hr${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('mono500', 'HOURLY RHYTHM · IST (90 DAYS)', 22, 28, 10.5, { letterSpacing: 0.14, fill: th.textTertiary }));
+  parts.push(tr.render('inter600', 'HOURLY RHYTHM · IST (90 DAYS)', 22, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
   parts.push(tr.render('inter600', `Peak: ${data.history.peakHourWindow}`, 22, 54, 16, { fill: th.textPrimary }));
 
   const hours = data.history.hourlyIST || Array(24).fill(0);
