@@ -210,10 +210,10 @@
 </p>
 
 <p align="center">
-  <a href="mailto:akash2612005@gmail.com">
+  <a href="https://akash-aiml-engineer.vercel.app/#about">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-cta-dark.svg?v=4">
-      <img alt="If you are building something at the frontier of applied AI — let us talk. Get in touch via email." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-cta-light.svg?v=4" width="100%">
+      <img alt="If you are building something at the frontier of applied AI — let us talk. Get in touch." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/philosophy/philosophy-cta-light.svg?v=4" width="100%">
     </picture>
   </a>
 </p>
