@@ -97,13 +97,29 @@ function buildEducation(themeName) {
 
   const gradCap = lucideGlyph('graduation-cap', 26, 39, 89, th.accent, `${id}-gc`);
 
-  // Academic blueprint grid lines
+  // Academic blueprint grid + fading matrix cells
   const gridLines = [];
   for (let gx = 24; gx < W; gx += 24) {
     gridLines.push(`<line x1="${gx}" y1="0" x2="${gx}" y2="${H}" stroke="${th.grid}" stroke-width="1"/>`);
   }
   for (let gy = 24; gy < H; gy += 24) {
     gridLines.push(`<line x1="0" y1="${gy}" x2="${W}" y2="${gy}" stroke="${th.grid}" stroke-width="1"/>`);
+  }
+  const matrixCells = [];
+  for (let col = 0; col < Math.floor(W / 24); col++) {
+    for (let row = 0; row < Math.floor(H / 24); row++) {
+      // Deterministic sparse matrix pattern (~32% of cells)
+      if (((col * 7 + row * 13) % 11) < 4) {
+        const mx = col * 24 + 6;
+        const my = row * 24 + 6;
+        const dur = (2.8 + ((col + row) % 5) * 0.65).toFixed(2);
+        const begin = (((col * 0.23) + (row * 0.37)) % 4.0).toFixed(2);
+        const maxOp = ((col + row) % 3 === 0) ? '0.20' : '0.12';
+        matrixCells.push(
+          `<rect x="${mx}" y="${my}" width="12" height="12" rx="2.5" fill="${th.accent}" opacity="0.03"><animate attributeName="opacity" values="0.02;${maxOp};0.02" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/></rect>`
+        );
+      }
+    }
   }
 
   // Right-side animated Neural / Academic Constellation graphic (x: 635..875, y: 74..206)
@@ -191,6 +207,7 @@ ${CYCLE_CSS}
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-bg)" stroke="${th.bdr}" stroke-width="1"/>
     <g clip-path="url(#${id}-outer)">
       ${gridLines.join('\n      ')}
+      ${matrixCells.join('\n      ')}
     </g>
     <path d="M10 22V10H22 M878 10H890V22 M10 226V238H22 M878 238H890V226" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.7"/>
     <g clip-path="url(#${id}-clip)">
