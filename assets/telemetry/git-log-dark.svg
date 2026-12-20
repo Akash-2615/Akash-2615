@@ -2,6 +2,24 @@
   <title>git log --graph --oneline -n 4</title>
   <desc>Recent engineering milestones in git log graph format</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -14,6 +32,7 @@
       <stop offset="100%" stop-color="rgba(255,255,255,0.04)"/>
     </linearGradient>
   </defs>
+  <g class="accent-cycle">
   <rect x="0.5" y="0.5" width="899" height="215" rx="14" fill="url(#glg-dark-surf)" stroke="url(#glg-dark-bdr)" stroke-width="1"/>
   <line x1="14" y1="1.5" x2="886" y2="1.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
   <rect x="18" y="19" width="9" height="9" rx="2" fill="#ef4444"/>
@@ -51,4 +70,5 @@
   <text x="44" y="190" font-family="ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="700" fill="#ef4444">b6d4596</text>
   <text x="112" y="190" font-family="ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="600" fill="#e6edf3">init: started architecting deep learning, GNNs &amp; GenAI systems</text>
   <text x="878" y="190" text-anchor="end" font-family="ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,monospace" font-size="11.5" font-weight="500" fill="#94a3b8">2024</text>
+  </g>
 </svg>

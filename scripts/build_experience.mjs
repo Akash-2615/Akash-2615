@@ -560,6 +560,24 @@ function buildExperienceSvg(themeName, state) {
   <title>Experience Timeline — Akash S</title>
   <desc>4 organisations, ${state.monthsInIndustry} months in industry (${state.statusCell.text})</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -573,7 +591,9 @@ function buildExperienceSvg(themeName, state) {
     </linearGradient>
     ${tr.defsMarkup()}
   </defs>
+  <g class="accent-cycle">
   ${parts.join('')}
+  </g>
 </svg>\n`;
 }
 
@@ -589,6 +609,24 @@ function buildExperiencePill(themeName) {
   <title>View full experience on portfolio</title>
   <desc>Open full experience timeline and certificates on portfolio</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -598,6 +636,7 @@ function buildExperiencePill(themeName) {
     </linearGradient>
     ${tr.defsMarkup()}
   </defs>
+  <g class="accent-cycle">
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-surf)" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1"/>
   <circle cx="20" cy="18" r="3" fill="${th.accent}">
     <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
@@ -606,6 +645,7 @@ function buildExperiencePill(themeName) {
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 0;2 0;0 0;0 0" keyTimes="0;0.18;0.36;1" dur="4s" repeatCount="indefinite"/>
     <path d="M${W - 26} 18h9m-3.5-3.5L${W - 17} 18l-3.5 3.5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   </g>
 </svg>\n`;
 }

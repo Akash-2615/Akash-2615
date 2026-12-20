@@ -9,11 +9,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import opentype from 'opentype.js';
-import { fetchLiveTelemetry, loadLocalEnv } from './lib/telemetry_live.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-loadLocalEnv(ROOT);
 const OUT_DIR = path.join(ROOT, 'assets', 'telemetry');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
@@ -46,14 +44,14 @@ const THEMES = {
   },
 };
 
-let STATS = [
-  { label: 'Commits (365d)', value: '483', lit: 10 },
+const STATS = [
+  { label: 'Commits (1Y)', value: '483', lit: 10 },
   { label: 'Repositories', value: '39', lit: 8 },
   { label: 'Stars', value: '13', lit: 5 },
   { label: 'Followers', value: '1', lit: 2 },
 ];
 
-let LANGS = [
+const LANGS = [
   { name: 'Jupyter Notebook', pct: 48, color: '#f97316' },
   { name: 'Python', pct: 40, color: '#38bdf8' },
   { name: 'JavaScript', pct: 10, color: '#facc15' },
@@ -140,6 +138,24 @@ ${segments.join('\n')}
   <title>GitHub Stats &amp; Languages — Akash-2615</title>
   <desc>483 Commits (1Y), 39 Repositories, 13 Stars, 1 Follower · Languages: Jupyter Notebook 48%, Python 40%, JavaScript 10%, TypeScript 2%</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -152,6 +168,7 @@ ${segments.join('\n')}
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
   </defs>
+  <g class="accent-cycle">
   <rect x="${leftX + 0.5}" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
   <line x1="${leftX + 14}" y1="1.5" x2="${leftX + cardW - 14}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
   <rect x="${leftX + 18}" y="20" width="9" height="9" rx="2" fill="${th.accent}"/>
@@ -163,6 +180,7 @@ ${barsMarkup}
   <path d="${langHead}" fill="${th.title}"/>
 ${waffleCells.join('\n')}
 ${legendMarkup}
+  </g>
 </svg>\n`;
 }
 
@@ -210,6 +228,24 @@ function buildGitLogCard(themeName) {
   <title>git log --graph --oneline -n 4</title>
   <desc>Recent engineering milestones in git log graph format</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -222,6 +258,7 @@ function buildGitLogCard(themeName) {
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
   </defs>
+  <g class="accent-cycle">
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
   <line x1="14" y1="1.5" x2="${W - 14}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
   <rect x="18" y="19" width="9" height="9" rx="2" fill="${th.accent}"/>
@@ -232,6 +269,7 @@ function buildGitLogCard(themeName) {
   <line x1="18" y1="42" x2="${W - 18}" y2="42" stroke="${th.unlit}" stroke-width="1"/>
 ${graphLine}
 ${rowsMarkup}
+  </g>
 </svg>\n`;
 }
 
@@ -266,7 +304,7 @@ const STREAK_CELLS = (() => {
   return grid;
 })();
 
-let STREAK_STATS = [
+const STREAK_STATS = [
   { label: 'TOTAL CONTRIBUTIONS', value: '354', range: '2025-12-14 — 2026-12-19' },
   { label: 'CURRENT STREAK', value: '3 days', range: '2026-12-17 — 2026-12-19' },
   { label: 'LONGEST STREAK', value: '4 days', range: '2026-07-21 — 2026-07-24' },
@@ -325,6 +363,24 @@ function buildContributionStreakCard(themeName) {
   <title>Contribution Streak — Akash-2615</title>
   <desc>354 total contributions (2025-12-14 to 2026-12-19), 3 days current streak, 4 days longest streak</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -337,6 +393,7 @@ function buildContributionStreakCard(themeName) {
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
   </defs>
+  <g class="accent-cycle">
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
   <line x1="14" y1="1.5" x2="${W - 14}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
   <rect x="18" y="19" width="9" height="9" rx="2" fill="${th.accent}"/>
@@ -344,16 +401,16 @@ function buildContributionStreakCard(themeName) {
 ${cells.join('\n')}
   <line x1="668" y1="42" x2="668" y2="${H - 22}" stroke="${th.unlit}" stroke-width="1"/>
 ${statsMarkup}
+  </g>
 </svg>\n`;
 }
 
-let PAGESPEED = [
+const PAGESPEED = [
   { label: 'Performance', score: 97 },
   { label: 'Accessibility', score: 100 },
   { label: 'Best Practices', score: 100 },
   { label: 'SEO', score: 100 },
 ];
-let ISO_SUB = 'Current streak: 3 days  ·  ~1.32 commits/day';
 
 function buildMetricsInsightsCard(themeName) {
   const th = THEMES[themeName];
@@ -394,7 +451,7 @@ function buildMetricsInsightsCard(themeName) {
 
   // Right card: 3D Isometric Contributions Calendar (last 26 weeks: cols 27..52)
   const isoHead = fontBold.getPath('CONTRIBUTIONS CALENDAR', rightX + 34, 29, 12, { kerning: true }).toPathData(2);
-  const subStats = `  <text x="${rightX + 34}" y="47" font-family="${MONO}" font-size="10" fill="${th.muted}">${ISO_SUB}</text>`;
+  const subStats = `  <text x="${rightX + 34}" y="47" font-family="${MONO}" font-size="10" fill="${th.muted}">Current streak: 3 days  ·  ~1.32 commits/day</text>`;
 
   const isoCols = 26;
   const isoRows = 7;
@@ -460,6 +517,24 @@ function buildMetricsInsightsCard(themeName) {
   <title>PageSpeed Insights &amp; Isometric Contributions — Akash-2615</title>
   <desc>Portfolio PageSpeed scores (97 Performance, 100 Accessibility, 100 Best Practices, 100 SEO) and 3D isometric contributions calendar</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -472,6 +547,7 @@ function buildMetricsInsightsCard(themeName) {
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
   </defs>
+  <g class="accent-cycle">
   <rect x="${leftX + 0.5}" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
   <line x1="${leftX + 14}" y1="1.5" x2="${leftX + cardW - 14}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
   <rect x="${leftX + 18}" y="19" width="9" height="9" rx="2" fill="${th.accent}"/>
@@ -485,49 +561,8 @@ ${gaugesMarkup}
   <path d="${isoHead}" fill="${th.title}"/>
 ${subStats}
 ${isoBlocks}
+  </g>
 </svg>\n`;
-}
-
-const live = await fetchLiveTelemetry();
-if (live) {
-  console.log(`Live GitHub data fetched: commits365d=${live.commits365d}, contributions365d=${live.contributions365d}, repos=${live.publicRepos}, stars=${live.totalStars}, followers=${live.followers}, currentStreak=${live.streak.currentStreak.days}d, longestStreak=${live.streak.longestStreak.days}d`);
-  STATS = [
-    { label: 'Commits (365d)', value: String(live.commits365d), lit: 10 },
-    { label: 'Repositories', value: String(live.publicRepos), lit: Math.min(10, Math.max(2, Math.round(live.publicRepos / 5))) },
-    { label: 'Stars', value: String(live.totalStars), lit: Math.min(10, Math.max(2, Math.round(live.totalStars / 3))) },
-    { label: 'Followers', value: String(live.followers), lit: Math.min(10, Math.max(2, live.followers)) },
-  ];
-  if (live.topLangs.length) LANGS = live.topLangs;
-
-  const levelMap = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
-  const ls = live.streak.longestStreak;
-  const recentWeeks = live.weeks.slice(-53);
-  for (let c = 0; c < 53; c++) {
-    const w = recentWeeks[c];
-    for (let r = 0; r < 7; r++) {
-      const day = w?.contributionDays?.[r];
-      if (!day) {
-        STREAK_CELLS[c][r] = 0;
-      } else if (ls.start && ls.end && day.date >= ls.start && day.date <= ls.end && day.contributionCount > 0) {
-        STREAK_CELLS[c][r] = 9;
-      } else {
-        STREAK_CELLS[c][r] = levelMap[day.contributionLevel] ?? 0;
-      }
-    }
-  }
-
-  const cs = live.streak.currentStreak;
-  const tot = live.streak.totalContributions;
-  STREAK_STATS = [
-    { label: 'TOTAL CONTRIBUTIONS', value: String(tot.count), range: `${tot.from ?? ''} — ${tot.to ?? ''}` },
-    { label: 'CURRENT STREAK', value: `${cs.days} day${cs.days === 1 ? '' : 's'}`, range: cs.start && cs.end ? `${cs.start} — ${cs.end}` : 'No active streak' },
-    { label: 'LONGEST STREAK', value: `${ls.days} day${ls.days === 1 ? '' : 's'}`, range: ls.start && ls.end ? `${ls.start} — ${ls.end}` : '—' },
-  ];
-  if (live.pagespeed) PAGESPEED = live.pagespeed;
-  const cpd = (live.commits365d / 365).toFixed(2);
-  ISO_SUB = `Current streak: ${cs.days} day${cs.days === 1 ? '' : 's'}  ·  ~${cpd} commits/day`;
-} else {
-  console.log('GITHUB_TOKEN not set; using cached defaults.');
 }
 
 for (const theme of ['dark', 'light']) {

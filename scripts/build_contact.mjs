@@ -273,6 +273,24 @@ function buildLinkBlockSvg(item, globalIndex, themeName) {
   <title>${escapeXml(item.label)}: ${escapeXml(subText)}</title>
   <desc>${escapeXml(item.label)} link card</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -286,6 +304,7 @@ function buildLinkBlockSvg(item, globalIndex, themeName) {
     </linearGradient>
     ${tr.defsMarkup()}
   </defs>
+  <g class="accent-cycle">
   <rect x="3.5" y="3.5" width="${W - 7}" height="${H - 7}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
   <rect x="3.5" y="3.5" width="${W - 7}" height="${H - 7}" rx="14" fill="none" stroke="${th.accent}" stroke-width="1" opacity="0.14">
     <animate attributeName="opacity" values="0.14;0.50;0.14;0.14" keyTimes="0;0.043;0.086;1" dur="14s" begin="${waveBegin}s" repeatCount="indefinite"/>
@@ -299,6 +318,7 @@ function buildLinkBlockSvg(item, globalIndex, themeName) {
   </g>
   ${labelSvg}
   ${subSvg}
+  </g>
 </svg>\n`;
 }
 
@@ -314,9 +334,28 @@ function buildFooterSvg(themeName) {
   <title>Thanks for visiting</title>
   <desc>${escapeXml(CONTACT.footer)}</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>${tr.defsMarkup()}</defs>
+  <g class="accent-cycle">
   <line x1="300" y1="32" x2="600" y2="32" stroke="${th.hairline}" stroke-width="1"/>
   <line x1="300" y1="32" x2="600" y2="32" stroke="${th.accent}" stroke-width="1.5" stroke-dasharray="36 400" opacity="0.8">
     <animate attributeName="stroke-dashoffset" values="36;-300" dur="6s" repeatCount="indefinite"/>
@@ -331,6 +370,7 @@ function buildFooterSvg(themeName) {
     <animate attributeName="fill" values="${th.textTertiary};${th.textTertiary};${th.accent};${th.textTertiary}" keyTimes="0;0.80;0.92;1" dur="6s" repeatCount="indefinite"/>
   </circle>
   ${textSvg}
+  </g>
 </svg>\n`;
 }
 

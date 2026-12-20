@@ -2,6 +2,24 @@
   <title>Education — Integrated M.Sc. Artificial Intelligence &amp; Machine Learning, Coimbatore Institute of Technology (CIT) · Coimbatore, India</title>
   <desc>Integrated M.Sc. Artificial Intelligence &amp; Machine Learning at Coimbatore Institute of Technology (CIT) · Coimbatore, India, Oct 2022 – Jun 2027 (89% complete, Year 5 · Final year).</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -109,9 +127,10 @@
     <path id="g2d" d="M42.4 0L28.8 0L2.5-72.8L14.5-72.8L28.7-32.3Q30.2-27.6 32.3-20.8Q33.8-15.6 35.7-8.9Q37.5-15.7 39.1-20.9Q41.1-27.6 42.6-32.3L56.3-72.8L68.4-72.8"/>
     <path id="g2e" d="M32.5 1.2Q24.3 1.2 18.3-1.4Q12.3-4 8.9-8.8Q5.5-13.6 5.2-20.2L16.4-20.2Q16.7-16.3 18.9-13.7Q21.1-11.1 24.7-9.8Q28.3-8.5 32.4-8.5Q37.1-8.5 40.6-10Q44.2-11.4 46.3-14.1Q48.4-16.7 48.4-20.3Q48.4-23.4 46.6-25.5Q44.8-27.5 41.7-28.8Q38.6-30.2 34.6-31.2L26.1-33.5Q17.2-35.9 12.2-40.6Q7.2-45.3 7.2-52.8Q7.2-59.1 10.6-63.8Q14-68.5 19.8-71.1Q25.6-73.7 33-73.7Q40.4-73.7 46.1-71.1Q51.8-68.5 55.1-64Q58.3-59.4 58.4-53.6L47.6-53.6Q47.1-58.6 43-61.3Q38.9-64.1 32.7-64.1Q28.3-64.1 25.1-62.7Q21.8-61.3 20-58.9Q18.3-56.5 18.3-53.4Q18.3-50 20.4-47.8Q22.5-45.7 25.6-44.5Q28.6-43.2 31.4-42.5L38.5-40.6Q41.9-39.7 45.6-38.3Q49.3-36.8 52.4-34.4Q55.6-32 57.5-28.5Q59.4-25 59.4-20.1Q59.4-14 56.3-9.1Q53.1-4.3 47-1.5Q41 1.2 32.5 1.2"/>
   </defs>
-  <rect x="0.5" y="0.5" width="899" height="223" rx="16" fill="url(#edu-light-surf)" stroke="url(#edu-light-bdr)" stroke-width="1"/>
-  <line x1="16" y1="1.5" x2="884" y2="1.5" stroke="rgba(255,255,255,0.90)" stroke-width="1"/>
-  <rect x="28" y="26" width="52" height="52" rx="14" fill="#eef2f6" stroke="rgba(31,35,40,0.08)" stroke-width="1"/>
+  <g class="accent-cycle">
+    <rect x="0.5" y="0.5" width="899" height="223" rx="16" fill="url(#edu-light-surf)" stroke="url(#edu-light-bdr)" stroke-width="1"/>
+    <line x1="16" y1="1.5" x2="884" y2="1.5" stroke="rgba(255,255,255,0.90)" stroke-width="1"/>
+    <rect x="28" y="26" width="52" height="52" rx="14" fill="#eef2f6" stroke="rgba(31,35,40,0.08)" stroke-width="1"/>
   <svg x="41" y="39" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="#0969da" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></g></svg>
   <rect x="94" y="26" width="236" height="22" rx="11" fill="rgba(9,105,218,0.10)" stroke="#0969da" stroke-opacity="0.35" stroke-width="1"/>
   <g fill="#0969da" transform="scale(0.105)"><use href="#g0" x="1000" y="386"/><use href="#g1" x="1068" y="386"/><use href="#g2" x="1136" y="386"/><use href="#g3" x="1204" y="386"/><use href="#g4" x="1272" y="386"/><use href="#g5" x="1340" y="386"/><use href="#g6" x="1476" y="386"/><use href="#g7" x="1544" y="386"/><use href="#g8" x="1612" y="386"/><use href="#g3" x="1680" y="386"/><use href="#g9" x="1748" y="386"/><use href="#g5" x="1816" y="386"/><use href="#g4" x="1884" y="386"/><use href="#g8" x="1952" y="386"/><use href="#g3" x="2020" y="386"/><use href="#ga" x="2088" y="386"/><use href="#gb" x="2224" y="386"/><use href="#gc" x="2292" y="386"/><use href="#gd" x="2360" y="386"/><use href="#g8" x="2428" y="386"/><use href="#g9" x="2496" y="386"/><use href="#g5" x="2564" y="386"/><use href="#g4" x="2632" y="386"/><use href="#ga" x="2700" y="386"/><use href="#ge" x="2768" y="386"/><use href="#g4" x="2836" y="386"/><use href="#g8" x="2904" y="386"/><use href="#g3" x="2972" y="386"/></g>
@@ -136,4 +155,5 @@
   <g fill="#59636e" transform="scale(0.13)"><use href="#gy" x="3469" y="1465"/><use href="#gz" x="3543" y="1465"/><use href="#g11" x="3603" y="1465"/><use href="#g1z" x="3692" y="1465"/><use href="#g1a" x="3754" y="1465"/><use href="#g14" x="3814" y="1465"/><use href="#g16" x="3847" y="1465"/><use href="#g15" x="3906" y="1465"/><use href="#g2d" x="3971" y="1465"/><use href="#g10" x="4042" y="1465"/><use href="#g19" x="4067" y="1465"/><use href="#g10" x="4121" y="1465"/><use href="#gz" x="4146" y="1465"/><use href="#g18" x="4206" y="1465"/></g>
   <rect x="575" y="172" width="150" height="28" rx="14" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
   <g fill="#59636e" transform="scale(0.13)"><use href="#g26" x="4515" y="1465"/><use href="#g10" x="4588" y="1465"/><use href="#g19" x="4613" y="1465"/><use href="#g14" x="4667" y="1465"/><use href="#g15" x="4701" y="1465"/><use href="#g10" x="4740" y="1465"/><use href="#g12" x="4765" y="1465"/><use href="#g1a" x="4827" y="1465"/><use href="#g14" x="4887" y="1465"/><use href="#g16" x="4920" y="1465"/><use href="#g1m" x="4979" y="1465"/><use href="#g2e" x="5068" y="1465"/><use href="#g1h" x="5132" y="1465"/><use href="#g19" x="5190" y="1465"/><use href="#g14" x="5244" y="1465"/><use href="#g16" x="5277" y="1465"/><use href="#g11" x="5335" y="1465"/><use href="#g19" x="5424" y="1465"/></g>
+  </g>
 </svg>

@@ -419,6 +419,24 @@ function buildEducationSvg(themeName, state) {
   <title>Education — ${EDU.degree.replace(/&/g, '&amp;')}, ${EDU.institution.replace(/&/g, '&amp;')}</title>
   <desc>${EDU.degree.replace(/&/g, '&amp;')} at ${EDU.institution.replace(/&/g, '&amp;')}, Oct 2022 – Jun 2027 (${state.percent}% complete, ${state.yearLabel}).</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -440,9 +458,11 @@ function buildEducationSvg(themeName, state) {
     </linearGradient>
     ${tr.defsMarkup()}
   </defs>
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
-  <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
-  ${parts.join('\n  ')}
+  <g class="accent-cycle">
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
+    ${parts.join('\n  ')}
+  </g>
 </svg>\n`;
 }
 

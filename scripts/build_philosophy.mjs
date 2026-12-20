@@ -424,6 +424,24 @@ function buildPrinciplesSvg(themeName) {
   <title>Philosophy Principles — Akash S</title>
   <desc>Four engineering principles: Invention, First Principles, Multi-Agent Cognition, and Trust &amp; Clarity</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -437,7 +455,9 @@ function buildPrinciplesSvg(themeName) {
     </linearGradient>
     ${tr.defsMarkup()}
   </defs>
+  <g class="accent-cycle">
   ${parts.join('')}
+  </g>
 </svg>\n`;
 }
 
@@ -521,6 +541,24 @@ function buildCollabSvg(themeName) {
   <title>Open to Collaborate On — Akash S</title>
   <desc>16 applied AI collaboration domains across Agentic &amp; Reasoning, Learning Methods, Industrial &amp; Connected Systems, and Trust &amp; Domains</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -534,7 +572,9 @@ function buildCollabSvg(themeName) {
     </linearGradient>
     ${tr.defsMarkup()}
   </defs>
+  <g class="accent-cycle">
   ${parts.join('')}
+  </g>
 </svg>\n`;
 }
 
@@ -594,6 +634,24 @@ function buildCtaSvg(themeName) {
   <title>Get in touch — Akash S</title>
   <desc>If you are building something at the frontier of applied AI — let us talk.</desc>
   <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -607,7 +665,9 @@ function buildCtaSvg(themeName) {
     </linearGradient>
     ${tr.defsMarkup()}
   </defs>
+  <g class="accent-cycle">
   ${parts.join('')}
+  </g>
 </svg>\n`;
 }
 
