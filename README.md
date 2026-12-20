@@ -92,7 +92,7 @@
 </p>
 
 <p align="center">
-  <a href="https://akash-aiml-engineer.vercel.app/#research/papers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-featured-dark.svg?v=1"><img alt="Featured Paper: Agentic CTI-Hybrid — ICCSI-2026, Springer IFIP AICT" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-featured-light.svg?v=1" width="68%"></picture></a>
+  <a href="https://akash-aiml-engineer.vercel.app/#research/cti-hybrid"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-featured-dark.svg?v=1"><img alt="Featured Paper: Agentic CTI-Hybrid — ICCSI-2026, Springer IFIP AICT" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-featured-light.svg?v=1" width="68%"></picture></a>
   <a href="https://orcid.org/0009-0006-8048-0498"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-orcid-dark.svg?v=1"><img alt="ORCID 0009-0006-8048-0498" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/research/research-orcid-light.svg?v=1" width="30%"></picture></a>
 </p>
 
