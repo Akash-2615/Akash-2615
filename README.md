@@ -139,7 +139,31 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-dark.svg?v=2"><img alt="EDUCATION — Integrated M.Sc. Artificial Intelligence &amp; Machine Learning, Coimbatore Institute of Technology (CIT), Oct 2022 – Jun 2027" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-light.svg?v=2" width="100%"></picture></p>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-dark.svg?v=6"><img alt="09 / EDUCATION — Education" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-light.svg?v=6" width="100%"></picture></h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-dark.svg?v=1">
+    <img alt="Education: Integrated M.Sc. Artificial Intelligence and Machine Learning at Coimbatore Institute of Technology, Oct 2022 to Jun 2027, 89 percent complete, final year. Timeline of internships, recognitions and research." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-light.svg?v=1" width="100%">
+  </picture>
+</p>
+
+<details>
+<summary>Timeline (text)</summary>
+
+- **Degree:** Integrated M.Sc. Artificial Intelligence &amp; Machine Learning — Coimbatore Institute of Technology (CIT), Coimbatore, India (`Oct 2022 – Jun 2027`)
+- **Internships:**
+  - Novitech R&amp;D (`Dec 2024 – Apr 2025`)
+  - Plasmid Innovation (`Mar 2025 – May 2025`)
+  - NETIX.AI (`Jun 2025 – Dec 2025`)
+  - Caterpillar (`Jan 2027 – present`, upcoming as of Dec 2026)
+- **Recognition:**
+  - HackRush 2025 — 1st place (`Feb 2025`)
+  - Caterpillar Tech Challenge 2026 — Top 10 of 1,500+ teams (`Mar 2026`)
+- **Research:**
+  - ICCSI 2026 — *Agentic CTI-Hybrid* (`Dec 2026`)
+
+</details>
 
 <br/>
 
