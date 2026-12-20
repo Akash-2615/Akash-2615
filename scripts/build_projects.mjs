@@ -335,13 +335,13 @@ function buildProjectsHeader(themeName) {
   const th = THEMES[themeName];
   const id = `ph-${themeName}`;
   const W = 900;
-  const H = 64;
+  const H = 48;
   const titleText = 'FEATURED PROJECTS';
   const titleSize = 26;
   const titleW = Math.ceil(fontBold.getAdvanceWidth(titleText, titleSize, { kerning: true }));
   const startX = Math.round(450 - titleW / 2);
   const endX = startX + titleW + 4;
-  const titlePath = fontBold.getPath(titleText, startX, 36, titleSize, { kerning: true }).toPathData(2);
+  const titlePath = fontBold.getPath(titleText, startX, 27, titleSize, { kerning: true }).toPathData(2);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>FEATURED PROJECTS</title>
@@ -350,7 +350,7 @@ function buildProjectsHeader(themeName) {
 ${CYCLE_CSS}
   </style>
   <defs>
-    <clipPath id="${id}-clip"><rect x="${startX - 2}" y="8" width="${titleW + 6}" height="38">
+    <clipPath id="${id}-clip"><rect x="${startX - 2}" y="2" width="${titleW + 6}" height="34">
       <animate attributeName="width" values="0;${titleW + 6};${titleW + 6};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
     </rect></clipPath>
     <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="240" y2="0">
@@ -372,11 +372,11 @@ ${CYCLE_CSS}
     <g clip-path="url(#${id}-clip)">
       <path d="${titlePath}" fill="url(#${id}-shim)"/>
     </g>
-    <rect x="${endX}" y="14" width="2.4" height="24" rx="1" fill="${th.accent}">
+    <rect x="${endX}" y="6" width="2.4" height="23" rx="1" fill="${th.accent}">
       <animate attributeName="x" values="${startX};${endX};${endX};${startX}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
     </rect>
-    <line x1="120" y1="52" x2="780" y2="52" stroke="url(#${id}-line)" stroke-width="1"/>
+    <line x1="120" y1="40" x2="780" y2="40" stroke="url(#${id}-line)" stroke-width="1"/>
   </g>
 </svg>\n`;
 }

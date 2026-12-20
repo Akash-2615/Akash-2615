@@ -52,11 +52,11 @@
   </picture>
 </p>
 
-<br/>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
-
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-dark.svg?v=1"><img alt="FEATURED PROJECTS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-light.svg?v=1" width="100%"></picture></h2>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-dark.svg?v=2"><img alt="FEATURED PROJECTS" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/projects-header-light.svg?v=2" width="100%"></picture></p>
 
 <p align="center">
   <a href="https://github.com/Akash-2615/VYRON"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-dark.svg?v=7"><img alt="01 · VYRON: Intelligent Face Tracker — Python, FastAPI, React, YOLOv8, OpenCV, PostgreSQL" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/projects/project-vyron-light.svg?v=7" width="49%"></picture></a>
