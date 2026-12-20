@@ -449,13 +449,14 @@ function buildProjectCard(proj, idx, themeName) {
   const innerW = cardW - padX * 2;
 
   const numStr = `${proj.num} · `;
+  const titleText = proj.name.toUpperCase();
   const titleSize = 15;
   const numW = Math.ceil(fontBold.getAdvanceWidth(numStr, titleSize, { kerning: true }));
-  const nameW = Math.ceil(fontBold.getAdvanceWidth(proj.name, titleSize, { kerning: true }));
+  const nameW = Math.ceil(fontBold.getAdvanceWidth(titleText, titleSize, { kerning: true }));
   const totalTitleW = numW + nameW;
   const titleEndX = cx + padX + totalTitleW + 3;
   const numPath = fontBold.getPath(numStr, cx + padX, cy + 31, titleSize, { kerning: true }).toPathData(2);
-  const namePath = fontBold.getPath(proj.name, cx + padX + numW, cy + 31, titleSize, { kerning: true }).toPathData(2);
+  const namePath = fontBold.getPath(titleText, cx + padX + numW, cy + 31, titleSize, { kerning: true }).toPathData(2);
 
   let tagX = cx + padX;
   const catTextW = Math.ceil(fontBold.getAdvanceWidth(proj.category, 10, { kerning: true }));
@@ -762,10 +763,11 @@ function buildMoreProjectRow(proj, themeName) {
   const innerW = W - padX * 2;
 
   const numStr = `${proj.num} · `;
+  const titleText = proj.name.toUpperCase();
   const titleSize = 13.5;
   const numW = Math.ceil(fontBold.getAdvanceWidth(numStr, titleSize, { kerning: true }));
   const numPath = fontBold.getPath(numStr, padX, 27, titleSize, { kerning: true }).toPathData(2);
-  const namePath = fontBold.getPath(proj.name, padX + numW, 27, titleSize, { kerning: true }).toPathData(2);
+  const namePath = fontBold.getPath(titleText, padX + numW, 27, titleSize, { kerning: true }).toPathData(2);
 
   let tagX = padX;
   const catTextW = Math.ceil(fontBold.getAdvanceWidth(proj.category, 8.8, { kerning: true }));
@@ -918,13 +920,14 @@ function buildFeaturedProjectsUnified(themeName) {
     const cid = `${id}-${proj.slug}`;
 
     const numStr = `${proj.num} · `;
+    const cTitleText = proj.name.toUpperCase();
     const cTitleSize = 15;
     const numW = Math.ceil(fontBold.getAdvanceWidth(numStr, cTitleSize, { kerning: true }));
-    const nameW = Math.ceil(fontBold.getAdvanceWidth(proj.name, cTitleSize, { kerning: true }));
+    const nameW = Math.ceil(fontBold.getAdvanceWidth(cTitleText, cTitleSize, { kerning: true }));
     const totalTitleW = numW + nameW;
     const cTitleEndX = cx + padX + totalTitleW + 3;
     const numPath = fontBold.getPath(numStr, cx + padX, cy + 31, cTitleSize, { kerning: true }).toPathData(2);
-    const namePath = fontBold.getPath(proj.name, cx + padX + numW, cy + 31, cTitleSize, { kerning: true }).toPathData(2);
+    const namePath = fontBold.getPath(cTitleText, cx + padX + numW, cy + 31, cTitleSize, { kerning: true }).toPathData(2);
 
     subDefs.push(`    <clipPath id="${cid}-tclip"><rect x="${cx + padX - 1}" y="${cy + 12}" width="${totalTitleW + 4}" height="26">
       <animate attributeName="width" values="0;${totalTitleW + 4};${totalTitleW + 4};0" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>

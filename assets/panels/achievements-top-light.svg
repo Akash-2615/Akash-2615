@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img">
+  <title>Achievements &amp; Recognition Panel Top</title>
+  <desc>Overall background panel top frame for Achievements &amp; Recognition</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="pt-achievements-light-clip"><path d="M 1 28 L 1 18 A 17 17 0 0 1 18 1 L 882 1 A 17 17 0 0 1 899 18 L 899 28 Z"/></clipPath>
+  </defs>
+  <g class="accent-cycle">
+    <path d="M 0.5 28 L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L 882 0.5 A 17.5 17.5 0 0 1 899.5 18 L 899.5 28 Z" fill="#f0f4f8"/>
+    <g clip-path="url(#pt-achievements-light-clip)">
+      <path d="M-120 14 Q 120 2 360 14 T 840 14 T 1320 14" fill="none" stroke="#0969da" stroke-width="1.2" stroke-opacity="0.16">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="12s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <line x1="18" y1="1.5" x2="882" y2="1.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
+    <path d="M 0.5 28 L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L 882 0.5 A 17.5 17.5 0 0 1 899.5 18 L 899.5 28" fill="none" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+  </g>
+</svg>
