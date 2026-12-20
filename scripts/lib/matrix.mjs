@@ -1,0 +1,50 @@
+/**
+ * matrix.mjs — Shared subtle Matrix-fade animation layer + 24s synchronized color-cycling CSS.
+ */
+
+export const CYCLE_CSS = `    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }`;
+
+const GLYPHS = ['0', '1', 'A', 'F', '7', 'C', '9', '3', 'E', '5'];
+
+export function matrixLayer(W, H, accent, { cols = 26, maxOpacity = 0.22, clipId = null } = {}) {
+  const stepX = W / cols;
+  const rows = Math.max(1, Math.min(8, Math.floor(H / 26)));
+  const els = [];
+
+  for (let c = 0; c < cols; c++) {
+    const x = Math.round(stepX * (c + 0.5));
+    const dur = (4.2 + ((c * 7) % 5) * 0.7).toFixed(1);
+    const begin = (((c * 13) % 11) * 0.45).toFixed(2);
+    const colLines = [];
+    for (let r = 0; r < rows; r++) {
+      const y = Math.round(14 + r * (H / rows));
+      const ch = GLYPHS[(c * 3 + r * 5) % GLYPHS.length];
+      colLines.push(`<text x="${x}" y="${y}">${ch}</text>`);
+    }
+    els.push(
+      `<g opacity="0.03">${colLines.join('')}` +
+        `<animate attributeName="opacity" values="0.02;${maxOpacity};0.02" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/>` +
+      `</g>`
+    );
+  }
+
+  const clipAttr = clipId ? ` clip-path="url(#${clipId})"` : '';
+  return `<g${clipAttr} font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="${accent}">${els.join('')}</g>`;
+}

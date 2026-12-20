@@ -1,10 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" role="img" aria-label="VISUALS">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="46" viewBox="0 0 900 46" role="img" aria-label="VISUALS">
   <title>VISUALS</title>
-  <desc>Section divider for VISUALS</desc>
-  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
-  <defs><path id="grp-visuals-dark0" d="M37 0L23 0L4-73L15-73L27-24Q28-20 29-16Q30-12 30-9Q31-12 31-16Q32-20 33-24L45-73L56-73"/><path id="grp-visuals-dark1" d="M50 0L10 0L10-10L25-10L25-63L10-63L10-73L50-73L50-63L36-63L36-10L50-10"/><path id="grp-visuals-dark2" d="M30 1Q23 1 18-1Q12-4 9-8Q7-13 7-19L17-19Q17-14 21-11Q24-9 30-9Q36-9 40-11Q43-14 43-19Q43-23 41-26Q38-29 34-30L25-33Q17-35 13-41Q8-46 8-54Q8-60 11-65Q14-69 19-72Q24-74 30-74Q40-74 46-69Q53-63 53-54L42-54Q42-59 39-62Q36-64 30-64Q25-64 22-62Q19-59 19-55Q19-51 21-48Q23-45 28-43L37-41Q45-38 49-33Q54-27 54-19Q54-13 51-9Q48-4 43-2Q37 1 30 1"/><path id="grp-visuals-dark3" d="M30 1Q20 1 14-5Q8-10 8-20L8-73L19-73L19-20Q19-15 22-12Q24-8 30-8Q36-8 38-12Q41-15 41-20L41-73L52-73L52-20Q52-10 46-5Q41 1 30 1"/><path id="grp-visuals-dark4" d="M15 0L4 0L23-73L37-73L56 0L45 0L40-18L20-18L15 0M27-49L22-27L38-27L33-48Q32-54 31-58Q30-62 30-64Q30-62 29-58Q28-54 27-49"/><path id="grp-visuals-dark5" d="M54 0L11 0L11-73L22-73L22-10L54-10"/></defs>
-  
-  <line x1="24" y1="22" x2="403.6" y2="22" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
-  <g class="t" fill="#6b7685" stroke="#6b7685" transform="scale(0.11)"><use href="#grp-visuals-dark0" x="3815" y="236"/><use href="#grp-visuals-dark1" x="3897" y="236"/><use href="#grp-visuals-dark2" x="3979" y="236"/><use href="#grp-visuals-dark3" x="4061" y="236"/><use href="#grp-visuals-dark4" x="4143" y="236"/><use href="#grp-visuals-dark5" x="4225" y="236"/><use href="#grp-visuals-dark2" x="4307" y="236"/></g>
-  <line x1="496.4" y1="22" x2="876" y2="22" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+  <desc>Subcategory background panel top for VISUALS</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="grp-visuals-dark-clip"><path d="M 1 46 L 1 16 A 15 15 0 0 1 16 1 L 884 1 A 15 15 0 0 1 899 16 L 899 46 Z"/></clipPath>
+    <path id="grp-visuals-dark0" d="M37 0L23 0L4-73L15-73L27-24Q28-20 29-16Q30-12 30-9Q31-12 31-16Q32-20 33-24L45-73L56-73"/><path id="grp-visuals-dark1" d="M50 0L10 0L10-10L25-10L25-63L10-63L10-73L50-73L50-63L36-63L36-10L50-10"/><path id="grp-visuals-dark2" d="M30 1Q23 1 18-1Q12-4 9-8Q7-13 7-19L17-19Q17-14 21-11Q24-9 30-9Q36-9 40-11Q43-14 43-19Q43-23 41-26Q38-29 34-30L25-33Q17-35 13-41Q8-46 8-54Q8-60 11-65Q14-69 19-72Q24-74 30-74Q40-74 46-69Q53-63 53-54L42-54Q42-59 39-62Q36-64 30-64Q25-64 22-62Q19-59 19-55Q19-51 21-48Q23-45 28-43L37-41Q45-38 49-33Q54-27 54-19Q54-13 51-9Q48-4 43-2Q37 1 30 1"/><path id="grp-visuals-dark3" d="M30 1Q20 1 14-5Q8-10 8-20L8-73L19-73L19-20Q19-15 22-12Q24-8 30-8Q36-8 38-12Q41-15 41-20L41-73L52-73L52-20Q52-10 46-5Q41 1 30 1"/><path id="grp-visuals-dark4" d="M15 0L4 0L23-73L37-73L56 0L45 0L40-18L20-18L15 0M27-49L22-27L38-27L33-48Q32-54 31-58Q30-62 30-64Q30-62 29-58Q28-54 27-49"/><path id="grp-visuals-dark5" d="M54 0L11 0L11-73L22-73L22-10L54-10"/>
+  </defs>
+  <g class="accent-cycle">
+    <path d="M 0.5 46 L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L 884 0.5 A 15.5 15.5 0 0 1 899.5 16 L 899.5 46 Z" fill="#0a0e14"/>
+    <g clip-path="url(#grp-visuals-dark-clip)" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="#58b6ff"><g opacity="0.03"><text x="19" y="14">0</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.2s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="56" y="14">F</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="5.6s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="94" y="14">9</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="7.0s" begin="1.80s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="131" y="14">5</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.9s" begin="2.70s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="169" y="14">A</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="6.3s" begin="3.60s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="206" y="14">C</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.2s" begin="4.50s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="244" y="14">E</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="5.6s" begin="0.45s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="281" y="14">1</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="7.0s" begin="1.35s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="319" y="14">7</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.9s" begin="2.25s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="356" y="14">3</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="6.3s" begin="3.15s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="394" y="14">0</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.2s" begin="4.05s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="431" y="14">F</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="5.6s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="469" y="14">9</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="7.0s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="506" y="14">5</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.9s" begin="1.80s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="544" y="14">A</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="6.3s" begin="2.70s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="581" y="14">C</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.2s" begin="3.60s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="619" y="14">E</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="5.6s" begin="4.50s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="656" y="14">1</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="7.0s" begin="0.45s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="694" y="14">7</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.9s" begin="1.35s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="731" y="14">3</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="6.3s" begin="2.25s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="769" y="14">0</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.2s" begin="3.15s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="806" y="14">F</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="5.6s" begin="4.05s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="844" y="14">9</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="7.0s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="881" y="14">5</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.9s" begin="0.90s" repeatCount="indefinite"/></g></g>
+    <line x1="16" y1="1.5" x2="884" y2="1.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+    
+  <line x1="24" y1="25" x2="403.6" y2="25" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+  <g class="t" fill="#58b6ff" stroke="#58b6ff" transform="scale(0.11)"><use href="#grp-visuals-dark0" x="3815" y="264"/><use href="#grp-visuals-dark1" x="3897" y="264"/><use href="#grp-visuals-dark2" x="3979" y="264"/><use href="#grp-visuals-dark3" x="4061" y="264"/><use href="#grp-visuals-dark4" x="4143" y="264"/><use href="#grp-visuals-dark5" x="4225" y="264"/><use href="#grp-visuals-dark2" x="4307" y="264"/></g>
+  <line x1="496.4" y1="25" x2="876" y2="25" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <path d="M 0.5 46 L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L 884 0.5 A 15.5 15.5 0 0 1 899.5 16 L 899.5 46" fill="none" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
+  </g>
 </svg>

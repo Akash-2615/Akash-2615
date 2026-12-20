@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { THEMES } from './tokens.mjs';
 import { createTextRenderer, measureText } from './text.mjs';
 import { svgShell } from './svg.mjs';
+import { CYCLE_CSS, matrixLayer } from '../../lib/matrix.mjs';
 import { renderHero } from './widgets/01-hero.mjs';
 import { renderKpis } from './widgets/02-kpi.mjs';
 import { renderHeatmap } from './widgets/03-heatmap.mjs';
@@ -31,7 +32,8 @@ const ROOT = path.resolve(__dirname, '../../..');
 
 function renderGroupLabel(slug, label, th, themeName) {
   const W = 900;
-  const H = 44;
+  const H = 46;
+  const id = `grp-${slug}-${themeName}`;
   const tr = createTextRenderer(`grp-${slug}-${themeName}`);
   const tw = measureText('mono500', label, 11, { letterSpacing: 0.22 });
   const cx = W / 2;
@@ -40,18 +42,56 @@ function renderGroupLabel(slug, label, th, themeName) {
   const x2L = Math.max(x1L + 20, cx - tw / 2 - gap);
   const x1R = Math.min(W - 24 - 20, cx + tw / 2 + gap);
   const x2R = W - 24;
+  const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
+  const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
 
   const body = `
-  <line x1="${x1L}" y1="22" x2="${x2L.toFixed(1)}" y2="22" stroke="${th.hairline}" stroke-width="1"/>
-  ${tr.render('mono500', label, cx, 26, 11, { anchor: 'middle', letterSpacing: 0.22, fill: th.textTertiary })}
-  <line x1="${x1R.toFixed(1)}" y1="22" x2="${x2R}" y2="22" stroke="${th.hairline}" stroke-width="1"/>`;
+  <line x1="${x1L}" y1="25" x2="${x2L.toFixed(1)}" y2="25" stroke="${th.hairline}" stroke-width="1"/>
+  ${tr.render('mono500', label, cx, 29, 11, { anchor: 'middle', letterSpacing: 0.22, fill: th.accent })}
+  <line x1="${x1R.toFixed(1)}" y1="25" x2="${x2R}" y2="25" stroke="${th.hairline}" stroke-width="1"/>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}">
   <title>${label}</title>
-  <desc>Section divider for ${label}</desc>
-  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
-  <defs>${tr.defsMarkup()}</defs>
-  ${body}
+  <desc>Subcategory background panel top for ${label}</desc>
+  <style>
+${CYCLE_CSS}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 16 A 15 15 0 0 1 16 1 L ${W - 16} 1 A 15 15 0 0 1 ${W - 1} 16 L ${W - 1} ${H} Z"/></clipPath>
+    ${tr.defsMarkup()}
+  </defs>
+  <g class="accent-cycle">
+    <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H} Z" fill="${panelBg}"/>
+    ${matrixLayer(W, H, th.accent, { cols: 24, maxOpacity: themeName === 'dark' ? 0.22 : 0.14, clipId: `${id}-clip` })}
+    <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
+    ${body}
+    <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H}" fill="none" stroke="${panelBdr}" stroke-width="1"/>
+  </g>
+</svg>`;
+}
+
+function renderGroupBottom(slug, label, th, themeName) {
+  const W = 900;
+  const H = 28;
+  const id = `grpb-${slug}-${themeName}`;
+  const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
+  const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label} footer">
+  <title>${label} footer</title>
+  <desc>Subcategory background panel bottom for ${label}</desc>
+  <style>
+${CYCLE_CSS}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="${id}-clip"><path d="M 1 0 L 1 12 A 15 15 0 0 0 16 ${H - 1} L ${W - 16} ${H - 1} A 15 15 0 0 0 ${W - 1} 12 L ${W - 1} 0 Z"/></clipPath>
+  </defs>
+  <g class="accent-cycle">
+    <path d="M 0.5 0 L 0.5 12 A 15.5 15.5 0 0 0 16 ${H - 0.5} L ${W - 16} ${H - 0.5} A 15.5 15.5 0 0 0 ${W - 0.5} 12 L ${W - 0.5} 0 Z" fill="${panelBg}"/>
+    ${matrixLayer(W, H, th.accent, { cols: 24, maxOpacity: themeName === 'dark' ? 0.22 : 0.14, clipId: `${id}-clip` })}
+    <path d="M 0.5 0 L 0.5 12 A 15.5 15.5 0 0 0 16 ${H - 0.5} L ${W - 16} ${H - 0.5} A 15.5 15.5 0 0 0 ${W - 0.5} 12 L ${W - 0.5} 0" fill="none" stroke="${panelBdr}" stroke-width="1"/>
+  </g>
 </svg>`;
 }
 
@@ -129,6 +169,7 @@ export async function renderAll({ inputPath, outDir } = {}) {
 
     for (const [slug, label] of groups) {
       writeSvg(`group-${slug}`, themeName, renderGroupLabel(slug, label, th, themeName));
+      writeSvg(`group-${slug}-bot`, themeName, renderGroupBottom(slug, label, th, themeName));
     }
 
     writeSvg('hero', themeName, renderHero(data, th, themeName));

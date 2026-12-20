@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="VISUALS footer">
+  <title>VISUALS footer</title>
+  <desc>Subcategory background panel bottom for VISUALS</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="grpb-visuals-dark-clip"><path d="M 1 0 L 1 12 A 15 15 0 0 0 16 27 L 884 27 A 15 15 0 0 0 899 12 L 899 0 Z"/></clipPath>
+  </defs>
+  <g class="accent-cycle">
+    <path d="M 0.5 0 L 0.5 12 A 15.5 15.5 0 0 0 16 27.5 L 884 27.5 A 15.5 15.5 0 0 0 899.5 12 L 899.5 0 Z" fill="#0a0e14"/>
+    <g clip-path="url(#grpb-visuals-dark-clip)" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="#58b6ff"><g opacity="0.03"><text x="19" y="14">0</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.2s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="56" y="14">F</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="5.6s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="94" y="14">9</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="7.0s" begin="1.80s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="131" y="14">5</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.9s" begin="2.70s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="169" y="14">A</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="6.3s" begin="3.60s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="206" y="14">C</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.2s" begin="4.50s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="244" y="14">E</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="5.6s" begin="0.45s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="281" y="14">1</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="7.0s" begin="1.35s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="319" y="14">7</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.9s" begin="2.25s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="356" y="14">3</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="6.3s" begin="3.15s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="394" y="14">0</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.2s" begin="4.05s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="431" y="14">F</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="5.6s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="469" y="14">9</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="7.0s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="506" y="14">5</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.9s" begin="1.80s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="544" y="14">A</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="6.3s" begin="2.70s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="581" y="14">C</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.2s" begin="3.60s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="619" y="14">E</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="5.6s" begin="4.50s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="656" y="14">1</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="7.0s" begin="0.45s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="694" y="14">7</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.9s" begin="1.35s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="731" y="14">3</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="6.3s" begin="2.25s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="769" y="14">0</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.2s" begin="3.15s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="806" y="14">F</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="5.6s" begin="4.05s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="844" y="14">9</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="7.0s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="881" y="14">5</text><animate attributeName="opacity" values="0.02;0.22;0.02" dur="4.9s" begin="0.90s" repeatCount="indefinite"/></g></g>
+    <path d="M 0.5 0 L 0.5 12 A 15.5 15.5 0 0 0 16 27.5 L 884 27.5 A 15.5 15.5 0 0 0 899.5 12 L 899.5 0" fill="none" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
+  </g>
+</svg>

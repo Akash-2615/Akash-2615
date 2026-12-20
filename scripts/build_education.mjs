@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { matrixLayer } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -456,10 +457,12 @@ function buildEducationSvg(themeName, state) {
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="${th.accent}"/>
     </linearGradient>
+    <clipPath id="${id}-mclip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="15"/></clipPath>
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    ${matrixLayer(W, H, th.accent, { cols: 24, maxOpacity: themeName === 'dark' ? 0.16 : 0.10, clipId: `${id}-mclip` })}
     <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
     ${parts.join('\n  ')}
   </g>

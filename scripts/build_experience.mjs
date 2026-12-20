@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { matrixLayer } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -556,6 +557,8 @@ function buildExperienceSvg(themeName, state) {
 
   const totalH = curY + 20;
 
+  const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
+  const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${totalH}" viewBox="0 0 ${W} ${totalH}" role="img">
   <title>Experience Timeline — Akash S</title>
   <desc>4 organisations, ${state.monthsInIndustry} months in industry (${state.statusCell.text})</desc>
@@ -589,9 +592,12 @@ function buildExperienceSvg(themeName, state) {
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
+    <clipPath id="${id}-mclip"><rect x="1" y="1" width="${W - 2}" height="${totalH - 2}" rx="17"/></clipPath>
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${totalH - 1}" rx="18" fill="${panelBg}" stroke="${panelBdr}" stroke-width="1"/>
+  ${matrixLayer(W, totalH, th.accent, { cols: 18, maxOpacity: themeName === 'dark' ? 0.16 : 0.10, clipId: `${id}-mclip` })}
   ${parts.join('')}
   </g>
 </svg>\n`;
