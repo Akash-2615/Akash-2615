@@ -15,6 +15,7 @@ import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -320,10 +321,19 @@ const CARDS = [
 const generated = [];
 for (const theme of ['dark', 'light']) {
   const files = [
-    [`research-header-${theme}.svg`, buildHeader(theme)],
-    ...CARDS.map((c, idx) => [`research-${c.slug}-${theme}.svg`, buildCategoryCard(c, idx, theme)]),
-    [`research-featured-${theme}.svg`, buildFeaturedPaper(theme)],
-    [`research-orcid-${theme}.svg`, buildOrcidCard(theme)],
+    [`research-header-${theme}.svg`, wrapInPanelTile(buildHeader(theme), theme, {
+      outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, animType: 'waveform', seed: 0,
+    })],
+    ...CARDS.map((c, idx) => [`research-${c.slug}-${theme}.svg`, wrapInPanelTile(buildCategoryCard(c, idx, theme), theme, {
+      ...rowTileGeom(3, idx, { totalW: 900, outer: 15, gap: 12 }),
+      padT: 4, padB: 6, animType: 'waveform', seed: idx + 1,
+    })]),
+    [`research-featured-${theme}.svg`, wrapInPanelTile(buildFeaturedPaper(theme), theme, {
+      outW: 620, padL: 15, padR: 6, padT: 4, padB: 6, edgeL: true, edgeR: false, animType: 'waveform', seed: 4,
+    })],
+    [`research-orcid-${theme}.svg`, wrapInPanelTile(buildOrcidCard(theme), theme, {
+      outW: 280, padL: 6, padR: 15, padT: 4, padB: 6, edgeL: false, edgeR: true, animType: 'waveform', seed: 5, extraH: 3,
+    })],
   ];
   for (const [name, content] of files) {
     const p = path.join(OUT_DIR, name);

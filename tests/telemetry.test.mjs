@@ -188,7 +188,7 @@ test('Skyline-3D uses only global design tokens and shaded variants', async () =
   for (const themeName of ['dark', 'light']) {
     const th = THEMES[themeName];
     const allowed = new Set(
-      [th.surfTop, th.surfBot, th.textPrimary, th.textSecondary, th.textTertiary, th.accent, ...th.accentSteps]
+      [th.surfTop, th.surfBot, '#0a0e14', '#f0f4f8', th.textPrimary, th.textSecondary, th.textTertiary, th.accent, ...th.accentSteps]
         .flatMap((c) => [c.toLowerCase(), darkenHex(c, 0.18).toLowerCase(), darkenHex(c, 0.34).toLowerCase()])
     );
     const svg = renderSkyline3D(sample, th, themeName);

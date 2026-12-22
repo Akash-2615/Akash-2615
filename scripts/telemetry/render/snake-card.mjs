@@ -17,7 +17,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { THEMES } from './tokens.mjs';
 import { createTextRenderer } from './text.mjs';
-import { svgShell, fmtNum } from './svg.mjs';
+import { svgShell, fmtNum, setPanelFrame } from './svg.mjs';
 
 export function inlineSnk(rawSvg, prefix) {
   const openMatch = rawSvg.match(/<svg\b([^>]*)>/i);
@@ -119,6 +119,7 @@ export function renderSnakeCard(rawSvg, data, th, themeName) {
     ${inner}
   </g>`;
 
+  setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true });
   return svgShell({
     id,
     W,

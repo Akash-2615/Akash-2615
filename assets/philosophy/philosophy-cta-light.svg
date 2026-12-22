@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="88" viewBox="0 0 900 88" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="95" viewBox="0 0 900 95" role="img">
   <title>Get in touch — Akash S</title>
   <desc>If you are building something at the frontier of applied AI — let us talk.</desc>
   <style>
@@ -22,6 +22,35 @@
     .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="900" height="95" fill="#f0f4f8"/>
+    <g fill="none"><line x1="0" y1="48" x2="900" y2="48" stroke="#0969da" stroke-width="0.8" stroke-opacity="0.10"/><rect x="-120" y="0" width="120" height="95" fill="#0969da" opacity="0.04"><animate attributeName="x" values="-120;940" dur="9s" repeatCount="indefinite"/></rect><circle cx="0" cy="48" r="2.2" fill="#0969da" opacity="0.35"><animate attributeName="cx" values="0;900" dur="9s" repeatCount="indefinite"/></circle></g>
+    <line x1="0.5" y1="0" x2="0.5" y2="95" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+    <line x1="899.5" y1="0" x2="899.5" y2="95" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+    <svg x="14" y="4" width="872" height="85.26" viewBox="0 0 900 88">
+  <title>Get in touch — Akash S</title>
+  <desc>If you are building something at the frontier of applied AI — let us talk.</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    /* accent-cycle handled by outer tile */
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
   <defs>
     <linearGradient id="pcta-light-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
@@ -35,5 +64,8 @@
   </defs>
   <g class="accent-cycle">
   <rect x="0.5" y="0.5" width="899" height="87" rx="16" fill="url(#pcta-light-surf)" stroke="url(#pcta-light-bdr)" stroke-width="1"/><line x1="16" y1="1.5" x2="884" y2="1.5" stroke="rgba(255,255,255,0.90)" stroke-width="1"/><line x1="16" y1="1.5" x2="884" y2="1.5" stroke="#0969da" stroke-width="1.5" stroke-dasharray="90 1000" opacity="0.65"><animate attributeName="stroke-dashoffset" values="90;-868" dur="8s" repeatCount="indefinite"/></line><circle cx="34" cy="44" r="4.5" fill="#1a7f37"><animate attributeName="opacity" values="0.45;1;0.45" dur="3s" repeatCount="indefinite"/></circle><g fill="#1f2328" transform="scale(0.19)"><use href="#u0" x="284" y="263"/><use href="#u1" x="315" y="263"/><use href="#u2" x="370" y="263"/><use href="#u3" x="418" y="263"/><use href="#u4" x="463" y="263"/><use href="#u5" x="508" y="263"/><use href="#u6" x="529" y="263"/><use href="#u7" x="568" y="263"/><use href="#u8" x="631" y="263"/><use href="#u4" x="678" y="263"/><use href="#u9" x="730" y="263"/><use href="#ua" x="758" y="263"/><use href="#ub" x="784" y="263"/><use href="#u9" x="834" y="263"/><use href="#uc" x="862" y="263"/><use href="#ud" x="916" y="263"/><use href="#ue" x="981" y="263"/><use href="#u3" x="1016" y="263"/><use href="#uf" x="1061" y="263"/><use href="#u7" x="1138" y="263"/><use href="#ug" x="1177" y="263"/><use href="#uh" x="1209" y="263"/><use href="#u9" x="1259" y="263"/><use href="#uc" x="1287" y="263"/><use href="#ud" x="1341" y="263"/><use href="#ui" x="1406" y="263"/><use href="#ug" x="1455" y="263"/><use href="#ug" x="1510" y="263"/><use href="#uh" x="1542" y="263"/><use href="#u7" x="1592" y="263"/><use href="#u1" x="1652" y="263"/><use href="#u6" x="1683" y="263"/><use href="#u3" x="1722" y="263"/><use href="#uc" x="1767" y="263"/><use href="#ug" x="1821" y="263"/><use href="#u9" x="1853" y="263"/><use href="#u7" x="1881" y="263"/><use href="#u6" x="1921" y="263"/><use href="#u3" x="1982" y="263"/><use href="#u1" x="2024" y="263"/><use href="#ui" x="2081" y="263"/><use href="#uj" x="2130" y="263"/><use href="#uj" x="2181" y="263"/><use href="#ua" x="2232" y="263"/><use href="#u9" x="2258" y="263"/><use href="#u7" x="2287" y="263"/><use href="#ub" x="2326" y="263"/><use href="#uk" x="2396" y="263"/><use href="#u0" x="2464" y="263"/><use href="#ul" x="2521" y="263"/></g><g fill="#0969da" transform="scale(0.19)"><use href="#ua" x="2610" y="263"/><use href="#u7" x="2636" y="263"/><use href="#ug" x="2675" y="263"/><use href="#u5" x="2706" y="263"/><use href="#ue" x="2726" y="263"/><use href="#ug" x="2784" y="263"/><use href="#ui" x="2816" y="263"/><use href="#ua" x="2866" y="263"/><use href="#um" x="2892" y="263"/><use href="#un" x="2939" y="263"/></g><rect x="756" y="26" width="120" height="36" rx="18" fill="rgba(9,105,218,0.09)" stroke="#0969da" stroke-opacity="0.45" stroke-width="1"/><g fill="#1f2328" transform="scale(0.13)"><use href="#uo" x="5938" y="373"/><use href="#up" x="6013" y="373"/><use href="#uq" x="6072" y="373"/><use href="#ur" x="6133" y="373"/><use href="#us" x="6159" y="373"/><use href="#uq" x="6246" y="373"/><use href="#ut" x="6280" y="373"/><use href="#uu" x="6341" y="373"/><use href="#uv" x="6402" y="373"/><use href="#uw" x="6460" y="373"/></g><g><animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.2;0.4;1" dur="4s" repeatCount="indefinite"/><path d="M854 44h9m-3.5-3.5L863 44l-3.5 3.5" fill="none" stroke="#0969da" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>
+
   </g>
 </svg>

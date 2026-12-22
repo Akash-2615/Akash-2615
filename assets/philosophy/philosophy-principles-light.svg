@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="404" viewBox="0 0 900 404" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="403" viewBox="0 0 900 403" role="img">
   <title>Philosophy Principles — Akash S</title>
   <desc>Four engineering principles: Invention, First Principles, Multi-Agent Cognition, and Trust &amp; Clarity</desc>
   <style>
@@ -20,6 +20,35 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="900" height="403" fill="#f0f4f8"/>
+    <g fill="none"><line x1="0" y1="202" x2="900" y2="202" stroke="#0969da" stroke-width="0.8" stroke-opacity="0.10"/><rect x="-120" y="0" width="120" height="403" fill="#0969da" opacity="0.04"><animate attributeName="x" values="-120;940" dur="9s" repeatCount="indefinite"/></rect><circle cx="0" cy="202" r="2.2" fill="#0969da" opacity="0.35"><animate attributeName="cx" values="0;900" dur="9s" repeatCount="indefinite"/></circle></g>
+    <line x1="0.5" y1="0" x2="0.5" y2="403" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+    <line x1="899.5" y1="0" x2="899.5" y2="403" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+    <svg x="14" y="6" width="872" height="391.43" viewBox="0 0 900 404">
+  <title>Philosophy Principles — Akash S</title>
+  <desc>Four engineering principles: Invention, First Principles, Multi-Agent Cognition, and Trust &amp; Clarity</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    /* accent-cycle handled by outer tile */
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -82,5 +111,8 @@
     </rect>
     <svg x="92" y="6" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="#0969da" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12l2 2l4-4"/></g></svg>
   </g><path d="M478 364.5h7m-2.5-2.5l2.5 2.5-2.5 2.5" fill="none" stroke="#818b98" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><g fill="#818b98" transform="scale(0.105)"><use href="#qv" x="4657" y="3505"/><use href="#qw" x="4684" y="3505"/><use href="#qx" x="4771" y="3505"/><use href="#qy" x="4833" y="3505"/><use href="#qz" x="4871" y="3505"/><use href="#q10" x="4928" y="3505"/><use href="#q11" x="4986" y="3505"/><use href="#q12" x="5020" y="3505"/><use href="#q10" x="5045" y="3505"/><use href="#q13" x="5103" y="3505"/><use href="#q14" x="5161" y="3505"/><use href="#q2p" x="5218" y="3505"/><use href="#q1o" x="5283" y="3505"/><use href="#q1f" x="5343" y="3505"/><use href="#q18" x="5419" y="3505"/><use href="#qv" x="5484" y="3505"/><use href="#q1f" x="5511" y="3505"/><use href="#q1o" x="5587" y="3505"/><use href="#q2u" x="5647" y="3505"/><use href="#q15" x="5744" y="3505"/><use href="#qv" x="5815" y="3505"/><use href="#q1e" x="5869" y="3505"/><use href="#q17" x="5926" y="3505"/><use href="#qy" x="5999" y="3505"/><use href="#q13" x="6036" y="3505"/><use href="#q1d" x="6095" y="3505"/><use href="#q12" x="6157" y="3505"/><use href="#q2p" x="6182" y="3505"/><use href="#q13" x="6246" y="3505"/><use href="#qw" x="6305" y="3505"/><use href="#q26" x="6365" y="3505"/><use href="#q13" x="6419" y="3505"/><use href="#q15" x="6505" y="3505"/><use href="#qv" x="6575" y="3505"/><use href="#q1e" x="6629" y="3505"/><use href="#q2p" x="6686" y="3505"/><use href="#q13" x="6751" y="3505"/><use href="#q10" x="6810" y="3505"/><use href="#q1g" x="6867" y="3505"/><use href="#qy" x="6928" y="3505"/><use href="#q13" x="6964" y="3505"/><use href="#q27" x="7050" y="3505"/><use href="#q15" x="7115" y="3505"/><use href="#q1p" x="7182" y="3505"/><use href="#q15" x="7283" y="3505"/><use href="#q16" x="7353" y="3505"/><use href="#q13" x="7415" y="3505"/><use href="#qw" x="7474" y="3505"/><use href="#q11" x="7534" y="3505"/></g><g fill="#59636e" transform="scale(0.12)"><use href="#q15" x="3983" y="3225"/><use href="#qx" x="4054" y="3225"/><use href="#qx" x="4116" y="3225"/><use href="#q1h" x="4178" y="3225"/><use href="#q12" x="4203" y="3225"/><use href="#q13" x="4228" y="3225"/><use href="#q1d" x="4287" y="3225"/><use href="#q15" x="4375" y="3225"/><use href="#qv" x="4446" y="3225"/><use href="#q2p" x="4500" y="3225"/><use href="#q11" x="4565" y="3225"/><use href="#qz" x="4599" y="3225"/><use href="#qw" x="4656" y="3225"/><use href="#q1d" x="4716" y="3225"/><use href="#qz" x="4778" y="3225"/><use href="#qy" x="4835" y="3225"/><use href="#q1d" x="4872" y="3225"/></g>
+  </g>
+</svg>
+
   </g>
 </svg>

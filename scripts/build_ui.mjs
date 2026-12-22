@@ -14,6 +14,7 @@ import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -1070,9 +1071,16 @@ for (const theme of ['dark', 'light']) {
     write(`about-opento-${theme}.svg`, buildFocusRowSvg('OPEN TO', CONFIG.openTo, true, theme));
     write(`now-strip-${theme}.svg`, buildNowStrip(theme));
     write(`glance-${theme}.svg`, buildGlance(theme));
-    write(`glance-header-${theme}.svg`, buildGlanceHeader(theme));
+    write(`glance-header-${theme}.svg`, wrapInPanelTile(buildGlanceHeader(theme), theme, {
+      outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, animType: 'constellation', seed: 0,
+    }));
     CONFIG.metrics.forEach((m, idx) => {
-      write(`glance-sub-${m.slug}-${theme}.svg`, buildGlanceSubPanel(m, idx, theme));
+      const geom = idx < 4
+        ? rowTileGeom(4, idx, { totalW: 900, outer: 14, gap: 10 })
+        : rowTileGeom(3, idx - 4, { totalW: 900, outer: 15, gap: 12 });
+      write(`glance-sub-${m.slug}-${theme}.svg`, wrapInPanelTile(buildGlanceSubPanel(m, idx, theme), theme, {
+        ...geom, padT: 4, padB: 6, animType: 'constellation', seed: idx + 1,
+      }));
     });
     write(`divider-${theme}.svg`, buildDivider(theme));
     for (const h of CONFIG.headings) {

@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { wrapInPanelTile } from './lib/panel_tile.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -676,9 +677,15 @@ function buildCtaSvg(themeName) {
 // ---------------------------------------------------------------------------
 for (const theme of ['dark', 'light']) {
   const files = [
-    [`philosophy-principles-${theme}.svg`, buildPrinciplesSvg(theme)],
-    [`philosophy-collab-${theme}.svg`, buildCollabSvg(theme)],
-    [`philosophy-cta-${theme}.svg`, buildCtaSvg(theme)],
+    [`philosophy-principles-${theme}.svg`, wrapInPanelTile(buildPrinciplesSvg(theme), theme, {
+      outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, animType: 'horizon', seed: 0,
+    })],
+    [`philosophy-collab-${theme}.svg`, wrapInPanelTile(buildCollabSvg(theme), theme, {
+      outW: 900, padL: 14, padR: 14, padT: 4, padB: 6, edgeL: true, edgeR: true, animType: 'horizon', seed: 1,
+    })],
+    [`philosophy-cta-${theme}.svg`, wrapInPanelTile(buildCtaSvg(theme), theme, {
+      outW: 900, padL: 14, padR: 14, padT: 4, padB: 6, edgeL: true, edgeR: true, animType: 'horizon', seed: 2,
+    })],
   ];
   for (const [name, content] of files) {
     const outPath = path.join(OUT_DIR, name);

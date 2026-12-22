@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="92" viewBox="0 0 150 92" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="113" viewBox="0 0 270 113" role="img">
   <title>X: Follow</title>
   <desc>X link card</desc>
   <style>
@@ -20,6 +20,35 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="270" height="113" fill="#f0f4f8"/>
+    <g><circle cx="23" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="68" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="1.20s" repeatCount="indefinite"/></circle><circle cx="113" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="2.40s" repeatCount="indefinite"/></circle><circle cx="158" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="203" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="1.20s" repeatCount="indefinite"/></circle><circle cx="248" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="2.40s" repeatCount="indefinite"/></circle><circle cx="23" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="2.00s" repeatCount="indefinite"/></circle><circle cx="68" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="3.20s" repeatCount="indefinite"/></circle><circle cx="113" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="0.80s" repeatCount="indefinite"/></circle><circle cx="158" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="2.00s" repeatCount="indefinite"/></circle><circle cx="203" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="3.20s" repeatCount="indefinite"/></circle><circle cx="248" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="0.80s" repeatCount="indefinite"/></circle><circle cx="23" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="0.40s" repeatCount="indefinite"/></circle><circle cx="68" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="1.60s" repeatCount="indefinite"/></circle><circle cx="113" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="2.80s" repeatCount="indefinite"/></circle><circle cx="158" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="0.40s" repeatCount="indefinite"/></circle><circle cx="203" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="1.60s" repeatCount="indefinite"/></circle><circle cx="248" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="2.80s" repeatCount="indefinite"/></circle></g><line x1="0" y1="57" x2="270" y2="57" stroke="#0969da" stroke-width="0.7" stroke-opacity="0.10" stroke-dasharray="6 10"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="5s" repeatCount="indefinite"/></line>
+    <line x1="0.5" y1="0" x2="0.5" y2="113" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+    
+    <svg x="96" y="4" width="168" height="103.04" viewBox="0 0 150 92">
+  <title>X: Follow</title>
+  <desc>X link card</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    /* accent-cycle handled by outer tile */
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -47,5 +76,8 @@
   </g>
   <g fill="#1f2328" transform="scale(0.13)"><use href="#xl0" x="108" y="492"/></g>
   <g fill="#59636e" transform="scale(0.11)"><use href="#xl1" x="127" y="727"/><use href="#xl2" x="183" y="727"/><use href="#xl3" x="243" y="727"/><use href="#xl3" x="268" y="727"/><use href="#xl2" x="293" y="727"/><use href="#xl4" x="352" y="727"/></g>
+  </g>
+</svg>
+
   </g>
 </svg>

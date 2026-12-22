@@ -21,6 +21,7 @@ import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type:
 import logosJson from '@iconify-json/logos/icons.json' with { type: 'json' };
 import deviconJson from '@iconify-json/devicon/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -378,24 +379,42 @@ function buildFooterSvg(themeName) {
 // Main Execution
 // ---------------------------------------------------------------------------
 let globalIdx = 0;
+function contactTileGeom(groupSlug, idx) {
+  if (groupSlug === 'career') return rowTileGeom(5, idx, { totalW: 900, outer: 12, gap: 9 });
+  if (groupSlug === 'writing') {
+    if (idx === 0) return { outW: 360, padL: 186, padR: 6, edgeL: true, edgeR: false };
+    if (idx === 1) return { outW: 180, padL: 6, padR: 6, edgeL: false, edgeR: false };
+    return { outW: 360, padL: 6, padR: 186, edgeL: false, edgeR: true };
+  }
+  if (idx === 0) return { outW: 270, padL: 96, padR: 6, edgeL: true, edgeR: false };
+  if (idx === 3) return { outW: 270, padL: 6, padR: 96, edgeL: false, edgeR: true };
+  return { outW: 180, padL: 6, padR: 6, edgeL: false, edgeR: false };
+}
+
 for (const group of CONTACT.groups) {
   if (!onlyArg) {
     for (const theme of ['dark', 'light']) {
       const gName = `contact-group-${group.slug}-${theme}.svg`;
       const gPath = path.join(OUT_DIR, gName);
-      fs.writeFileSync(gPath, buildGroupLabelSvg(group, theme), 'utf8');
+      fs.writeFileSync(gPath, wrapInPanelTile(buildGroupLabelSvg(group, theme), theme, {
+        outW: 900, padL: 14, padR: 14, padT: 4, padB: 2, edgeL: true, edgeR: true, animType: 'signal', seed: globalIdx,
+      }), 'utf8');
       console.log(`${gName}: ${fs.statSync(gPath).size} bytes`);
     }
   }
-  for (const item of group.items) {
+  for (let i = 0; i < group.items.length; i++) {
+    const item = group.items[i];
     if (onlyArg && item.key !== onlyArg) {
       globalIdx++;
       continue;
     }
+    const geom = contactTileGeom(group.slug, i);
     for (const theme of ['dark', 'light']) {
       const bName = `contact-${item.key}-${theme}.svg`;
       const bPath = path.join(OUT_DIR, bName);
-      fs.writeFileSync(bPath, buildLinkBlockSvg(item, globalIdx, theme), 'utf8');
+      fs.writeFileSync(bPath, wrapInPanelTile(buildLinkBlockSvg(item, globalIdx, theme), theme, {
+        ...geom, padT: 4, padB: 6, animType: 'signal', seed: globalIdx + 1,
+      }), 'utf8');
       console.log(`${bName}: ${fs.statSync(bPath).size} bytes`);
     }
     globalIdx++;
@@ -406,7 +425,9 @@ if (!onlyArg) {
   for (const theme of ['dark', 'light']) {
     const fName = `contact-footer-${theme}.svg`;
     const fPath = path.join(OUT_DIR, fName);
-    fs.writeFileSync(fPath, buildFooterSvg(theme), 'utf8');
+    fs.writeFileSync(fPath, wrapInPanelTile(buildFooterSvg(theme), theme, {
+      outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, animType: 'signal', seed: 9,
+    }), 'utf8');
     console.log(`${fName}: ${fs.statSync(fPath).size} bytes`);
   }
 }

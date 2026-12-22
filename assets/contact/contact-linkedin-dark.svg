@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="92" viewBox="0 0 150 92" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="113" viewBox="0 0 180 113" role="img">
   <title>LinkedIn: in/akash-s-778194275</title>
   <desc>LinkedIn link card</desc>
   <style>
@@ -20,6 +20,35 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="180" height="113" fill="#0a0e14"/>
+    <g><circle cx="23" cy="19" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="1.60s" repeatCount="indefinite"/></circle><circle cx="68" cy="19" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="2.80s" repeatCount="indefinite"/></circle><circle cx="113" cy="19" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="0.40s" repeatCount="indefinite"/></circle><circle cx="158" cy="19" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="1.60s" repeatCount="indefinite"/></circle><circle cx="23" cy="57" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="68" cy="57" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="1.20s" repeatCount="indefinite"/></circle><circle cx="113" cy="57" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="2.40s" repeatCount="indefinite"/></circle><circle cx="158" cy="57" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="23" cy="94" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="2.00s" repeatCount="indefinite"/></circle><circle cx="68" cy="94" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="3.20s" repeatCount="indefinite"/></circle><circle cx="113" cy="94" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="0.80s" repeatCount="indefinite"/></circle><circle cx="158" cy="94" r="1.1" fill="#58b6ff" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="2.00s" repeatCount="indefinite"/></circle></g><line x1="0" y1="57" x2="180" y2="57" stroke="#58b6ff" stroke-width="0.7" stroke-opacity="0.10" stroke-dasharray="6 10"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="5s" repeatCount="indefinite"/></line>
+    
+    
+    <svg x="3" y="4" width="168" height="103.04" viewBox="0 0 150 92">
+  <title>LinkedIn: in/akash-s-778194275</title>
+  <desc>LinkedIn link card</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    /* accent-cycle handled by outer tile */
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -47,5 +76,8 @@
   </g>
   <g fill="#e6edf3" transform="scale(0.13)"><use href="#lid0" x="108" y="492"/><use href="#lid1" x="164" y="492"/><use href="#lid2" x="190" y="492"/><use href="#lid3" x="252" y="492"/><use href="#lid4" x="306" y="492"/><use href="#lid5" x="365" y="492"/><use href="#lid6" x="428" y="492"/><use href="#lid2" x="455" y="492"/></g>
   <g fill="#9aa4b2" transform="scale(0.11)"><use href="#lid7" x="127" y="727"/><use href="#lid8" x="152" y="727"/><use href="#lid9" x="213" y="727"/><use href="#lida" x="250" y="727"/><use href="#lidb" x="306" y="727"/><use href="#lida" x="362" y="727"/><use href="#lidc" x="419" y="727"/><use href="#lidd" x="473" y="727"/><use href="#lide" x="533" y="727"/><use href="#lidc" x="579" y="727"/><use href="#lide" x="633" y="727"/><use href="#lidf" x="677" y="727"/><use href="#lidf" x="736" y="727"/><use href="#lidg" x="792" y="727"/><use href="#lidh" x="855" y="727"/><use href="#lidi" x="896" y="727"/><use href="#lidj" x="959" y="727"/><use href="#lidk" x="1025" y="727"/><use href="#lidf" x="1086" y="727"/><use href="#lidl" x="1143" y="727"/></g>
+  </g>
+</svg>
+
   </g>
 </svg>
