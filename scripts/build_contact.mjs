@@ -128,6 +128,7 @@ const FONTS = {
   inter600: inter600Font,
   timesBold: loadFontOptional(path.join(__dirname, 'fonts/Times New Roman Bold.ttf'), loadFontOptional('/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf', inter600Font)),
   serifBoldItalic: loadFontOptional(path.join(__dirname, 'fonts/Times New Roman Bold Italic.ttf'), loadFontOptional('/System/Library/Fonts/Supplemental/Times New Roman Bold Italic.ttf', inter600Font)),
+  cursiveBold: loadFontOptional('/System/Library/Fonts/Supplemental/Brush Script.ttf', loadFontOptional(path.join(__dirname, 'fonts/Times New Roman Bold Italic.ttf'), inter600Font)),
   mono500: loadFont('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff'),
 };
 
@@ -339,12 +340,11 @@ function buildFooterSvg(themeName) {
   const W = 900;
   const H = 128;
   const tr = createTextRenderer(FONTS, `ft${themeName[0]}`);
-  const eyebrowSvg = tr.render('mono500', 'END OF TRANSMISSION  ·  AKASH S', 450, 30, 9.5, {
+  const textSvg = tr.render('serifBoldItalic', CONTACT.footer, 450, 48, 25, {
     anchor: 'middle',
-    letterSpacing: 0.16,
-    fill: th.accent,
+    fill: `url(#${id}-shim)`,
   });
-  const textSvg = tr.render('serifBoldItalic', CONTACT.footer, 450, 74, 27, {
+  const nameSvg = tr.render('cursiveBold', 'Akash S', 450, 92, 34, {
     anchor: 'middle',
     fill: `url(#${id}-shim)`,
   });
@@ -433,9 +433,9 @@ function buildFooterSvg(themeName) {
     </circle>
     ${nodeMarkup}
   </g>
-  <g opacity="0.82">${eyebrowSvg}</g>
   ${textSvg}
-  <line x1="220" y1="98" x2="680" y2="98" stroke="url(#${id}-line)" stroke-width="1"/>
+  ${nameSvg}
+  <line x1="220" y1="108" x2="680" y2="108" stroke="url(#${id}-line)" stroke-width="1"/>
   </g>
 </svg>\n`;
 }
