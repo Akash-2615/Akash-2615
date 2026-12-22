@@ -217,19 +217,6 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-community-dark.svg"><img align="top" alt="COMMUNITY" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-community-light.svg" width="100%"></picture><a href="https://github.com/Akash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/commit-log-dark.svg"><img align="top" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/commit-log-light.svg" alt="Latest public commits" width="100%"></picture></a><a href="https://github.com/pulls?q=author%3AAkash-2615"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/collaboration-dark.svg"><img align="top" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/collaboration-light.svg" alt="Pull requests, issues, and code reviews" width="100%"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-community-bot-dark.svg"><img align="top" alt="COMMUNITY footer" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/telemetry/assets/telemetry/group-community-bot-light.svg" width="100%"></picture></p>
 
-<details><summary>How these numbers are computed</summary>
-
-- **Single source of truth:** All telemetry widgets read one `data/github-stats.json` file fetched exclusively from `api.github.com`.
-- **Timezone & windows:** Dates and hour-of-day histograms use `Asia/Kolkata` (`IST`, UTC+05:30). `last12m` is the rolling 365-day window ending today (IST); `prev12m` is the 365 days immediately before it.
-- **Streak rule:** Consecutive days with at least one contribution ending today (IST), or ending yesterday if today is still zero.
-- **3D Skyline (`skyline-3d`):** Dimetric 53x7 calendar projection using `min(hMax, hMin + k * sqrt(count))` (`hMin=6, k=13.5, hMax=78`); `avg per active day` divides 12-month contributions by days with `count > 0`.
-- **Contribution Snake (`snake`):** Generated from the last 12 months of GitHub contributions each sync and framed in the design-system card.
-- **Language exclusion:** Code-size share excludes `Jupyter Notebook` so generated notebook JSON does not skew source-code percentages; repository counts by primary language include all owned public non-fork repos.
-- **Public-only privacy:** Private repository names, descriptions, and commit messages are never published; private commit activity appears only as an anonymous `Private repositories` aggregate.
-- **Sync cadence & caching:** Scheduled every 30 minutes (GitHub Actions may delay scheduled runs by up to ~15 minutes) and published to the `telemetry` branch when metrics change or every 6 hours; GitHub's image proxy (`camo`) may cache SVGs for a few minutes.
-
-</details>
-
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/telemetry-bot-dark.svg?v=2"><img align="top" alt="GitHub Telemetry panel bottom" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/panels/telemetry-bot-light.svg?v=2" width="100%"></picture></p>
 
 </div>
