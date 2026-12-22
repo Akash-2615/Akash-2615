@@ -96,28 +96,74 @@ export function renderSnakeCard(rawSvg, data, th, themeName) {
   const id = `t-snk-${themeName}`;
   const prefix = `snk${themeName[0]}_`;
   const W = 900;
-  const H = 284;
+  const H = 306;
   const tr = createTextRenderer(`sn${themeName[0]}`);
   const total12m = data.activity?.last12m?.total ?? 0;
+  const activeDays = data.allTime?.activeDays ?? data.skyline?.activeDays ?? 0;
+  const streak = data.allTime?.currentStreak?.days ?? 0;
 
   const { viewBox, inner } = inlineSnk(rawSvg, prefix);
   const [vx, vy, vw, vh] = viewBox;
-  const padX = 24;
-  const topY = 66;
+  const padX = 32;
+  const topY = 72;
   const availW = W - padX * 2;
-  const availH = H - topY - 22;
+  const availH = 186;
   const scale = Math.min(availW / Math.max(1, vw), availH / Math.max(1, vh));
   const scaledW = vw * scale;
   const scaledH = vh * scale;
   const tx = (W - scaledW) / 2 - vx * scale;
   const ty = topY + (availH - scaledH) / 2 - vy * scale;
 
+  const arenaX = 20;
+  const arenaY = 64;
+  const arenaW = W - 40;
+  const arenaH = 202;
+  const brk = 10;
+
+  const hm = th.hmLevels || ['#161b22', '#173854', '#1f5e8c', '#3589c9', '#58b6ff'];
+  const swX0 = 782;
+  const swatches = hm.map((c, i) =>
+    `<rect x="${swX0 + i * 13}" y="279" width="9" height="9" rx="2" fill="${c}" stroke="${th.hairline}" stroke-width="0.6"/>`
+  ).join('');
+
+  const statBadge = streak > 0 ? `STREAK ${streak}D` : `${activeDays} ACTIVE D`;
+
+  const extraDefs = `
+  <clipPath id="${id}-aclip"><rect x="${arenaX}" y="${arenaY}" width="${arenaW}" height="${arenaH}" rx="12"/></clipPath>
+  <linearGradient id="${id}-scan" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+    <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+  </linearGradient>`;
+
   const body = `
   ${tr.render('inter600', 'CONTRIBUTION SNAKE', 24, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary })}
   ${tr.render('inter500', `Eating ${fmtNum(total12m)} contributions · last 12 months · restarts automatically`, 24, 46, 12, { fill: th.textSecondary })}
+  <rect x="646" y="18" width="112" height="22" rx="11" fill="${th.accent}" fill-opacity="0.10" stroke="${th.accent}" stroke-opacity="0.35" stroke-width="1"/>
+  ${tr.render('mono500', statBadge, 702, 32.5, 9.5, { anchor: 'middle', letterSpacing: 0.06, fill: th.accent })}
+  <rect x="766" y="18" width="110" height="22" rx="11" fill="${th.green}" fill-opacity="0.10" stroke="${th.green}" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="780" cy="29" r="3.2" fill="${th.green}">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  ${tr.render('mono500', 'AUTO LOOP', 827, 32.5, 9.5, { anchor: 'middle', letterSpacing: 0.06, fill: th.textPrimary })}
+  <line x1="24" y1="55" x2="${W - 24}" y2="55" stroke="${th.hairline}" stroke-width="1"/>
+  <circle cx="24" cy="55" r="1.8" fill="${th.accent}" opacity="0.85">
+    <animate attributeName="cx" values="24;${W - 24}" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="${arenaX}" y="${arenaY}" width="${arenaW}" height="${arenaH}" rx="12" fill="${th.wellBg}" stroke="${th.hairline}" stroke-width="1"/>
+  <g clip-path="url(#${id}-aclip)">
+    <rect x="${arenaX}" y="${arenaY - 40}" width="${arenaW}" height="36" fill="url(#${id}-scan)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 ${arenaH + 44}" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <path d="M${arenaX} ${arenaY + brk + 4}V${arenaY + 4}Q${arenaX} ${arenaY} ${arenaX + 4} ${arenaY}H${arenaX + brk + 4} M${arenaX + arenaW - brk - 4} ${arenaY}H${arenaX + arenaW - 4}Q${arenaX + arenaW} ${arenaY} ${arenaX + arenaW} ${arenaY + 4}V${arenaY + brk + 4} M${arenaX} ${arenaY + arenaH - brk - 4}V${arenaY + arenaH - 4}Q${arenaX} ${arenaY + arenaH} ${arenaX + 4} ${arenaY + arenaH}H${arenaX + brk + 4} M${arenaX + arenaW - brk - 4} ${arenaY + arenaH}H${arenaX + arenaW - 4}Q${arenaX + arenaW} ${arenaY + arenaH} ${arenaX + arenaW} ${arenaY + arenaH - 4}V${arenaY + arenaH - brk - 4}" fill="none" stroke="${th.accent}" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
   <g id="${prefix}wrap" transform="translate(${tx.toFixed(2)},${ty.toFixed(2)}) scale(${scale.toFixed(5)})">
     ${inner}
-  </g>`;
+  </g>
+  ${tr.render('mono500', `53 × 7 CONTRIBUTION ARENA · ${fmtNum(total12m)} TOTAL`, 24, 287, 9.5, { letterSpacing: 0.06, fill: th.textTertiary })}
+  ${tr.render('mono500', 'Less', 748, 287, 9.5, { fill: th.textTertiary })}
+  ${swatches}
+  ${tr.render('mono500', 'More', 852, 287, 9.5, { fill: th.textTertiary })}`;
 
   setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 14, padB: 14, edgeL: true, edgeR: true });
   return svgShell({
@@ -126,6 +172,7 @@ export function renderSnakeCard(rawSvg, data, th, themeName) {
     H,
     radius: 14,
     th,
+    extraDefs,
     title: `Contribution Snake — ${fmtNum(total12m)} contributions`,
     desc: `Snake animation eating the last 12 months of contributions (${fmtNum(total12m)} total).`,
     body,
