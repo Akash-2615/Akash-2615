@@ -74,8 +74,8 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" repeatCount="indefinite"/>
     <path d="M126 19l6-6m-4 0h4v4" fill="none" stroke="#59636e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g fill="#1f2328" transform="scale(0.13)"><use href="#gil0" x="108" y="492"/><use href="#gil1" x="183" y="492"/><use href="#gil2" x="209" y="492"/><use href="#gil3" x="244" y="492"/><use href="#gil4" x="319" y="492"/><use href="#gil5" x="380" y="492"/></g>
-  <g fill="#59636e" transform="scale(0.11)"><use href="#gil6" x="127" y="727"/><use href="#gil7" x="226" y="727"/><use href="#gil8" x="296" y="727"/><use href="#gil9" x="352" y="727"/><use href="#gila" x="409" y="727"/><use href="#gilb" x="463" y="727"/><use href="#gilc" x="523" y="727"/><use href="#gild" x="566" y="727"/><use href="#gile" x="628" y="727"/><use href="#gilf" x="691" y="727"/><use href="#gilg" x="732" y="727"/></g>
+  <g fill="#1f2328" transform="scale(0.14)"><use href="#gil0" x="100" y="443"/><use href="#gil1" x="175" y="443"/><use href="#gil2" x="201" y="443"/><use href="#gil3" x="237" y="443"/><use href="#gil4" x="311" y="443"/><use href="#gil5" x="372" y="443"/></g>
+  <g fill="#59636e" transform="scale(0.118)"><use href="#gil6" x="119" y="669"/><use href="#gil7" x="217" y="669"/><use href="#gil8" x="288" y="669"/><use href="#gil9" x="344" y="669"/><use href="#gila" x="400" y="669"/><use href="#gilb" x="454" y="669"/><use href="#gilc" x="514" y="669"/><use href="#gild" x="558" y="669"/><use href="#gile" x="619" y="669"/><use href="#gilf" x="682" y="669"/><use href="#gilg" x="724" y="669"/></g>
   </g>
 </svg>
 

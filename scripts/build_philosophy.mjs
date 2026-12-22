@@ -482,25 +482,22 @@ function buildCollabSvg(themeName) {
   const th = THEMES[themeName];
   const id = `pc-${themeName}`;
   const W = 900;
-  const H = 376;
+  const H = 386;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'c' : 'd');
   const parts = [];
 
   parts.push(`<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
   parts.push(`<line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>`);
 
-  // Header: handshake glyph + "OPEN TO COLLABORATE ON" + centered traveling highlight line
+  // Header: "OPEN TO COLLABORATE ON" aligned with all section headings (26px, centered, sweeping underline)
   const hdrText = 'OPEN TO COLLABORATE ON';
-  const hdrW = measureText(FONTS.inter600, hdrText, 18, 0.08);
-  const hdrStart = Math.round((W - (hdrW + 28)) / 2);
-  parts.push(lucideGlyph('handshake', 20, hdrStart, 20, th.accent, `${id}-hs`));
-  parts.push(tr.render('inter600', hdrText, hdrStart + 28, 36.5, 18, { letterSpacing: 0.08, fill: `url(#${id}-shim)` }));
+  parts.push(tr.render('inter600', hdrText, W / 2, 42, 26, { anchor: 'middle', letterSpacing: 0.12, fill: `url(#${id}-shim)` }));
 
-  // Centered hairline under header with 6s traveling highlight
-  parts.push(`<line x1="280" y1="50" x2="620" y2="50" stroke="${th.hairline}" stroke-width="1"/>`);
+  // Full-width centered hairline under header with 6s traveling highlight
+  parts.push(`<line x1="120" y1="56" x2="780" y2="56" stroke="${th.hairline}" stroke-width="1"/>`);
   parts.push(
-    `<line x1="280" y1="50" x2="620" y2="50" stroke="${th.accent}" stroke-width="1.5" stroke-dasharray="48 400" opacity="0.8">` +
-      `<animate attributeName="stroke-dashoffset" values="48;-340" dur="6s" repeatCount="indefinite"/>` +
+    `<line x1="120" y1="56" x2="780" y2="56" stroke="${th.accent}" stroke-width="1.5" stroke-dasharray="140 700" opacity="0.85">` +
+      `<animate attributeName="stroke-dashoffset" values="140;-700" dur="6s" repeatCount="indefinite"/>` +
     `</line>`
   );
 
@@ -508,7 +505,7 @@ function buildCollabSvg(themeName) {
   const colW = 414;
   const colGap = 24;
   const startX = 24;
-  const rowYs = [72, 208];
+  const rowYs = [82, 218];
   const tourDur = 12;
 
   PHILOSOPHY.clusters.forEach((cl, idx) => {
@@ -523,7 +520,7 @@ function buildCollabSvg(themeName) {
     const dimAnim = `<animate attributeName="opacity" values="0.7;0.7;1;1;0.7;0.7" keyTimes="0;${t0};${t1};${t2};${t3};1" dur="${tourDur}s" repeatCount="indefinite"/>`;
 
     const clParts = [];
-    clParts.push(tr.render('mono500', cl.label, cx, cy + 12, 10.5, { letterSpacing: 0.14, fill: th.accent }));
+    clParts.push(tr.render('inter600', cl.label, cx, cy + 12, 12.5, { letterSpacing: 0.12, fill: th.accent }));
 
     let px = cx;
     let py = cy + 26;

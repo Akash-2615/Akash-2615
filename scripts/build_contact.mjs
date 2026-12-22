@@ -238,9 +238,9 @@ function buildGroupLabelSvg(group, themeName) {
   const W = 900;
   const H = 44;
   const tr = createTextRenderer(FONTS, `g${group.slug[0]}${themeName[0]}`);
-  const tw = measureText(FONTS.mono500, group.title, 11, { letterSpacing: 0.16 });
-  const halfGap = Math.ceil(tw / 2) + 16;
-  const titleSvg = tr.render('mono500', group.title, 450, 27.5, 11, { anchor: 'middle', letterSpacing: 0.16, fill: th.textTertiary });
+  const tw = measureText(FONTS.inter600, group.title, 14, { letterSpacing: 0.16 });
+  const halfGap = Math.ceil(tw / 2) + 18;
+  const titleSvg = tr.render('inter600', group.title, 450, 29, 14, { anchor: 'middle', letterSpacing: 0.16, fill: th.textSecondary });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>${escapeXml(group.title)}</title>
@@ -260,15 +260,15 @@ function buildLinkBlockSvg(item, globalIndex, themeName) {
   const tr = createTextRenderer(FONTS, `${item.key.slice(0, 2)}${themeName[0]}`);
 
   let subText = item.sub;
-  if (measureText(FONTS.inter400, subText, 11) > 120 && item.subShort) {
+  if (measureText(FONTS.inter500, subText, 11.8) > 122 && item.subShort) {
     subText = item.subShort;
   }
 
   const iconMarkup = resolveIcon(item.key, item.icon, 17, 21.5, 19.5, th.glyph, `${id}-ic`);
   const waveBegin = (globalIndex * 0.5).toFixed(1);
 
-  const labelSvg = tr.render('inter600', item.label, 14, 64, 13, { fill: th.textPrimary });
-  const subSvg = tr.render('inter500', subText, 14, 80, 11, { fill: th.textSecondary });
+  const labelSvg = tr.render('inter600', item.label, 14, 62, 14, { fill: th.textPrimary });
+  const subSvg = tr.render('inter500', subText, 14, 79, 11.8, { fill: th.textSecondary });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>${escapeXml(item.label)}: ${escapeXml(subText)}</title>
@@ -329,7 +329,7 @@ function buildFooterSvg(themeName) {
   const W = 900;
   const H = 96;
   const tr = createTextRenderer(FONTS, `ft${themeName[0]}`);
-  const textSvg = tr.render('inter500', CONTACT.footer, 450, 68, 14, { anchor: 'middle', fill: th.textSecondary });
+  const textSvg = tr.render('inter500', CONTACT.footer, 450, 68, 15, { anchor: 'middle', fill: th.textSecondary });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>Thanks for visiting</title>

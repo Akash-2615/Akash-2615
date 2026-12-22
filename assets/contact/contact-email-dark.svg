@@ -74,8 +74,8 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" repeatCount="indefinite"/>
     <path d="M126 19l6-6m-4 0h4v4" fill="none" stroke="#9aa4b2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g fill="#e6edf3" transform="scale(0.13)"><use href="#emd0" x="108" y="492"/><use href="#emd1" x="168" y="492"/><use href="#emd2" x="258" y="492"/><use href="#emd3" x="316" y="492"/><use href="#emd4" x="342" y="492"/></g>
-  <g fill="#9aa4b2" transform="scale(0.11)"><use href="#emd5" x="127" y="727"/><use href="#emd6" x="192" y="727"/><use href="#emd7" x="251" y="727"/><use href="#emd8" x="311" y="727"/><use href="#emd9" x="399" y="727"/><use href="#emda" x="483" y="727"/><use href="#emd6" x="572" y="727"/><use href="#emdb" x="630" y="727"/><use href="#emdb" x="684" y="727"/><use href="#emd9" x="738" y="727"/><use href="#emdc" x="795" y="727"/><use href="#emd6" x="857" y="727"/></g>
+  <g fill="#e6edf3" transform="scale(0.14)"><use href="#emd0" x="100" y="443"/><use href="#emd1" x="161" y="443"/><use href="#emd2" x="251" y="443"/><use href="#emd3" x="308" y="443"/><use href="#emd4" x="334" y="443"/></g>
+  <g fill="#9aa4b2" transform="scale(0.118)"><use href="#emd5" x="119" y="669"/><use href="#emd6" x="183" y="669"/><use href="#emd7" x="242" y="669"/><use href="#emd8" x="302" y="669"/><use href="#emd9" x="391" y="669"/><use href="#emda" x="474" y="669"/><use href="#emd6" x="563" y="669"/><use href="#emdb" x="622" y="669"/><use href="#emdb" x="675" y="669"/><use href="#emd9" x="729" y="669"/><use href="#emdc" x="786" y="669"/><use href="#emd6" x="848" y="669"/></g>
   </g>
 </svg>
 

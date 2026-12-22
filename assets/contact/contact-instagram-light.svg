@@ -74,8 +74,8 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" repeatCount="indefinite"/>
     <path d="M126 19l6-6m-4 0h4v4" fill="none" stroke="#59636e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g fill="#1f2328" transform="scale(0.13)"><use href="#inl0" x="108" y="492"/><use href="#inl1" x="135" y="492"/><use href="#inl2" x="197" y="492"/><use href="#inl3" x="251" y="492"/><use href="#inl4" x="287" y="492"/><use href="#inl5" x="345" y="492"/><use href="#inl6" x="407" y="492"/><use href="#inl4" x="446" y="492"/><use href="#inl7" x="503" y="492"/></g>
-  <g fill="#59636e" transform="scale(0.11)"><use href="#inl8" x="127" y="727"/><use href="#inl9" x="222" y="727"/><use href="#inl9" x="268" y="727"/><use href="#inla" x="314" y="727"/><use href="#inlb" x="371" y="727"/><use href="#inla" x="427" y="727"/><use href="#inlc" x="484" y="727"/><use href="#inld" x="537" y="727"/><use href="#inle" x="598" y="727"/><use href="#inl9" x="628" y="727"/><use href="#inle" x="674" y="727"/><use href="#inl9" x="705" y="727"/><use href="#inl9" x="751" y="727"/><use href="#inl9" x="797" y="727"/></g>
+  <g fill="#1f2328" transform="scale(0.14)"><use href="#inl0" x="100" y="443"/><use href="#inl1" x="128" y="443"/><use href="#inl2" x="189" y="443"/><use href="#inl3" x="244" y="443"/><use href="#inl4" x="280" y="443"/><use href="#inl5" x="337" y="443"/><use href="#inl6" x="400" y="443"/><use href="#inl4" x="438" y="443"/><use href="#inl7" x="496" y="443"/></g>
+  <g fill="#59636e" transform="scale(0.118)"><use href="#inl8" x="119" y="669"/><use href="#inl9" x="213" y="669"/><use href="#inl9" x="259" y="669"/><use href="#inla" x="306" y="669"/><use href="#inlb" x="362" y="669"/><use href="#inla" x="418" y="669"/><use href="#inlc" x="475" y="669"/><use href="#inld" x="529" y="669"/><use href="#inle" x="589" y="669"/><use href="#inl9" x="619" y="669"/><use href="#inle" x="666" y="669"/><use href="#inl9" x="696" y="669"/><use href="#inl9" x="742" y="669"/><use href="#inl9" x="789" y="669"/></g>
   </g>
 </svg>
 
