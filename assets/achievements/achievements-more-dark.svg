@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="52" viewBox="0 0 900 52" role="img">
   <title>All Recognition on Portfolio</title>
   <desc>View all awards, honors and certifications on portfolio</desc>
   <style>
@@ -20,35 +20,6 @@
       93.33% { filter: hue-rotate(336deg); }
     }
     .accent-cycle { animation: cycle15 24s linear infinite; }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-  </style>
-  <g class="accent-cycle">
-    <rect x="0" y="0" width="900" height="60" fill="#0a0e14"/>
-    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="#58b6ff"><g opacity="0.03"><text x="16" y="14">A</text><text x="16" y="44">3</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="6.3s" begin="3.60s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="48" y="14">C</text><text x="48" y="44">0</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.2s" begin="4.50s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="80" y="14">E</text><text x="80" y="44">F</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="5.6s" begin="0.45s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="113" y="14">1</text><text x="113" y="44">9</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="7.0s" begin="1.35s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="145" y="14">7</text><text x="145" y="44">5</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.9s" begin="2.25s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="177" y="14">3</text><text x="177" y="44">A</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="6.3s" begin="3.15s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="209" y="14">0</text><text x="209" y="44">C</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.2s" begin="4.05s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="241" y="14">F</text><text x="241" y="44">E</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="5.6s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="273" y="14">9</text><text x="273" y="44">1</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="7.0s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="305" y="14">5</text><text x="305" y="44">7</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.9s" begin="1.80s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="338" y="14">A</text><text x="338" y="44">3</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="6.3s" begin="2.70s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="370" y="14">C</text><text x="370" y="44">0</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.2s" begin="3.60s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="402" y="14">E</text><text x="402" y="44">F</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="5.6s" begin="4.50s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="434" y="14">1</text><text x="434" y="44">9</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="7.0s" begin="0.45s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="466" y="14">7</text><text x="466" y="44">5</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.9s" begin="1.35s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="498" y="14">3</text><text x="498" y="44">A</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="6.3s" begin="2.25s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="530" y="14">0</text><text x="530" y="44">C</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.2s" begin="3.15s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="563" y="14">F</text><text x="563" y="44">E</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="5.6s" begin="4.05s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="595" y="14">9</text><text x="595" y="44">1</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="7.0s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="627" y="14">5</text><text x="627" y="44">7</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.9s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="659" y="14">A</text><text x="659" y="44">3</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="6.3s" begin="1.80s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="691" y="14">C</text><text x="691" y="44">0</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.2s" begin="2.70s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="723" y="14">E</text><text x="723" y="44">F</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="5.6s" begin="3.60s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="755" y="14">1</text><text x="755" y="44">9</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="7.0s" begin="4.50s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="788" y="14">7</text><text x="788" y="44">5</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.9s" begin="0.45s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="820" y="14">3</text><text x="820" y="44">A</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="6.3s" begin="1.35s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="852" y="14">0</text><text x="852" y="44">C</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.2s" begin="2.25s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="884" y="14">F</text><text x="884" y="44">E</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="5.6s" begin="3.15s" repeatCount="indefinite"/></g></g>
-    <line x1="0.5" y1="0" x2="0.5" y2="60" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
-    <line x1="899.5" y1="0" x2="899.5" y2="60" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
-    <svg x="14" y="4" width="872" height="50.38" viewBox="0 0 900 52">
-  <title>All Recognition on Portfolio</title>
-  <desc>View all awards, honors and certifications on portfolio</desc>
-  <style>
-    @keyframes cycle15 {
-      0%, 100% { filter: hue-rotate(0deg); }
-      6.67% { filter: hue-rotate(24deg); }
-      13.33% { filter: hue-rotate(48deg); }
-      20% { filter: hue-rotate(72deg); }
-      26.67% { filter: hue-rotate(96deg); }
-      33.33% { filter: hue-rotate(120deg); }
-      40% { filter: hue-rotate(144deg); }
-      46.67% { filter: hue-rotate(168deg); }
-      53.33% { filter: hue-rotate(192deg); }
-      60% { filter: hue-rotate(216deg); }
-      66.67% { filter: hue-rotate(240deg); }
-      73.33% { filter: hue-rotate(264deg); }
-      80% { filter: hue-rotate(288deg); }
-      86.67% { filter: hue-rotate(312deg); }
-      93.33% { filter: hue-rotate(336deg); }
-    }
-    /* accent-cycle handled by outer tile */
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -120,8 +91,5 @@
       <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" repeatCount="indefinite"/>
       <path d="M852 26h11m-4-4 4 4-4 4" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-  </g>
-</svg>
-
   </g>
 </svg>

@@ -13,7 +13,6 @@ import { fileURLToPath } from 'node:url';
 import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
-import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -375,17 +374,10 @@ const ITEMS = [
 const generated = [];
 for (const theme of ['dark', 'light']) {
   const files = [
-    [`achievements-header-${theme}.svg`, wrapInPanelTile(buildHeader(theme), theme, {
-      outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, animType: 'matrix', seed: 0,
-    })],
-    ...ITEMS.map((it, idx) => [`achievement-${it.slug}-${theme}.svg`, wrapInPanelTile(buildAchievementCard(it, idx, theme), theme, {
-      ...rowTileGeom(3, idx, { totalW: 900, outer: 15, gap: 12 }),
-      padT: 4, padB: 6, animType: 'matrix', seed: idx + 1,
-    })]),
+    [`achievements-header-${theme}.svg`, buildHeader(theme)],
+    ...ITEMS.map((it, idx) => [`achievement-${it.slug}-${theme}.svg`, buildAchievementCard(it, idx, theme)]),
     ...ITEMS.map((it, idx) => [`cert-${it.slug}-${theme}.svg`, buildCertFrame(it, idx, theme)]),
-    [`achievements-more-${theme}.svg`, wrapInPanelTile(buildMoreRecognition(theme), theme, {
-      outW: 900, padL: 14, padR: 14, padT: 4, padB: 6, edgeL: true, edgeR: true, animType: 'matrix', seed: 4,
-    })],
+    [`achievements-more-${theme}.svg`, buildMoreRecognition(theme)],
   ];
   for (const [name, content] of files) {
     const p = path.join(OUT_DIR, name);
