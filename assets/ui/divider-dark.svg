@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="10" viewBox="0 0 900 10" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="12" viewBox="0 0 900 12" role="img">
   <title>Section divider</title>
-  <desc>Subtle horizontal rule</desc>
+  <desc>Horizontal category separator</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
@@ -24,13 +24,14 @@
   </style>
   <defs>
     <linearGradient id="div-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#6b7685" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#6b7685" stop-opacity="0.4"/>
-      <stop offset="80%" stop-color="#6b7685" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#6b7685" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#58b6ff" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#9aa4b2" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#58b6ff" stop-opacity="0.75"/>
+      <stop offset="88%" stop-color="#9aa4b2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#58b6ff" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <g class="accent-cycle">
-  <line x1="60" y1="5" x2="840" y2="5" stroke="url(#div-dark)" stroke-width="1"/>
+  <line x1="24" y1="6" x2="876" y2="6" stroke="url(#div-dark)" stroke-width="1.2"/>
   </g>
 </svg>

@@ -1046,18 +1046,19 @@ function buildDivider(themeName) {
   const th = DS[themeName];
   const id = `div-${themeName}`;
   const defs = `    <linearGradient id="${id}" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${th.textTertiary}" stop-opacity="0"/>
-      <stop offset="20%" stop-color="${th.textTertiary}" stop-opacity="0.4"/>
-      <stop offset="80%" stop-color="${th.textTertiary}" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="${th.textTertiary}" stop-opacity="0"/>
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="12%" stop-color="${th.textSecondary}" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.75"/>
+      <stop offset="88%" stop-color="${th.textSecondary}" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </linearGradient>`;
   return wrapSvg({
     width: 900,
-    height: 10,
+    height: 12,
     title: 'Section divider',
-    desc: 'Subtle horizontal rule',
+    desc: 'Horizontal category separator',
     defs,
-    body: `  <line x1="60" y1="5" x2="840" y2="5" stroke="url(#${id})" stroke-width="1"/>`,
+    body: `  <line x1="24" y1="6" x2="876" y2="6" stroke="url(#${id})" stroke-width="1.2"/>`,
   });
 }
 
