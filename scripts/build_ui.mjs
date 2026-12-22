@@ -1053,11 +1053,11 @@ function buildDivider(themeName) {
     </linearGradient>`;
   return wrapSvg({
     width: 900,
-    height: 24,
+    height: 10,
     title: 'Section divider',
     desc: 'Subtle horizontal rule',
     defs,
-    body: `  <line x1="60" y1="12" x2="840" y2="12" stroke="url(#${id})" stroke-width="1"/>`,
+    body: `  <line x1="60" y1="5" x2="840" y2="5" stroke="url(#${id})" stroke-width="1"/>`,
   });
 }
 
