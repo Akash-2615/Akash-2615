@@ -460,6 +460,7 @@ function buildPrinciplesSvg(themeName) {
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
+    <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16"/></clipPath>
     <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="${th.surfTop}"/>
       <stop offset="100%" stop-color="${th.surfBot}"/>
@@ -509,6 +510,28 @@ function buildCollabSvg(themeName) {
 
   parts.push(`<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
   parts.push(`<line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>`);
+
+  // Pulsing rounded-square matrix background (matching MY CORE DOMAIN)
+  const isDark = themeName === 'dark';
+  const matrixCells = [];
+  const cellSize = 6;
+  const stepX = 16;
+  const stepY = 16;
+  const colsM = Math.floor((W - 24) / stepX);
+  const rowsM = Math.floor((H - 12) / stepY);
+  for (let r = 0; r < rowsM; r++) {
+    for (let c = 0; c < colsM; c++) {
+      const h = (c * 17 + r * 31 + c * r * 7) % 11;
+      if (h < 4) continue;
+      const mx = 14 + c * stepX;
+      const my = 8 + r * stepY;
+      const dur = (3.8 + (h % 4) * 0.9).toFixed(1);
+      const begin = (((c * 0.13 + r * 0.37) % 4.5)).toFixed(2);
+      const hiOp = isDark ? (0.14 + (h % 3) * 0.05).toFixed(2) : (0.10 + (h % 3) * 0.04).toFixed(2);
+      matrixCells.push(`<rect x="${mx}" y="${my}" width="${cellSize}" height="${cellSize}" rx="1.5" fill="${th.accent}" opacity="0.03"><animate attributeName="opacity" values="0.03;${hiOp};0.03" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/></rect>`);
+    }
+  }
+  parts.push(`<g clip-path="url(#${id}-outer-clip)">${matrixCells.join('')}</g>`);
 
   // Header: "OPEN TO COLLABORATE ON" aligned with all section headings (26px, centered, sweeping underline)
   const hdrText = 'OPEN TO COLLABORATE ON';
@@ -596,6 +619,7 @@ function buildCollabSvg(themeName) {
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
+    <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16"/></clipPath>
     <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="${th.surfTop}"/>
       <stop offset="100%" stop-color="${th.surfBot}"/>
@@ -645,6 +669,28 @@ function buildCtaSvg(themeName) {
 
   parts.push(`<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
   parts.push(`<line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>`);
+
+  // Pulsing rounded-square matrix background (matching MY CORE DOMAIN)
+  const isDark = themeName === 'dark';
+  const matrixCells = [];
+  const cellSize = 6;
+  const stepX = 16;
+  const stepY = 16;
+  const colsM = Math.floor((W - 24) / stepX);
+  const rowsM = Math.floor((H - 12) / stepY);
+  for (let r = 0; r < rowsM; r++) {
+    for (let c = 0; c < colsM; c++) {
+      const h = (c * 17 + r * 31 + c * r * 7) % 11;
+      if (h < 4) continue;
+      const mx = 14 + c * stepX;
+      const my = 8 + r * stepY;
+      const dur = (3.8 + (h % 4) * 0.9).toFixed(1);
+      const begin = (((c * 0.13 + r * 0.37) % 4.5)).toFixed(2);
+      const hiOp = isDark ? (0.14 + (h % 3) * 0.05).toFixed(2) : (0.10 + (h % 3) * 0.04).toFixed(2);
+      matrixCells.push(`<rect x="${mx}" y="${my}" width="${cellSize}" height="${cellSize}" rx="1.5" fill="${th.accent}" opacity="0.03"><animate attributeName="opacity" values="0.03;${hiOp};0.03" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/></rect>`);
+    }
+  }
+  parts.push(`<g clip-path="url(#${id}-outer-clip)">${matrixCells.join('')}</g>`);
   // Top hairline soft highlight (8s)
   parts.push(
     `<line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.accent}" stroke-width="1.5" stroke-dasharray="90 1000" opacity="0.65">` +
@@ -709,6 +755,7 @@ function buildCtaSvg(themeName) {
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
+    <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16"/></clipPath>
     <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="${th.surfTop}"/>
       <stop offset="100%" stop-color="${th.surfBot}"/>
