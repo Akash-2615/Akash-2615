@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import opentype from 'opentype.js';
 import { THEMES } from './tokens.mjs';
 import { createTextRenderer, measureText } from './text.mjs';
 import { svgShell, setPanelFrame, escapeXml } from './svg.mjs';
@@ -30,14 +31,47 @@ import { renderSkyline3D } from './widgets/21-skyline-3d.mjs';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../../..');
 
+let TNR_FONT = null;
+const tnrPath = '/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf';
+if (fs.existsSync(tnrPath)) {
+  const buf = fs.readFileSync(tnrPath);
+  TNR_FONT = opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
+}
+
 function renderGroupLabel(slug, label, th, themeName) {
   const W = 900;
   const H = 56;
   const id = `grp-${slug}-${themeName}`;
-  const tr = createTextRenderer(`grp-${slug}-${themeName}`);
-  const fontSize = 18;
-  const tw = measureText('inter600', label, fontSize, { letterSpacing: 0.18 });
+  const fontSize = 20;
+  const letterSpacingPx = 2.6;
   const cx = W / 2;
+  let tw = 0;
+  let titleMarkup = '';
+
+  if (TNR_FONT) {
+    const glyphs = TNR_FONT.stringToGlyphs(label);
+    const scale = fontSize / TNR_FONT.unitsPerEm;
+    for (let i = 0; i < glyphs.length; i++) {
+      tw += glyphs[i].advanceWidth * scale;
+      if (i < glyphs.length - 1) {
+        tw += TNR_FONT.getKerningValue(glyphs[i], glyphs[i + 1]) * scale + letterSpacingPx;
+      }
+    }
+    let curX = cx - tw / 2;
+    const dParts = [];
+    for (let i = 0; i < glyphs.length; i++) {
+      dParts.push(glyphs[i].getPath(curX, 36, fontSize).toPathData(2));
+      curX += glyphs[i].advanceWidth * scale;
+      if (i < glyphs.length - 1) {
+        curX += TNR_FONT.getKerningValue(glyphs[i], glyphs[i + 1]) * scale + letterSpacingPx;
+      }
+    }
+    titleMarkup = `<path d="${dParts.join(' ')}" fill="${th.textPrimary}"/>`;
+  } else {
+    tw = measureText('inter600', label, fontSize, { letterSpacing: 0.14 });
+    titleMarkup = `<text x="${cx}" y="36" text-anchor="middle" font-family="'Times New Roman', Times, Georgia, serif" font-weight="700" font-size="${fontSize}" letter-spacing="2.6" fill="${th.textPrimary}">${escapeXml(label)}</text>`;
+  }
+
   const gap = 22;
   const x1L = 24;
   const x2L = Math.max(x1L + 20, cx - tw / 2 - gap);
@@ -46,8 +80,6 @@ function renderGroupLabel(slug, label, th, themeName) {
   const txStart = cx - tw / 2 - 2;
   const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
   const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
-
-  const titleMarkup = tr.render('inter600', label, cx, 35, fontSize, { anchor: 'middle', letterSpacing: 0.18, fill: th.textPrimary });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(label)}">
   <title>${escapeXml(label)}</title>
@@ -63,7 +95,6 @@ ${CYCLE_CSS}
         <animate attributeName="width" values="0;${(tw + 6).toFixed(1)};${(tw + 6).toFixed(1)};0" keyTimes="0;0.16;0.92;1" dur="8s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
-    ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H} Z" fill="${panelBg}"/>
