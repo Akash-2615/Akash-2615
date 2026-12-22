@@ -504,7 +504,7 @@ function buildCollabSvg(themeName) {
   const th = THEMES[themeName];
   const id = `pc-${themeName}`;
   const W = 900;
-  const H = 386;
+  const H = 402;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'c' : 'd');
   const parts = [];
 
@@ -551,7 +551,8 @@ function buildCollabSvg(themeName) {
   const colW = 414;
   const colGap = 24;
   const startX = 24;
-  const rowYs = [80, 224];
+  const rowYs = [80, 198];
+  const rowHeights = [104, 178];
   const tourDur = 12;
 
   PHILOSOPHY.clusters.forEach((cl, idx) => {
@@ -567,7 +568,7 @@ function buildCollabSvg(themeName) {
     const cardX = cx - 8;
     const cardY = cy - 10;
     const cardW = colW + 16;
-    const cardH = 132;
+    const cardH = rowHeights[row];
 
     const clParts = [];
     clParts.push(`<rect x="${cardX}" y="${cardY}" width="${cardW}" height="${cardH}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
