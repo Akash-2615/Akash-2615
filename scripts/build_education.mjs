@@ -373,7 +373,7 @@ function buildEducationSvg(themeName, state) {
   const tr = createTextRenderer(FONTS, id);
   const textToPath = (fontKey, text, x, y, size, opts) => tr.render(fontKey, text, x, y, size, opts);
   const hdrParts = [];
-  hdrParts.push(textToPath('timesBold', 'EDUCATION', 450, 40, 26, { anchor: 'middle', fill: `url(#${id}-shim)`, letterSpacing: 0.02 }));
+  hdrParts.push(textToPath('timesBold', 'EDUCATION', 450, 40, 24, { anchor: 'middle', fill: `url(#${id}-shim)`, letterSpacing: 0.02 }));
   hdrParts.push(`<line x1="120" y1="54" x2="780" y2="54" stroke="url(#${id}-hbase)" stroke-width="1"/>`);
   hdrParts.push(`<g clip-path="url(#${id}-hclip)"><rect x="-40" y="53.25" width="160" height="1.5" fill="url(#${id}-hswp)"><animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g>`);
 

@@ -350,7 +350,7 @@ function buildExperienceSvg(themeName, state) {
   const HDR_H = 68;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'e' : 'f');
   const hdrParts = [];
-  hdrParts.push(tr.render('timesBold', 'EXPERIENCE TIMELINE', 450, 42, 26, { anchor: 'middle', fill: `url(#${id}-shim)`, letterSpacing: 0.02 }));
+  hdrParts.push(tr.render('timesBold', 'EXPERIENCE TIMELINE', 450, 42, 24, { anchor: 'middle', fill: `url(#${id}-shim)`, letterSpacing: 0.02 }));
   hdrParts.push(`<line x1="120" y1="56" x2="780" y2="56" stroke="url(#${id}-hbase)" stroke-width="1"/>`);
   hdrParts.push(`<g clip-path="url(#${id}-hclip)"><rect x="-40" y="55.25" width="160" height="1.5" fill="url(#${id}-hswp)"><animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g>`);
 

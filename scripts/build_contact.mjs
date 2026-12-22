@@ -446,7 +446,7 @@ function buildHeaderSvg(themeName) {
   const W = 872;
   const H = 58;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'j' : 'k');
-  const title = tr.render('timesBold', 'CONNECT & CONTACT', W / 2, 34, 26, {
+  const title = tr.render('timesBold', 'CONNECT & CONTACT', W / 2, 34, 24, {
     anchor: 'middle',
     fill: `url(#${id}-shim)`,
     letterSpacing: 0.02,

@@ -535,7 +535,7 @@ function buildCollabSvg(themeName) {
 
   // Header: "OPEN TO COLLABORATE ON" aligned with all section headings (26px, centered, sweeping underline)
   const hdrText = 'OPEN TO COLLABORATE ON';
-  parts.push(tr.render('timesBold', hdrText, W / 2, 42, 26, { anchor: 'middle', letterSpacing: 0.02, fill: `url(#${id}-shim)` }));
+  parts.push(tr.render('timesBold', hdrText, W / 2, 42, 24, { anchor: 'middle', letterSpacing: 0.02, fill: `url(#${id}-shim)` }));
 
   // Full-width centered hairline under header with 6s traveling highlight (matching EDUCATION / EXPERIENCE)
   parts.push(`<line x1="120" y1="56" x2="780" y2="56" stroke="url(#${id}-hbase)" stroke-width="1"/>`);
@@ -813,7 +813,7 @@ function buildHeaderSvg(themeName) {
   const W = 872;
   const H = 58;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'h' : 'i');
-  const title = tr.render('timesBold', 'PHILOSOPHY', W / 2, 34, 26, {
+  const title = tr.render('timesBold', 'PHILOSOPHY', W / 2, 34, 24, {
     anchor: 'middle',
     fill: `url(#${id}-shim)`,
     letterSpacing: 0.02,

@@ -115,7 +115,7 @@ function buildHeader(themeName) {
   const W = 900;
   const H = 48;
   const titleText = 'RESEARCH & PUBLICATIONS';
-  const titleSize = 26;
+  const titleSize = 24;
   const titleW = Math.ceil(fontBold.getAdvanceWidth(titleText, titleSize, { kerning: true }));
   const startX = Math.round(450 - titleW / 2);
   const endX = startX + titleW + 4;
