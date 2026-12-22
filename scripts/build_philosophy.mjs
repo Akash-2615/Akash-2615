@@ -386,20 +386,23 @@ function buildPrinciplesSvg(themeName) {
     parts.push(`<rect x="${cx + 20}" y="${cy + 16}" width="${eyeW}" height="21" rx="10.5" fill="${th.accentSoft}" stroke="${th.accent}" stroke-opacity="0.32" stroke-width="1"/>`);
     parts.push(tr.render('mono500', p.eyebrow, cx + 30, cy + 30, 10, { letterSpacing: 0.10, fill: th.accent }));
 
-    // Quote (Newsreader Italic, left-aligned, maxW 280)
-    const qSize = p.quote.length > 90 ? 15.5 : 18;
-    const qLineH = p.quote.length > 90 ? 21.5 : 24.5;
-    const qLines = wrapLines(FONTS.serifIt, p.quote, qSize, 282);
+    // Quote (Newsreader Italic, bolded + glowing shimmer, left-aligned, maxW 280)
+    const qSize = p.quote.length > 90 ? 17.5 : 20.5;
+    const qLineH = p.quote.length > 90 ? 23.5 : 27;
+    const qLines = wrapLines(FONTS.serifIt, p.quote, qSize, 280);
+    const quoteParts = [];
+    const glowParts = [];
     qLines.forEach((line, lIdx) => {
-      const ly = cy + 60 + lIdx * qLineH;
+      const ly = cy + 62 + lIdx * qLineH;
+      glowParts.push(tr.render('serifIt', line, cx + 20, ly, qSize, { fill: th.accent }));
       if (p.highlightWord && line.includes(p.highlightWord)) {
         const [before, after] = line.split(p.highlightWord);
-        parts.push(
+        quoteParts.push(
           tr.renderSegments(
             [
-              { fontKey: 'serifIt', text: before, fill: th.textPrimary },
+              { fontKey: 'serifIt', text: before, fill: `url(#${id}-shim)` },
               { fontKey: 'serifIt', text: p.highlightWord, fill: th.accent },
-              { fontKey: 'serifIt', text: after, fill: th.textPrimary },
+              { fontKey: 'serifIt', text: after, fill: `url(#${id}-shim)` },
             ],
             cx + 20,
             ly,
@@ -407,18 +410,17 @@ function buildPrinciplesSvg(themeName) {
           )
         );
       } else {
-        parts.push(tr.render('serifIt', line, cx + 20, ly, qSize, { fill: th.textPrimary }));
+        quoteParts.push(tr.render('serifIt', line, cx + 20, ly, qSize, { fill: `url(#${id}-shim)` }));
       }
     });
+    parts.push(`<g opacity="0.22" stroke="${th.accent}" stroke-width="2.4" stroke-linejoin="round">${glowParts.join('')}</g>`);
+    parts.push(`<g stroke="${th.textPrimary}" stroke-width="0.45" stroke-linejoin="round" paint-order="stroke">${quoteParts.join('')}</g>`);
 
     // Mini diagram on right (114 x 84)
     parts.push(buildDiagram(p.diagram, cx + cardW - 130, cy + 44, th, `${id}-${p.id}`, idx * 1.3));
 
-    // Evidence line (vector arrow + text) + Attribution tag
-    const evY = cy + cardH - 36;
-    parts.push(`<path d="M${cx + 20} ${evY - 3.5}h7m-2.5-2.5l2.5 2.5-2.5 2.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>`);
-    parts.push(tr.render('inter500', p.evidence, cx + 31, evY, 10.5, { fill: th.textTertiary }));
-    parts.push(tr.render('inter500', p.tag, cx + 20, cy + cardH - 17, 12, { fill: th.textSecondary }));
+    // Attribution tag only (In practice line removed)
+    parts.push(tr.render('inter500', p.tag, cx + 20, cy + cardH - 18, 12.5, { fill: th.textSecondary }));
   });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
