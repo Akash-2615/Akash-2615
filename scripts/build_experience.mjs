@@ -338,13 +338,12 @@ function buildExperienceSvg(themeName, state) {
   const th = THEMES[themeName];
   const id = `exp-${themeName}`;
   const W = 900;
-  const HDR_H = 76;
+  const HDR_H = 68;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'e' : 'f');
   const hdrParts = [];
-  hdrParts.push(tr.render('mono500', '07 / EXPERIENCE', 450, 26, 10.5, { anchor: 'middle', fill: th.accent, letterSpacing: 0.16 }));
-  hdrParts.push(tr.render('inter600', 'EXPERIENCE TIMELINE', 450, 52, 26, { anchor: 'middle', fill: `url(#${id}-shim)`, letterSpacing: 0.12 }));
-  hdrParts.push(`<line x1="120" y1="66" x2="780" y2="66" stroke="url(#${id}-hbase)" stroke-width="1"/>`);
-  hdrParts.push(`<g clip-path="url(#${id}-hclip)"><rect x="-40" y="65.25" width="160" height="1.5" fill="url(#${id}-hswp)"><animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g>`);
+  hdrParts.push(tr.render('inter600', 'EXPERIENCE TIMELINE', 450, 42, 26, { anchor: 'middle', fill: `url(#${id}-shim)`, letterSpacing: 0.12 }));
+  hdrParts.push(`<line x1="120" y1="56" x2="780" y2="56" stroke="url(#${id}-hbase)" stroke-width="1"/>`);
+  hdrParts.push(`<g clip-path="url(#${id}-hclip)"><rect x="-40" y="55.25" width="160" height="1.5" fill="url(#${id}-hswp)"><animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g>`);
 
   const parts = [];
 
@@ -618,7 +617,7 @@ function buildExperienceSvg(themeName, state) {
       <stop offset="100%" stop-color="${th.textPrimary}"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
     </linearGradient>
-    <clipPath id="${id}-hclip"><rect x="120" y="65" width="660" height="3"/></clipPath>
+    <clipPath id="${id}-hclip"><rect x="120" y="55" width="660" height="3"/></clipPath>
     <clipPath id="${id}-mclip"><rect x="1" y="1" width="${W - 2}" height="${totalH - 2}" rx="17"/></clipPath>
     ${tr.defsMarkup()}
   </defs>

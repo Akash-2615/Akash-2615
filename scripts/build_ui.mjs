@@ -994,7 +994,7 @@ function buildGlanceHeader(themeName) {
 function buildHeading(h, themeName) {
   const th = DS[themeName];
   const id = `hd-${h.slug}-${themeName}`;
-  const clipY = 63;
+  const clipY = 54;
   const defs = `    <linearGradient id="${id}-base" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
       <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
@@ -1016,31 +1016,25 @@ function buildHeading(h, themeName) {
     </linearGradient>
     <clipPath id="${id}-clip"><rect x="120" y="${clipY}" width="660" height="3"/></clipPath>`;
 
-  const ey = textToPath(FONTS.mono, h.eyebrow, 10.5, 450, 22, {
-    anchor: 'middle',
-    fill: th.accent,
-    letterSpacing: 0.16,
-  });
-
-  const title = textToPath(FONTS.inter600, h.title.toUpperCase(), 26, 450, 48, {
+  const title = textToPath(FONTS.inter600, h.title.toUpperCase(), 26, 450, 41, {
     anchor: 'middle',
     fill: `url(#${id}-shim)`,
     letterSpacing: 0.12,
   });
-  const line = `  <line x1="120" y1="64" x2="780" y2="64" stroke="url(#${id}-base)" stroke-width="1"/>
+  const line = `  <line x1="120" y1="55" x2="780" y2="55" stroke="url(#${id}-base)" stroke-width="1"/>
   <g clip-path="url(#${id}-clip)">
-    <rect x="-40" y="63.25" width="160" height="1.5" fill="url(#${id}-swp)">
+    <rect x="-40" y="54.25" width="160" height="1.5" fill="url(#${id}-swp)">
       <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
     </rect>
   </g>`;
 
   const svg = wrapSvg({
     width: 900,
-    height: 78,
+    height: 68,
     title: h.title.toUpperCase(),
-    desc: `${h.eyebrow} — ${h.title.toUpperCase()}`,
+    desc: h.title.toUpperCase(),
     defs,
-    body: `  ${ey}\n  ${title}\n${line}`,
+    body: `  ${title}\n${line}`,
   });
 
   return wrapInPanelTile(svg, themeName, {
