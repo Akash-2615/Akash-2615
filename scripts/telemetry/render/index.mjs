@@ -98,7 +98,7 @@ ${CYCLE_CSS}
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H} Z" fill="${panelBg}"/>
-    ${matrixLayer(W, H, th.accent, { cols: 24, maxOpacity: themeName === 'dark' ? 0.22 : 0.14, clipId: `${id}-clip` })}
+    ${matrixLayer(W, H, th.accent, { cols: 30, maxOpacity: themeName === 'dark' ? 0.38 : 0.22, clipId: `${id}-clip` })}
     <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
     <line x1="${x1L}" y1="29" x2="${x2L.toFixed(1)}" y2="29" stroke="${th.hairline}" stroke-width="1"/>
     <g clip-path="url(#${id}-tclip)">${titleMarkup}</g>
@@ -130,7 +130,7 @@ ${CYCLE_CSS}
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 0 L 0.5 12 A 15.5 15.5 0 0 0 16 ${H - 0.5} L ${W - 16} ${H - 0.5} A 15.5 15.5 0 0 0 ${W - 0.5} 12 L ${W - 0.5} 0 Z" fill="${panelBg}"/>
-    ${matrixLayer(W, H, th.accent, { cols: 24, maxOpacity: themeName === 'dark' ? 0.22 : 0.14, clipId: `${id}-clip` })}
+    ${matrixLayer(W, H, th.accent, { cols: 30, maxOpacity: themeName === 'dark' ? 0.38 : 0.22, clipId: `${id}-clip` })}
     <path d="M 0.5 0 L 0.5 12 A 15.5 15.5 0 0 0 16 ${H - 0.5} L ${W - 16} ${H - 0.5} A 15.5 15.5 0 0 0 ${W - 0.5} 12 L ${W - 0.5} 0" fill="none" stroke="${panelBdr}" stroke-width="1"/>
   </g>
 </svg>`;
