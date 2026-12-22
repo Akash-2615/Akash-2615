@@ -72,25 +72,6 @@ export function renderSkyline3D(data, th, themeName, { year = null } = {}) {
     )
   );
 
-  // Year filter pills (top-right)
-  const years = Object.keys(data.skyline?.byYear || {}).sort().reverse();
-  if (years.length > 0) {
-    const filterKeys = ['12M', ...years];
-    let px = W - 24;
-    for (let i = filterKeys.length - 1; i >= 0; i--) {
-      const lbl = filterKeys[i];
-      const active = (lbl === '12M' && !year) || lbl === String(year);
-      const pw = lbl === '12M' ? 40 : 46;
-      px -= pw;
-      const fill = active ? th.accentSteps[1] : th.surfBot;
-      const stroke = active ? th.accent : th.hairline;
-      const textFill = active ? th.textPrimary : th.textTertiary;
-      parts.push(`<rect x="${px}" y="18" width="${pw}" height="22" rx="11" fill="${fill}" stroke="${stroke}" stroke-width="1"/>`);
-      parts.push(tr.render('mono500', lbl, px + pw / 2, 32.5, 10, { anchor: 'middle', fill: textFill }));
-      px -= 6;
-    }
-  }
-
   // Center the dimetric grid cleanly inside (16..W-16, 78..H-24)
   const gridLeftX = 7 * stepX;
   const totalGridW = (numW + 7) * stepX;
