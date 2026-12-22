@@ -547,11 +547,11 @@ function buildCollabSvg(themeName) {
     `</g>`
   );
 
-  // 2 x 2 Clusters with 12s spotlight tour (3s each)
+  // 2 x 2 Clusters with 12s spotlight tour (3s each) inside crisp opaque sub-panels
   const colW = 414;
   const colGap = 24;
   const startX = 24;
-  const rowYs = [82, 218];
+  const rowYs = [80, 224];
   const tourDur = 12;
 
   PHILOSOPHY.clusters.forEach((cl, idx) => {
@@ -563,35 +563,46 @@ function buildCollabSvg(themeName) {
     const t1 = ((idx * 3 + 0.3) / tourDur).toFixed(3);
     const t2 = ((idx * 3 + 2.7) / tourDur).toFixed(3);
     const t3 = ((idx * 3 + 3) / tourDur).toFixed(3);
-    const dimAnim = `<animate attributeName="opacity" values="0.7;0.7;1;1;0.7;0.7" keyTimes="0;${t0};${t1};${t2};${t3};1" dur="${tourDur}s" repeatCount="indefinite"/>`;
+
+    const cardX = cx - 8;
+    const cardY = cy - 10;
+    const cardW = colW + 16;
+    const cardH = 132;
 
     const clParts = [];
-    clParts.push(tr.render('inter600', cl.label, cx, cy + 12, 12.5, { letterSpacing: 0.12, fill: th.accent }));
+    clParts.push(`<rect x="${cardX}" y="${cardY}" width="${cardW}" height="${cardH}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
+    clParts.push(
+      `<rect x="${cardX}" y="${cardY}" width="${cardW}" height="${cardH}" rx="14" fill="none" stroke="${th.accent}" stroke-width="1.2" stroke-opacity="0">` +
+        `<animate attributeName="stroke-opacity" values="0;0;0.55;0.55;0;0" keyTimes="0;${t0};${t1};${t2};${t3};1" dur="${tourDur}s" repeatCount="indefinite"/>` +
+      `</rect>`
+    );
+    clParts.push(`<line x1="${cardX + 14}" y1="${cardY + 1}" x2="${cardX + cardW - 14}" y2="${cardY + 1}" stroke="${th.topHi}" stroke-width="1"/>`);
+    clParts.push(tr.render('inter600', cl.label, cx + 6, cy + 12, 12.5, { letterSpacing: 0.10, fill: th.accent }));
 
-    let px = cx;
+    let px = cx + 6;
     let py = cy + 26;
     const pillH = 28;
     const pillGapX = 8;
     const pillGapY = 8;
 
     cl.topics.forEach((topic, tIdx) => {
-      const pw = Math.ceil(measureText(FONTS.inter500, topic, 12.5)) + 34;
-      if (px + pw > cx + colW && px > cx) {
-        px = cx;
+      const pw = Math.ceil(measureText(FONTS.inter600, topic, 12.5)) + 34;
+      if (px + pw > cx + colW && px > cx + 6) {
+        px = cx + 6;
         py += pillH + pillGapY;
       }
       const dotBegin = (idx * 3 + tIdx * 0.25).toFixed(2);
-      clParts.push(`<rect x="${px}" y="${py}" width="${pw}" height="${pillH}" rx="14" fill="none" stroke="${th.pillBdr}" stroke-width="1"/>`);
+      clParts.push(`<rect x="${px}" y="${py}" width="${pw}" height="${pillH}" rx="14" fill="${th.wellBg}" stroke="${th.accent}" stroke-opacity="0.32" stroke-width="1"/>`);
       clParts.push(
         `<circle cx="${px + 13}" cy="${py + pillH / 2}" r="3" fill="${th.accent}">` +
           `<animate attributeName="opacity" values="0.45;1;0.45" dur="3s" begin="${dotBegin}s" repeatCount="indefinite"/>` +
         `</circle>`
       );
-      clParts.push(tr.render('inter500', topic, px + 23, py + 18, 12.5, { fill: th.textPrimary }));
+      clParts.push(tr.render('inter600', topic, px + 23, py + 18, 12.5, { fill: th.textPrimary }));
       px += pw + pillGapX;
     });
 
-    parts.push(`<g opacity="0.7">${dimAnim}${clParts.join('')}</g>`);
+    parts.push(`<g>${clParts.join('')}</g>`);
   });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
