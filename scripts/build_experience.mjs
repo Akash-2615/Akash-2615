@@ -338,7 +338,14 @@ function buildExperienceSvg(themeName, state) {
   const th = THEMES[themeName];
   const id = `exp-${themeName}`;
   const W = 900;
+  const HDR_H = 76;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'e' : 'f');
+  const hdrParts = [];
+  hdrParts.push(tr.render('mono500', '07 / EXPERIENCE', 450, 26, 10.5, { anchor: 'middle', fill: th.accent, letterSpacing: 0.16 }));
+  hdrParts.push(tr.render('inter600', 'EXPERIENCE TIMELINE', 450, 52, 26, { anchor: 'middle', fill: `url(#${id}-shim)`, letterSpacing: 0.12 }));
+  hdrParts.push(`<line x1="120" y1="66" x2="780" y2="66" stroke="url(#${id}-hbase)" stroke-width="1"/>`);
+  hdrParts.push(`<g clip-path="url(#${id}-hclip)"><rect x="-40" y="65.25" width="160" height="1.5" fill="url(#${id}-hswp)"><animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g>`);
+
   const parts = [];
 
   // A. Stats Strip (12px outer edge padding)
@@ -555,7 +562,7 @@ function buildExperienceSvg(themeName, state) {
   parts.push(`<line x1="${todayBarX}" y1="${axisY}" x2="${todayBarX}" y2="${lastCardBottom}" stroke="${th.accent}" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="5 4"/>`);
   parts.push(`<circle cx="${todayBarX}" cy="${axisY}" r="3" fill="${th.accent}"/>`);
 
-  const totalH = curY + 20;
+  const totalH = curY + 20 + HDR_H;
 
   const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
   const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
@@ -592,13 +599,34 @@ function buildExperienceSvg(themeName, state) {
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
+    <linearGradient id="${id}-hbase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
+      <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="82%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${id}-hswp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="40%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="60%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="${id}-hclip"><rect x="120" y="65" width="660" height="3"/></clipPath>
     <clipPath id="${id}-mclip"><rect x="1" y="1" width="${W - 2}" height="${totalH - 2}" rx="17"/></clipPath>
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
   <rect x="0.5" y="0.5" width="${W - 1}" height="${totalH - 1}" rx="18" fill="${panelBg}" stroke="${panelBdr}" stroke-width="1"/>
   ${matrixLayer(W, totalH, th.accent, { cols: 18, maxOpacity: themeName === 'dark' ? 0.16 : 0.10, clipId: `${id}-mclip` })}
-  ${parts.join('')}
+  ${hdrParts.join('')}
+  <g transform="translate(0, ${HDR_H})">${parts.join('')}</g>
   </g>
 </svg>\n`;
 }

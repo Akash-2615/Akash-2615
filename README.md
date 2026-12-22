@@ -63,12 +63,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-experience-dark.svg?v=8"><img alt="07 / EXPERIENCE — EXPERIENCE TIMELINE" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-experience-light.svg?v=8" width="100%"></picture></h2>
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-dark.svg?v=6">
-    <img alt="Experience timeline: Caterpillar (From Jan 2027, Starts in 12 days), NETIX.AI (Jun 2025 – Dec 2025, 7 mo), Plasmid Innovation (Mar 2025 – May 2025, 3 mo), Novitech R&amp;D (Dec 2024 – Apr 2025, 5 mo). 13 months in industry." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-light.svg?v=6" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-dark.svg?v=7">
+    <img alt="07 / EXPERIENCE — EXPERIENCE TIMELINE: Caterpillar (From Jan 2027), NETIX.AI (Jun 2025 – Dec 2025, 7 mo), Plasmid Innovation (Mar 2025 – May 2025, 3 mo), Novitech R&amp;D (Dec 2024 – Apr 2025, 5 mo). 13 months in industry." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/experience/experience-timeline-light.svg?v=7" width="100%">
   </picture>
 </p>
 
