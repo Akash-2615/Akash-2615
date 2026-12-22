@@ -1045,10 +1045,10 @@ function buildHeading(h, themeName) {
 function buildDivider(themeName) {
   const th = DS[themeName];
   const id = `div-${themeName}`;
-  const defs = `    <linearGradient id="${id}" x1="0" y1="0" x2="1" y2="0">
+  const defs = `    <linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="876" y2="0">
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
       <stop offset="12%" stop-color="${th.textSecondary}" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.80"/>
       <stop offset="88%" stop-color="${th.textSecondary}" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </linearGradient>`;
@@ -1058,7 +1058,7 @@ function buildDivider(themeName) {
     title: 'Section divider',
     desc: 'Horizontal category separator',
     defs,
-    body: `  <line x1="24" y1="6" x2="876" y2="6" stroke="url(#${id})" stroke-width="1.2"/>`,
+    body: `  <rect x="24" y="5.25" width="852" height="1.5" rx="0.75" fill="url(#${id})"/>`,
   });
 }
 

@@ -23,15 +23,15 @@
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <linearGradient id="div-dark" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="div-dark" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="876" y2="0">
       <stop offset="0%" stop-color="#58b6ff" stop-opacity="0"/>
       <stop offset="12%" stop-color="#9aa4b2" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#58b6ff" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#58b6ff" stop-opacity="0.80"/>
       <stop offset="88%" stop-color="#9aa4b2" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#58b6ff" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <g class="accent-cycle">
-  <line x1="24" y1="6" x2="876" y2="6" stroke="url(#div-dark)" stroke-width="1.2"/>
+  <rect x="24" y="5.25" width="852" height="1.5" rx="0.75" fill="url(#div-dark)"/>
   </g>
 </svg>
