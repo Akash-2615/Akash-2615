@@ -32,8 +32,11 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../../..');
 
 let TNR_FONT = null;
-const tnrPath = '/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf';
-if (fs.existsSync(tnrPath)) {
+const tnrPath = [
+  path.resolve(__dirname, '../../fonts/Times New Roman Bold.ttf'),
+  '/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf',
+].find((p) => fs.existsSync(p));
+if (tnrPath) {
   const buf = fs.readFileSync(tnrPath);
   TNR_FONT = opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
 }

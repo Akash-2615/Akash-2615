@@ -29,7 +29,7 @@ const inter600Font = loadFont('@fontsource/inter/files/inter-latin-600-normal.wo
 export const FONTS = {
   inter500: loadFont('@fontsource/inter/files/inter-latin-500-normal.woff'),
   inter600: inter600Font,
-  timesBold: loadFontOptional('/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf', inter600Font),
+  timesBold: loadFontOptional(path.resolve(__dirname, '../../fonts/Times New Roman Bold.ttf'), loadFontOptional('/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf', inter600Font)),
   mono500: loadFont('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff'),
 };
 
