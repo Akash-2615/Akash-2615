@@ -386,17 +386,20 @@ function buildPrinciplesSvg(themeName) {
     parts.push(`<rect x="${cx + 20}" y="${cy + 16}" width="${eyeW}" height="21" rx="10.5" fill="${th.accentSoft}" stroke="${th.accent}" stroke-opacity="0.32" stroke-width="1"/>`);
     parts.push(tr.render('mono500', p.eyebrow, cx + 30, cy + 30, 10, { letterSpacing: 0.10, fill: th.accent }));
 
-    // Quote (Newsreader Italic, bolded + glowing shimmer, left-aligned, maxW 280)
+    // Quote (Newsreader Italic, bolded + glowing shimmer, horizontally & vertically centered in left 280px zone)
     const qSize = p.quote.length > 90 ? 17.5 : 20.5;
     const qLineH = p.quote.length > 90 ? 23.5 : 27;
     const qLines = wrapLines(FONTS.serifIt, p.quote, qSize, 280);
+    const qCenterX = cx + 160;
+    const qStartY = cy + 102 - ((qLines.length - 1) * qLineH) / 2 + qSize * 0.32;
     const quoteParts = [];
     const glowParts = [];
     qLines.forEach((line, lIdx) => {
-      const ly = cy + 62 + lIdx * qLineH;
-      glowParts.push(tr.render('serifIt', line, cx + 20, ly, qSize, { fill: th.accent }));
+      const ly = +(qStartY + lIdx * qLineH).toFixed(1);
+      glowParts.push(tr.render('serifIt', line, qCenterX, ly, qSize, { anchor: 'middle', fill: th.accent }));
       if (p.highlightWord && line.includes(p.highlightWord)) {
         const [before, after] = line.split(p.highlightWord);
+        const lineW = measureText(FONTS.serifIt, line, qSize);
         quoteParts.push(
           tr.renderSegments(
             [
@@ -404,13 +407,13 @@ function buildPrinciplesSvg(themeName) {
               { fontKey: 'serifIt', text: p.highlightWord, fill: th.accent },
               { fontKey: 'serifIt', text: after, fill: `url(#${id}-shim)` },
             ],
-            cx + 20,
+            +(qCenterX - lineW / 2).toFixed(1),
             ly,
             qSize
           )
         );
       } else {
-        quoteParts.push(tr.render('serifIt', line, cx + 20, ly, qSize, { fill: `url(#${id}-shim)` }));
+        quoteParts.push(tr.render('serifIt', line, qCenterX, ly, qSize, { anchor: 'middle', fill: `url(#${id}-shim)` }));
       }
     });
     parts.push(`<g opacity="0.22" stroke="${th.accent}" stroke-width="2.4" stroke-linejoin="round">${glowParts.join('')}</g>`);
