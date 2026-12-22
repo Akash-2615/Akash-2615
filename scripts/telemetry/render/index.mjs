@@ -77,55 +77,17 @@ function renderGroupLabel(slug, label, th, themeName) {
   const H = 56;
   const id = `grp-${slug}-${themeName}`;
   const isDark = themeName === 'dark';
-  const step = 3.0;
-  const dot = 2.2;
-  const chars = label.toUpperCase().split('');
-  const charGap = 1.5; // in grid cols
-  let totalCols = 0;
-  for (let i = 0; i < chars.length; i++) {
-    const g = DOT5X7[chars[i]] || DOT5X7[' '];
-    totalCols += g[0].length + (i < chars.length - 1 ? charGap : 0);
-  }
-  const tw = totalCols * step;
-  const startX = W / 2 - tw / 2;
-  const y0 = 16.5;
-
-  // Build 5x7 dot-matrix path for the label
-  const textPathParts = [];
-  let curCol = 0;
-  for (let i = 0; i < chars.length; i++) {
-    const g = DOT5X7[chars[i]] || DOT5X7[' '];
-    for (let r = 0; r < 7; r++) {
-      for (let c = 0; c < g[r].length; c++) {
-        if (g[r][c] === '1') {
-          const dx = (startX + (curCol + c) * step).toFixed(1);
-          const dy = (y0 + r * step).toFixed(1);
-          textPathParts.push(`M${dx} ${dy}h${dot}v${dot}h-${dot}z`);
-        }
-      }
-    }
-    curCol += g[0].length + charGap;
-  }
-
-  // Build dot-matrix noise band (grouped by opacity tier so it matches header-akash-v2.svg)
-  const bandX0 = Math.max(48, Math.floor(startX - 96));
-  const bandX1 = Math.min(W - 48, Math.ceil(startX + tw + 96));
-  const noiseCols = Math.floor((bandX1 - bandX0) / step);
-  const tierPaths = [[], [], []];
-  for (let r = 0; r < 7; r++) {
-    for (let c = 0; c < noiseCols; c++) {
-      const h = ((c * 37 + r * 73 + slug.charCodeAt(0) * 19 + c * r * 11) & 0xff);
-      if (h % 5 !== 0) continue;
-      const tier = h % 3;
-      const nx = (bandX0 + c * step).toFixed(1);
-      const ny = (y0 + r * step).toFixed(1);
-      tierPaths[tier].push(`M${nx} ${ny}h${dot}v${dot}h-${dot}z`);
-    }
-  }
-  const tierOps = isDark ? ['0.14', '0.24', '0.36'] : ['0.10', '0.18', '0.28'];
-  const noiseMarkup = tierPaths.map((pts, i) =>
-    `<path d="${pts.join('')}" fill="${th.accent}" opacity="${tierOps[i]}"/>`
-  ).join('');
+  const titleText = label.toUpperCase();
+  const titleSize = 18;
+  const tr = createTextRenderer(`g-${slug}-${themeName[0]}`);
+  const tw = Math.ceil(measureText('timesBold', titleText, titleSize, { letterSpacing: 0.08 }));
+  const startX = Math.round(W / 2 - tw / 2);
+  const endX = startX + tw + 4;
+  const titleSvg = tr.render('timesBold', titleText, W / 2, 32, titleSize, {
+    anchor: 'middle',
+    letterSpacing: 0.08,
+    fill: `url(#${id}-shim)`,
+  });
 
   const panelBg = isDark ? '#0a0e14' : '#f0f4f8';
   const panelBdr = isDark ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
@@ -138,29 +100,18 @@ ${CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 16 A 15 15 0 0 1 16 1 L ${W - 16} 1 A 15 15 0 0 1 ${W - 1} 16 L ${W - 1} ${H} Z"/></clipPath>
-    <linearGradient id="${id}-ml2r" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#000000">
-        <animate attributeName="offset" values="0;0;0;1;1" keyTimes="0;0.14;0.86;0.94;1" dur="9.5s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="0" stop-color="#ffffff">
-        <animate attributeName="offset" values="0;0;0;1;1" keyTimes="0;0.14;0.86;0.94;1" dur="9.5s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="0" stop-color="#ffffff">
-        <animate attributeName="offset" values="0;1;1;1;1" keyTimes="0;0.14;0.86;0.94;1" dur="9.5s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="0" stop-color="#000000">
-        <animate attributeName="offset" values="0;1;1;1;1" keyTimes="0;0.14;0.86;0.94;1" dur="9.5s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-    <mask id="${id}-tmask"><rect x="${(startX - 8).toFixed(1)}" y="12" width="${(tw + 16).toFixed(1)}" height="30" fill="url(#${id}-ml2r)"/></mask>
-    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="240" y2="0">
-      <stop offset="0%" stop-color="${th.accent}"/>
-      <stop offset="38%" stop-color="${th.textPrimary}"/>
-      <stop offset="50%" stop-color="${isDark ? '#ffffff' : th.accent}"/>
-      <stop offset="62%" stop-color="${th.textPrimary}"/>
-      <stop offset="100%" stop-color="${th.accent}"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="${(startX - 240).toFixed(1)} 0;${(startX + tw + 40).toFixed(1)} 0" dur="4.2s" repeatCount="indefinite"/>
+    <clipPath id="${id}-tclip">
+      <rect x="${startX - 4}" y="12" width="${tw + 12}" height="28">
+        <animate attributeName="width" values="0;${tw + 12};${tw + 12};0" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="35%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="${startX - 220} 0;${endX + 40} 0" dur="4s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
@@ -168,12 +119,16 @@ ${CYCLE_CSS}
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="${id}-lclip"><rect x="120" y="44" width="660" height="3"/></clipPath>
+    ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H} Z" fill="${panelBg}"/>
     <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
-    <g clip-path="url(#${id}-clip)">${noiseMarkup}</g>
-    <path d="${textPathParts.join('')}" fill="url(#${id}-shim)" mask="url(#${id}-tmask)"/>
+    <g clip-path="url(#${id}-tclip)">${titleSvg}</g>
+    <rect x="${startX}" y="16" width="2" height="18" rx="1" fill="${th.accent}">
+      <animate attributeName="x" values="${startX};${endX};${endX};${startX}" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
+    </rect>
     <line x1="120" y1="45" x2="780" y2="45" stroke="${th.hairline}" stroke-width="0.8"/>
     <g clip-path="url(#${id}-lclip)">
       <rect x="-40" y="44.25" width="160" height="1.5" fill="url(#${id}-swp)">
