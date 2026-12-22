@@ -15,9 +15,21 @@ function loadFont(relPath) {
   return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
 }
 
+function loadFontOptional(absPath, fallback) {
+  try {
+    if (fs.existsSync(absPath)) {
+      const buf = fs.readFileSync(absPath);
+      return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
+    }
+  } catch { /* fallback on non-macOS */ }
+  return fallback;
+}
+
+const inter600Font = loadFont('@fontsource/inter/files/inter-latin-600-normal.woff');
 export const FONTS = {
   inter500: loadFont('@fontsource/inter/files/inter-latin-500-normal.woff'),
-  inter600: loadFont('@fontsource/inter/files/inter-latin-600-normal.woff'),
+  inter600: inter600Font,
+  timesBold: loadFontOptional('/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf', inter600Font),
   mono500: loadFont('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff'),
 };
 

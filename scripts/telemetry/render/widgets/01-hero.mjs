@@ -12,9 +12,36 @@ export function renderHero(data, th, themeName) {
   const tr = createTextRenderer(`h${themeName[0]}`);
   const parts = [];
 
-  parts.push(tr.render('inter600', 'LIVE TELEMETRY', 24, 30, 13, { letterSpacing: 0.08, fill: th.accent }));
-  parts.push(tr.render('inter600', 'GitHub telemetry', 24, 58, 22, { fill: th.textPrimary }));
-  parts.push(tr.render('inter500', 'Refreshes every 30 minutes · public GitHub data', 24, 78, 12, { fill: th.textSecondary }));
+  parts.push(tr.render('inter600', 'LIVE TELEMETRY', 24, 28, 12.5, { letterSpacing: 0.08, fill: th.accent }));
+
+  const heroTitle = 'GITHUB TELEMETRY';
+  const titleSize = 24;
+  const titleW = Math.ceil(measureText('timesBold', heroTitle, titleSize, { letterSpacing: 0.10 }));
+  const clipX = 18;
+  const cursorStart = 24;
+  const cursorEnd = 24 + titleW + 4;
+
+  const extraDefs = `
+    <clipPath id="${id}-tclip">
+      <rect x="${clipX}" y="34" width="${titleW + 14}" height="32">
+        <animate attributeName="width" values="0;${titleW + 14};${titleW + 14};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="35%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-200 0;${cursorEnd + 40} 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>`;
+
+  parts.push(`<g clip-path="url(#${id}-tclip)">${tr.render('timesBold', heroTitle, 24, 59, titleSize, { letterSpacing: 0.10, fill: `url(#${id}-shim)` })}</g>`);
+  parts.push(`<rect x="${cursorStart}" y="39" width="2.2" height="21" rx="1" fill="${th.accent}">` +
+    `<animate attributeName="x" values="${cursorStart};${cursorEnd};${cursorEnd};${cursorStart}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>` +
+    `<animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>` +
+    `</rect>`);
+  parts.push(tr.render('inter500', 'Refreshes every 30 minutes · public GitHub data', 24, 80, 12, { fill: th.textSecondary }));
 
   const pillText = data.meta.sample ? `${data.meta.syncedAtIST} (sample)` : data.meta.syncedAtIST;
   const pw = Math.ceil(measureText('mono500', pillText, 11)) + 34;
@@ -43,6 +70,7 @@ export function renderHero(data, th, themeName) {
     H,
     radius: 16,
     th,
+    extraDefs,
     title: `GitHub Telemetry — ${data.profile.login}`,
     desc: `${data.meta.syncedAtIST}. Refreshes every 30 minutes from public GitHub data.`,
     body: parts.join(''),

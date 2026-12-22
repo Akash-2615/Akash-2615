@@ -77,7 +77,9 @@ function renderGroupLabel(slug, label, th, themeName) {
   const x2L = Math.max(x1L + 20, cx - tw / 2 - gap);
   const x1R = Math.min(W - 24 - 20, cx + tw / 2 + gap);
   const x2R = W - 24;
-  const txStart = cx - tw / 2 - 2;
+  const txStart = cx - tw / 2 - 8;
+  const curStart = cx - tw / 2 - 2;
+  const curEnd = cx + tw / 2 + 4;
   const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
   const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
 
@@ -91,8 +93,8 @@ ${CYCLE_CSS}
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 16 A 15 15 0 0 1 16 1 L ${W - 16} 1 A 15 15 0 0 1 ${W - 1} 16 L ${W - 1} ${H} Z"/></clipPath>
     <clipPath id="${id}-tclip">
-      <rect x="${txStart.toFixed(1)}" y="12" width="${(tw + 6).toFixed(1)}" height="28">
-        <animate attributeName="width" values="0;${(tw + 6).toFixed(1)};${(tw + 6).toFixed(1)};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+      <rect x="${txStart.toFixed(1)}" y="10" width="${(tw + 16).toFixed(1)}" height="32">
+        <animate attributeName="width" values="0;${(tw + 16).toFixed(1)};${(tw + 16).toFixed(1)};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
     <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
@@ -116,8 +118,8 @@ ${CYCLE_CSS}
     <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
     <line x1="${x1L}" y1="27" x2="${x2L.toFixed(1)}" y2="27" stroke="${th.hairline}" stroke-width="1"/>
     <g clip-path="url(#${id}-tclip)">${titleMarkup}</g>
-    <rect x="${txStart.toFixed(1)}" y="17" width="2" height="18" fill="${th.accent}">
-      <animate attributeName="x" values="${txStart.toFixed(1)};${(txStart + tw + 4).toFixed(1)};${(txStart + tw + 4).toFixed(1)};${txStart.toFixed(1)}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+    <rect x="${curStart.toFixed(1)}" y="17" width="2" height="18" fill="${th.accent}">
+      <animate attributeName="x" values="${curStart.toFixed(1)};${curEnd.toFixed(1)};${curEnd.toFixed(1)};${curStart.toFixed(1)}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
     </rect>
     <line x1="${x1R.toFixed(1)}" y1="27" x2="${x2R}" y2="27" stroke="${th.hairline}" stroke-width="1"/>
