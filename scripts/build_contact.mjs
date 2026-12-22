@@ -109,15 +109,24 @@ const THEMES = {
 // Fonts (.woff from @fontsource via opentype.js)
 // ---------------------------------------------------------------------------
 function loadFont(relPath) {
-  const full = path.join(__dirname, 'node_modules', relPath);
+  const full = path.isAbsolute(relPath) ? relPath : path.join(__dirname, 'node_modules', relPath);
   const buf = fs.readFileSync(full);
   return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
 }
 
+function loadFontOptional(absPath, fallback) {
+  try {
+    if (fs.existsSync(absPath)) return loadFont(absPath);
+  } catch { /* fallback on non-macOS */ }
+  return fallback;
+}
+
+const inter600Font = loadFont('@fontsource/inter/files/inter-latin-600-normal.woff');
 const FONTS = {
   inter400: loadFont('@fontsource/inter/files/inter-latin-400-normal.woff'),
   inter500: loadFont('@fontsource/inter/files/inter-latin-500-normal.woff'),
-  inter600: loadFont('@fontsource/inter/files/inter-latin-600-normal.woff'),
+  inter600: inter600Font,
+  serifBoldItalic: loadFontOptional('/System/Library/Fonts/Supplemental/Times New Roman Bold Italic.ttf', inter600Font),
   mono500: loadFont('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff'),
 };
 
@@ -327,9 +336,30 @@ function buildFooterSvg(themeName) {
   const th = THEMES[themeName];
   const id = `cf-${themeName}`;
   const W = 900;
-  const H = 96;
+  const H = 128;
   const tr = createTextRenderer(FONTS, `ft${themeName[0]}`);
-  const textSvg = tr.render('inter500', CONTACT.footer, 450, 68, 15, { anchor: 'middle', fill: th.textSecondary });
+  const eyebrowSvg = tr.render('mono500', 'END OF TRANSMISSION  ·  AKASH S', 450, 30, 9.5, {
+    anchor: 'middle',
+    letterSpacing: 0.16,
+    fill: th.accent,
+  });
+  const textSvg = tr.render('serifBoldItalic', CONTACT.footer, 450, 74, 27, {
+    anchor: 'middle',
+    fill: `url(#${id}-shim)`,
+  });
+
+  const c1 = 'M 36 88 C 165 24, 295 112, 450 64 C 605 16, 735 104, 864 40';
+  const c2 = 'M 36 46 C 185 104, 315 20, 450 68 C 585 116, 715 24, 864 82';
+  const nodes = [
+    [140, 56, '0.0s'],
+    [295, 86, '0.9s'],
+    [450, 64, '1.8s'],
+    [605, 42, '2.7s'],
+    [760, 70, '3.6s'],
+  ];
+  const nodeMarkup = nodes.map(([nx, ny, beg]) =>
+    `<circle cx="${nx}" cy="${ny}" r="3.2" fill="${th.accent}" opacity="0.25"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.5s" begin="${beg}" repeatCount="indefinite"/><animate attributeName="r" values="2.6;4.2;2.6" dur="4.5s" begin="${beg}" repeatCount="indefinite"/></circle>`
+  ).join('\n  ');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>Thanks for visiting</title>
@@ -355,22 +385,56 @@ function buildFooterSvg(themeName) {
     .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <defs>${tr.defsMarkup()}</defs>
+  <defs>
+    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.surfTop}"/>
+      <stop offset="100%" stop-color="${th.surfBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.bdrTop}"/>
+      <stop offset="100%" stop-color="${th.bdrBot}"/>
+    </linearGradient>
+    <radialGradient id="${id}-glow" cx="50%" cy="55%" r="52%">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="35%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-80 0;860 0" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="${id}-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="${id}-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="15"/></clipPath>
+    ${tr.defsMarkup()}
+  </defs>
   <g class="accent-cycle">
-  <line x1="300" y1="32" x2="600" y2="32" stroke="${th.hairline}" stroke-width="1"/>
-  <line x1="300" y1="32" x2="600" y2="32" stroke="${th.accent}" stroke-width="1.5" stroke-dasharray="36 400" opacity="0.8">
-    <animate attributeName="stroke-dashoffset" values="36;-300" dur="6s" repeatCount="indefinite"/>
-  </line>
-  <circle cx="300" cy="32" r="3" fill="${th.textTertiary}">
-    <animate attributeName="fill" values="${th.accent};${th.textTertiary};${th.textTertiary}" keyTimes="0;0.15;1" dur="6s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="450" cy="32" r="3" fill="${th.textTertiary}">
-    <animate attributeName="fill" values="${th.textTertiary};${th.accent};${th.textTertiary};${th.textTertiary}" keyTimes="0;0.45;0.60;1" dur="6s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="600" cy="32" r="3" fill="${th.textTertiary}">
-    <animate attributeName="fill" values="${th.textTertiary};${th.textTertiary};${th.accent};${th.textTertiary}" keyTimes="0;0.80;0.92;1" dur="6s" repeatCount="indefinite"/>
-  </circle>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-glow)"/>
+  <line x1="18" y1="1.5" x2="${W - 18}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
+  <path d="M 1 20 V 8 Q 1 1 8 1 H 20 M 880 1 H 892 Q 899 1 899 8 V 20 M 1 108 V 120 Q 1 127 8 127 H 20 M 880 127 H 892 Q 899 127 899 120 V 108" fill="none" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1.3" stroke-linecap="round"/>
+  <g clip-path="url(#${id}-clip)">
+    <path d="${c2}" fill="none" stroke="${th.accent}" stroke-opacity="0.16" stroke-width="1.1" stroke-dasharray="5 7">
+      <animate attributeName="stroke-dashoffset" values="0;48" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="${c1}" fill="none" stroke="${th.hairline}" stroke-width="1.2"/>
+    <path d="${c1}" fill="none" stroke="${th.accent}" stroke-width="2" stroke-linecap="round" stroke-dasharray="110 820" opacity="0.75">
+      <animate attributeName="stroke-dashoffset" values="110;-820" dur="5.5s" repeatCount="indefinite"/>
+    </path>
+    <circle r="3.5" fill="${th.accent}" opacity="0.9">
+      <animateMotion path="${c1}" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    ${nodeMarkup}
+  </g>
+  <g opacity="0.82">${eyebrowSvg}</g>
   ${textSvg}
+  <line x1="220" y1="98" x2="680" y2="98" stroke="url(#${id}-line)" stroke-width="1"/>
   </g>
 </svg>\n`;
 }
@@ -484,9 +548,7 @@ if (!onlyArg) {
   for (const theme of ['dark', 'light']) {
     const fName = `contact-footer-${theme}.svg`;
     const fPath = path.join(OUT_DIR, fName);
-    fs.writeFileSync(fPath, wrapInPanelTile(buildFooterSvg(theme), theme, {
-      outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, animType: 'signal', seed: 9,
-    }), 'utf8');
+    fs.writeFileSync(fPath, buildFooterSvg(theme), 'utf8');
     console.log(`${fName}: ${fs.statSync(fPath).size} bytes`);
   }
 }
