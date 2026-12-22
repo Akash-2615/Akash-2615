@@ -170,6 +170,64 @@ ${CYCLE_CSS}
 </svg>\n`;
 }
 
+function buildViewsBadge(themeName, count = '603') {
+  const th = THEMES[themeName];
+  const isDark = themeName === 'dark';
+  const id = `ovb-${themeName}`;
+  const W = 162;
+  const H = 29;
+  const pillBg = isDark ? '#0f1722' : '#ffffff';
+  const textCol = isDark ? '#e6edf3' : '#1f2328';
+  const divCol = isDark ? 'rgba(88,182,255,0.28)' : 'rgba(9,105,218,0.28)';
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>Profile Views: ${esc(count)}</title>
+  <desc>Live animated Profile Views badge synchronized with Overview</desc>
+  <style>
+${CYCLE_CSS}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="${id}-clip"><rect x="4" y="2.5" width="154" height="24" rx="7"/></clipPath>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="110" y2="0">
+      <stop offset="0%" stop-color="${textCol}"/>
+      <stop offset="35%" stop-color="${textCol}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${textCol}"/>
+      <stop offset="100%" stop-color="${textCol}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-110 0;180 0" dur="3.8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="${W}" height="${H}" fill="${th.panelBg}"/>
+    ${matrixLayer(W, H, th.accent, { cols: 6, maxOpacity: isDark ? 0.22 : 0.14 })}
+    <rect x="4" y="2.5" width="154" height="24" rx="7" fill="${pillBg}" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.32;0.78;0.32" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <g clip-path="url(#${id}-clip)">
+      <rect x="-56" y="2.5" width="56" height="24" fill="url(#${id}-swp)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;220 0" dur="3.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <circle cx="15" cy="14.5" r="2.2" fill="none" stroke="${th.accent}" stroke-width="1" opacity="0.6">
+      <animate attributeName="r" values="2.2;6.8" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="15" cy="14.5" r="2.1" fill="${th.accent}">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="64" y="18" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="9.5" font-weight="700" letter-spacing="0.7" fill="url(#${id}-shim)">PROFILE VIEWS</text>
+    <line x1="112" y1="6.5" x2="112" y2="22.5" stroke="${divCol}" stroke-width="1"/>
+    <text x="134" y="18.3" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" fill="${th.accent}">${esc(count)}<animate attributeName="opacity" values="0.78;1;0.78" dur="2.6s" repeatCount="indefinite"/></text>
+  </g>
+</svg>\n`;
+}
+
 let count = 0;
 for (const sec of SECTIONS) {
   for (const theme of ['dark', 'light']) {
@@ -183,5 +241,9 @@ for (const side of ['left', 'right']) {
     fs.writeFileSync(path.join(OUT_DIR, `overview-views-${side}-${theme}.svg`), buildViewsWing(side, theme), 'utf8');
     count += 1;
   }
+}
+for (const theme of ['dark', 'light']) {
+  fs.writeFileSync(path.join(OUT_DIR, `overview-views-badge-${theme}.svg`), buildViewsBadge(theme, '603'), 'utf8');
+  count += 1;
 }
 console.log(`Generated ${count} matrix panel SVGs in assets/panels/`);
