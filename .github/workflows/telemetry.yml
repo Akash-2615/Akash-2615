@@ -36,6 +36,7 @@ jobs:
             git show origin/telemetry:data/github-stats.json > prev/github-stats.json 2>/dev/null || true
             git show origin/telemetry:assets/telemetry/snake-dark.svg > prev/assets/telemetry/snake-dark.svg 2>/dev/null || rm -f prev/assets/telemetry/snake-dark.svg
             git show origin/telemetry:assets/telemetry/snake-light.svg > prev/assets/telemetry/snake-light.svg 2>/dev/null || rm -f prev/assets/telemetry/snake-light.svg
+            git show origin/telemetry:assets/telemetry/overview-views-row-dark.svg > prev/assets/telemetry/overview-views-row-dark.svg 2>/dev/null || true
           fi
 
       - name: Setup Node.js
@@ -75,6 +76,9 @@ jobs:
       - name: Compose framed snake SVGs
         run: node scripts/telemetry/render/snake-card.mjs --stats=data/github-stats.json --dark=dist/snake-dark.svg --light=dist/snake-light.svg --prev=prev/assets/telemetry --out=assets/telemetry 2>&1 | tee -a telemetry.log
 
+      - name: Sync live Profile Views badge
+        run: node scripts/build_section_panels.mjs --fetch-views --telemetry-out=assets/telemetry 2>&1 | tee -a telemetry.log
+
       - name: Run unit tests
         run: node --test tests/telemetry.test.mjs 2>&1 | tee -a telemetry.log
 
@@ -87,6 +91,12 @@ jobs:
             const prevStats = loadJsonSafe('prev/github-stats.json');
             const nextStats = loadJsonSafe('data/github-stats.json');
             const decision = decidePublish({ prevStats, nextStats });
+            const prevViews = fs.existsSync('prev/assets/telemetry/overview-views-row-dark.svg') ? fs.readFileSync('prev/assets/telemetry/overview-views-row-dark.svg', 'utf8') : '';
+            const nextViews = fs.existsSync('assets/telemetry/overview-views-row-dark.svg') ? fs.readFileSync('assets/telemetry/overview-views-row-dark.svg', 'utf8') : '';
+            if (!decision.publish && prevViews !== nextViews) {
+              decision.publish = true;
+              decision.reason = 'profile-views-updated';
+            }
             console.log('Publish decision:', decision);
             fs.appendFileSync(process.env.GITHUB_OUTPUT, 'publish=' + decision.publish + '\n');
             fs.appendFileSync(process.env.GITHUB_OUTPUT, 'reason=' + decision.reason + '\n');

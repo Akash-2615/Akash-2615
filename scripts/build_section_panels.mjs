@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execSync } from 'node:child_process';
 import { CYCLE_CSS, matrixLayer } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -343,6 +344,18 @@ ${CYCLE_CSS}
 </svg>\n`;
 }
 
+let viewCount = process.argv.find((a) => a.startsWith('--views='))?.split('=')[1] || '612';
+if (process.argv.includes('--fetch-views')) {
+  try {
+    const svg = execSync('curl -fsSL --max-time 8 "https://komarev.com/ghpvc/?username=Akash-2615&style=flat"', { encoding: 'utf8' });
+    const matches = [...svg.matchAll(/>(\d[\d,]*)</g)].map((m) => m[1]);
+    if (matches.length > 0) viewCount = matches[matches.length - 1];
+  } catch (err) {
+    console.warn('[panels] Could not fetch komarev views, using fallback:', viewCount);
+  }
+}
+const telemetryOut = process.argv.find((a) => a.startsWith('--telemetry-out='))?.split('=')[1] || null;
+
 let count = 0;
 for (const sec of SECTIONS) {
   for (const theme of ['dark', 'light']) {
@@ -358,8 +371,15 @@ for (const side of ['left', 'right']) {
   }
 }
 for (const theme of ['dark', 'light']) {
-  fs.writeFileSync(path.join(OUT_DIR, `overview-views-badge-${theme}.svg`), buildViewsBadge(theme, '603'), 'utf8');
-  fs.writeFileSync(path.join(OUT_DIR, `overview-views-row-${theme}.svg`), buildViewsRow(theme, '603'), 'utf8');
+  const badgeSvg = buildViewsBadge(theme, viewCount);
+  const rowSvg = buildViewsRow(theme, viewCount);
+  fs.writeFileSync(path.join(OUT_DIR, `overview-views-badge-${theme}.svg`), badgeSvg, 'utf8');
+  fs.writeFileSync(path.join(OUT_DIR, `overview-views-row-${theme}.svg`), rowSvg, 'utf8');
+  if (telemetryOut) {
+    const tDir = path.resolve(ROOT, telemetryOut);
+    fs.mkdirSync(tDir, { recursive: true });
+    fs.writeFileSync(path.join(tDir, `overview-views-row-${theme}.svg`), rowSvg, 'utf8');
+  }
   count += 2;
 }
-console.log(`Generated ${count} matrix panel SVGs in assets/panels/`);
+console.log(`Generated ${count} matrix panel SVGs in assets/panels/ (views=${viewCount})`);

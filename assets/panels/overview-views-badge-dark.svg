@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="162" height="29" viewBox="0 0 162 29" role="img">
-  <title>Profile Views: 603</title>
+  <title>Profile Views: 612</title>
   <desc>Live animated Profile Views badge synchronized with Overview</desc>
   <style>
     @keyframes cycle15 {
@@ -58,6 +58,6 @@
     </circle>
     <text x="64" y="18" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="9.5" font-weight="700" letter-spacing="0.7" fill="url(#ovb-dark-shim)">PROFILE VIEWS</text>
     <line x1="112" y1="6.5" x2="112" y2="22.5" stroke="rgba(88,182,255,0.28)" stroke-width="1"/>
-    <text x="134" y="18.3" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" fill="#58b6ff">603<animate attributeName="opacity" values="0.78;1;0.78" dur="2.6s" repeatCount="indefinite"/></text>
+    <text x="134" y="18.3" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11.5" font-weight="700" fill="#58b6ff">612<animate attributeName="opacity" values="0.78;1;0.78" dur="2.6s" repeatCount="indefinite"/></text>
   </g>
 </svg>
