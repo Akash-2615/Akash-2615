@@ -66,10 +66,10 @@ function renderGroupLabel(slug, label, th, themeName) {
         curX += TNR_FONT.getKerningValue(glyphs[i], glyphs[i + 1]) * scale + letterSpacingPx;
       }
     }
-    titleMarkup = `<path d="${dParts.join(' ')}" fill="${th.textPrimary}"/>`;
+    titleMarkup = `<path d="${dParts.join(' ')}" fill="url(#${id}-shim)"/>`;
   } else {
     tw = measureText('inter600', label, fontSize, { letterSpacing: 0.14 });
-    titleMarkup = `<text x="${cx}" y="36" text-anchor="middle" font-family="'Times New Roman', Times, Georgia, serif" font-weight="700" font-size="${fontSize}" letter-spacing="2.6" fill="${th.textPrimary}">${escapeXml(label)}</text>`;
+    titleMarkup = `<text x="${cx}" y="34" text-anchor="middle" font-family="'Times New Roman', Times, Georgia, serif" font-weight="700" font-size="${fontSize}" letter-spacing="2.6" fill="url(#${id}-shim)">${escapeXml(label)}</text>`;
   }
 
   const gap = 22;
@@ -91,22 +91,42 @@ ${CYCLE_CSS}
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 16 A 15 15 0 0 1 16 1 L ${W - 16} 1 A 15 15 0 0 1 ${W - 1} 16 L ${W - 1} ${H} Z"/></clipPath>
     <clipPath id="${id}-tclip">
-      <rect x="${txStart.toFixed(1)}" y="14" width="${(tw + 6).toFixed(1)}" height="28">
-        <animate attributeName="width" values="0;${(tw + 6).toFixed(1)};${(tw + 6).toFixed(1)};0" keyTimes="0;0.16;0.92;1" dur="8s" repeatCount="indefinite"/>
+      <rect x="${txStart.toFixed(1)}" y="12" width="${(tw + 6).toFixed(1)}" height="28">
+        <animate attributeName="width" values="0;${(tw + 6).toFixed(1)};${(tw + 6).toFixed(1)};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="35%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="${(txStart - 220).toFixed(1)} 0;${(txStart + tw + 40).toFixed(1)} 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="${id}-lclip"><rect x="120" y="42" width="660" height="3"/></clipPath>
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H} Z" fill="${panelBg}"/>
     ${matrixLayer(W, H, th.accent, { cols: 30, maxOpacity: themeName === 'dark' ? 0.38 : 0.22, clipId: `${id}-clip` })}
     <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
-    <line x1="${x1L}" y1="29" x2="${x2L.toFixed(1)}" y2="29" stroke="${th.hairline}" stroke-width="1"/>
+    <line x1="${x1L}" y1="27" x2="${x2L.toFixed(1)}" y2="27" stroke="${th.hairline}" stroke-width="1"/>
     <g clip-path="url(#${id}-tclip)">${titleMarkup}</g>
-    <rect x="${txStart.toFixed(1)}" y="19" width="2" height="18" fill="${th.accent}">
-      <animate attributeName="x" values="${txStart.toFixed(1)};${(txStart + tw + 4).toFixed(1)};${(txStart + tw + 4).toFixed(1)};${txStart.toFixed(1)}" keyTimes="0;0.16;0.92;1" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;0;1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    <rect x="${txStart.toFixed(1)}" y="17" width="2" height="18" fill="${th.accent}">
+      <animate attributeName="x" values="${txStart.toFixed(1)};${(txStart + tw + 4).toFixed(1)};${(txStart + tw + 4).toFixed(1)};${txStart.toFixed(1)}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
     </rect>
-    <line x1="${x1R.toFixed(1)}" y1="29" x2="${x2R}" y2="29" stroke="${th.hairline}" stroke-width="1"/>
+    <line x1="${x1R.toFixed(1)}" y1="27" x2="${x2R}" y2="27" stroke="${th.hairline}" stroke-width="1"/>
+    <line x1="120" y1="43" x2="780" y2="43" stroke="${th.hairline}" stroke-width="0.8"/>
+    <g clip-path="url(#${id}-lclip)">
+      <rect x="-40" y="42.25" width="160" height="1.5" fill="url(#${id}-swp)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H}" fill="none" stroke="${panelBdr}" stroke-width="1"/>
   </g>
 </svg>`;
