@@ -435,19 +435,18 @@ function buildAboutCard(themeName) {
     <clipPath id="${id}-hi-clip"><rect x="28" y="14" width="${hiW + 4}" height="38">
       <animate attributeName="width" values="0;${hiW + 4};${hiW + 4};0" keyTimes="0;0.04;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l1-clip"><rect x="28" y="64" width="722" height="30">
-      <animate attributeName="width" values="0;0;722;722;0" keyTimes="0;0.03;0.07;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <clipPath id="${id}-l1-clip"><rect x="28" y="64" width="844" height="30">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.03;0.07;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l2-clip"><rect x="28" y="91" width="722" height="30">
-      <animate attributeName="width" values="0;0;722;722;0" keyTimes="0;0.065;0.105;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <clipPath id="${id}-l2-clip"><rect x="28" y="91" width="844" height="30">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.065;0.105;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l3-clip"><rect x="28" y="118" width="722" height="30">
-      <animate attributeName="width" values="0;0;722;722;0" keyTimes="0;0.10;0.14;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <clipPath id="${id}-l3-clip"><rect x="28" y="118" width="844" height="30">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.10;0.14;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l4-clip"><rect x="28" y="145" width="722" height="30">
-      <animate attributeName="width" values="0;0;722;722;0" keyTimes="0;0.135;0.17;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <clipPath id="${id}-l4-clip"><rect x="28" y="145" width="844" height="30">
+      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.135;0.17;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-av-clip"><circle cx="816" cy="125" r="46"/></clipPath>
     <linearGradient id="${id}-shimmer" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
       <stop offset="0%" stop-color="${th.textSecondary}"/>
       <stop offset="40%" stop-color="${th.textSecondary}"/>
@@ -494,19 +493,8 @@ function buildAboutCard(themeName) {
           : esc(text)
       )
       .join('');
-    return `  <g clip-path="url(#${clipId})">\n    <text x="${x}" y="${y}" font-family="'Times New Roman',Times,Georgia,serif" font-size="14.5" font-weight="400" fill="url(#${id}-shimmer)">${inner}</text>\n  </g>`;
+    return `  <g clip-path="url(#${clipId})">\n    <text x="${x}" y="${y}" font-family="'Times New Roman',Times,Georgia,serif" font-size="16.5" font-weight="400" fill="url(#${id}-shimmer)">${inner}</text>\n  </g>`;
   }
-
-  const avatarB64 = fs.readFileSync(path.join(OUT_DIR, 'akash-avatar.jpg')).toString('base64');
-  const avatarRing = `
-  <circle cx="816" cy="125" r="50" fill="none" stroke="${th.hairline}" stroke-width="2"/>
-  <circle cx="816" cy="125" r="50" fill="none" stroke="${th.accent}" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="78 236.16">
-    <animateTransform attributeName="transform" type="rotate" from="0 816 125" to="360 816 125" dur="4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="816" cy="125" r="50" fill="none" stroke="${th.textPrimary}" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="28 286.16">
-    <animateTransform attributeName="transform" type="rotate" from="360 816 125" to="0 816 125" dur="7s" repeatCount="indefinite"/>
-  </circle>
-  <image href="data:image/jpeg;base64,${avatarB64}" x="770" y="79" width="92" height="92" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id}-av-clip)"/>`;
 
   const line1 = renderMixedLine([
     { text: "I'm an ", bold: false },
@@ -568,7 +556,7 @@ function buildAboutCard(themeName) {
     title: 'Hi there! — About Me',
     desc: "I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. NOW: Student & Graduate Intern at Caterpillar Inc. Open to Job Opportunities, Research, Collaborations.",
     defs,
-    body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}\n${avatarRing}\n${openSep}\n${nowDot}\n  ${nowEyebrow}\n  ${nowText}\n${rowDiv}\n  ${openLabel}\n${openPills}\n${borderWave}`,
+    body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}\n${openSep}\n${nowDot}\n  ${nowEyebrow}\n  ${nowText}\n${rowDiv}\n  ${openLabel}\n${openPills}\n${borderWave}`,
   });
 }
 
