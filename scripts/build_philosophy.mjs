@@ -476,12 +476,12 @@ function buildCollabSvg(themeName) {
   parts.push(`<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
   parts.push(`<line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>`);
 
-  // Header: handshake glyph + "Open to collaborate on" + centered traveling highlight line
-  const hdrText = 'Open to collaborate on';
-  const hdrW = measureText(FONTS.inter600, hdrText, 19);
+  // Header: handshake glyph + "OPEN TO COLLABORATE ON" + centered traveling highlight line
+  const hdrText = 'OPEN TO COLLABORATE ON';
+  const hdrW = measureText(FONTS.inter600, hdrText, 18, 0.08);
   const hdrStart = Math.round((W - (hdrW + 28)) / 2);
   parts.push(lucideGlyph('handshake', 20, hdrStart, 20, th.accent, `${id}-hs`));
-  parts.push(tr.render('inter600', hdrText, hdrStart + 28, 36.5, 19, { fill: th.textPrimary }));
+  parts.push(tr.render('inter600', hdrText, hdrStart + 28, 36.5, 18, { letterSpacing: 0.08, fill: th.textPrimary }));
 
   // Centered hairline under header with 6s traveling highlight
   parts.push(`<line x1="280" y1="50" x2="620" y2="50" stroke="${th.hairline}" stroke-width="1"/>`);

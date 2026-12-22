@@ -174,7 +174,8 @@ export const CONFIG = {
     { slug: 'achievements', eyebrow: '08 / ACHIEVEMENTS', title: 'Achievements' },
     { slug: 'education', eyebrow: '09 / EDUCATION', title: 'Education' },
     { slug: 'telemetry', eyebrow: '10 / TELEMETRY', title: 'GitHub telemetry' },
-    { slug: 'connect', eyebrow: '11 / CONNECT', title: 'Connect & contact' },
+    { slug: 'philosophy', eyebrow: '11 / PHILOSOPHY', title: 'Philosophy' },
+    { slug: 'connect', eyebrow: '12 / CONNECT', title: 'Connect & contact' },
   ],
 };
 
@@ -993,6 +994,7 @@ function buildGlanceHeader(themeName) {
 function buildHeading(h, themeName) {
   const th = DS[themeName];
   const id = `hd-${h.slug}-${themeName}`;
+  const clipY = 63;
   const defs = `    <linearGradient id="${id}-base" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
       <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
@@ -1004,47 +1006,38 @@ function buildHeading(h, themeName) {
       <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="${id}-clip"><rect x="120" y="49" width="660" height="3"/></clipPath>`;
+    <clipPath id="${id}-clip"><rect x="120" y="${clipY}" width="660" height="3"/></clipPath>`;
 
-  const isEdu = h.slug === 'education';
-  const titleY = isEdu ? 48 : 34;
-  const lineY = isEdu ? 64 : 50;
-  const clipY = isEdu ? 63 : 49;
-  const ey = isEdu
-    ? textToPath(FONTS.mono, '09 / EDUCATION', 10.5, 450, 22, {
-        anchor: 'middle',
-        fill: th.accent,
-        letterSpacing: 0.16,
-      })
-    : '';
+  const ey = textToPath(FONTS.mono, h.eyebrow, 10.5, 450, 22, {
+    anchor: 'middle',
+    fill: th.accent,
+    letterSpacing: 0.16,
+  });
 
-  const title = textToPath(FONTS.inter600, isEdu ? 'EDUCATION' : h.title, isEdu ? 26 : 28, 450, titleY, {
+  const title = textToPath(FONTS.inter600, h.title.toUpperCase(), 26, 450, 48, {
     anchor: 'middle',
     fill: th.textPrimary,
-    letterSpacing: isEdu ? 0.12 : 0,
+    letterSpacing: 0.12,
   });
-  const line = `  <line x1="120" y1="${lineY}" x2="780" y2="${lineY}" stroke="url(#${id}-base)" stroke-width="1"/>
+  const line = `  <line x1="120" y1="64" x2="780" y2="64" stroke="url(#${id}-base)" stroke-width="1"/>
   <g clip-path="url(#${id}-clip)">
-    <rect x="-40" y="${clipY}.25" width="160" height="1.5" fill="url(#${id}-swp)">
+    <rect x="-40" y="63.25" width="160" height="1.5" fill="url(#${id}-swp)">
       <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
     </rect>
   </g>`;
 
   const svg = wrapSvg({
     width: 900,
-    height: isEdu ? 78 : 62,
-    title: h.title,
-    desc: h.title,
-    defs: defs.replace('y="49"', `y="${clipY}"`),
+    height: 78,
+    title: h.title.toUpperCase(),
+    desc: `${h.eyebrow} — ${h.title.toUpperCase()}`,
+    defs,
     body: `  ${ey}\n  ${title}\n${line}`,
   });
 
-  if (isEdu) {
-    return wrapInPanelTile(svg, themeName, {
-      outW: 900, padL: 14, padR: 14, padT: 8, padB: 8, rounded: true, animType: 'matrix', seed: 9,
-    });
-  }
-  return svg;
+  return wrapInPanelTile(svg, themeName, {
+    outW: 900, padL: 14, padR: 14, padT: 8, padB: 8, rounded: true, animType: 'matrix', seed: 9,
+  });
 }
 
 function buildDivider(themeName) {
