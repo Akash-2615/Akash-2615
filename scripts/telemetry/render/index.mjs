@@ -163,7 +163,7 @@ export async function renderAll({ inputPath, outDir } = {}) {
     ['visuals', 'VISUALS'],
     ['rhythm', 'RHYTHM'],
     ['stack', 'STACK'],
-    ['projects', 'PROJECTS'],
+    ['projects', 'PROJECTS STATS'],
     ['community', 'COMMUNITY'],
   ];
 

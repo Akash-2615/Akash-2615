@@ -454,6 +454,14 @@ function buildPrinciplesSvg(themeName) {
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="40%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="60%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
@@ -481,7 +489,7 @@ function buildCollabSvg(themeName) {
   const hdrW = measureText(FONTS.inter600, hdrText, 18, 0.08);
   const hdrStart = Math.round((W - (hdrW + 28)) / 2);
   parts.push(lucideGlyph('handshake', 20, hdrStart, 20, th.accent, `${id}-hs`));
-  parts.push(tr.render('inter600', hdrText, hdrStart + 28, 36.5, 18, { letterSpacing: 0.08, fill: th.textPrimary }));
+  parts.push(tr.render('inter600', hdrText, hdrStart + 28, 36.5, 18, { letterSpacing: 0.08, fill: `url(#${id}-shim)` }));
 
   // Centered hairline under header with 6s traveling highlight
   parts.push(`<line x1="280" y1="50" x2="620" y2="50" stroke="${th.hairline}" stroke-width="1"/>`);
@@ -570,6 +578,14 @@ function buildCollabSvg(themeName) {
     <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="40%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="60%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
     </linearGradient>
     ${tr.defsMarkup()}
   </defs>
@@ -663,6 +679,14 @@ function buildCtaSvg(themeName) {
     <linearGradient id="${id}-bdr" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
+    </linearGradient>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="40%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="60%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
     </linearGradient>
     ${tr.defsMarkup()}
   </defs>

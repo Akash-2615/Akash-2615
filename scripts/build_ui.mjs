@@ -1006,6 +1006,14 @@ function buildHeading(h, themeName) {
       <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="40%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="60%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
     <clipPath id="${id}-clip"><rect x="120" y="${clipY}" width="660" height="3"/></clipPath>`;
 
   const ey = textToPath(FONTS.mono, h.eyebrow, 10.5, 450, 22, {
@@ -1016,7 +1024,7 @@ function buildHeading(h, themeName) {
 
   const title = textToPath(FONTS.inter600, h.title.toUpperCase(), 26, 450, 48, {
     anchor: 'middle',
-    fill: th.textPrimary,
+    fill: `url(#${id}-shim)`,
     letterSpacing: 0.12,
   });
   const line = `  <line x1="120" y1="64" x2="780" y2="64" stroke="url(#${id}-base)" stroke-width="1"/>
