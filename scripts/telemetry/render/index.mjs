@@ -41,50 +41,94 @@ if (tnrPath) {
   TNR_FONT = opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
 }
 
+const DOT5X7 = {
+  A: ['01110','10001','10001','11111','10001','10001','10001'],
+  B: ['11110','10001','10001','11110','10001','10001','11110'],
+  C: ['01110','10001','10000','10000','10000','10001','01110'],
+  D: ['11110','10001','10001','10001','10001','10001','11110'],
+  E: ['11111','10000','10000','11110','10000','10000','11111'],
+  F: ['11111','10000','10000','11110','10000','10000','10000'],
+  G: ['01110','10001','10000','10111','10001','10001','01110'],
+  H: ['10001','10001','10001','11111','10001','10001','10001'],
+  I: ['01110','00100','00100','00100','00100','00100','01110'],
+  J: ['00111','00010','00010','00010','10010','10010','01100'],
+  K: ['10001','10010','10100','11000','10100','10010','10001'],
+  L: ['10000','10000','10000','10000','10000','10000','11111'],
+  M: ['10001','11011','10101','10101','10001','10001','10001'],
+  N: ['10001','11001','10101','10011','10001','10001','10001'],
+  O: ['01110','10001','10001','10001','10001','10001','01110'],
+  P: ['11110','10001','10001','11110','10000','10000','10000'],
+  Q: ['01110','10001','10001','10001','10101','10010','01101'],
+  R: ['11110','10001','10001','11110','10100','10010','10001'],
+  S: ['01111','10000','10000','01110','00001','00001','11110'],
+  T: ['11111','00100','00100','00100','00100','00100','00100'],
+  U: ['10001','10001','10001','10001','10001','10001','01110'],
+  V: ['10001','10001','10001','10001','10001','01010','00100'],
+  W: ['10001','10001','10001','10101','10101','11011','10001'],
+  X: ['10001','10001','01010','00100','01010','10001','10001'],
+  Y: ['10001','10001','01010','00100','00100','00100','00100'],
+  Z: ['11111','00001','00010','00100','01000','10000','11111'],
+  '&': ['01100','10010','10100','01000','10101','10010','01101'],
+  ' ': ['000','000','000','000','000','000','000'],
+};
+
 function renderGroupLabel(slug, label, th, themeName) {
   const W = 900;
   const H = 56;
   const id = `grp-${slug}-${themeName}`;
-  const fontSize = 20;
-  const letterSpacingPx = 2.6;
-  const cx = W / 2;
-  let tw = 0;
-  let titleMarkup = '';
+  const isDark = themeName === 'dark';
+  const step = 3.0;
+  const dot = 2.2;
+  const chars = label.toUpperCase().split('');
+  const charGap = 1.5; // in grid cols
+  let totalCols = 0;
+  for (let i = 0; i < chars.length; i++) {
+    const g = DOT5X7[chars[i]] || DOT5X7[' '];
+    totalCols += g[0].length + (i < chars.length - 1 ? charGap : 0);
+  }
+  const tw = totalCols * step;
+  const startX = W / 2 - tw / 2;
+  const y0 = 16.5;
 
-  if (TNR_FONT) {
-    const glyphs = TNR_FONT.stringToGlyphs(label);
-    const scale = fontSize / TNR_FONT.unitsPerEm;
-    for (let i = 0; i < glyphs.length; i++) {
-      tw += glyphs[i].advanceWidth * scale;
-      if (i < glyphs.length - 1) {
-        tw += TNR_FONT.getKerningValue(glyphs[i], glyphs[i + 1]) * scale + letterSpacingPx;
+  // Build 5x7 dot-matrix path for the label
+  const textPathParts = [];
+  let curCol = 0;
+  for (let i = 0; i < chars.length; i++) {
+    const g = DOT5X7[chars[i]] || DOT5X7[' '];
+    for (let r = 0; r < 7; r++) {
+      for (let c = 0; c < g[r].length; c++) {
+        if (g[r][c] === '1') {
+          const dx = (startX + (curCol + c) * step).toFixed(1);
+          const dy = (y0 + r * step).toFixed(1);
+          textPathParts.push(`M${dx} ${dy}h${dot}v${dot}h-${dot}z`);
+        }
       }
     }
-    let curX = cx - tw / 2;
-    const dParts = [];
-    for (let i = 0; i < glyphs.length; i++) {
-      dParts.push(glyphs[i].getPath(curX, 36, fontSize).toPathData(2));
-      curX += glyphs[i].advanceWidth * scale;
-      if (i < glyphs.length - 1) {
-        curX += TNR_FONT.getKerningValue(glyphs[i], glyphs[i + 1]) * scale + letterSpacingPx;
-      }
-    }
-    titleMarkup = `<path d="${dParts.join(' ')}" fill="url(#${id}-shim)"/>`;
-  } else {
-    tw = measureText('inter600', label, fontSize, { letterSpacing: 0.14 });
-    titleMarkup = `<text x="${cx}" y="34" text-anchor="middle" font-family="'Times New Roman', Times, Georgia, serif" font-weight="700" font-size="${fontSize}" letter-spacing="2.6" fill="url(#${id}-shim)">${escapeXml(label)}</text>`;
+    curCol += g[0].length + charGap;
   }
 
-  const gap = 22;
-  const x1L = 24;
-  const x2L = Math.max(x1L + 20, cx - tw / 2 - gap);
-  const x1R = Math.min(W - 24 - 20, cx + tw / 2 + gap);
-  const x2R = W - 24;
-  const txStart = cx - tw / 2 - 8;
-  const curStart = cx - tw / 2 - 2;
-  const curEnd = cx + tw / 2 + 4;
-  const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
-  const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
+  // Build dot-matrix noise band (grouped by opacity tier so it matches header-akash-v2.svg)
+  const bandX0 = Math.max(48, Math.floor(startX - 96));
+  const bandX1 = Math.min(W - 48, Math.ceil(startX + tw + 96));
+  const noiseCols = Math.floor((bandX1 - bandX0) / step);
+  const tierPaths = [[], [], []];
+  for (let r = 0; r < 7; r++) {
+    for (let c = 0; c < noiseCols; c++) {
+      const h = ((c * 37 + r * 73 + slug.charCodeAt(0) * 19 + c * r * 11) & 0xff);
+      if (h % 5 !== 0) continue;
+      const tier = h % 3;
+      const nx = (bandX0 + c * step).toFixed(1);
+      const ny = (y0 + r * step).toFixed(1);
+      tierPaths[tier].push(`M${nx} ${ny}h${dot}v${dot}h-${dot}z`);
+    }
+  }
+  const tierOps = isDark ? ['0.14', '0.24', '0.36'] : ['0.10', '0.18', '0.28'];
+  const noiseMarkup = tierPaths.map((pts, i) =>
+    `<path d="${pts.join('')}" fill="${th.accent}" opacity="${tierOps[i]}"/>`
+  ).join('');
+
+  const panelBg = isDark ? '#0a0e14' : '#f0f4f8';
+  const panelBdr = isDark ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(label)}">
   <title>${escapeXml(label)}</title>
@@ -95,40 +139,44 @@ ${CYCLE_CSS}
   </style>
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 16 A 15 15 0 0 1 16 1 L ${W - 16} 1 A 15 15 0 0 1 ${W - 1} 16 L ${W - 1} ${H} Z"/></clipPath>
-    <clipPath id="${id}-tclip">
-      <rect x="${txStart.toFixed(1)}" y="10" width="${(tw + 16).toFixed(1)}" height="32">
-        <animate attributeName="width" values="0;${(tw + 16).toFixed(1)};${(tw + 16).toFixed(1)};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
-    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
-      <stop offset="0%" stop-color="${th.textPrimary}"/>
-      <stop offset="35%" stop-color="${th.textPrimary}"/>
-      <stop offset="50%" stop-color="${th.accent}"/>
-      <stop offset="65%" stop-color="${th.textPrimary}"/>
-      <stop offset="100%" stop-color="${th.textPrimary}"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="${(txStart - 220).toFixed(1)} 0;${(txStart + tw + 40).toFixed(1)} 0" dur="4s" repeatCount="indefinite"/>
+    <linearGradient id="${id}-ml2r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000000">
+        <animate attributeName="offset" values="0;0;0;1;1" keyTimes="0;0.14;0.86;0.94;1" dur="9.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0" stop-color="#ffffff">
+        <animate attributeName="offset" values="0;0;0;1;1" keyTimes="0;0.14;0.86;0.94;1" dur="9.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0" stop-color="#ffffff">
+        <animate attributeName="offset" values="0;1;1;1;1" keyTimes="0;0.14;0.86;0.94;1" dur="9.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0" stop-color="#000000">
+        <animate attributeName="offset" values="0;1;1;1;1" keyTimes="0;0.14;0.86;0.94;1" dur="9.5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <mask id="${id}-tmask"><rect x="${(startX - 8).toFixed(1)}" y="12" width="${(tw + 16).toFixed(1)}" height="30" fill="url(#${id}-ml2r)"/></mask>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="240" y2="0">
+      <stop offset="0%" stop-color="${th.accent}"/>
+      <stop offset="38%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${isDark ? '#ffffff' : th.accent}"/>
+      <stop offset="62%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.accent}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="${(startX - 240).toFixed(1)} 0;${(startX + tw + 40).toFixed(1)} 0" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
       <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="${id}-lclip"><rect x="120" y="42" width="660" height="3"/></clipPath>
+    <clipPath id="${id}-lclip"><rect x="120" y="44" width="660" height="3"/></clipPath>
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H} Z" fill="${panelBg}"/>
-    ${matrixLayer(W, H, th.accent, { cols: 30, maxOpacity: themeName === 'dark' ? 0.38 : 0.22, clipId: `${id}-clip` })}
     <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
-    <line x1="${x1L}" y1="27" x2="${x2L.toFixed(1)}" y2="27" stroke="${th.hairline}" stroke-width="1"/>
-    <g clip-path="url(#${id}-tclip)">${titleMarkup}</g>
-    <rect x="${curStart.toFixed(1)}" y="17" width="2" height="18" fill="${th.accent}">
-      <animate attributeName="x" values="${curStart.toFixed(1)};${curEnd.toFixed(1)};${curEnd.toFixed(1)};${curStart.toFixed(1)}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
-    </rect>
-    <line x1="${x1R.toFixed(1)}" y1="27" x2="${x2R}" y2="27" stroke="${th.hairline}" stroke-width="1"/>
-    <line x1="120" y1="43" x2="780" y2="43" stroke="${th.hairline}" stroke-width="0.8"/>
+    <g clip-path="url(#${id}-clip)">${noiseMarkup}</g>
+    <path d="${textPathParts.join('')}" fill="url(#${id}-shim)" mask="url(#${id}-tmask)"/>
+    <line x1="120" y1="45" x2="780" y2="45" stroke="${th.hairline}" stroke-width="0.8"/>
     <g clip-path="url(#${id}-lclip)">
-      <rect x="-40" y="42.25" width="160" height="1.5" fill="url(#${id}-swp)">
+      <rect x="-40" y="44.25" width="160" height="1.5" fill="url(#${id}-swp)">
         <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
       </rect>
     </g>
