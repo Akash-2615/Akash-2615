@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="STACK footer">
-  <title>STACK footer</title>
-  <desc>Subcategory background panel bottom for STACK</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="LANGUAGES &amp; DOMAINS footer">
+  <title>LANGUAGES &amp; DOMAINS footer</title>
+  <desc>Subcategory background panel bottom for LANGUAGES &amp; DOMAINS</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }

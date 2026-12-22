@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="COMMUNITY footer">
-  <title>COMMUNITY footer</title>
-  <desc>Subcategory background panel bottom for COMMUNITY</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="COMMITS &amp; COLLABORATION footer">
+  <title>COMMITS &amp; COLLABORATION footer</title>
+  <desc>Subcategory background panel bottom for COMMITS &amp; COLLABORATION</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }

@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { THEMES } from './tokens.mjs';
 import { createTextRenderer, measureText } from './text.mjs';
-import { svgShell, setPanelFrame } from './svg.mjs';
+import { svgShell, setPanelFrame, escapeXml } from './svg.mjs';
 import { CYCLE_CSS, matrixLayer } from '../../lib/matrix.mjs';
 import { renderHero } from './widgets/01-hero.mjs';
 import { renderKpis } from './widgets/02-kpi.mjs';
@@ -49,9 +49,9 @@ function renderGroupLabel(slug, label, th, themeName) {
 
   const titleMarkup = tr.render('inter600', label, cx, 35, fontSize, { anchor: 'middle', letterSpacing: 0.18, fill: th.textPrimary });
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}">
-  <title>${label}</title>
-  <desc>Subcategory background panel top for ${label}</desc>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(label)}">
+  <title>${escapeXml(label)}</title>
+  <desc>Subcategory background panel top for ${escapeXml(label)}</desc>
   <style>
 ${CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
@@ -87,9 +87,9 @@ function renderGroupBottom(slug, label, th, themeName) {
   const id = `grpb-${slug}-${themeName}`;
   const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
   const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label} footer">
-  <title>${label} footer</title>
-  <desc>Subcategory background panel bottom for ${label}</desc>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(label)} footer">
+  <title>${escapeXml(label)} footer</title>
+  <desc>Subcategory background panel bottom for ${escapeXml(label)}</desc>
   <style>
 ${CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
@@ -159,12 +159,12 @@ export async function renderAll({ inputPath, outDir } = {}) {
 
   const data = JSON.parse(fs.readFileSync(srcPath, 'utf8'));
   const groups = [
-    ['live', 'LIVE'],
-    ['visuals', 'VISUALS'],
-    ['rhythm', 'RHYTHM'],
-    ['stack', 'STACK'],
-    ['projects', 'PROJECTS STATS'],
-    ['community', 'COMMUNITY'],
+    ['live', 'ACTIVITY OVERVIEW'],
+    ['visuals', 'CONTRIBUTION VISUALS'],
+    ['rhythm', 'CODING CADENCE'],
+    ['stack', 'LANGUAGES & DOMAINS'],
+    ['projects', 'REPOSITORY INSIGHTS'],
+    ['community', 'COMMITS & COLLABORATION'],
   ];
 
   const written = [];

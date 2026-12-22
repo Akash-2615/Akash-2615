@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="VISUALS footer">
-  <title>VISUALS footer</title>
-  <desc>Subcategory background panel bottom for VISUALS</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="CONTRIBUTION VISUALS footer">
+  <title>CONTRIBUTION VISUALS footer</title>
+  <desc>Subcategory background panel bottom for CONTRIBUTION VISUALS</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
