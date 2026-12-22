@@ -120,10 +120,10 @@ function buildHeader(themeName) {
   const H = 56;
   const titleText = 'ACHIEVEMENTS & RECOGNITION';
   const titleSize = 24;
-  const titleW = Math.ceil(fontBold.getAdvanceWidth(titleText, titleSize, { kerning: true }));
+  const titleW = Math.ceil(fontBold.getAdvanceWidth(titleText, titleSize, { kerning: true, letterSpacing: 0.02 }));
   const startX = Math.round(450 - titleW / 2);
   const endX = startX + titleW + 4;
-  const titlePath = fontBold.getPath(titleText, startX, 35, titleSize, { kerning: true }).toPathData(2);
+  const titlePath = fontBold.getPath(titleText, startX, 35, titleSize, { kerning: true, letterSpacing: 0.02 }).toPathData(2);
   const mat = matrixGrid(W, H, th.accent, 16, 0.16);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">

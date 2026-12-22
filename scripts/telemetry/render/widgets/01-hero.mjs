@@ -16,7 +16,7 @@ export function renderHero(data, th, themeName) {
 
   const heroTitle = 'GITHUB TELEMETRY';
   const titleSize = 24;
-  const titleW = Math.ceil(measureText('timesBold', heroTitle, titleSize, { letterSpacing: 0.10 }));
+  const titleW = Math.ceil(measureText('timesBold', heroTitle, titleSize, { letterSpacing: 0.02 }));
   const clipX = 18;
   const cursorStart = 24;
   const cursorEnd = 24 + titleW + 4;
@@ -36,7 +36,7 @@ export function renderHero(data, th, themeName) {
       <animateTransform attributeName="gradientTransform" type="translate" values="-200 0;${cursorEnd + 40} 0" dur="4s" repeatCount="indefinite"/>
     </linearGradient>`;
 
-  parts.push(`<g clip-path="url(#${id}-tclip)">${tr.render('timesBold', heroTitle, 24, 59, titleSize, { letterSpacing: 0.10, fill: `url(#${id}-shim)` })}</g>`);
+  parts.push(`<g clip-path="url(#${id}-tclip)">${tr.render('timesBold', heroTitle, 24, 59, titleSize, { letterSpacing: 0.02, fill: `url(#${id}-shim)` })}</g>`);
   parts.push(`<rect x="${cursorStart}" y="39" width="2.2" height="21" rx="1" fill="${th.accent}">` +
     `<animate attributeName="x" values="${cursorStart};${cursorEnd};${cursorEnd};${cursorStart}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>` +
     `<animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>` +
