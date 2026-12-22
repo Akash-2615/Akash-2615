@@ -144,14 +144,23 @@ const THEMES = {
 // Fonts (.woff from @fontsource via opentype.js)
 // ---------------------------------------------------------------------------
 function loadFont(relPath) {
-  const full = path.join(__dirname, 'node_modules', relPath);
+  const full = path.isAbsolute(relPath) ? relPath : path.join(__dirname, 'node_modules', relPath);
   const buf = fs.readFileSync(full);
   return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
 }
 
+function loadFontOptional(absPath, fallback) {
+  try {
+    if (fs.existsSync(absPath)) return loadFont(absPath);
+  } catch { /* fallback on non-macOS */ }
+  return fallback;
+}
+
+const inter600Font = loadFont('@fontsource/inter/files/inter-latin-600-normal.woff');
 const FONTS = {
   inter500: loadFont('@fontsource/inter/files/inter-latin-500-normal.woff'),
-  inter600: loadFont('@fontsource/inter/files/inter-latin-600-normal.woff'),
+  inter600: inter600Font,
+  timesBold: loadFontOptional(path.join(__dirname, 'fonts/Times New Roman Bold.ttf'), loadFontOptional('/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf', inter600Font)),
   mono500: loadFont('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff'),
   serifIt: loadFont('@fontsource/newsreader/files/newsreader-latin-400-italic.woff'),
 };
@@ -503,7 +512,7 @@ function buildCollabSvg(themeName) {
 
   // Header: "OPEN TO COLLABORATE ON" aligned with all section headings (26px, centered, sweeping underline)
   const hdrText = 'OPEN TO COLLABORATE ON';
-  parts.push(tr.render('inter600', hdrText, W / 2, 42, 26, { anchor: 'middle', letterSpacing: 0.12, fill: `url(#${id}-shim)` }));
+  parts.push(tr.render('timesBold', hdrText, W / 2, 42, 26, { anchor: 'middle', letterSpacing: 0.02, fill: `url(#${id}-shim)` }));
 
   // Full-width centered hairline under header with 6s traveling highlight (matching EDUCATION / EXPERIENCE)
   parts.push(`<line x1="120" y1="56" x2="780" y2="56" stroke="url(#${id}-hbase)" stroke-width="1"/>`);
@@ -745,10 +754,10 @@ function buildHeaderSvg(themeName) {
   const W = 872;
   const H = 58;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'h' : 'i');
-  const title = tr.render('inter600', 'PHILOSOPHY', W / 2, 34, 26, {
+  const title = tr.render('timesBold', 'PHILOSOPHY', W / 2, 34, 26, {
     anchor: 'middle',
     fill: `url(#${id}-shim)`,
-    letterSpacing: 0.12,
+    letterSpacing: 0.02,
   });
   const line = `<line x1="106" y1="48" x2="${W - 106}" y2="48" stroke="url(#${id}-base)" stroke-width="1"/>` +
     `<g clip-path="url(#${id}-clip)"><rect x="-40" y="47.25" width="160" height="1.5" fill="url(#${id}-swp)">` +

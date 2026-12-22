@@ -126,6 +126,7 @@ const FONTS = {
   inter400: loadFont('@fontsource/inter/files/inter-latin-400-normal.woff'),
   inter500: loadFont('@fontsource/inter/files/inter-latin-500-normal.woff'),
   inter600: inter600Font,
+  timesBold: loadFontOptional(path.join(__dirname, 'fonts/Times New Roman Bold.ttf'), loadFontOptional('/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf', inter600Font)),
   serifBoldItalic: loadFontOptional(path.join(__dirname, 'fonts/Times New Roman Bold Italic.ttf'), loadFontOptional('/System/Library/Fonts/Supplemental/Times New Roman Bold Italic.ttf', inter600Font)),
   mono500: loadFont('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff'),
 };
@@ -445,10 +446,10 @@ function buildHeaderSvg(themeName) {
   const W = 872;
   const H = 58;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'j' : 'k');
-  const title = tr.render('inter600', 'CONNECT & CONTACT', W / 2, 34, 26, {
+  const title = tr.render('timesBold', 'CONNECT & CONTACT', W / 2, 34, 26, {
     anchor: 'middle',
     fill: `url(#${id}-shim)`,
-    letterSpacing: 0.12,
+    letterSpacing: 0.02,
   });
   const line = `<line x1="106" y1="48" x2="${W - 106}" y2="48" stroke="url(#${id}-base)" stroke-width="1"/>` +
     `<g clip-path="url(#${id}-clip)"><rect x="-40" y="47.25" width="160" height="1.5" fill="url(#${id}-swp)">` +
