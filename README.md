@@ -97,12 +97,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-dark.svg?v=6"><img alt="section divider" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/divider-light.svg?v=6" width="100%"></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-dark.svg?v=9"><img alt="EDUCATION" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/h-education-light.svg?v=9" width="100%"></picture></h2>
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-dark.svg?v=6">
-    <img alt="Education: Integrated M.Sc. Artificial Intelligence and Machine Learning at Coimbatore Institute of Technology, Oct 2022 to Jun 2027, 89 percent complete, final year." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-light.svg?v=6" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-dark.svg?v=7">
+    <img alt="EDUCATION: Integrated M.Sc. Artificial Intelligence and Machine Learning at Coimbatore Institute of Technology, Oct 2022 to Jun 2027, 89 percent complete, final year." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/education/education-light.svg?v=7" width="100%">
   </picture>
 </p>
 

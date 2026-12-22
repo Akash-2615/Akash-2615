@@ -358,9 +358,16 @@ function buildEducationSvg(themeName, state) {
   const id = `edu-${themeName}`;
   const W = 900;
   const H = 224;
+  const HDR_H = 64;
+  const totalH = H + HDR_H;
 
   const tr = createTextRenderer(FONTS, id);
   const textToPath = (fontKey, text, x, y, size, opts) => tr.render(fontKey, text, x, y, size, opts);
+  const hdrParts = [];
+  hdrParts.push(textToPath('inter600', 'EDUCATION', 450, 40, 26, { anchor: 'middle', fill: `url(#${id}-shim)`, letterSpacing: 0.12 }));
+  hdrParts.push(`<line x1="120" y1="54" x2="780" y2="54" stroke="url(#${id}-hbase)" stroke-width="1"/>`);
+  hdrParts.push(`<g clip-path="url(#${id}-hclip)"><rect x="-40" y="53.25" width="160" height="1.5" fill="url(#${id}-hswp)"><animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g>`);
+
   const parts = [];
 
   // Top band: Icon well + Eyebrow + Degree + Institution + Dates
@@ -416,7 +423,7 @@ function buildEducationSvg(themeName, state) {
     chipX += cw + 8;
   }
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${totalH}" viewBox="0 0 ${W} ${totalH}" role="img">
   <title>Education — ${EDU.degree.replace(/&/g, '&amp;')}, ${EDU.institution.replace(/&/g, '&amp;')}</title>
   <desc>${EDU.degree.replace(/&/g, '&amp;')} at ${EDU.institution.replace(/&/g, '&amp;')}, Oct 2022 – Jun 2027 (${state.percent}% complete, ${state.yearLabel}).</desc>
   <style>
@@ -457,14 +464,35 @@ function buildEducationSvg(themeName, state) {
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="${th.accent}"/>
     </linearGradient>
-    <clipPath id="${id}-mclip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="15"/></clipPath>
+    <linearGradient id="${id}-hbase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
+      <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="82%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${id}-hswp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="40%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="60%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="${id}-hclip"><rect x="120" y="53" width="660" height="3"/></clipPath>
+    <clipPath id="${id}-mclip"><rect x="1" y="1" width="${W - 2}" height="${totalH - 2}" rx="15"/></clipPath>
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
-    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
-    ${matrixLayer(W, H, th.accent, { cols: 24, maxOpacity: themeName === 'dark' ? 0.16 : 0.10, clipId: `${id}-mclip` })}
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${totalH - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    ${matrixLayer(W, totalH, th.accent, { cols: 24, maxOpacity: themeName === 'dark' ? 0.16 : 0.10, clipId: `${id}-mclip` })}
     <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
-    ${parts.join('\n  ')}
+    ${hdrParts.join('\n  ')}
+    <g transform="translate(0, ${HDR_H})">${parts.join('\n  ')}</g>
   </g>
 </svg>\n`;
 }
