@@ -28,19 +28,20 @@ export function computePillarHeight(count, cfg = { hMin: 6, k: 13.5, hMax: 78 })
   return Math.min(cfg.hMax, +(cfg.hMin + cfg.k * Math.sqrt(count)).toFixed(1));
 }
 
-export function renderSkyline3D(data, th, themeName) {
-  const id = `t-sky-${themeName}`;
+export function renderSkyline3D(data, th, themeName, { year = null } = {}) {
+  const id = `t-sky-${year || '12m'}-${themeName}`;
   const W = 900;
   const H = 380;
-  const tr = createTextRenderer(`sk${themeName[0]}`);
+  const tr = createTextRenderer(`sk${year || 'm'}${themeName[0]}`);
   const parts = [];
 
-  const allWeeks = data.activity?.calendar?.weeks || [];
+  const yrObj = year && data.skyline?.byYear?.[year] ? data.skyline.byYear[year] : null;
+  const allWeeks = yrObj ? (yrObj.weeks || []) : (data.activity?.calendar?.weeks || []);
   const cfg = data.skyline?.heightMapping || { hMin: 6, k: 13.5, hMax: 78 };
 
   // Projection config: dimetric yScale = 0.38 (between 0.35 and 0.5), fits full 53 weeks in 900x380
   let useWeeks = allWeeks;
-  let windowLabel = 'last 12 months';
+  let windowLabel = yrObj ? `Year ${year} · ${fmtNum(yrObj.total)} contributions` : 'last 12 months';
   const stepX = 10.2;
   const stepY = 3.88; // 0.38 * stepX
 
@@ -49,25 +50,46 @@ export function renderSkyline3D(data, th, themeName) {
   const spanH = (useWeeks.length + 7) * stepY + cfg.hMax;
   if (useWeeks.length > 54 || spanW > W - 32 || spanH > H - 48) {
     useWeeks = allWeeks.slice(-26);
-    windowLabel = 'last 26 weeks';
+    windowLabel = yrObj ? `Year ${year} (last 26 weeks)` : 'last 26 weeks';
   }
 
   const numW = Math.max(1, useWeeks.length);
   const cs = data.allTime?.currentStreak || { count: 0, start: null, end: null };
-  const activeDays = data.skyline?.activeDays ?? 0;
-  const avg = Number(data.skyline?.avgPerActiveDay ?? 0).toFixed(2);
+  const activeDays = yrObj ? (yrObj.activeDays ?? 0) : (data.skyline?.activeDays ?? 0);
+  const avg = Number(yrObj ? (yrObj.avgPerActiveDay ?? 0) : (data.skyline?.avgPerActiveDay ?? 0)).toFixed(2);
 
   parts.push(tr.render('inter600', 'CONTRIBUTIONS SKYLINE', 24, 28, 13, { letterSpacing: 0.08, fill: th.textPrimary }));
   parts.push(
     tr.render(
       'inter500',
-      `Current streak: ${cs.count} day${cs.count === 1 ? '' : 's'} · avg ${avg} per active day · ${windowLabel}`,
+      yrObj
+        ? `Total: ${fmtNum(yrObj.total)} · ${activeDays} active days · avg ${avg} per active day · ${year}`
+        : `Current streak: ${cs.count} day${cs.count === 1 ? '' : 's'} · avg ${avg} per active day · ${windowLabel}`,
       24,
       46,
       12,
       { fill: th.textSecondary }
     )
   );
+
+  // Year filter pills (top-right)
+  const years = Object.keys(data.skyline?.byYear || {}).sort().reverse();
+  if (years.length > 0) {
+    const filterKeys = ['12M', ...years];
+    let px = W - 24;
+    for (let i = filterKeys.length - 1; i >= 0; i--) {
+      const lbl = filterKeys[i];
+      const active = (lbl === '12M' && !year) || lbl === String(year);
+      const pw = lbl === '12M' ? 40 : 46;
+      px -= pw;
+      const fill = active ? th.accentSteps[1] : th.surfBot;
+      const stroke = active ? th.accent : th.hairline;
+      const textFill = active ? th.textPrimary : th.textTertiary;
+      parts.push(`<rect x="${px}" y="18" width="${pw}" height="22" rx="11" fill="${fill}" stroke="${stroke}" stroke-width="1"/>`);
+      parts.push(tr.render('mono500', lbl, px + pw / 2, 32.5, 10, { anchor: 'middle', fill: textFill }));
+      px -= 6;
+    }
+  }
 
   // Center the dimetric grid cleanly inside (16..W-16, 78..H-24)
   const gridLeftX = 7 * stepX;
@@ -133,7 +155,7 @@ export function renderSkyline3D(data, th, themeName) {
   const totalCount = cells.reduce((s, c) => s + c.count, 0);
 
   if (totalCount === 0) {
-    parts.push(tr.render('inter500', 'No contributions in the last 12 months', W / 2, H / 2 + 24, 14, { anchor: 'middle', fill: th.textSecondary }));
+    parts.push(tr.render('inter500', year ? `No contributions in ${year}` : 'No contributions in the last 12 months', W / 2, H / 2 + 24, 14, { anchor: 'middle', fill: th.textSecondary }));
   } else {
     for (const c of sorted) {
       if (c.count <= 0) continue;

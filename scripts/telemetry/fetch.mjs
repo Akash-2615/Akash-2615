@@ -115,7 +115,23 @@ async function runLive() {
   const startYear = Number(u.createdAt.slice(0, 4));
   const curYear = Number(win.todayIST.slice(0, 4));
   const allDaysMap = new Map();
+  const byYear = {};
   const calYearQuery = loadQuery('calendar-year');
+
+  function groupWeeks(days) {
+    const weeks = [];
+    let cur = [];
+    for (const d of days) {
+      const wd = d.weekday ?? new Date(`${d.date}T00:00:00Z`).getUTCDay();
+      if (wd === 0 && cur.length > 0) {
+        weeks.push({ contributionDays: cur });
+        cur = [];
+      }
+      cur.push({ ...d, weekday: wd });
+    }
+    if (cur.length > 0) weeks.push({ contributionDays: cur });
+    return weeks;
+  }
 
   for (let yr = startYear; yr <= curYear; yr++) {
     const isClosedOld = yr < curYear - 1;
@@ -127,6 +143,16 @@ async function runLive() {
       yearDays = flattenCalendar(yData.user.contributionsCollection.contributionCalendar);
       if (isClosedOld) cache.years[yr] = yearDays;
     }
+    const leveledYr = assignQuartileLevels(yearDays);
+    const mYr = computeSkylineMetrics(yearDays);
+    byYear[String(yr)] = {
+      total: yearDays.reduce((s, d) => s + (d.contributionCount || 0), 0),
+      peakDay: mYr.peakDay,
+      peakCount: mYr.peakCount,
+      activeDays: mYr.activeDays,
+      avgPerActiveDay: mYr.avgPerActiveDay,
+      weeks: groupWeeks(leveledYr),
+    };
     for (const d of yearDays) {
       allDaysMap.set(d.date, d);
     }
@@ -330,7 +356,7 @@ async function runLive() {
     topics: aggregateTopics(repos),
     languages: aggregateLanguages(repos),
     ci: aggregateCI(pinnedSource),
-    skyline: computeSkylineMetrics(last12Days),
+    skyline: { ...computeSkylineMetrics(last12Days), byYear },
   };
 
   statsJson.meta.contentHash = computeContentHash(statsJson);

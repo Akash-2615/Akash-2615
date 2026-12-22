@@ -256,6 +256,10 @@ export async function renderAll({ inputPath, outDir } = {}) {
     writeSvg('commit-log', themeName, renderCommitLog(data, th, themeName));
     writeSvg('collaboration', themeName, renderCollaboration(data, th, themeName));
     writeSvg('skyline-3d', themeName, renderSkyline3D(data, th, themeName));
+    for (const yr of Object.keys(data.skyline?.byYear || {}).sort().reverse()) {
+      setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 10, padB: 10, edgeL: true, edgeR: true });
+      writeSvg(`skyline-3d-${yr}`, themeName, renderSkyline3D(data, th, themeName, { year: yr }));
+    }
   }
 
   const alt = buildAltTexts(data);
@@ -265,6 +269,9 @@ export async function renderAll({ inputPath, outDir } = {}) {
     alt[`pinned-${i + 1}`] = r
       ? `${r.name}: ${r.primaryLanguage?.name || 'Code'}, ${r.stars || 0} stars, ${r.forks || 0} forks`
       : `Pinned repository slot ${i + 1}`;
+  }
+  for (const [yr, yObj] of Object.entries(data.skyline?.byYear || {})) {
+    alt[`skyline-3d-${yr}`] = `3D isometric contributions skyline for ${yr}: ${yObj.total || 0} contributions, peak ${yObj.peakCount || 0} on ${yObj.peakDay || 'n/a'}.`;
   }
   fs.writeFileSync(path.join(destDir, 'telemetry.alt.json'), JSON.stringify(alt, null, 2), 'utf8');
 

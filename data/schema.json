@@ -482,6 +482,7 @@
         "peakCount": { "type": "integer", "minimum": 0 },
         "activeDays": { "type": "integer", "minimum": 0 },
         "avgPerActiveDay": { "type": "number", "minimum": 0 },
+        "byYear": { "type": "object" },
         "heightMapping": {
           "type": "object",
           "required": ["hMin", "k", "hMax", "formula"],
