@@ -182,7 +182,7 @@ export async function renderAll({ inputPath, outDir } = {}) {
       writeSvg(`group-${slug}-bot`, themeName, renderGroupBottom(slug, label, th, themeName));
     }
 
-    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true });
+    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 10, padB: 10, edgeL: true, edgeR: true });
     writeSvg('hero', themeName, renderHero(data, th, themeName));
 
     const kpis = renderKpis(data, th, themeName);
@@ -190,10 +190,10 @@ export async function renderAll({ inputPath, outDir } = {}) {
     kpiEntries.forEach(([k, _], idx) => {
       setPanelFrame({
         outW: 150,
-        padL: idx === 0 ? 14 : 4,
-        padR: idx === kpiEntries.length - 1 ? 14 : 4,
-        padT: 6,
-        padB: 6,
+        padL: idx === 0 ? 14 : 6,
+        padR: idx === kpiEntries.length - 1 ? 14 : 6,
+        padT: 10,
+        padB: 10,
         edgeL: idx === 0,
         edgeR: idx === kpiEntries.length - 1,
       });
@@ -201,31 +201,31 @@ export async function renderAll({ inputPath, outDir } = {}) {
       writeSvg(k, themeName, single);
     });
 
-    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true });
+    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 10, padB: 10, edgeL: true, edgeR: true });
     writeSvg('heatmap', themeName, renderHeatmap(data, th, themeName));
 
-    setPanelFrame({ outW: 450, padL: 14, padR: 6, padT: 6, padB: 6, edgeL: true, edgeR: false });
+    setPanelFrame({ outW: 450, padL: 14, padR: 8, padT: 10, padB: 10, edgeL: true, edgeR: false });
     writeSvg('streak', themeName, renderStreak(data, th, themeName));
-    setPanelFrame({ outW: 450, padL: 6, padR: 14, padT: 6, padB: 6, edgeL: false, edgeR: true });
+    setPanelFrame({ outW: 450, padL: 8, padR: 14, padT: 10, padB: 10, edgeL: false, edgeR: true });
     writeSvg('activity-mix', themeName, renderActivityMix(data, th, themeName));
 
-    setPanelFrame({ outW: 450, padL: 14, padR: 6, padT: 6, padB: 6, edgeL: true, edgeR: false });
+    setPanelFrame({ outW: 450, padL: 14, padR: 8, padT: 10, padB: 10, edgeL: true, edgeR: false });
     writeSvg('sources', themeName, renderSources(data, th, themeName));
-    setPanelFrame({ outW: 450, padL: 6, padR: 14, padT: 6, padB: 6, edgeL: false, edgeR: true });
+    setPanelFrame({ outW: 450, padL: 8, padR: 14, padT: 10, padB: 10, edgeL: false, edgeR: true });
     writeSvg('code-churn', themeName, renderCodeChurn(data, th, themeName));
 
-    setPanelFrame({ outW: 450, padL: 14, padR: 6, padT: 6, padB: 6, edgeL: true, edgeR: false });
+    setPanelFrame({ outW: 450, padL: 14, padR: 8, padT: 10, padB: 10, edgeL: true, edgeR: false });
     writeSvg('weekday', themeName, renderWeekday(data, th, themeName));
-    setPanelFrame({ outW: 450, padL: 6, padR: 14, padT: 6, padB: 6, edgeL: false, edgeR: true });
+    setPanelFrame({ outW: 450, padL: 8, padR: 14, padT: 10, padB: 10, edgeL: false, edgeR: true });
     writeSvg('hourly', themeName, renderHourly(data, th, themeName));
 
-    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true });
+    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 10, padB: 10, edgeL: true, edgeR: true });
     writeSvg('monthly', themeName, renderMonthly(data, th, themeName));
     writeSvg('languages', themeName, renderLanguages(data, th, themeName));
 
-    setPanelFrame({ outW: 450, padL: 14, padR: 6, padT: 6, padB: 6, edgeL: true, edgeR: false });
+    setPanelFrame({ outW: 450, padL: 14, padR: 8, padT: 10, padB: 10, edgeL: true, edgeR: false });
     writeSvg('language-years', themeName, renderLanguageYears(data, th, themeName));
-    setPanelFrame({ outW: 450, padL: 6, padR: 14, padT: 6, padB: 6, edgeL: false, edgeR: true });
+    setPanelFrame({ outW: 450, padL: 8, padR: 14, padT: 10, padB: 10, edgeL: false, edgeR: true });
     writeSvg('topics', themeName, renderTopics(data, th, themeName));
 
     const pinnedKeys = Object.keys(renderPinned(data, th, themeName));
@@ -233,26 +233,26 @@ export async function renderAll({ inputPath, outDir } = {}) {
       const col = idx % 3;
       setPanelFrame({
         outW: 300,
-        padL: col === 0 ? 14 : 6,
-        padR: col === 2 ? 14 : 6,
-        padT: 6,
-        padB: 6,
+        padL: col === 0 ? 14 : 8,
+        padR: col === 2 ? 14 : 8,
+        padT: 10,
+        padB: 10,
         edgeL: col === 0,
         edgeR: col === 2,
       });
       writeSvg(k, themeName, renderPinned(data, th, themeName)[k]);
     });
 
-    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true });
+    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 10, padB: 10, edgeL: true, edgeR: true });
     writeSvg('repo-pulse', themeName, renderRepoPulse(data, th, themeName));
     writeSvg('project-timeline', themeName, renderProjectTimeline(data, th, themeName));
 
-    setPanelFrame({ outW: 450, padL: 14, padR: 6, padT: 6, padB: 6, edgeL: true, edgeR: false });
+    setPanelFrame({ outW: 450, padL: 14, padR: 8, padT: 10, padB: 10, edgeL: true, edgeR: false });
     writeSvg('stars', themeName, renderStars(data, th, themeName));
-    setPanelFrame({ outW: 450, padL: 6, padR: 14, padT: 6, padB: 6, edgeL: false, edgeR: true });
+    setPanelFrame({ outW: 450, padL: 8, padR: 14, padT: 10, padB: 10, edgeL: false, edgeR: true });
     writeSvg('ci-status', themeName, renderCIStatus(data, th, themeName));
 
-    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true });
+    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 10, padB: 10, edgeL: true, edgeR: true });
     writeSvg('commit-log', themeName, renderCommitLog(data, th, themeName));
     writeSvg('collaboration', themeName, renderCollaboration(data, th, themeName));
     writeSvg('skyline-3d', themeName, renderSkyline3D(data, th, themeName));

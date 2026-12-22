@@ -158,6 +158,7 @@ export function wrapInPanelTile(svgStr, themeName = 'dark', {
   padB = 6,
   edgeL = true,
   edgeR = true,
+  rounded = false,
   animType = 'none',
   seed = 0,
   extraH = 0,
@@ -177,8 +178,11 @@ export function wrapInPanelTile(svgStr, themeName = 'dark', {
   const panelBdr = isDark ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
   const accent = isDark ? '#58b6ff' : '#0969da';
 
-  const leftLine = edgeL ? `<line x1="0.5" y1="0" x2="0.5" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>` : '';
-  const rightLine = edgeR ? `<line x1="${outW - 0.5}" y1="0" x2="${outW - 0.5}" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>` : '';
+  const bgRect = rounded
+    ? `<rect x="0.5" y="0.5" width="${outW - 1}" height="${outH - 1}" rx="16" fill="${panelBg}" stroke="${panelBdr}" stroke-width="1"/>`
+    : `<rect x="0" y="0" width="${outW}" height="${outH}" fill="${panelBg}"/>`;
+  const leftLine = !rounded && edgeL ? `<line x1="0.5" y1="0" x2="0.5" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>` : '';
+  const rightLine = !rounded && edgeR ? `<line x1="${outW - 0.5}" y1="0" x2="${outW - 0.5}" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>` : '';
 
   const titleMatch = svgStr.match(/<title>([\s\S]*?)<\/title>/);
   const descMatch = svgStr.match(/<desc>([\s\S]*?)<\/desc>/);
@@ -200,7 +204,7 @@ ${CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <g class="accent-cycle">
-    <rect x="0" y="0" width="${outW}" height="${outH}" fill="${panelBg}"/>
+    ${bgRect}
     ${bgMarkup}
     ${leftLine}
     ${rightLine}

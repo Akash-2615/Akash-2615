@@ -681,7 +681,7 @@ for (const theme of ['dark', 'light']) {
       outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, animType: 'horizon', seed: 0,
     })],
     [`philosophy-collab-${theme}.svg`, wrapInPanelTile(buildCollabSvg(theme), theme, {
-      outW: 900, padL: 14, padR: 14, padT: 4, padB: 6, edgeL: true, edgeR: true, animType: 'horizon', seed: 1,
+      outW: 900, padL: 14, padR: 14, padT: 14, padB: 14, rounded: true, animType: 'horizon', seed: 1,
     })],
     [`philosophy-cta-${theme}.svg`, wrapInPanelTile(buildCtaSvg(theme), theme, {
       outW: 900, padL: 14, padR: 14, padT: 4, padB: 6, edgeL: true, edgeR: true, animType: 'horizon', seed: 2,

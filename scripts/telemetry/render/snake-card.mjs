@@ -119,7 +119,7 @@ export function renderSnakeCard(rawSvg, data, th, themeName) {
     ${inner}
   </g>`;
 
-  setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true });
+  setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 10, padB: 10, edgeL: true, edgeR: true });
   return svgShell({
     id,
     W,

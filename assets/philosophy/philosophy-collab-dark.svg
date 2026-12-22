@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="374" viewBox="0 0 900 374" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="392" viewBox="0 0 900 392" role="img">
   <title>Open to Collaborate On — Akash S</title>
   <desc>16 applied AI collaboration domains across Agentic &amp; Reasoning, Learning Methods, Industrial &amp; Connected Systems, and Trust &amp; Domains</desc>
   <style>
@@ -23,11 +23,11 @@
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <g class="accent-cycle">
-    <rect x="0" y="0" width="900" height="374" fill="#0a0e14"/>
-    <g fill="none"><line x1="0" y1="187" x2="900" y2="187" stroke="#58b6ff" stroke-width="0.8" stroke-opacity="0.10"/><rect x="-120" y="0" width="120" height="374" fill="#58b6ff" opacity="0.04"><animate attributeName="x" values="-120;940" dur="9s" repeatCount="indefinite"/></rect><circle cx="0" cy="187" r="2.2" fill="#58b6ff" opacity="0.35"><animate attributeName="cx" values="0;900" dur="9s" repeatCount="indefinite"/></circle></g>
-    <line x1="0.5" y1="0" x2="0.5" y2="374" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
-    <line x1="899.5" y1="0" x2="899.5" y2="374" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
-    <svg x="14" y="4" width="872" height="364.3" viewBox="0 0 900 376">
+    <rect x="0.5" y="0.5" width="899" height="391" rx="16" fill="#0a0e14" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
+    <g fill="none"><line x1="0" y1="196" x2="900" y2="196" stroke="#58b6ff" stroke-width="0.8" stroke-opacity="0.10"/><rect x="-120" y="0" width="120" height="392" fill="#58b6ff" opacity="0.04"><animate attributeName="x" values="-120;940" dur="9s" repeatCount="indefinite"/></rect><circle cx="0" cy="196" r="2.2" fill="#58b6ff" opacity="0.35"><animate attributeName="cx" values="0;900" dur="9s" repeatCount="indefinite"/></circle></g>
+    
+    
+    <svg x="14" y="14" width="872" height="364.3" viewBox="0 0 900 376">
   <title>Open to Collaborate On — Akash S</title>
   <desc>16 applied AI collaboration domains across Agentic &amp; Reasoning, Learning Methods, Industrial &amp; Connected Systems, and Trust &amp; Domains</desc>
   <style>
