@@ -213,7 +213,7 @@ export async function renderAll({ inputPath, outDir } = {}) {
       writeSvg(`group-${slug}-bot`, themeName, renderGroupBottom(slug, label, th, themeName));
     }
 
-    setPanelFrame({ outW: 900, padL: 14, padR: 14, padT: 14, padB: 14, edgeL: true, edgeR: true });
+    setPanelFrame(null);
     writeSvg('hero', themeName, renderHero(data, th, themeName));
 
     const kpis = renderKpis(data, th, themeName);
