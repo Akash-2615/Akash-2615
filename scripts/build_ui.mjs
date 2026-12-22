@@ -1045,20 +1045,51 @@ function buildHeading(h, themeName) {
 function buildDivider(themeName) {
   const th = DS[themeName];
   const id = `div-${themeName}`;
-  const defs = `    <linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="876" y2="0">
+  const W = 900;
+  const H = 16;
+  const cy = 8;
+  const defs = `    <linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="${W}" y2="0">
+      <stop offset="0%" stop-color="${th.textSecondary}" stop-opacity="0.28"/>
+      <stop offset="20%" stop-color="${th.textSecondary}" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.72"/>
+      <stop offset="80%" stop-color="${th.textSecondary}" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="${th.textSecondary}" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="${id}-pulse" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="140" y2="0">
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
-      <stop offset="12%" stop-color="${th.textSecondary}" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.80"/>
-      <stop offset="88%" stop-color="${th.textSecondary}" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="55%" stop-color="${th.accent}" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="${th.textPrimary}" stop-opacity="0.95"/>
     </linearGradient>`;
+
+  const relayXs = [90, 270, 450, 630, 810];
+  const relays = relayXs.map((rx) => {
+    const tHit = (rx / W).toFixed(3);
+    const tPre = Math.max(0, rx / W - 0.04).toFixed(3);
+    const tPost = Math.min(1, rx / W + 0.06).toFixed(3);
+    return `<circle cx="${rx}" cy="${cy}" r="2.3" fill="${th.surfTop}" stroke="${th.accent}" stroke-width="1" stroke-opacity="0.45">` +
+      `<animate attributeName="r" values="2.3;2.3;3.4;2.3;2.3" keyTimes="0;${tPre};${tHit};${tPost};1" dur="5.5s" repeatCount="indefinite"/>` +
+      `<animate attributeName="stroke-opacity" values="0.4;0.4;1;0.4;0.4" keyTimes="0;${tPre};${tHit};${tPost};1" dur="5.5s" repeatCount="indefinite"/>` +
+      `</circle>`;
+  }).join('');
+
+  const traveler1 = `<g><animateTransform attributeName="transform" type="translate" values="-140 0;${W + 20} 0" dur="5.5s" repeatCount="indefinite"/>` +
+    `<rect x="0" y="${cy - 1}" width="140" height="2" rx="1" fill="url(#${id}-pulse)"/>` +
+    `<circle cx="140" cy="${cy}" r="5" fill="${th.accent}" opacity="0.22"/>` +
+    `<circle cx="140" cy="${cy}" r="2.6" fill="${th.accent}"/>` +
+    `</g>`;
+
+  const traveler2 = `<g><animateTransform attributeName="transform" type="translate" values="${W + 20} 0;-140 0" dur="7.5s" begin="1.5s" repeatCount="indefinite"/>` +
+    `<circle cx="0" cy="${cy}" r="4.2" fill="${th.accent}" opacity="0.18"/>` +
+    `<circle cx="0" cy="${cy}" r="2.1" fill="${th.textPrimary}" opacity="0.9"/>` +
+    `</g>`;
+
   return wrapSvg({
-    width: 900,
-    height: 12,
+    width: W,
+    height: H,
     title: 'Section divider',
-    desc: 'Horizontal category separator',
+    desc: 'End-to-end neural signal category separator',
     defs,
-    body: `  <rect x="24" y="5.25" width="852" height="1.5" rx="0.75" fill="url(#${id})"/>`,
+    body: `  <rect x="0" y="${cy - 0.75}" width="${W}" height="1.5" fill="url(#${id})"/>\n  ${relays}\n  ${traveler1}\n  ${traveler2}`,
   });
 }
 

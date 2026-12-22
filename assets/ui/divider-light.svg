@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="12" viewBox="0 0 900 12" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="16" viewBox="0 0 900 16" role="img">
   <title>Section divider</title>
-  <desc>Horizontal category separator</desc>
+  <desc>End-to-end neural signal category separator</desc>
   <style>
     @keyframes cycle15 {
       0%, 100% { filter: hue-rotate(0deg); }
@@ -23,15 +23,23 @@
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <linearGradient id="div-light" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="876" y2="0">
+    <linearGradient id="div-light" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0">
+      <stop offset="0%" stop-color="#59636e" stop-opacity="0.28"/>
+      <stop offset="20%" stop-color="#59636e" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.72"/>
+      <stop offset="80%" stop-color="#59636e" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#59636e" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="div-light-pulse" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="140" y2="0">
       <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
-      <stop offset="12%" stop-color="#59636e" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#0969da" stop-opacity="0.80"/>
-      <stop offset="88%" stop-color="#59636e" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#0969da" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#1f2328" stop-opacity="0.95"/>
     </linearGradient>
   </defs>
   <g class="accent-cycle">
-  <rect x="24" y="5.25" width="852" height="1.5" rx="0.75" fill="url(#div-light)"/>
+  <rect x="0" y="7.25" width="900" height="1.5" fill="url(#div-light)"/>
+  <circle cx="90" cy="8" r="2.3" fill="#ffffff" stroke="#0969da" stroke-width="1" stroke-opacity="0.45"><animate attributeName="r" values="2.3;2.3;3.4;2.3;2.3" keyTimes="0;0.060;0.100;0.160;1" dur="5.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.4;0.4;1;0.4;0.4" keyTimes="0;0.060;0.100;0.160;1" dur="5.5s" repeatCount="indefinite"/></circle><circle cx="270" cy="8" r="2.3" fill="#ffffff" stroke="#0969da" stroke-width="1" stroke-opacity="0.45"><animate attributeName="r" values="2.3;2.3;3.4;2.3;2.3" keyTimes="0;0.260;0.300;0.360;1" dur="5.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.4;0.4;1;0.4;0.4" keyTimes="0;0.260;0.300;0.360;1" dur="5.5s" repeatCount="indefinite"/></circle><circle cx="450" cy="8" r="2.3" fill="#ffffff" stroke="#0969da" stroke-width="1" stroke-opacity="0.45"><animate attributeName="r" values="2.3;2.3;3.4;2.3;2.3" keyTimes="0;0.460;0.500;0.560;1" dur="5.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.4;0.4;1;0.4;0.4" keyTimes="0;0.460;0.500;0.560;1" dur="5.5s" repeatCount="indefinite"/></circle><circle cx="630" cy="8" r="2.3" fill="#ffffff" stroke="#0969da" stroke-width="1" stroke-opacity="0.45"><animate attributeName="r" values="2.3;2.3;3.4;2.3;2.3" keyTimes="0;0.660;0.700;0.760;1" dur="5.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.4;0.4;1;0.4;0.4" keyTimes="0;0.660;0.700;0.760;1" dur="5.5s" repeatCount="indefinite"/></circle><circle cx="810" cy="8" r="2.3" fill="#ffffff" stroke="#0969da" stroke-width="1" stroke-opacity="0.45"><animate attributeName="r" values="2.3;2.3;3.4;2.3;2.3" keyTimes="0;0.860;0.900;0.960;1" dur="5.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.4;0.4;1;0.4;0.4" keyTimes="0;0.860;0.900;0.960;1" dur="5.5s" repeatCount="indefinite"/></circle>
+  <g><animateTransform attributeName="transform" type="translate" values="-140 0;920 0" dur="5.5s" repeatCount="indefinite"/><rect x="0" y="7" width="140" height="2" rx="1" fill="url(#div-light-pulse)"/><circle cx="140" cy="8" r="5" fill="#0969da" opacity="0.22"/><circle cx="140" cy="8" r="2.6" fill="#0969da"/></g>
+  <g><animateTransform attributeName="transform" type="translate" values="920 0;-140 0" dur="7.5s" begin="1.5s" repeatCount="indefinite"/><circle cx="0" cy="8" r="4.2" fill="#0969da" opacity="0.18"/><circle cx="0" cy="8" r="2.1" fill="#1f2328" opacity="0.9"/></g>
   </g>
 </svg>
