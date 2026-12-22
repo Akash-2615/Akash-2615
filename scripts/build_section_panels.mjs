@@ -102,12 +102,60 @@ ${CYCLE_CSS}
 </svg>\n`;
 }
 
+function buildViewsWing(side, themeName) {
+  const th = THEMES[themeName];
+  const isLeft = side === 'left';
+  const id = `ovw-${side}-${themeName}`;
+  const W = 369;
+  const H = 29;
+  const lineX1 = isLeft ? 24 : 20;
+  const lineX2 = isLeft ? 349 : 345;
+  const dotX = isLeft ? 357 : 12;
+  const pulseFrom = isLeft ? 24 : 20;
+  const pulseTo = isLeft ? 349 : 345;
+  const borderX = isLeft ? 0.5 : W - 0.5;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>Overview Profile Views ${esc(side)} frame</title>
+  <desc>Animated ${esc(side)} frame flanking the live Profile Views counter inside Overview</desc>
+  <style>
+${CYCLE_CSS}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="${id}-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="${isLeft ? '0.05' : '0.45'}"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="${isLeft ? '0.45' : '0.05'}"/>
+    </linearGradient>
+  </defs>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="${W}" height="${H}" fill="${th.panelBg}"/>
+    ${matrixLayer(W, H, th.accent, { cols: 12, maxOpacity: themeName === 'dark' ? 0.24 : 0.16 })}
+    <line x1="${lineX1}" y1="14.5" x2="${lineX2}" y2="14.5" stroke="url(#${id}-grad)" stroke-width="1"/>
+    <circle cx="${pulseFrom}" cy="14.5" r="1.8" fill="${th.accent}" opacity="0.85">
+      <animate attributeName="cx" values="${pulseFrom};${pulseTo}" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.95;0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="${dotX}" cy="14.5" r="2.6" fill="${th.accent}" opacity="0.7">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="${borderX}" y1="0" x2="${borderX}" y2="${H}" stroke="${th.panelBdr}" stroke-width="1"/>
+  </g>
+</svg>\n`;
+}
+
 let count = 0;
 for (const sec of SECTIONS) {
   for (const theme of ['dark', 'light']) {
     fs.writeFileSync(path.join(OUT_DIR, `${sec.slug}-top-${theme}.svg`), buildTopPanel(sec.slug, sec.label, theme), 'utf8');
     fs.writeFileSync(path.join(OUT_DIR, `${sec.slug}-bot-${theme}.svg`), buildBotPanel(sec.slug, sec.label, theme), 'utf8');
     count += 2;
+  }
+}
+for (const side of ['left', 'right']) {
+  for (const theme of ['dark', 'light']) {
+    fs.writeFileSync(path.join(OUT_DIR, `overview-views-${side}-${theme}.svg`), buildViewsWing(side, theme), 'utf8');
+    count += 1;
   }
 }
 console.log(`Generated ${count} matrix panel SVGs in assets/panels/`);

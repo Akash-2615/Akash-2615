@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="369" height="29" viewBox="0 0 369 29" role="img">
+  <title>Overview Profile Views right frame</title>
+  <desc>Animated right frame flanking the live Profile Views counter inside Overview</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="ovw-right-light-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="369" height="29" fill="#f0f4f8"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="#0969da"><g opacity="0.03"><text x="15" y="14">0</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="4.2s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="46" y="14">F</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="5.6s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="77" y="14">9</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="7.0s" begin="1.80s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="108" y="14">5</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="4.9s" begin="2.70s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="138" y="14">A</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="6.3s" begin="3.60s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="169" y="14">C</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="4.2s" begin="4.50s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="200" y="14">E</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="5.6s" begin="0.45s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="231" y="14">1</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="7.0s" begin="1.35s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="261" y="14">7</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="4.9s" begin="2.25s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="292" y="14">3</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="6.3s" begin="3.15s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="323" y="14">0</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="4.2s" begin="4.05s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="354" y="14">F</text><animate attributeName="opacity" values="0.02;0.16;0.02" dur="5.6s" begin="0.00s" repeatCount="indefinite"/></g></g>
+    <line x1="20" y1="14.5" x2="345" y2="14.5" stroke="url(#ovw-right-light-grad)" stroke-width="1"/>
+    <circle cx="20" cy="14.5" r="1.8" fill="#0969da" opacity="0.85">
+      <animate attributeName="cx" values="20;345" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.95;0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="12" cy="14.5" r="2.6" fill="#0969da" opacity="0.7">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="368.5" y1="0" x2="368.5" y2="29" stroke="rgba(9,105,218,0.24)" stroke-width="1"/>
+  </g>
+</svg>
