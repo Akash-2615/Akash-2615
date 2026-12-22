@@ -1046,8 +1046,8 @@ function buildDivider(themeName) {
   const th = DS[themeName];
   const id = `div-${themeName}`;
   const W = 900;
-  const H = 16;
-  const cy = 8;
+  const H = 32;
+  const cy = 16;
   const defs = `    <linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="${W}" y2="0">
       <stop offset="0%" stop-color="${th.textSecondary}" stop-opacity="0.28"/>
       <stop offset="20%" stop-color="${th.textSecondary}" stop-opacity="0.52"/>
