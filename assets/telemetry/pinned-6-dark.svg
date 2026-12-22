@@ -38,6 +38,7 @@
   </defs>
   <g class="accent-cycle">
     <rect x="0" y="0" width="300" height="174" fill="#0a0e14"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="#58b6ff"><g opacity="0.03"><text x="50" y="14">0</text><text x="50" y="43">C</text><text x="50" y="72">0</text><text x="50" y="101">C</text><text x="50" y="130">0</text><text x="50" y="159">C</text><animate attributeName="opacity" values="0.02;0.34;0.02" dur="4.2s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="150" y="14">F</text><text x="150" y="43">E</text><text x="150" y="72">F</text><text x="150" y="101">E</text><text x="150" y="130">F</text><text x="150" y="159">E</text><animate attributeName="opacity" values="0.02;0.34;0.02" dur="5.6s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="250" y="14">9</text><text x="250" y="43">1</text><text x="250" y="72">9</text><text x="250" y="101">1</text><text x="250" y="130">9</text><text x="250" y="159">1</text><animate attributeName="opacity" values="0.02;0.34;0.02" dur="7.0s" begin="1.80s" repeatCount="indefinite"/></g></g>
     
     <line x1="299.5" y1="0" x2="299.5" y2="174" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
     <svg x="8" y="14" width="278" height="146" viewBox="0 0 270 146">

@@ -2,6 +2,8 @@
  * svg.mjs — Shared SVG card shell & formatting helpers.
  */
 
+import { matrixLayer } from '../../lib/matrix.mjs';
+
 export function escapeXml(str) {
   return String(str ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
@@ -33,10 +35,14 @@ const CYCLE_CSS = `    @keyframes cycle15 {
 let _panelFrame = { outW: null, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true };
 
 export function setPanelFrame(opts) {
+  if (opts === null) {
+    _panelFrame = { outW: null, padL: 0, padR: 0, padT: 0, padB: 0, edgeL: false, edgeR: false };
+    return;
+  }
   _panelFrame = { outW: null, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, ...opts };
 }
 
-export function svgShell({ id, W, H, radius = 14, th, title, desc, defsExtra = '', body, tr }) {
+export function svgShell({ id, W, H, radius = 14, th, title, desc, defsExtra = '', extraDefs = '', body, tr }) {
   const pf = _panelFrame;
   const outW = pf.outW || W;
   const outH = H + pf.padT + pf.padB;
@@ -47,6 +53,30 @@ export function svgShell({ id, W, H, radius = 14, th, title, desc, defsExtra = '
   const panelBdr = isDark ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
   const leftLine = pf.edgeL ? `<line x1="0.5" y1="0" x2="0.5" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>` : '';
   const rightLine = pf.edgeR ? `<line x1="${outW - 0.5}" y1="0" x2="${outW - 0.5}" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>` : '';
+  let matrixMarkup = '';
+  if (pf.edgeL || pf.edgeR || pf.padL > 0 || pf.padR > 0) {
+    if (outW >= 800 && pf.padL >= 12 && pf.padR >= 12) {
+      const hex = '0F95ACE173';
+      const maxOp = isDark ? 0.34 : 0.20;
+      const rows = Math.max(2, Math.floor(outH / 28));
+      const items = [];
+      for (let r = 0; r < rows; r++) {
+        const y = Math.round(((r + 0.6) * outH) / rows);
+        const dur = (3.8 + (r % 4) * 0.9).toFixed(1);
+        const beg = ((r * 0.65) % 4.0).toFixed(2);
+        if (pf.edgeL) {
+          items.push(`<g opacity="0.03"><text x="${Math.round(pf.padL / 2)}" y="${y}">${hex[r % hex.length]}</text><animate attributeName="opacity" values="0.02;${maxOp};0.02" dur="${dur}s" begin="${beg}s" repeatCount="indefinite"/></g>`);
+        }
+        if (pf.edgeR) {
+          items.push(`<g opacity="0.03"><text x="${Math.round(outW - pf.padR / 2)}" y="${y}">${hex[(r + 5) % hex.length]}</text><animate attributeName="opacity" values="0.02;${maxOp};0.02" dur="${dur}s" begin="${beg}s" repeatCount="indefinite"/></g>`);
+        }
+      }
+      matrixMarkup = `<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9" text-anchor="middle" fill="${th.accent}">${items.join('')}</g>`;
+    } else {
+      matrixMarkup = matrixLayer(outW, outH, th.accent, { cols: Math.max(3, Math.round(outW / 90)), rows: Math.max(1, Math.round(outH / 40)), maxOpacity: isDark ? 0.34 : 0.20 });
+    }
+  }
+  const allExtraDefs = `${defsExtra || ''}${extraDefs || ''}`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${outW}" height="${outH}" viewBox="0 0 ${outW} ${outH}" role="img">
   <title>${escapeXml(title)}</title>
@@ -65,11 +95,12 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
-    ${defsExtra}
+    ${allExtraDefs}
     ${tr ? tr.defsMarkup() : ''}
   </defs>
   <g class="accent-cycle">
     <rect x="0" y="0" width="${outW}" height="${outH}" fill="${panelBg}"/>
+    ${matrixMarkup}
     ${leftLine}
     ${rightLine}
     <svg x="${pf.padL}" y="${pf.padT}" width="${innerW}" height="${innerH}" viewBox="0 0 ${W} ${H}">

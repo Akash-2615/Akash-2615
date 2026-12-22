@@ -38,6 +38,7 @@
   </defs>
   <g class="accent-cycle">
     <rect x="0" y="0" width="150" height="124" fill="#f0f4f8"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="#0969da"><g opacity="0.03"><text x="25" y="14">0</text><text x="25" y="45">C</text><text x="25" y="76">0</text><text x="25" y="107">C</text><animate attributeName="opacity" values="0.02;0.2;0.02" dur="4.2s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="75" y="14">F</text><text x="75" y="45">E</text><text x="75" y="76">F</text><text x="75" y="107">E</text><animate attributeName="opacity" values="0.02;0.2;0.02" dur="5.6s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="125" y="14">9</text><text x="125" y="45">1</text><text x="125" y="76">9</text><text x="125" y="107">1</text><animate attributeName="opacity" values="0.02;0.2;0.02" dur="7.0s" begin="1.80s" repeatCount="indefinite"/></g></g>
     <line x1="0.5" y1="0" x2="0.5" y2="124" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
     
     <svg x="14" y="14" width="130" height="96" viewBox="0 0 135 96">
