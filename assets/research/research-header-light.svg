@@ -86,7 +86,7 @@
     </rect>
     <line x1="120" y1="40" x2="780" y2="40" stroke="url(#rh-light-line)" stroke-width="1"/>
     <g clip-path="url(#rh-light-lclip)">
-      <rect x="-40" y="39.25" width="160" height="1.5" fill="url(#rh-light-swp)">
+      <rect x="-40" y="39" width="160" height="2" fill="url(#rh-light-swp)">
         <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
       </rect>
     </g>

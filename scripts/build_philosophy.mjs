@@ -459,6 +459,18 @@ function buildPrinciplesSvg(themeName) {
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
+    <linearGradient id="${id}-hbase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
+      <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="82%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${id}-hswp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="${id}-hclip"><rect x="120" y="55" width="660" height="3"/></clipPath>
     <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
       <stop offset="0%" stop-color="${th.textPrimary}"/>
       <stop offset="40%" stop-color="${th.textPrimary}"/>
@@ -493,12 +505,14 @@ function buildCollabSvg(themeName) {
   const hdrText = 'OPEN TO COLLABORATE ON';
   parts.push(tr.render('inter600', hdrText, W / 2, 42, 26, { anchor: 'middle', letterSpacing: 0.12, fill: `url(#${id}-shim)` }));
 
-  // Full-width centered hairline under header with 6s traveling highlight
-  parts.push(`<line x1="120" y1="56" x2="780" y2="56" stroke="${th.hairline}" stroke-width="1"/>`);
+  // Full-width centered hairline under header with 6s traveling highlight (matching EDUCATION / EXPERIENCE)
+  parts.push(`<line x1="120" y1="56" x2="780" y2="56" stroke="url(#${id}-hbase)" stroke-width="1"/>`);
   parts.push(
-    `<line x1="120" y1="56" x2="780" y2="56" stroke="${th.accent}" stroke-width="1.5" stroke-dasharray="140 700" opacity="0.85">` +
-      `<animate attributeName="stroke-dashoffset" values="140;-700" dur="6s" repeatCount="indefinite"/>` +
-    `</line>`
+    `<g clip-path="url(#${id}-hclip)">` +
+      `<rect x="-40" y="55" width="160" height="2" fill="url(#${id}-hswp)">` +
+        `<animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>` +
+      `</rect>` +
+    `</g>`
   );
 
   // 2 x 2 Clusters with 12s spotlight tour (3s each)
@@ -581,6 +595,18 @@ function buildCollabSvg(themeName) {
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
+    <linearGradient id="${id}-hbase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
+      <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="82%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${id}-hswp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="${id}-hclip"><rect x="120" y="55" width="660" height="3"/></clipPath>
     <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
       <stop offset="0%" stop-color="${th.textPrimary}"/>
       <stop offset="40%" stop-color="${th.textPrimary}"/>
@@ -682,6 +708,18 @@ function buildCtaSvg(themeName) {
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
+    <linearGradient id="${id}-hbase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
+      <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="82%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${id}-hswp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="${id}-hclip"><rect x="120" y="55" width="660" height="3"/></clipPath>
     <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
       <stop offset="0%" stop-color="${th.textPrimary}"/>
       <stop offset="40%" stop-color="${th.textPrimary}"/>

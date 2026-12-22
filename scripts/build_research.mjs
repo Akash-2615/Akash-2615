@@ -162,7 +162,7 @@ ${CYCLE_CSS}
     </rect>
     <line x1="120" y1="40" x2="780" y2="40" stroke="url(#${id}-line)" stroke-width="1"/>
     <g clip-path="url(#${id}-lclip)">
-      <rect x="-40" y="39.25" width="160" height="1.5" fill="url(#${id}-swp)">
+      <rect x="-40" y="39" width="160" height="2" fill="url(#${id}-swp)">
         <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
       </rect>
     </g>
