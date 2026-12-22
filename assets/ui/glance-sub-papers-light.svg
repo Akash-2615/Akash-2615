@@ -69,7 +69,7 @@
       <stop offset="100%" stop-color="#0969da" stop-opacity="0.16"/>
     </linearGradient>
   </defs>
-  <g class="accent-cycle">
+  <g class="accent-cycle-inner">
   <rect x="4.5" y="4.5" width="211" height="109" rx="16" fill="url(#gs-papers-light-surf)" stroke="url(#gs-papers-light-bdr)" stroke-width="1"/>
   <line x1="20.5" y1="5.5" x2="199.5" y2="5.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
   <rect x="168" y="18" width="32" height="32" rx="8" fill="#eef2f6" stroke="rgba(31,35,40,0.08)" stroke-width="1"/>

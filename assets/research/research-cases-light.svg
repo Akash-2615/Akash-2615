@@ -65,7 +65,7 @@
       <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <g class="accent-cycle">
+  <g class="accent-cycle-inner">
     <rect x="0.5" y="0.5" width="289" height="131" rx="15" fill="url(#rc-cases-light-surf)" stroke="url(#rc-cases-light-bdr)" stroke-width="1"/>
     <rect x="0.5" y="0.5" width="289" height="131" rx="15" fill="url(#rc-cases-light-glow)"/>
     <line x1="15" y1="1.5" x2="275" y2="1.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>

@@ -192,6 +192,7 @@ export function wrapInPanelTile(svgStr, themeName = 'dark', {
   // Prevent double hue-rotation if the inner SVG already has .accent-cycle
   let innerSvg = svgStr
     .replace(/\.accent-cycle\s*\{[^}]*\}/g, '/* accent-cycle handled by outer tile */')
+    .replace(/\bclass="accent-cycle"/g, 'class="accent-cycle-inner"')
     .replace(/<svg\b[^>]*>/, `<svg x="${padL}" y="${padT}" width="${innerW}" height="${innerH}" viewBox="0 0 ${W} ${H}">`);
 
   const bgMarkup = buildBgAnim(animType, outW, outH, accent, seed);
