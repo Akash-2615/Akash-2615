@@ -702,10 +702,64 @@ function buildCtaSvg(themeName) {
 }
 
 // ---------------------------------------------------------------------------
+// 0. philosophy-header (872 x 58)
+// ---------------------------------------------------------------------------
+function buildHeaderSvg(themeName) {
+  const th = THEMES[themeName];
+  const id = `ph-${themeName}`;
+  const W = 872;
+  const H = 58;
+  const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'h' : 'i');
+  const title = tr.render('inter600', 'PHILOSOPHY', W / 2, 34, 26, {
+    anchor: 'middle',
+    fill: `url(#${id}-shim)`,
+    letterSpacing: 0.12,
+  });
+  const line = `<line x1="106" y1="48" x2="${W - 106}" y2="48" stroke="url(#${id}-base)" stroke-width="1"/>` +
+    `<g clip-path="url(#${id}-clip)"><rect x="-40" y="47.25" width="160" height="1.5" fill="url(#${id}-swp)">` +
+    `<animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g>`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>PHILOSOPHY</title>
+  <desc>PHILOSOPHY</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="${id}-base" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
+      <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="82%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="40%" stop-color="${th.textPrimary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="60%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="${id}-clip"><rect x="106" y="47" width="${W - 212}" height="3"/></clipPath>
+    ${tr.defsMarkup()}
+  </defs>
+  <g>${title}${line}</g>
+</svg>\n`;
+}
+
+// ---------------------------------------------------------------------------
 // Generate all assets
 // ---------------------------------------------------------------------------
 for (const theme of ['dark', 'light']) {
   const files = [
+    [`philosophy-header-${theme}.svg`, wrapInPanelTile(buildHeaderSvg(theme), theme, {
+      outW: 900, padL: 14, padR: 14, padT: 4, padB: 4, edgeL: true, edgeR: true, animType: 'horizon', seed: 3,
+    })],
     [`philosophy-principles-${theme}.svg`, wrapInPanelTile(buildPrinciplesSvg(theme), theme, {
       outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, animType: 'horizon', seed: 0,
     })],

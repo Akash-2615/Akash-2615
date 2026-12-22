@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="66" viewBox="0 0 900 66" role="img">
+  <title>PHILOSOPHY</title>
+  <desc>PHILOSOPHY</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="900" height="66" fill="#f0f4f8"/>
+    <g fill="none"><line x1="0" y1="33" x2="900" y2="33" stroke="#0969da" stroke-width="0.8" stroke-opacity="0.10"/><rect x="-120" y="0" width="120" height="66" fill="#0969da" opacity="0.04"><animate attributeName="x" values="-120;940" dur="9s" repeatCount="indefinite"/></rect><circle cx="0" cy="33" r="2.2" fill="#0969da" opacity="0.35"><animate attributeName="cx" values="0;900" dur="9s" repeatCount="indefinite"/></circle></g>
+    <line x1="0.5" y1="0" x2="0.5" y2="66" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+    <line x1="899.5" y1="0" x2="899.5" y2="66" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+    <svg x="14" y="4" width="872" height="58" viewBox="0 0 872 58">
+  <title>PHILOSOPHY</title>
+  <desc>PHILOSOPHY</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="ph-light-base" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(31,35,40,0.10)" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#818b98" stop-opacity="0.35"/>
+      <stop offset="82%" stop-color="#818b98" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="rgba(31,35,40,0.10)" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ph-light-swp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ph-light-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+      <stop offset="0%" stop-color="#1f2328"/>
+      <stop offset="40%" stop-color="#1f2328"/>
+      <stop offset="50%" stop-color="#0969da"/>
+      <stop offset="60%" stop-color="#1f2328"/>
+      <stop offset="100%" stop-color="#1f2328"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="ph-light-clip"><rect x="106" y="47" width="660" height="3"/></clipPath>
+    <path id="i0" d="M20.4 0L7.3 0L7.3-72.8L34.5-72.8Q42.9-72.8 48.6-69.6Q54.3-66.5 57.2-61.1Q60.2-55.6 60.2-48.7Q60.2-41.7 57.2-36.3Q54.2-30.9 48.5-27.7Q42.7-24.6 34.3-24.6L20.4-24.6L20.4 0M20.4-61.8L20.4-35.4L32.6-35.4Q37.5-35.4 40.7-37.1Q43.8-38.8 45.3-41.8Q46.8-44.8 46.8-48.7Q46.8-52.5 45.3-55.5Q43.8-58.5 40.7-60.2Q37.5-61.8 32.5-61.8"/><path id="i1" d="M20.4 0L7.3 0L7.3-72.8L20.4-72.8L20.4-42.7L54.2-42.7L54.2-72.8L67.2-72.8L67.2 0L54.2 0L54.2-31.7L20.4-31.7"/><path id="i2" d="M7.3-72.8L20.4-72.8L20.4 0L7.3 0"/><path id="i3" d="M52.5 0L7.3 0L7.3-72.8L20.4-72.8L20.4-11L52.5-11"/><path id="i4" d="M38.5 1Q28.9 1 21.3-3.5Q13.8-7.9 9.4-16.3Q5-24.6 5-36.3Q5-48.1 9.4-56.5Q13.8-64.8 21.3-69.3Q28.9-73.7 38.5-73.7Q48-73.7 55.5-69.3Q63.1-64.8 67.5-56.5Q71.8-48.1 71.8-36.3Q71.8-24.6 67.5-16.2Q63.1-7.9 55.5-3.4Q48 1 38.5 1M38.5-10.7Q44.4-10.7 49-13.6Q53.5-16.6 56.1-22.3Q58.7-28.1 58.7-36.3Q58.7-44.7 56.1-50.4Q53.5-56.2 49-59.1Q44.4-62.1 38.5-62.1Q32.5-62.1 27.9-59.1Q23.3-56.1 20.7-50.4Q18.1-44.6 18.1-36.3Q18.1-28.1 20.7-22.4Q23.3-16.7 27.9-13.7Q32.5-10.7 38.5-10.7"/><path id="i5" d="M32.9 1.1Q24.4 1.1 18.2-1.5Q12-4.2 8.4-9.2Q4.9-14.2 4.6-21.4L17.5-21.4Q17.8-17.6 19.9-15Q21.9-12.5 25.3-11.3Q28.7-10 32.8-10Q37.1-10 40.4-11.3Q43.7-12.6 45.5-15Q47.4-17.4 47.4-20.5Q47.4-23.3 45.7-25.2Q44.1-27.1 41.1-28.3Q38.2-29.6 34.2-30.6L26-32.8Q16.8-35.1 11.7-39.8Q6.6-44.6 6.6-52.3Q6.6-58.7 10.1-63.6Q13.6-68.4 19.6-71.1Q25.6-73.7 33.2-73.7Q41-73.7 46.8-71Q52.7-68.4 56-63.6Q59.3-58.9 59.4-52.8L46.8-52.8Q46.3-57.5 42.6-60.1Q38.9-62.6 33-62.6Q28.9-62.6 26-61.4Q23-60.2 21.4-58Q19.8-55.9 19.8-53.1Q19.8-50 21.7-48.1Q23.6-46.1 26.4-45Q29.3-43.8 32.2-43.1L39-41.3Q43.1-40.3 46.9-38.7Q50.7-37.1 53.7-34.6Q56.8-32.2 58.6-28.7Q60.4-25.1 60.4-20.4Q60.4-14 57.1-9.2Q53.9-4.3 47.7-1.6Q41.6 1.1 32.9 1.1"/><path id="i6" d="M42.3 0L29.3 0L29.3-28.2L2.4-72.8L17.7-72.8L30.7-49.8Q32.7-46.2 34.3-42.8Q35.1-41.1 35.9-39.1Q36.7-41.2 37.5-42.9Q39.1-46.3 41-49.8L53.8-72.8L68.9-72.8L42.3-28.2"/>
+  </defs>
+  <g><g fill="url(#ph-light-shim)" transform="scale(0.26)"><use href="#i0" x="1298" y="131"/><use href="#i1" x="1375" y="131"/><use href="#i2" x="1461" y="131"/><use href="#i3" x="1501" y="131"/><use href="#i4" x="1567" y="131"/><use href="#i5" x="1655" y="131"/><use href="#i4" x="1732" y="131"/><use href="#i0" x="1821" y="131"/><use href="#i1" x="1898" y="131"/><use href="#i6" x="1984" y="131"/></g><line x1="106" y1="48" x2="766" y2="48" stroke="url(#ph-light-base)" stroke-width="1"/><g clip-path="url(#ph-light-clip)"><rect x="-40" y="47.25" width="160" height="1.5" fill="url(#ph-light-swp)"><animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g></g>
+</svg>
+
+  </g>
+</svg>
