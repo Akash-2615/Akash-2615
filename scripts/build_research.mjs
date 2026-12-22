@@ -141,10 +141,16 @@ ${CYCLE_CSS}
     </linearGradient>
     <linearGradient id="${id}-line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
-      <stop offset="20%" stop-color="${th.accent}" stop-opacity="0.45"/>
-      <stop offset="80%" stop-color="${th.accent}" stop-opacity="0.45"/>
+      <stop offset="20%" stop-color="${th.accent}" stop-opacity="0.35"/>
+      <stop offset="80%" stop-color="${th.accent}" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="${id}-lclip"><rect x="120" y="39" width="660" height="3"/></clipPath>
   </defs>
   <g class="accent-cycle">
     <g clip-path="url(#${id}-clip)">
@@ -155,6 +161,11 @@ ${CYCLE_CSS}
       <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
     </rect>
     <line x1="120" y1="40" x2="780" y2="40" stroke="url(#${id}-line)" stroke-width="1"/>
+    <g clip-path="url(#${id}-lclip)">
+      <rect x="-40" y="39.25" width="160" height="1.5" fill="url(#${id}-swp)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
   </g>
 </svg>\n`;
 }
