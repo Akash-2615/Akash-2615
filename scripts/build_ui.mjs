@@ -1006,25 +1006,45 @@ function buildHeading(h, themeName) {
     </linearGradient>
     <clipPath id="${id}-clip"><rect x="120" y="49" width="660" height="3"/></clipPath>`;
 
-  const title = textToPath(FONTS.inter600, h.title, 28, 450, 34, {
+  const isEdu = h.slug === 'education';
+  const titleY = isEdu ? 48 : 34;
+  const lineY = isEdu ? 64 : 50;
+  const clipY = isEdu ? 63 : 49;
+  const ey = isEdu
+    ? textToPath(FONTS.mono, '09 / EDUCATION', 10.5, 450, 22, {
+        anchor: 'middle',
+        fill: th.accent,
+        letterSpacing: 0.16,
+      })
+    : '';
+
+  const title = textToPath(FONTS.inter600, isEdu ? 'EDUCATION' : h.title, isEdu ? 26 : 28, 450, titleY, {
     anchor: 'middle',
     fill: th.textPrimary,
+    letterSpacing: isEdu ? 0.12 : 0,
   });
-  const line = `  <line x1="120" y1="50" x2="780" y2="50" stroke="url(#${id}-base)" stroke-width="1"/>
+  const line = `  <line x1="120" y1="${lineY}" x2="780" y2="${lineY}" stroke="url(#${id}-base)" stroke-width="1"/>
   <g clip-path="url(#${id}-clip)">
-    <rect x="-40" y="49.25" width="160" height="1.5" fill="url(#${id}-swp)">
+    <rect x="-40" y="${clipY}.25" width="160" height="1.5" fill="url(#${id}-swp)">
       <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
     </rect>
   </g>`;
 
-  return wrapSvg({
+  const svg = wrapSvg({
     width: 900,
-    height: 62,
+    height: isEdu ? 78 : 62,
     title: h.title,
     desc: h.title,
-    defs,
-    body: `  ${title}\n${line}`,
+    defs: defs.replace('y="49"', `y="${clipY}"`),
+    body: `  ${ey}\n  ${title}\n${line}`,
   });
+
+  if (isEdu) {
+    return wrapInPanelTile(svg, themeName, {
+      outW: 900, padL: 14, padR: 14, padT: 8, padB: 8, rounded: true, animType: 'matrix', seed: 9,
+    });
+  }
+  return svg;
 }
 
 function buildDivider(themeName) {
