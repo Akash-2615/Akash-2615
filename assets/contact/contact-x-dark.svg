@@ -74,8 +74,8 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" repeatCount="indefinite"/>
     <path d="M126 19l6-6m-4 0h4v4" fill="none" stroke="#9aa4b2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g fill="#e6edf3" transform="scale(0.14)"><use href="#xd0" x="100" y="443"/></g>
-  <g fill="#9aa4b2" transform="scale(0.118)"><use href="#xd1" x="119" y="669"/><use href="#xd2" x="174" y="669"/><use href="#xd3" x="234" y="669"/><use href="#xd3" x="260" y="669"/><use href="#xd2" x="285" y="669"/><use href="#xd4" x="343" y="669"/></g>
+  <g fill="#e6edf3" transform="scale(0.145)"><use href="#xd0" x="97" y="421"/></g>
+  <g fill="#9aa4b2" transform="scale(0.126)"><use href="#xd1" x="111" y="627"/><use href="#xd2" x="166" y="627"/><use href="#xd3" x="227" y="627"/><use href="#xd3" x="252" y="627"/><use href="#xd2" x="277" y="627"/><use href="#xd4" x="336" y="627"/></g>
   </g>
 </svg>
 

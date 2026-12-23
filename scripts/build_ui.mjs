@@ -139,7 +139,7 @@ function textToPath(font, text, size, x, y, opts = {}) {
 export const CONFIG = {
   links: [
     { slug: 'linkedin', title: 'LinkedIn', sub: 'in/akash-s-778194275', icon: 'si:linkedin', brandColor: '#0A66C2', delay: 0.0 },
-    { slug: 'resume', title: 'Résumé', sub: 'View my CV', icon: 'lu:file-text', brandColor: '#10b981', delay: 0.6 },
+    { slug: 'resume', title: 'Resume', sub: 'View my CV', icon: 'lu:file-text', brandColor: '#10b981', delay: 0.6 },
     { slug: 'email', title: 'Email', sub: 'akash2612005@gmail.com', icon: 'si:gmail', brandColor: '#EA4335', delay: 1.2 },
     { slug: 'credly', title: 'Credly', sub: 'credly.com/users/akash-s', icon: 'si:credly', brandColor: '#FF6B00', delay: 1.8 },
   ],
@@ -338,17 +338,17 @@ function buildPortfolioCard(themeName) {
   </g>`;
 
   // Left block: PORTFOLIO eyebrow + LIVE pill
-  const eyebrow = textToPath(FONTS.mono500, 'PORTFOLIO', 10.5, 32, 34, {
-    letterSpacing: 0.16,
-    fill: th.textTertiary,
-  });
-  const liveText = textToPath(FONTS.mono500, 'LIVE', 9.5, 134, 33.5, {
+  const eyebrow = textToPath(FONTS.mono500, 'PORTFOLIO', 13.5, 32, 34, {
     letterSpacing: 0.14,
+    fill: th.textSecondary,
+  });
+  const liveText = textToPath(FONTS.mono500, 'LIVE', 11.5, 168, 33.5, {
+    letterSpacing: 0.12,
     fill: th.green,
   });
-  const livePill = `  <rect x="114" y="20" width="58" height="20" rx="10" fill="${th.green}" fill-opacity="0.10" stroke="${th.green}" stroke-opacity="0.30" stroke-width="1"/>
-  <circle cx="125" cy="30" r="3" fill="${th.green}"/>
-  <circle cx="125" cy="30" r="3" fill="none" stroke="${th.green}" stroke-width="1.2">
+  const livePill = `  <rect x="148" y="19" width="64" height="22" rx="11" fill="${th.green}" fill-opacity="0.10" stroke="${th.green}" stroke-opacity="0.30" stroke-width="1"/>
+  <circle cx="159" cy="30" r="3" fill="${th.green}"/>
+  <circle cx="159" cy="30" r="3" fill="none" stroke="${th.green}" stroke-width="1.2">
     <animate attributeName="r" values="3;7;3" dur="3s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;0;0.7" dur="3s" repeatCount="indefinite"/>
   </circle>
@@ -357,9 +357,9 @@ function buildPortfolioCard(themeName) {
   const headline = textToPath(FONTS.inter600, 'Explore my AI/ML projects & experience', 25, 32, 70, {
     fill: th.textPrimary,
   });
-  const urlLine = textToPath(FONTS.mono500, 'akash-aiml-engineer.vercel.app', 11, 32, 97, {
-    letterSpacing: 0.04,
-    fill: th.textTertiary,
+  const urlLine = textToPath(FONTS.mono500, 'akash-aiml-engineer.vercel.app', 14.5, 32, 101, {
+    letterSpacing: 0.03,
+    fill: th.textSecondary,
   });
 
   // Right block: pill CTA button
@@ -411,8 +411,11 @@ function buildLinkBlock(item, themeName) {
     <path d="M${ax} ${ay + 6}L${ax + 6} ${ay}m-4.5 0H${ax + 6}v4.5" fill="none" stroke="${th.textTertiary}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
   </g>`;
 
-  const title = textToPath(FONTS.inter600, item.title, 15, 62, 34, { fill: th.textPrimary });
-  const sub = textToPath(FONTS.inter400, item.sub, 10, 62, 51, { fill: th.textSecondary });
+  const title = textToPath(FONTS.inter600, item.title, 15.5, 62, 32, { fill: th.textPrimary });
+  let subSize = 12;
+  const subW = measureText(FONTS.inter500, item.sub, subSize);
+  if (subW > 148) subSize = +(12 * (148 / subW)).toFixed(2);
+  const sub = textToPath(FONTS.inter500, item.sub, subSize, 62, 52, { fill: th.textSecondary });
 
   return wrapSvg({
     width: W,

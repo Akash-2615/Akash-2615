@@ -74,8 +74,8 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" repeatCount="indefinite"/>
     <path d="M126 19l6-6m-4 0h4v4" fill="none" stroke="#59636e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g fill="#1f2328" transform="scale(0.14)"><use href="#sul0" x="100" y="443"/><use href="#sul1" x="165" y="443"/><use href="#sul2" x="226" y="443"/><use href="#sul3" x="289" y="443"/><use href="#sul4" x="344" y="443"/><use href="#sul5" x="379" y="443"/><use href="#sul6" x="437" y="443"/><use href="#sul7" x="495" y="443"/></g>
-  <g fill="#59636e" transform="scale(0.118)"><use href="#sul8" x="119" y="669"/><use href="#sul9" x="217" y="669"/><use href="#sula" x="274" y="669"/><use href="#sul9" x="330" y="669"/><use href="#sulb" x="386" y="669"/><use href="#sulc" x="440" y="669"/><use href="#suld" x="500" y="669"/><use href="#sule" x="563" y="669"/><use href="#sulf" x="626" y="669"/><use href="#sulg" x="689" y="669"/><use href="#sulh" x="731" y="669"/><use href="#sulf" x="792" y="669"/></g>
+  <g fill="#1f2328" transform="scale(0.145)"><use href="#sul0" x="97" y="421"/><use href="#sul1" x="162" y="421"/><use href="#sul2" x="223" y="421"/><use href="#sul3" x="285" y="421"/><use href="#sul4" x="340" y="421"/><use href="#sul5" x="376" y="421"/><use href="#sul6" x="433" y="421"/><use href="#sul7" x="492" y="421"/></g>
+  <g fill="#59636e" transform="scale(0.126)"><use href="#sul8" x="111" y="627"/><use href="#sul9" x="209" y="627"/><use href="#sula" x="266" y="627"/><use href="#sul9" x="322" y="627"/><use href="#sulb" x="379" y="627"/><use href="#sulc" x="433" y="627"/><use href="#suld" x="493" y="627"/><use href="#sule" x="556" y="627"/><use href="#sulf" x="619" y="627"/><use href="#sulg" x="682" y="627"/><use href="#sulh" x="723" y="627"/><use href="#sulf" x="785" y="627"/></g>
   </g>
 </svg>
 

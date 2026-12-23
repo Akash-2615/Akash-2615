@@ -74,8 +74,8 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" repeatCount="indefinite"/>
     <path d="M126 19l6-6m-4 0h4v4" fill="none" stroke="#59636e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g fill="#1f2328" transform="scale(0.14)"><use href="#crl0" x="100" y="443"/><use href="#crl1" x="174" y="443"/><use href="#crl2" x="211" y="443"/><use href="#crl3" x="270" y="443"/><use href="#crl4" x="333" y="443"/><use href="#crl5" x="360" y="443"/></g>
-  <g fill="#59636e" transform="scale(0.118)"><use href="#crl6" x="119" y="669"/><use href="#crl7" x="192" y="669"/><use href="#crl8" x="251" y="669"/><use href="#crl9" x="291" y="669"/><use href="#crla" x="325" y="669"/><use href="#crlb" x="350" y="669"/><use href="#crla" x="389" y="669"/><use href="#crlc" x="414" y="669"/><use href="#crld" x="472" y="669"/><use href="#crl9" x="529" y="669"/><use href="#crla" x="563" y="669"/><use href="#crle" x="588" y="669"/><use href="#crlf" x="649" y="669"/><use href="#crlg" x="709" y="669"/></g>
+  <g fill="#1f2328" transform="scale(0.145)"><use href="#crl0" x="97" y="421"/><use href="#crl1" x="170" y="421"/><use href="#crl2" x="208" y="421"/><use href="#crl3" x="267" y="421"/><use href="#crl4" x="329" y="421"/><use href="#crl5" x="356" y="421"/></g>
+  <g fill="#59636e" transform="scale(0.126)"><use href="#crl6" x="111" y="627"/><use href="#crl7" x="184" y="627"/><use href="#crl8" x="243" y="627"/><use href="#crl9" x="284" y="627"/><use href="#crla" x="318" y="627"/><use href="#crlb" x="343" y="627"/><use href="#crla" x="381" y="627"/><use href="#crlc" x="406" y="627"/><use href="#crld" x="465" y="627"/><use href="#crl9" x="522" y="627"/><use href="#crla" x="556" y="627"/><use href="#crle" x="581" y="627"/><use href="#crlf" x="641" y="627"/><use href="#crlg" x="701" y="627"/></g>
   </g>
 </svg>
 

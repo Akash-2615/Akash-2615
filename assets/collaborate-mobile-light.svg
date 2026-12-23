@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 2368" width="600" height="2368" role="img" aria-label="Let's Build Together — Open to research, open-source and applied AI collaborations across Agentic and Reasoning Systems, Learning Methods, Industrial and Connected Systems, and Trust and Domains.">
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .serif {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    .card {
+      opacity: 0;
+      transform: translateY(12px);
+      animation: cardIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .border-sweep {
+      opacity: 0.75;
+      stroke-dashoffset: 180;
+      animation: sweepBorder 6s linear infinite;
+    }
+    @keyframes cardIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweepBorder {
+      0% { stroke-dashoffset: 180; opacity: 0; }
+      8% { opacity: 0.85; }
+      28% { stroke-dashoffset: -2040; opacity: 0; }
+      100% { stroke-dashoffset: -2040; opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card { opacity: 1; transform: none; animation: none; }
+      .border-sweep { animation: none; opacity: 0; }
+    }
+  </style>
+  <rect width="600" height="2368" rx="20" fill="#ffffff"/>
+  
+    <text x="300" y="58" text-anchor="middle" class="serif" font-size="34" font-weight="700" fill="#1f2328">Let&#8217;s Build Together</text>
+    <text x="300" y="92" text-anchor="middle" font-size="18" font-weight="400" fill="#4b3b3e">Open to research, open-source and</text>
+    <text x="300" y="116" text-anchor="middle" font-size="18" font-weight="400" fill="#4b3b3e">applied AI collaborations</text>
+    
+    <g class="card" style="animation-delay: 0s;">
+      <rect x="24" y="148" width="552" height="468" rx="18" fill="#fffafb" stroke="#f0cfd5" stroke-width="1.2"/>
+      <rect class="border-sweep" x="24" y="148" width="552" height="468" rx="18" fill="none" stroke="#b4233c" stroke-width="2" stroke-dasharray="180 2040" style="animation-delay: 0s;"/>
+      <text x="48" y="184" font-size="18" font-weight="700" letter-spacing="1.4" fill="#b4233c">TRACK 01</text>
+      <text x="48" y="216" font-size="25" font-weight="700" font-family="Georgia, 'Times New Roman', Times, serif" fill="#1f2328">Agentic &amp; Reasoning Systems</text>
+      
+    <rect x="48" y="232" width="504" height="118" rx="12" fill="#fdf2f4" stroke="#f2d6dc" stroke-width="1"/>
+    <path id="m-light-v1-p0" d="M 300 291 L 172 260" stroke="#f0cfd5" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/><circle r="4.5" fill="#b4233c"><animateMotion dur="4.8s" begin="0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#m-light-v1-p0"/></animateMotion></circle>
+<path id="m-light-v1-p1" d="M 300 291 L 428 260" stroke="#f0cfd5" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/><circle r="4.5" fill="#b4233c"><animateMotion dur="4.8s" begin="1.2s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#m-light-v1-p1"/></animateMotion></circle>
+<path id="m-light-v1-p2" d="M 300 291 L 172 322" stroke="#f0cfd5" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/><circle r="4.5" fill="#b4233c"><animateMotion dur="4.8s" begin="2.4s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#m-light-v1-p2"/></animateMotion></circle>
+<path id="m-light-v1-p3" d="M 300 291 L 428 322" stroke="#f0cfd5" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/><circle r="4.5" fill="#b4233c"><animateMotion dur="4.8s" begin="3.6s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#m-light-v1-p3"/></animateMotion></circle>
+    <circle cx="172" cy="260" r="11" fill="#fffafb" stroke="rgba(180, 35, 60, 0.28)" stroke-width="1.8"/><circle cx="172" cy="260" r="4.5" fill="#b4233c" opacity="0.85"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="0s" repeatCount="indefinite"/></circle><text x="152" y="266" text-anchor="end" font-size="18" font-weight="500" fill="#4b3b3e">Plan</text>
+<circle cx="428" cy="260" r="11" fill="#fffafb" stroke="rgba(180, 35, 60, 0.28)" stroke-width="1.8"/><circle cx="428" cy="260" r="4.5" fill="#b4233c" opacity="0.85"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="1.2s" repeatCount="indefinite"/></circle><text x="448" y="266" text-anchor="start" font-size="18" font-weight="500" fill="#4b3b3e">Retrieve</text>
+<circle cx="172" cy="322" r="11" fill="#fffafb" stroke="rgba(180, 35, 60, 0.28)" stroke-width="1.8"/><circle cx="172" cy="322" r="4.5" fill="#b4233c" opacity="0.85"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="2.4s" repeatCount="indefinite"/></circle><text x="152" y="328" text-anchor="end" font-size="18" font-weight="500" fill="#4b3b3e">Verify</text>
+<circle cx="428" cy="322" r="11" fill="#fffafb" stroke="rgba(180, 35, 60, 0.28)" stroke-width="1.8"/><circle cx="428" cy="322" r="4.5" fill="#b4233c" opacity="0.85"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="3.6s" repeatCount="indefinite"/></circle><text x="448" y="328" text-anchor="start" font-size="18" font-weight="500" fill="#4b3b3e">Act</text>
+    <circle cx="300" cy="291" r="22" fill="rgba(180, 35, 60, 0.08)" stroke="#b4233c" stroke-width="1.5">
+      <animate attributeName="r" values="20;24;20" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0.3;0.7" dur="4.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="291" r="14" fill="#fffafb" stroke="#b4233c" stroke-width="2"/>
+    <circle cx="300" cy="291" r="5" fill="#b4233c"/>
+  
+      <text x="48" y="378" font-size="18" font-weight="400" fill="#4b3b3e">Agents that plan, retrieve, verify and act.</text>
+      <rect x="48" y="424" width="117" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="106.5" y="445" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Agentic AI</text>
+<rect x="175" y="424" width="264" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="307" y="445" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Multi-Agent Orchestration</text>
+<rect x="449" y="424" width="63" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="480.5" y="445" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">RAG</text>
+      <line x1="48" y1="512" x2="552" y2="512" stroke="#f0d7dc" stroke-width="1"/>
+      
+      <text x="48" y="546" font-size="18" font-weight="500" fill="#b4233c">Proof: Agentic CTI-Hybrid, presented at ICCSI 2026</text>
+    </g>
+  
+
+    <g class="card" style="animation-delay: 0.15s;">
+      <rect x="24" y="640" width="552" height="468" rx="18" fill="#fffafb" stroke="#f0cfd5" stroke-width="1.2"/>
+      <rect class="border-sweep" x="24" y="640" width="552" height="468" rx="18" fill="none" stroke="#b4233c" stroke-width="2" stroke-dasharray="180 2040" style="animation-delay: 1.5s;"/>
+      <text x="48" y="676" font-size="18" font-weight="700" letter-spacing="1.4" fill="#b4233c">TRACK 02</text>
+      <text x="48" y="708" font-size="25" font-weight="700" font-family="Georgia, 'Times New Roman', Times, serif" fill="#1f2328">Learning Methods</text>
+      
+    <rect x="48" y="724" width="504" height="118" rx="12" fill="#fdf2f4" stroke="#f2d6dc" stroke-width="1"/>
+    <line x1="90" y1="783" x2="144" y2="752" stroke="#f0cfd5" stroke-width="1.8"/><line x1="90" y1="783" x2="144" y2="752" stroke="#b4233c" stroke-width="2.2" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="5s" begin="0.00s" repeatCount="indefinite"/></line>
+<line x1="90" y1="783" x2="144" y2="814" stroke="#f0cfd5" stroke-width="1.8"/><line x1="90" y1="783" x2="144" y2="814" stroke="#b4233c" stroke-width="2.2" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="5s" begin="0.55s" repeatCount="indefinite"/></line>
+<line x1="144" y1="752" x2="206" y2="760" stroke="#f0cfd5" stroke-width="1.8"/><line x1="144" y1="752" x2="206" y2="760" stroke="#b4233c" stroke-width="2.2" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="5s" begin="1.10s" repeatCount="indefinite"/></line>
+<line x1="144" y1="752" x2="206" y2="806" stroke="#f0cfd5" stroke-width="1.8"/><line x1="144" y1="752" x2="206" y2="806" stroke="#b4233c" stroke-width="2.2" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="5s" begin="1.65s" repeatCount="indefinite"/></line>
+<line x1="144" y1="814" x2="206" y2="806" stroke="#f0cfd5" stroke-width="1.8"/><line x1="144" y1="814" x2="206" y2="806" stroke="#b4233c" stroke-width="2.2" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="5s" begin="2.20s" repeatCount="indefinite"/></line>
+<line x1="206" y1="760" x2="262" y2="783" stroke="#f0cfd5" stroke-width="1.8"/><line x1="206" y1="760" x2="262" y2="783" stroke="#b4233c" stroke-width="2.2" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="5s" begin="2.75s" repeatCount="indefinite"/></line>
+<line x1="206" y1="806" x2="262" y2="783" stroke="#f0cfd5" stroke-width="1.8"/><line x1="206" y1="806" x2="262" y2="783" stroke="#b4233c" stroke-width="2.2" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="5s" begin="3.30s" repeatCount="indefinite"/></line>
+    <circle cx="90" cy="783" r="10" fill="#fffafb" stroke="rgba(180, 35, 60, 0.28)" stroke-width="1.8"/><circle cx="90" cy="783" r="5" fill="#b4233c" opacity="0.25"><animate attributeName="opacity" values="0.25;1;0.25" dur="5s" begin="0.00s" repeatCount="indefinite"/></circle>
+<circle cx="144" cy="752" r="10" fill="#fffafb" stroke="rgba(180, 35, 60, 0.28)" stroke-width="1.8"/><circle cx="144" cy="752" r="5" fill="#b4233c" opacity="0.25"><animate attributeName="opacity" values="0.25;1;0.25" dur="5s" begin="0.70s" repeatCount="indefinite"/></circle>
+<circle cx="144" cy="814" r="10" fill="#fffafb" stroke="rgba(180, 35, 60, 0.28)" stroke-width="1.8"/><circle cx="144" cy="814" r="5" fill="#b4233c" opacity="0.25"><animate attributeName="opacity" values="0.25;1;0.25" dur="5s" begin="1.40s" repeatCount="indefinite"/></circle>
+<circle cx="206" cy="760" r="10" fill="#fffafb" stroke="rgba(180, 35, 60, 0.28)" stroke-width="1.8"/><circle cx="206" cy="760" r="5" fill="#b4233c" opacity="0.25"><animate attributeName="opacity" values="0.25;1;0.25" dur="5s" begin="2.10s" repeatCount="indefinite"/></circle>
+<circle cx="206" cy="806" r="10" fill="#fffafb" stroke="rgba(180, 35, 60, 0.28)" stroke-width="1.8"/><circle cx="206" cy="806" r="5" fill="#b4233c" opacity="0.25"><animate attributeName="opacity" values="0.25;1;0.25" dur="5s" begin="2.80s" repeatCount="indefinite"/></circle>
+<circle cx="262" cy="783" r="10" fill="#fffafb" stroke="rgba(180, 35, 60, 0.28)" stroke-width="1.8"/><circle cx="262" cy="783" r="5" fill="#b4233c" opacity="0.25"><animate attributeName="opacity" values="0.25;1;0.25" dur="5s" begin="3.50s" repeatCount="indefinite"/></circle>
+    <line x1="294" y1="740" x2="294" y2="826" stroke="#f0d7dc" stroke-width="1"/>
+    <path d="M 314 742 L 314 824 L 530 824" stroke="#f0cfd5" stroke-width="1.5" fill="none"/>
+    <path id="m-light-v2-curve" d="M 324 752 C 360 756, 380 806, 430 814 S 494 818, 522 818" stroke="#b4233c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <circle cx="522" cy="818" r="7" fill="none" stroke="#b4233c" stroke-width="1.5" opacity="0.5">
+      <animate attributeName="r" values="5;12;5" dur="5s" begin="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="5s" begin="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="5" fill="#b4233c">
+      <animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.7;1" calcMode="spline" keySplines="0.25 0.1 0.25 1; 0 0 1 1">
+        <mpath href="#m-light-v2-curve"/>
+      </animateMotion>
+    </circle>
+  
+      <text x="48" y="870" font-size="18" font-weight="400" fill="#4b3b3e">Models that learn structure, dynamics</text>
+<text x="48" y="894" font-size="18" font-weight="400" fill="#4b3b3e">and better search.</text>
+      <rect x="48" y="916" width="181" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="138.5" y="937" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Generative Vision</text>
+<rect x="239" y="916" width="73" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="275.5" y="937" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">GNNs</text>
+<rect x="322" y="916" width="204" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="424" y="937" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Neural ODEs &amp; LNNs</text>
+<rect x="48" y="952" width="236" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="166" y="973" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Bio-Inspired Optimizers</text>
+      <line x1="48" y1="1004" x2="552" y2="1004" stroke="#f0d7dc" stroke-width="1"/>
+      
+      <text x="48" y="1038" font-size="18" font-weight="500" fill="#b4233c">Proof: NeuralJackal Optimizer (E-GJO</text>
+<text x="48" y="1061" font-size="18" font-weight="500" fill="#b4233c">benchmarked against PSO and GA)</text>
+    </g>
+  
+
+    <g class="card" style="animation-delay: 0.30s;">
+      <rect x="24" y="1132" width="552" height="468" rx="18" fill="#fffafb" stroke="#f0cfd5" stroke-width="1.2"/>
+      <rect class="border-sweep" x="24" y="1132" width="552" height="468" rx="18" fill="none" stroke="#b4233c" stroke-width="2" stroke-dasharray="180 2040" style="animation-delay: 3.0s;"/>
+      <text x="48" y="1168" font-size="18" font-weight="700" letter-spacing="1.4" fill="#b4233c">TRACK 03</text>
+      <text x="48" y="1200" font-size="25" font-weight="700" font-family="Georgia, 'Times New Roman', Times, serif" fill="#1f2328">Industrial &amp; Connected Systems</text>
+      
+    <rect x="48" y="1216" width="504" height="118" rx="12" fill="#fdf2f4" stroke="#f2d6dc" stroke-width="1"/>
+    <line x1="70" y1="1283" x2="530" y2="1283" stroke="#f0d7dc" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="70" y1="1242" x2="530" y2="1242" stroke="#f0d7dc" stroke-width="1" stroke-dasharray="2 6" opacity="0.6"/>
+    <path d="M 70 1283 Q 90 1269, 110 1283 T 150 1283 T 190 1283 T 230 1283 T 270 1283 T 310 1283 L 350 1289 L 362 1279 L 380 1236 L 396 1297 L 414 1279 Q 440 1293, 466 1283 T 530 1283" stroke="#f0cfd5" stroke-width="2" fill="none" stroke-linejoin="round"/>
+    <path d="M 70 1283 Q 90 1269, 110 1283 T 150 1283 T 190 1283 T 230 1283 T 270 1283 T 310 1283 L 350 1289 L 362 1279 L 380 1236 L 396 1297 L 414 1279 Q 440 1293, 466 1283 T 530 1283" stroke="#b4233c" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-dasharray="140 600">
+      <animate attributeName="stroke-dashoffset" from="140" to="-600" dur="5.2s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="380" cy="1236" r="5" fill="#b4233c"/>
+    <circle cx="380" cy="1236" r="8" fill="none" stroke="#b4233c" stroke-width="2" opacity="0">
+      <animate attributeName="r" values="6;22" dur="5.2s" begin="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.95;0" dur="5.2s" begin="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="380" cy="1236" r="14" fill="none" stroke="#b4233c" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.7"/>
+  
+      <text x="48" y="1362" font-size="18" font-weight="400" fill="#4b3b3e">AI that watches machines and networks</text>
+<text x="48" y="1386" font-size="18" font-weight="400" fill="#4b3b3e">and flags trouble early.</text>
+      <rect x="48" y="1408" width="151" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="123.5" y="1429" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Sensor Fusion</text>
+<rect x="209" y="1408" width="190" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="304" y="1429" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Anomaly Detection</text>
+<rect x="409" y="1408" width="130" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="474" y="1429" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Physics-ML</text>
+<rect x="48" y="1444" width="233" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="164.5" y="1465" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Predictive Maintenance</text>
+      <line x1="48" y1="1496" x2="552" y2="1496" stroke="#f0d7dc" stroke-width="1"/>
+      <text x="48" y="1522" font-size="18" font-weight="500" fill="#1f2328">Research: 6G SAGIN Digital Twins · O-RAN DRL Slicing</text>
+      <text x="48" y="1554" font-size="18" font-weight="500" fill="#b4233c">Proof: SENTINEX, Caterpillar Tech Challenge</text>
+<text x="48" y="1577" font-size="18" font-weight="500" fill="#b4233c">2026 Top 10 of 1,500+ teams</text>
+    </g>
+  
+
+    <g class="card" style="animation-delay: 0.45s;">
+      <rect x="24" y="1624" width="552" height="468" rx="18" fill="#fffafb" stroke="#f0cfd5" stroke-width="1.2"/>
+      <rect class="border-sweep" x="24" y="1624" width="552" height="468" rx="18" fill="none" stroke="#b4233c" stroke-width="2" stroke-dasharray="180 2040" style="animation-delay: 4.5s;"/>
+      <text x="48" y="1660" font-size="18" font-weight="700" letter-spacing="1.4" fill="#b4233c">TRACK 04</text>
+      <text x="48" y="1692" font-size="25" font-weight="700" font-family="Georgia, 'Times New Roman', Times, serif" fill="#1f2328">Trust &amp; Domains</text>
+      
+    <rect x="48" y="1708" width="504" height="118" rx="12" fill="#fdf2f4" stroke="#f2d6dc" stroke-width="1"/>
+    
+        <rect x="74" y="1724" width="92" height="12" rx="6" fill="#b4233c" opacity="0.9"/>
+        <path id="m-light-v4-p0" d="M 188 1730 C 263 1730, 291 1742, 366 1742" stroke="rgba(180, 35, 60, 0.28)" stroke-width="2.2" fill="none"/>
+        <circle r="4.5" fill="#b4233c"><animateMotion dur="4.6s" begin="0s" repeatCount="indefinite"><mpath href="#m-light-v4-p0"/></animateMotion></circle>
+      
+
+        <rect x="74" y="1748" width="54" height="12" rx="6" fill="#f0cfd5" opacity="0.65"/>
+        <path id="m-light-v4-p1" d="M 188 1754 C 263 1754, 291 1758, 366 1758" stroke="#f0d7dc" stroke-width="1.4" fill="none"/>
+        
+      
+
+        <rect x="74" y="1772" width="102" height="12" rx="6" fill="#b4233c" opacity="0.9"/>
+        <path id="m-light-v4-p2" d="M 188 1778 C 263 1778, 291 1774, 366 1774" stroke="rgba(180, 35, 60, 0.28)" stroke-width="2.2" fill="none"/>
+        <circle r="4.5" fill="#b4233c"><animateMotion dur="4.6s" begin="1.6s" repeatCount="indefinite"><mpath href="#m-light-v4-p2"/></animateMotion></circle>
+      
+
+        <rect x="74" y="1796" width="44" height="12" rx="6" fill="#f0cfd5" opacity="0.65"/>
+        <path id="m-light-v4-p3" d="M 188 1802 C 263 1802, 291 1790, 366 1790" stroke="#f0d7dc" stroke-width="1.4" fill="none"/>
+        
+      
+    <rect x="366" y="1732" width="82" height="70" rx="10" fill="#fffafb" stroke="#b4233c" stroke-width="1.8"/>
+    <circle cx="407" cy="1767" r="12" fill="rgba(180, 35, 60, 0.08)" stroke="#b4233c" stroke-width="1.5">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4.6s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="448" y1="1767" x2="478" y2="1767" stroke="#b4233c" stroke-width="2.2"/>
+    <rect x="478" y="1753" width="50" height="28" rx="8" fill="rgba(180, 35, 60, 0.08)" stroke="#b4233c" stroke-width="1.6"/>
+    <circle cx="503" cy="1767" r="5" fill="#b4233c">
+      <animate attributeName="r" values="4;6.5;4" dur="4.6s" repeatCount="indefinite"/>
+    </circle>
+  
+      <text x="48" y="1854" font-size="18" font-weight="400" fill="#4b3b3e">AI people can understand and rely on.</text>
+      <rect x="48" y="1900" width="223" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="159.5" y="1921" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Model Interpretability</text>
+<rect x="281" y="1900" width="146" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="354" y="1921" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Healthcare AI</text>
+<rect x="48" y="1936" width="211" height="30" rx="15" fill="#fbecef" stroke="#ecc8d0" stroke-width="1"/><text x="153.5" y="1957" text-anchor="middle" font-size="18" font-weight="500" fill="#1f2328">Financial Intelligence</text>
+      <line x1="48" y1="1988" x2="552" y2="1988" stroke="#f0d7dc" stroke-width="1"/>
+      
+      <text x="48" y="2022" font-size="18" font-weight="500" fill="#b4233c">Proof: CrediSense AI, 1st place at HackRush 2025</text>
+    </g>
+  
+    <g>
+      <rect x="24" y="2116" width="552" height="148" rx="16" fill="#fdf5f7" stroke="#f0cfd5" stroke-width="1.2"/>
+      <text x="300" y="2150" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="1.4" fill="#b4233c">WAYS TO WORK TOGETHER</text>
+      <text x="174" y="2188" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">Research co-authoring</text>
+      <text x="300" y="2188" text-anchor="middle" font-size="18" font-weight="600" fill="#b4233c">&#8594;</text>
+      <text x="434" y="2188" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">Open-source builds</text>
+      <text x="174" y="2222" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">Hackathon teams</text>
+      <text x="300" y="2222" text-anchor="middle" font-size="18" font-weight="600" fill="#b4233c">&#8594;</text>
+      <text x="434" y="2222" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">Industry prototypes</text>
+      <line x1="60" y1="2244" x2="540" y2="2244" stroke="#f0d7dc" stroke-width="2" stroke-linecap="round"/>
+      <line x1="60" y1="2244" x2="540" y2="2244" stroke="#b4233c" stroke-width="3" stroke-linecap="round" stroke-dasharray="90 552">
+        <animate attributeName="stroke-dashoffset" from="90" to="-480" dur="4.5s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <text x="300" y="2306" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="#1f2328">&#8220;If you&#8217;re building something at the frontier</text>
+    <text x="300" y="2334" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="#1f2328">of applied AI, let&#8217;s talk.&#8221;</text>
+  
+</svg>

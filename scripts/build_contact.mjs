@@ -41,7 +41,7 @@ const CONTACT = {
       title: 'CAREER & CODE',
       items: [
         { key: 'portfolio', label: 'Portfolio', sub: 'akash-aiml-engineer', icon: { lucide: 'globe' } },
-        { key: 'resume', label: 'Résumé', sub: 'View my CV', icon: { lucide: 'file-text' } },
+        { key: 'resume', label: 'Resume', sub: 'View my CV', icon: { lucide: 'file-text' } },
         { key: 'github', label: 'GitHub', sub: '@Akash-2615', icon: { si: 'github' } },
         { key: 'linkedin', label: 'LinkedIn', sub: 'in/akash-s-778194275', icon: { si: 'linkedin', logos: 'linkedin-icon', devicon: 'linkedin-plain', lucide: 'linkedin' } },
         { key: 'credly', label: 'Credly', sub: 'Certifications & badges', subShort: 'Certifications', icon: { si: 'credly', lucide: 'award' } },
@@ -271,15 +271,18 @@ function buildLinkBlockSvg(item, globalIndex, themeName) {
   const tr = createTextRenderer(FONTS, `${item.key.slice(0, 2)}${themeName[0]}`);
 
   let subText = item.sub;
-  if (measureText(FONTS.inter500, subText, 11.8) > 122 && item.subShort) {
+  if (measureText(FONTS.inter500, subText, 12.6) > 126 && item.subShort) {
     subText = item.subShort;
   }
+  let subSize = 12.6;
+  const subW = measureText(FONTS.inter500, subText, subSize);
+  if (subW > 126) subSize = +(12.6 * (126 / subW)).toFixed(2);
 
   const iconMarkup = resolveIcon(item.key, item.icon, 17, 21.5, 19.5, th.glyph, `${id}-ic`);
   const waveBegin = (globalIndex * 0.5).toFixed(1);
 
-  const labelSvg = tr.render('inter600', item.label, 14, 62, 14, { fill: th.textPrimary });
-  const subSvg = tr.render('inter500', subText, 14, 79, 11.8, { fill: th.textSecondary });
+  const labelSvg = tr.render('inter600', item.label, 14, 61, 14.5, { fill: th.textPrimary });
+  const subSvg = tr.render('inter500', subText, 14, 79, subSize, { fill: th.textSecondary });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>${escapeXml(item.label)}: ${escapeXml(subText)}</title>

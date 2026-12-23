@@ -1,0 +1,537 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
+const OUT_DIR = path.join(ROOT, 'assets');
+
+const THEMES = {
+  dark: {
+    bg: '#0d1117',
+    cardBg: '#1c1214',
+    cardBorder: '#3b2327',
+    insetBg: '#140d0f',
+    insetBorder: '#2e1b1f',
+    accent: '#ff8a93',
+    accentSoft: 'rgba(255, 138, 147, 0.14)',
+    accentBorder: 'rgba(255, 138, 147, 0.35)',
+    text: '#f5e9ea',
+    textMuted: '#cbb6b8',
+    textSubtle: '#9e8789',
+    chipBg: '#27181b',
+    chipBorder: '#472a2f',
+    divider: '#321e22',
+    stripBg: '#151013',
+  },
+  light: {
+    bg: '#ffffff',
+    cardBg: '#fffafb',
+    cardBorder: '#f0cfd5',
+    insetBg: '#fdf2f4',
+    insetBorder: '#f2d6dc',
+    accent: '#b4233c',
+    accentSoft: 'rgba(180, 35, 60, 0.08)',
+    accentBorder: 'rgba(180, 35, 60, 0.28)',
+    text: '#1f2328',
+    textMuted: '#4b3b3e',
+    textSubtle: '#6e565a',
+    chipBg: '#fbecef',
+    chipBorder: '#ecc8d0',
+    divider: '#f0d7dc',
+    stripBg: '#fdf5f7',
+  },
+};
+
+function esc(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function estimateChipWidth(label) {
+  let w = 0;
+  for (const ch of label) {
+    if ('iIl1!|.,:;\' '.includes(ch)) w += 5.5;
+    else if ('mwMW@%&'.includes(ch)) w += 14.5;
+    else if (ch >= 'A' && ch <= 'Z') w += 11.5;
+    else w += 9.8;
+  }
+  return Math.ceil(w) + 28;
+}
+
+function renderChips(chips, startX, startY, maxW, t) {
+  let cx = startX;
+  let cy = startY;
+  const rowH = 36;
+  const gapX = 10;
+  const out = [];
+
+  for (const chip of chips) {
+    const w = estimateChipWidth(chip);
+    if (cx + w > startX + maxW && cx > startX) {
+      cx = startX;
+      cy += rowH;
+    }
+    out.push(
+      `<rect x="${cx}" y="${cy}" width="${w}" height="30" rx="15" fill="${t.chipBg}" stroke="${t.chipBorder}" stroke-width="1"/>` +
+        `<text x="${cx + w / 2}" y="${cy + 21}" text-anchor="middle" font-size="18" font-weight="500" fill="${t.text}">${esc(chip)}</text>`
+    );
+    cx += w + gapX;
+  }
+  return out.join('\n');
+}
+
+// Visual 01: Agent nodes around an orchestrator with message pulses
+function renderVisual01(x, y, w, h, t, idPrefix) {
+  const cx = x + w / 2;
+  const cy = y + h / 2;
+  const agents = [
+    { ax: x + 124, ay: y + 28, label: 'Plan', lx: x + 104, ly: y + 34, anchor: 'end', delay: '0s' },
+    { ax: x + w - 124, ay: y + 28, label: 'Retrieve', lx: x + w - 104, ly: y + 34, anchor: 'start', delay: '1.2s' },
+    { ax: x + 124, ay: y + h - 28, label: 'Verify', lx: x + 104, ly: y + h - 22, anchor: 'end', delay: '2.4s' },
+    { ax: x + w - 124, ay: y + h - 28, label: 'Act', lx: x + w - 104, ly: y + h - 22, anchor: 'start', delay: '3.6s' },
+  ];
+
+  const paths = agents
+    .map(
+      (a, idx) =>
+        `<path id="${idPrefix}-v1-p${idx}" d="M ${cx} ${cy} L ${a.ax} ${a.ay}" stroke="${t.cardBorder}" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/>` +
+        `<circle r="4.5" fill="${t.accent}">` +
+        `<animateMotion dur="4.8s" begin="${a.delay}" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear">` +
+        `<mpath href="#${idPrefix}-v1-p${idx}"/>` +
+        `</animateMotion>` +
+        `</circle>`
+    )
+    .join('\n');
+
+  const agentNodes = agents
+    .map(
+      (a) =>
+        `<circle cx="${a.ax}" cy="${a.ay}" r="11" fill="${t.cardBg}" stroke="${t.accentBorder}" stroke-width="1.8"/>` +
+        `<circle cx="${a.ax}" cy="${a.ay}" r="4.5" fill="${t.accent}" opacity="0.85">` +
+        `<animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="${a.delay}" repeatCount="indefinite"/>` +
+        `</circle>` +
+        `<text x="${a.lx}" y="${a.ly}" text-anchor="${a.anchor}" font-size="18" font-weight="500" fill="${t.textMuted}">${a.label}</text>`
+    )
+    .join('\n');
+
+  return `
+    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${t.insetBg}" stroke="${t.insetBorder}" stroke-width="1"/>
+    ${paths}
+    ${agentNodes}
+    <circle cx="${cx}" cy="${cy}" r="22" fill="${t.accentSoft}" stroke="${t.accent}" stroke-width="1.5">
+      <animate attributeName="r" values="20;24;20" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0.3;0.7" dur="4.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="${cx}" cy="${cy}" r="14" fill="${t.cardBg}" stroke="${t.accent}" stroke-width="2"/>
+    <circle cx="${cx}" cy="${cy}" r="5" fill="${t.accent}"/>
+  `;
+}
+
+// Visual 02: Graph lighting up node by node + curve converging to optimum
+function renderVisual02(x, y, w, h, t, idPrefix) {
+  const nodes = [
+    { nx: x + 42, ny: y + h / 2 },
+    { nx: x + 96, ny: y + 28 },
+    { nx: x + 96, ny: y + h - 28 },
+    { nx: x + 158, ny: y + 36 },
+    { nx: x + 158, ny: y + h - 36 },
+    { nx: x + 214, ny: y + h / 2 },
+  ];
+  const edges = [
+    [0, 1],
+    [0, 2],
+    [1, 3],
+    [1, 4],
+    [2, 4],
+    [3, 5],
+    [4, 5],
+  ];
+
+  const edgeSvg = edges
+    .map(([a, b], i) => {
+      const n1 = nodes[a];
+      const n2 = nodes[b];
+      return `<line x1="${n1.nx}" y1="${n1.ny}" x2="${n2.nx}" y2="${n2.ny}" stroke="${t.cardBorder}" stroke-width="1.8"/>` +
+        `<line x1="${n1.nx}" y1="${n1.ny}" x2="${n2.nx}" y2="${n2.ny}" stroke="${t.accent}" stroke-width="2.2" opacity="0">` +
+        `<animate attributeName="opacity" values="0;0.9;0" dur="5s" begin="${(i * 0.55).toFixed(2)}s" repeatCount="indefinite"/>` +
+        `</line>`;
+    })
+    .join('\n');
+
+  const nodeSvg = nodes
+    .map(
+      (n, i) =>
+        `<circle cx="${n.nx}" cy="${n.ny}" r="10" fill="${t.cardBg}" stroke="${t.accentBorder}" stroke-width="1.8"/>` +
+        `<circle cx="${n.nx}" cy="${n.ny}" r="5" fill="${t.accent}" opacity="0.25">` +
+        `<animate attributeName="opacity" values="0.25;1;0.25" dur="5s" begin="${(i * 0.7).toFixed(2)}s" repeatCount="indefinite"/>` +
+        `</circle>`
+    )
+    .join('\n');
+
+  const gx = x + 266;
+  const gy = y + 18;
+  const gw = w - 288;
+  const gh = h - 36;
+  const curvePath = `M ${gx + 10} ${gy + 10} C ${gx + 46} ${gy + 14}, ${gx + 66} ${gy + gh - 18}, ${gx + 116} ${gy + gh - 10} S ${gx + gw - 36} ${gy + gh - 6}, ${gx + gw - 8} ${gy + gh - 6}`;
+
+  return `
+    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${t.insetBg}" stroke="${t.insetBorder}" stroke-width="1"/>
+    ${edgeSvg}
+    ${nodeSvg}
+    <line x1="${x + 246}" y1="${y + 16}" x2="${x + 246}" y2="${y + h - 16}" stroke="${t.divider}" stroke-width="1"/>
+    <path d="M ${gx} ${gy} L ${gx} ${gy + gh} L ${gx + gw} ${gy + gh}" stroke="${t.cardBorder}" stroke-width="1.5" fill="none"/>
+    <path id="${idPrefix}-v2-curve" d="${curvePath}" stroke="${t.accent}" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <circle cx="${gx + gw - 8}" cy="${gy + gh - 6}" r="7" fill="none" stroke="${t.accent}" stroke-width="1.5" opacity="0.5">
+      <animate attributeName="r" values="5;12;5" dur="5s" begin="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="5s" begin="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="5" fill="${t.accent}">
+      <animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.7;1" calcMode="spline" keySplines="0.25 0.1 0.25 1; 0 0 1 1">
+        <mpath href="#${idPrefix}-v2-curve"/>
+      </animateMotion>
+    </circle>
+  `;
+}
+
+// Visual 03: Live sensor waveform with anomaly spike detected and ringed
+function renderVisual03(x, y, w, h, t) {
+  const midY = y + h / 2 + 8;
+  const sx = x + 22;
+  const ex = x + w - 22;
+  const spikeX = x + 332;
+  const spikeY = y + 20;
+
+  const waveD = [
+    `M ${sx} ${midY}`,
+    `Q ${sx + 20} ${midY - 14}, ${sx + 40} ${midY}`,
+    `T ${sx + 80} ${midY}`,
+    `T ${sx + 120} ${midY}`,
+    `T ${sx + 160} ${midY}`,
+    `T ${sx + 200} ${midY}`,
+    `T ${sx + 240} ${midY}`,
+    `L ${sx + 280} ${midY + 6}`,
+    `L ${spikeX - 18} ${midY - 4}`,
+    `L ${spikeX} ${spikeY}`,
+    `L ${spikeX + 16} ${midY + 14}`,
+    `L ${spikeX + 34} ${midY - 4}`,
+    `Q ${spikeX + 60} ${midY + 10}, ${spikeX + 86} ${midY}`,
+    `T ${ex} ${midY}`,
+  ].join(' ');
+
+  return `
+    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${t.insetBg}" stroke="${t.insetBorder}" stroke-width="1"/>
+    <line x1="${sx}" y1="${midY}" x2="${ex}" y2="${midY}" stroke="${t.divider}" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="${sx}" y1="${y + 26}" x2="${ex}" y2="${y + 26}" stroke="${t.divider}" stroke-width="1" stroke-dasharray="2 6" opacity="0.6"/>
+    <path d="${waveD}" stroke="${t.cardBorder}" stroke-width="2" fill="none" stroke-linejoin="round"/>
+    <path d="${waveD}" stroke="${t.accent}" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-dasharray="140 600">
+      <animate attributeName="stroke-dashoffset" from="140" to="-600" dur="5.2s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="${spikeX}" cy="${spikeY}" r="5" fill="${t.accent}"/>
+    <circle cx="${spikeX}" cy="${spikeY}" r="8" fill="none" stroke="${t.accent}" stroke-width="2" opacity="0">
+      <animate attributeName="r" values="6;22" dur="5.2s" begin="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.95;0" dur="5.2s" begin="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="${spikeX}" cy="${spikeY}" r="14" fill="none" stroke="${t.accent}" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.7"/>
+  `;
+}
+
+// Visual 04: Input features flowing into a model, most important ones highlighted
+function renderVisual04(x, y, w, h, t, idPrefix) {
+  const fx = x + 26;
+  const mx = x + 318;
+  const mw = 82;
+  const my = y + 24;
+  const mh = h - 48;
+  const ox = x + 430;
+
+  const features = [
+    { fy: y + 22, barW: 92, important: true, delay: '0s' },
+    { fy: y + 46, barW: 54, important: false, delay: '0.8s' },
+    { fy: y + 70, barW: 102, important: true, delay: '1.6s' },
+    { fy: y + 94, barW: 44, important: false, delay: '2.4s' },
+  ];
+
+  const featSvg = features
+    .map((f, i) => {
+      const startX = fx + 114;
+      const endX = mx;
+      const targetY = y + 34 + i * 16;
+      const pD = `M ${startX} ${f.fy} C ${startX + 75} ${f.fy}, ${endX - 75} ${targetY}, ${endX} ${targetY}`;
+      return `
+        <rect x="${fx}" y="${f.fy - 6}" width="${f.barW}" height="12" rx="6" fill="${f.important ? t.accent : t.cardBorder}" opacity="${f.important ? '0.9' : '0.65'}"/>
+        <path id="${idPrefix}-v4-p${i}" d="${pD}" stroke="${f.important ? t.accentBorder : t.divider}" stroke-width="${f.important ? '2.2' : '1.4'}" fill="none"/>
+        ${
+          f.important
+            ? `<circle r="4.5" fill="${t.accent}"><animateMotion dur="4.6s" begin="${f.delay}" repeatCount="indefinite"><mpath href="#${idPrefix}-v4-p${i}"/></animateMotion></circle>`
+            : ''
+        }
+      `;
+    })
+    .join('\n');
+
+  return `
+    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${t.insetBg}" stroke="${t.insetBorder}" stroke-width="1"/>
+    ${featSvg}
+    <rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="10" fill="${t.cardBg}" stroke="${t.accent}" stroke-width="1.8"/>
+    <circle cx="${mx + mw / 2}" cy="${my + mh / 2}" r="12" fill="${t.accentSoft}" stroke="${t.accent}" stroke-width="1.5">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4.6s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="${mx + mw}" y1="${y + h / 2}" x2="${ox}" y2="${y + h / 2}" stroke="${t.accent}" stroke-width="2.2"/>
+    <rect x="${ox}" y="${y + h / 2 - 14}" width="50" height="28" rx="8" fill="${t.accentSoft}" stroke="${t.accent}" stroke-width="1.6"/>
+    <circle cx="${ox + 25}" cy="${y + h / 2}" r="5" fill="${t.accent}">
+      <animate attributeName="r" values="4;6.5;4" dur="4.6s" repeatCount="indefinite"/>
+    </circle>
+  `;
+}
+
+const CARDS = [
+  {
+    num: 'TRACK 01',
+    title: 'Agentic & Reasoning Systems',
+    purposeLines: ['Agents that plan, retrieve, verify and act.'],
+    chips: ['Agentic AI', 'Multi-Agent Orchestration', 'RAG'],
+    research: null,
+    proofLines: ['Proof: Agentic CTI-Hybrid, presented at ICCSI 2026'],
+    visual: renderVisual01,
+    stagger: '0s',
+    sweepDelay: '0s',
+  },
+  {
+    num: 'TRACK 02',
+    title: 'Learning Methods',
+    purposeLines: ['Models that learn structure, dynamics', 'and better search.'],
+    chips: ['Generative Vision', 'GNNs', 'Neural ODEs & LNNs', 'Bio-Inspired Optimizers'],
+    research: null,
+    proofLines: ['Proof: NeuralJackal Optimizer (E-GJO', 'benchmarked against PSO and GA)'],
+    visual: renderVisual02,
+    stagger: '0.15s',
+    sweepDelay: '1.5s',
+  },
+  {
+    num: 'TRACK 03',
+    title: 'Industrial & Connected Systems',
+    purposeLines: ['AI that watches machines and networks', 'and flags trouble early.'],
+    chips: ['Sensor Fusion', 'Anomaly Detection', 'Physics-ML', 'Predictive Maintenance'],
+    research: ['Research: 6G SAGIN Digital Twins · O-RAN DRL Slicing'],
+    proofLines: ['Proof: SENTINEX, Caterpillar Tech Challenge', '2026 Top 10 of 1,500+ teams'],
+    visual: renderVisual03,
+    stagger: '0.30s',
+    sweepDelay: '3.0s',
+  },
+  {
+    num: 'TRACK 04',
+    title: 'Trust & Domains',
+    purposeLines: ['AI people can understand and rely on.'],
+    chips: ['Model Interpretability', 'Healthcare AI', 'Financial Intelligence'],
+    research: null,
+    proofLines: ['Proof: CrediSense AI, 1st place at HackRush 2025'],
+    visual: renderVisual04,
+    stagger: '0.45s',
+    sweepDelay: '4.5s',
+  },
+];
+
+function renderCard(c, x, y, cardW, cardH, t, idPrefix) {
+  const innerX = x + 24;
+  const innerW = cardW - 48;
+  const perim = 2 * (cardW + cardH);
+
+  const purposeSvg = c.purposeLines
+    .map(
+      (line, li) =>
+        `<text x="${innerX}" y="${y + 230 + li * 24}" font-size="18" font-weight="400" fill="${t.textMuted}">${esc(line)}</text>`
+    )
+    .join('\n');
+
+  const chipsSvg = renderChips(c.chips, innerX, y + 276, innerW, t);
+
+  const researchSvg = c.research
+    ? c.research
+        .map(
+          (line, li) =>
+            `<text x="${innerX}" y="${y + 390 + li * 23}" font-size="18" font-weight="500" fill="${t.text}">${esc(line)}</text>`
+        )
+        .join('\n')
+    : '';
+
+  const proofStartY = c.research ? y + 422 : y + 398;
+  const proofSvg = c.proofLines
+    .map(
+      (line, li) =>
+        `<text x="${innerX}" y="${proofStartY + li * 23}" font-size="18" font-weight="500" fill="${t.accent}">${esc(line)}</text>`
+    )
+    .join('\n');
+
+  return `
+    <g class="card" style="animation-delay: ${c.stagger};">
+      <rect x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="18" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
+      <rect class="border-sweep" x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="18" fill="none" stroke="${t.accent}" stroke-width="2" stroke-dasharray="180 ${perim}" style="animation-delay: ${c.sweepDelay};"/>
+      <text x="${innerX}" y="${y + 36}" font-size="18" font-weight="700" letter-spacing="1.4" fill="${t.accent}">${c.num}</text>
+      <text x="${innerX}" y="${y + 68}" font-size="25" font-weight="700" font-family="Georgia, 'Times New Roman', Times, serif" fill="${t.text}">${esc(c.title)}</text>
+      ${c.visual(innerX, y + 84, innerW, 118, t, idPrefix)}
+      ${purposeSvg}
+      ${chipsSvg}
+      <line x1="${innerX}" y1="${y + 364}" x2="${innerX + innerW}" y2="${y + 364}" stroke="${t.divider}" stroke-width="1"/>
+      ${researchSvg}
+      ${proofSvg}
+    </g>
+  `;
+}
+
+function svgWrapper(W, H, perim, t, body) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Let's Build Together — Open to research, open-source and applied AI collaborations across Agentic and Reasoning Systems, Learning Methods, Industrial and Connected Systems, and Trust and Domains.">
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .serif {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    .card {
+      opacity: 0;
+      transform: translateY(12px);
+      animation: cardIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .border-sweep {
+      opacity: 0.75;
+      stroke-dashoffset: 180;
+      animation: sweepBorder 6s linear infinite;
+    }
+    @keyframes cardIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweepBorder {
+      0% { stroke-dashoffset: 180; opacity: 0; }
+      8% { opacity: 0.85; }
+      28% { stroke-dashoffset: -${perim}; opacity: 0; }
+      100% { stroke-dashoffset: -${perim}; opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card { opacity: 1; transform: none; animation: none; }
+      .border-sweep { animation: none; opacity: 0; }
+    }
+  </style>
+  <rect width="${W}" height="${H}" rx="20" fill="${t.bg}"/>
+  ${body}
+</svg>
+`;
+}
+
+function buildDesktopSvg(themeName) {
+  const t = THEMES[themeName];
+  const W = 1200;
+  const cardW = 556;
+  const cardH = 468;
+  const gap = 24;
+  const padX = 32;
+  const gridTop = 132;
+  const perim = 2 * (cardW + cardH);
+
+  const cardsSvg = CARDS.map((c, idx) => {
+    const col = idx % 2;
+    const row = Math.floor(idx / 2);
+    const x = padX + col * (cardW + gap);
+    const y = gridTop + row * (cardH + gap);
+    return renderCard(c, x, y, cardW, cardH, t, `d-${themeName}`);
+  }).join('\n');
+
+  const stripY = gridTop + 2 * cardH + gap + 24;
+  const stripH = 112;
+  const stripW = W - 2 * padX;
+
+  const steps = ['Research co-authoring', 'Open-source builds', 'Hackathon teams', 'Industry prototypes'];
+  const stepPositions = [152, 432, 696, 976];
+  const stepsSvg = steps
+    .map((label, i) => {
+      const sx = padX + stepPositions[i];
+      const arrow =
+        i < steps.length - 1
+          ? `<text x="${padX + (stepPositions[i] + stepPositions[i + 1]) / 2}" y="${stripY + 74}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.accent}">&#8594;</text>`
+          : '';
+      return `<text x="${sx}" y="${stripY + 74}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.text}">${esc(label)}</text>${arrow}`;
+    })
+    .join('\n');
+
+  const closingY = stripY + stripH + 44;
+  const H = closingY + 32;
+
+  const body = `
+    <text x="${W / 2}" y="64" text-anchor="middle" class="serif" font-size="38" font-weight="700" fill="${t.text}">Let&#8217;s Build Together</text>
+    <text x="${W / 2}" y="100" text-anchor="middle" font-size="20" font-weight="400" fill="${t.textMuted}">Open to research, open-source and applied AI collaborations</text>
+    ${cardsSvg}
+    <g>
+      <rect x="${padX}" y="${stripY}" width="${stripW}" height="${stripH}" rx="16" fill="${t.stripBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
+      <text x="${W / 2}" y="${stripY + 34}" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="1.4" fill="${t.accent}">WAYS TO WORK TOGETHER</text>
+      ${stepsSvg}
+      <line x1="${padX + 60}" y1="${stripY + 94}" x2="${padX + stripW - 60}" y2="${stripY + 94}" stroke="${t.divider}" stroke-width="2" stroke-linecap="round"/>
+      <line x1="${padX + 60}" y1="${stripY + 94}" x2="${padX + stripW - 60}" y2="${stripY + 94}" stroke="${t.accent}" stroke-width="3" stroke-linecap="round" stroke-dasharray="130 ${stripW}">
+        <animate attributeName="stroke-dashoffset" from="130" to="-${stripW - 120}" dur="4.5s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <text x="${W / 2}" y="${closingY}" text-anchor="middle" class="serif" font-style="italic" font-size="21" fill="${t.text}">&#8220;If you&#8217;re building something at the frontier of applied AI, let&#8217;s talk.&#8221;</text>
+  `;
+
+  return svgWrapper(W, H, perim, t, body);
+}
+
+function buildMobileSvg(themeName) {
+  const t = THEMES[themeName];
+  const W = 600;
+  const padX = 24;
+  const cardW = W - 2 * padX; // 552
+  const cardH = 468;
+  const gap = 24;
+  const gridTop = 148;
+  const perim = 2 * (cardW + cardH);
+
+  const cardsSvg = CARDS.map((c, idx) => {
+    const y = gridTop + idx * (cardH + gap);
+    return renderCard(c, padX, y, cardW, cardH, t, `m-${themeName}`);
+  }).join('\n');
+
+  const stripY = gridTop + 4 * cardH + 3 * gap + 24;
+  const stripH = 148;
+  const stripW = cardW;
+
+  const closingY = stripY + stripH + 42;
+  const H = closingY + 62;
+
+  const body = `
+    <text x="${W / 2}" y="58" text-anchor="middle" class="serif" font-size="34" font-weight="700" fill="${t.text}">Let&#8217;s Build Together</text>
+    <text x="${W / 2}" y="92" text-anchor="middle" font-size="18" font-weight="400" fill="${t.textMuted}">Open to research, open-source and</text>
+    <text x="${W / 2}" y="116" text-anchor="middle" font-size="18" font-weight="400" fill="${t.textMuted}">applied AI collaborations</text>
+    ${cardsSvg}
+    <g>
+      <rect x="${padX}" y="${stripY}" width="${stripW}" height="${stripH}" rx="16" fill="${t.stripBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
+      <text x="${W / 2}" y="${stripY + 34}" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="1.4" fill="${t.accent}">WAYS TO WORK TOGETHER</text>
+      <text x="${padX + 150}" y="${stripY + 72}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.text}">Research co-authoring</text>
+      <text x="${padX + 276}" y="${stripY + 72}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.accent}">&#8594;</text>
+      <text x="${padX + 410}" y="${stripY + 72}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.text}">Open-source builds</text>
+      <text x="${padX + 150}" y="${stripY + 106}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.text}">Hackathon teams</text>
+      <text x="${padX + 276}" y="${stripY + 106}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.accent}">&#8594;</text>
+      <text x="${padX + 410}" y="${stripY + 106}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.text}">Industry prototypes</text>
+      <line x1="${padX + 36}" y1="${stripY + 128}" x2="${padX + stripW - 36}" y2="${stripY + 128}" stroke="${t.divider}" stroke-width="2" stroke-linecap="round"/>
+      <line x1="${padX + 36}" y1="${stripY + 128}" x2="${padX + stripW - 36}" y2="${stripY + 128}" stroke="${t.accent}" stroke-width="3" stroke-linecap="round" stroke-dasharray="90 ${stripW}">
+        <animate attributeName="stroke-dashoffset" from="90" to="-${stripW - 72}" dur="4.5s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <text x="${W / 2}" y="${closingY}" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="${t.text}">&#8220;If you&#8217;re building something at the frontier</text>
+    <text x="${W / 2}" y="${closingY + 28}" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="${t.text}">of applied AI, let&#8217;s talk.&#8221;</text>
+  `;
+
+  return svgWrapper(W, H, perim, t, body);
+}
+
+for (const theme of ['dark', 'light']) {
+  const desktopPath = path.join(OUT_DIR, `collaborate-${theme}.svg`);
+  fs.writeFileSync(desktopPath, buildDesktopSvg(theme), 'utf8');
+  console.log(`Wrote ${desktopPath}`);
+
+  const mobilePath = path.join(OUT_DIR, `collaborate-mobile-${theme}.svg`);
+  fs.writeFileSync(mobilePath, buildMobileSvg(theme), 'utf8');
+  console.log(`Wrote ${mobilePath}`);
+}
