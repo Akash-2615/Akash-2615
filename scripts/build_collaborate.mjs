@@ -361,17 +361,22 @@ function renderCard(c, x, y, cardW, cardH, t, idPrefix) {
         .join('\n')
     : '';
 
-  const proofBoxY = c.research ? y + 402 : y + 382;
-  const proofBoxH = c.proofLines.length > 1 ? 56 : 36;
-  const proofRx = c.proofLines.length > 1 ? 14 : 18;
-  const proofTextY = proofBoxY + 24;
+  const proofBoxH = c.proofLines.length > 1 ? 58 : 38;
+  const proofRx = c.proofLines.length > 1 ? 14 : 19;
+  const areaTop = c.research ? y + 398 : y + 364;
+  const areaBot = y + cardH;
+  const proofBoxY = Math.round(areaTop + (areaBot - areaTop - proofBoxH) / 2);
+  const proofCenterY = proofBoxY + proofBoxH / 2;
   const proofSvg = `
     <rect x="${innerX}" y="${proofBoxY}" width="${innerW}" height="${proofBoxH}" rx="${proofRx}" fill="${t.accentSoft}" stroke="${t.accentBorder}" stroke-width="1"/>
     ${c.proofLines
-      .map(
-        (line, li) =>
-          `<text x="${innerX + 16}" y="${proofTextY + li * 22}" class="serif" font-size="18" font-weight="600" fill="${t.text}">${esc(line)}</text>`
-      )
+      .map((line, li) => {
+        const ty =
+          c.proofLines.length === 1
+            ? proofCenterY + 6
+            : proofCenterY + (li === 0 ? -5 : 17);
+        return `<text x="${innerX + innerW / 2}" y="${ty}" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="${t.text}">${esc(line)}</text>`;
+      })
       .join('\n')}
   `;
 
@@ -504,16 +509,64 @@ function buildDesktopSvg(themeName) {
   const stripH = 112;
   const stripW = W - 2 * padX;
 
-  const steps = ['Research co-authoring', 'Open-source builds', 'Hackathon teams', 'Industry prototypes'];
-  const stepPositions = [152, 432, 696, 976];
-  const stepsSvg = steps
-    .map((label, i) => {
-      const sx = padX + stepPositions[i];
-      const arrow =
-        i < steps.length - 1
-          ? `<text x="${padX + (stepPositions[i] + stepPositions[i + 1]) / 2}" y="${stripY + 74}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.accent}">&#8594;</text>`
-          : '';
-      return `<text x="${sx}" y="${stripY + 74}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.text}">${esc(label)}</text>${arrow}`;
+  const stripTiles = [
+    {
+      title: 'Research co-authoring',
+      sub: 'Papers and experiments',
+      icon: (ix, iy) =>
+        `<path d="M${ix + 14} ${iy + 2}H${ix + 6}a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V${iy + 8}z M${ix + 14} ${iy + 2}v6h6 M${ix + 8} ${iy + 13}h8 M${ix + 8} ${iy + 17}h5"/>`,
+    },
+    {
+      title: 'Open-source builds',
+      sub: 'Tools and agent systems',
+      icon: (ix, iy) =>
+        `<path d="M${ix + 6} ${iy + 9}v6 M${ix + 18} ${iy + 11}a6 6 0 0 1-6 6H${ix + 9} M${ix + 6} ${iy + 6}m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M${ix + 6} ${iy + 18}m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M${ix + 18} ${iy + 8}m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/>`,
+    },
+    {
+      title: 'Hackathon teams',
+      sub: 'Fast, focused building',
+      icon: (ix, iy) =>
+        `<path d="M${ix + 13} ${iy + 2}L${ix + 4} ${iy + 14}h7l-1 8 9-12h-7l1-8z"/>`,
+    },
+    {
+      title: 'Industry prototypes',
+      sub: 'From idea to working demo',
+      icon: (ix, iy) =>
+        `<path d="M${ix + 12} ${iy + 2}l8.5 5v10L${ix + 12} ${iy + 22}l-8.5-5V${iy + 7}L${ix + 12} ${iy + 2}z M${ix + 12} ${iy + 22}V${iy + 12} M${ix + 20.5} ${iy + 7}L${ix + 12} ${iy + 12} ${ix + 3.5} ${iy + 7}"/>`,
+    },
+  ];
+
+  const tilePadX = 16;
+  const tileGap = 12;
+  const tileW = (stripW - 2 * tilePadX - 3 * tileGap) / 4; // 267
+  const tileH = 62;
+  const tileY = stripY + 38;
+
+  const stripTilesSvg = stripTiles
+    .map((st, i) => {
+      const tx = padX + tilePadX + i * (tileW + tileGap);
+      const begin = `${i * 2}s`;
+      const iconPaths = st.icon(tx + 12, tileY + 19);
+      return `
+        <g>
+          <rect x="${tx}" y="${tileY}" width="${tileW}" height="${tileH}" rx="11" fill="${t.cardBg}" stroke="${t.insetBorder}" stroke-width="1"/>
+          <rect x="${tx}" y="${tileY}" width="${tileW}" height="${tileH}" rx="11" fill="${t.accentSoft}" opacity="0">
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="8s" begin="${begin}" repeatCount="indefinite"/>
+          </rect>
+          <rect x="${tx}" y="${tileY}" width="${tileW}" height="${tileH}" rx="11" fill="none" stroke="${t.accent}" stroke-width="1.8" opacity="0">
+            <animate attributeName="opacity" values="0;0.95;0.95;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="8s" begin="${begin}" repeatCount="indefinite"/>
+          </rect>
+          <g fill="none" stroke="${t.textMuted}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+            ${iconPaths}
+          </g>
+          <g fill="none" stroke="${t.accent}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100" stroke-dashoffset="100">
+            ${iconPaths}
+            <animate attributeName="stroke-dashoffset" values="100;0;0;100;100" keyTimes="0;0.10;0.22;0.25;1" dur="8s" begin="${begin}" repeatCount="indefinite"/>
+          </g>
+          <text x="${tx + 44}" y="${tileY + 26}" font-size="18" font-weight="700" fill="${t.text}">${esc(st.title)}</text>
+          <text x="${tx + 44}" y="${tileY + 48}" font-size="16" font-weight="400" fill="${t.textMuted}">${esc(st.sub)}</text>
+        </g>
+      `;
     })
     .join('\n');
 
@@ -525,12 +578,8 @@ function buildDesktopSvg(themeName) {
     ${cardsSvg}
     <g>
       <rect x="${padX}" y="${stripY}" width="${stripW}" height="${stripH}" rx="16" fill="${t.stripBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
-      <text x="${W / 2}" y="${stripY + 34}" text-anchor="middle" class="serif" font-size="19" font-weight="700" letter-spacing="1.6" fill="${t.accent}">WAYS TO WORK TOGETHER</text>
-      ${stepsSvg}
-      <line x1="${padX + 60}" y1="${stripY + 94}" x2="${padX + stripW - 60}" y2="${stripY + 94}" stroke="${t.divider}" stroke-width="2" stroke-linecap="round"/>
-      <line x1="${padX + 60}" y1="${stripY + 94}" x2="${padX + stripW - 60}" y2="${stripY + 94}" stroke="${t.accent}" stroke-width="3" stroke-linecap="round" stroke-dasharray="130 ${stripW}">
-        <animate attributeName="stroke-dashoffset" from="130" to="-${stripW - 120}" dur="4.5s" repeatCount="indefinite"/>
-      </line>
+      <text x="${W / 2}" y="${stripY + 26}" text-anchor="middle" class="serif" font-size="18" font-weight="700" letter-spacing="1.6" fill="${t.accent}">WAYS TO WORK TOGETHER</text>
+      ${stripTilesSvg}
     </g>
   `;
 

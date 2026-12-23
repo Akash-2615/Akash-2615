@@ -52,9 +52,9 @@ function buildTopPanel(slug, label, themeName) {
     : THEMES[themeName];
   const id = `pt-${slug}-${themeName}`;
   const W = 900;
-  const H = 34;
+  const H = isContact ? 18 : 34;
   const bgEffects = isContact
-    ? ''
+    ? `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}`
     : `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}
     <g clip-path="url(#${id}-clip)">
       <path d="M-120 18 Q 120 4 360 18 T 840 18 T 1320 18" fill="none" stroke="${th.accent}" stroke-width="1.2" stroke-opacity="0.16">
@@ -89,9 +89,9 @@ function buildBotPanel(slug, label, themeName) {
     : THEMES[themeName];
   const id = `pb-${slug}-${themeName}`;
   const W = 900;
-  const H = 38;
+  const H = isContact ? 18 : 38;
   const bgEffects = isContact
-    ? ''
+    ? `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}`
     : `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}
     <g clip-path="url(#${id}-clip)">
       <path d="M-120 18 Q 120 2 360 18 T 840 18 T 1320 18" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.16">

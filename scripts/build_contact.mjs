@@ -288,8 +288,8 @@ function buildLinkBlockSvg(item, globalIndex, themeName) {
   const waveBegin = (globalIndex * 0.5).toFixed(1);
   const fadeDelay = (globalIndex * 0.08).toFixed(2);
 
-  // App name placed to the right of the icon box; subtitle cleanly below
-  const labelSvg = tr.render('inter600', item.label, 60, 38, 16.5, { fill: th.textPrimary });
+  // App name in Times New Roman Bold to the right of the icon box; subtitle cleanly below
+  const labelSvg = tr.render('timesBold', item.label, 60, 38, 17.5, { fill: th.textPrimary });
   const subSvg = tr.render('inter500', subText, 16, 73, subSize, { fill: th.textSecondary });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
@@ -345,10 +345,9 @@ function buildFooterSvg(themeName) {
   const H = 260;
   const tr = createTextRenderer(FONTS, `ft${themeName[0]}`);
 
-  const eyebrowSvg = tr.render('inter500', 'Thanks for visiting', 600, 52, 20, {
+  const eyebrowSvg = tr.render('cursiveBold', 'Thanks for visiting', 600, 54, 28, {
     anchor: 'middle',
-    letterSpacing: 0.08,
-    fill: th.textSecondary,
+    fill: `url(#${id}-shim)`,
   });
   const headlineSvg = tr.render('timesBold', 'Let\u2019s build something intelligent.', 600, 102, 38, {
     anchor: 'middle',
@@ -359,6 +358,20 @@ function buildFooterSvg(themeName) {
     letterSpacing: 0.03,
     fill: th.textSecondary,
   });
+
+  // Matrix fade glyphs behind the bottom role line (clipped to y: 204..242, x: 340..860)
+  const matrixGlyphs = ['0', '1', 'A', 'F', '7', 'C', '9', '3', 'E', '5'];
+  const subMatrix = [];
+  for (let c = 0; c < 18; c++) {
+    const gx = 355 + c * 29;
+    const gy = 228;
+    const ch = matrixGlyphs[(c * 3 + 5) % matrixGlyphs.length];
+    const dur = (3.6 + (c % 4) * 0.7).toFixed(1);
+    const beg = ((c * 0.28) % 3.2).toFixed(2);
+    subMatrix.push(
+      `<text x="${gx}" y="${gy}" opacity="0.02">${ch}<animate attributeName="opacity" values="0.02;0.18;0.02" dur="${dur}s" begin="${beg}s" repeatCount="indefinite"/></text>`
+    );
+  }
 
   // Convert signature "Akash S" directly to absolute SVG <path> strokes for handwriting draw animation
   const sigText = 'Akash S';
@@ -436,6 +449,19 @@ function buildFooterSvg(themeName) {
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="0">
+      <stop offset="0%" stop-color="${th.textSecondary}"/>
+      <stop offset="35%" stop-color="${th.textSecondary}"/>
+      <stop offset="50%" stop-color="${th.accent}"/>
+      <stop offset="65%" stop-color="${th.textSecondary}"/>
+      <stop offset="100%" stop-color="${th.textSecondary}"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="280 0;860 0" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="${id}-sub-clip">
+      <rect x="340" y="204" width="520" height="38">
+        <animate attributeName="width" values="520;520;0;520" keyTimes="0;0.78;0.88;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
     ${tr.defsMarkup()}
   </defs>
   <g>
@@ -451,7 +477,10 @@ function buildFooterSvg(themeName) {
       <animate attributeName="width" values="0;360;360;0" keyTimes="0;0.18;0.88;1" dur="10s" repeatCount="indefinite"/>
     </rect>
     <path class="sig-path" d="${sigPathData}" fill="${th.accent}" stroke="${th.accent}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-    ${sublineSvg}
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" text-anchor="middle" fill="${th.accent}">${subMatrix.join('')}</g>
+    <g clip-path="url(#${id}-sub-clip)">
+      ${sublineSvg}
+    </g>
   </g>
 </svg>\n`;
 }
@@ -460,16 +489,22 @@ function buildHeaderSvg(themeName) {
   const th = THEMES[themeName];
   const id = `ch-${themeName}`;
   const W = 872;
-  const H = 58;
+  const H = 64;
+  const c = 12; // diamond chamfer cut size
+  const panelD = `M ${c} 1 L ${W - c} 1 L ${W - 1} ${c} L ${W - 1} ${H - c} L ${W - c} ${H - 1} L ${c} ${H - 1} L 1 ${H - c} L 1 ${c} Z`;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'j' : 'k');
-  const title = tr.render('timesBold', 'CONNECT & CONTACT', W / 2, 34, 24, {
+  const title = tr.render('timesBold', 'CONNECT & CONTACT', W / 2, 37, 23, {
     anchor: 'middle',
     fill: `url(#${id}-shim)`,
-    letterSpacing: 0.02,
+    letterSpacing: 0.04,
   });
-  const line = `<line x1="106" y1="48" x2="${W - 106}" y2="48" stroke="url(#${id}-base)" stroke-width="1"/>` +
-    `<g clip-path="url(#${id}-clip)"><rect x="-40" y="47.25" width="160" height="1.5" fill="url(#${id}-swp)">` +
+  const line = `<line x1="126" y1="50" x2="${W - 126}" y2="50" stroke="url(#${id}-base)" stroke-width="1"/>` +
+    `<g clip-path="url(#${id}-clip)"><rect x="-40" y="49.25" width="160" height="1.5" fill="url(#${id}-swp)">` +
     `<animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g>`;
+
+  // Flanking diamond accents
+  const dLeft = `<polygon points="104,31 110,25 116,31 110,37" fill="${th.accent}" opacity="0.75"/>`;
+  const dRight = `<polygon points="${W - 116},31 ${W - 110},25 ${W - 104},31 ${W - 110},37" fill="${th.accent}" opacity="0.75"/>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>CONNECT &amp; CONTACT</title>
@@ -478,6 +513,10 @@ function buildHeaderSvg(themeName) {
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
+    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${th.surfTop}"/>
+      <stop offset="100%" stop-color="${th.surfBot}"/>
+    </linearGradient>
     <linearGradient id="${id}-base" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
       <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
@@ -497,10 +536,13 @@ function buildHeaderSvg(themeName) {
       <stop offset="100%" stop-color="${th.textPrimary}"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
     </linearGradient>
-    <clipPath id="${id}-clip"><rect x="106" y="47" width="${W - 212}" height="3"/></clipPath>
+    <clipPath id="${id}-clip"><rect x="126" y="49" width="${W - 252}" height="3"/></clipPath>
     ${tr.defsMarkup()}
   </defs>
-  <g>${title}${line}</g>
+  <g>
+    <path d="${panelD}" fill="url(#${id}-surf)" stroke="${th.bdrTop}" stroke-width="1.2"/>
+    ${dLeft}${dRight}${title}${line}
+  </g>
 </svg>\n`;
 }
 
@@ -524,7 +566,7 @@ if (!onlyArg) {
     const hName = `contact-header-${theme}.svg`;
     const hPath = path.join(OUT_DIR, hName);
     fs.writeFileSync(hPath, wrapInPanelTile(buildHeaderSvg(theme), theme, {
-      outW: 900, padL: 14, padR: 14, padT: 4, padB: 4, edgeL: true, edgeR: true, animType: 'none', noCycle: true,
+      outW: 900, padL: 14, padR: 14, padT: 0, padB: 2, edgeL: true, edgeR: true, animType: 'matrix', seed: 8, noCycle: true,
       panelBg: th.panelBg, panelBdr: th.panelBdr, accent: th.accent,
     }), 'utf8');
     console.log(`${hName}: ${fs.statSync(hPath).size} bytes`);
@@ -538,7 +580,7 @@ for (const group of CONTACT.groups) {
       const gName = `contact-group-${group.slug}-${theme}.svg`;
       const gPath = path.join(OUT_DIR, gName);
       fs.writeFileSync(gPath, wrapInPanelTile(buildGroupLabelSvg(group, theme), theme, {
-        outW: 900, padL: 14, padR: 14, padT: 4, padB: 2, edgeL: true, edgeR: true, animType: 'none', noCycle: true,
+        outW: 900, padL: 14, padR: 14, padT: 4, padB: 2, edgeL: true, edgeR: true, animType: 'matrix', seed: globalIdx, noCycle: true,
         panelBg: th.panelBg, panelBdr: th.panelBdr, accent: th.accent,
       }), 'utf8');
       console.log(`${gName}: ${fs.statSync(gPath).size} bytes`);
@@ -556,7 +598,7 @@ for (const group of CONTACT.groups) {
       const bName = `contact-${item.key}-${theme}.svg`;
       const bPath = path.join(OUT_DIR, bName);
       fs.writeFileSync(bPath, wrapInPanelTile(buildLinkBlockSvg(item, globalIdx, theme), theme, {
-        ...geom, padT: 4, padB: 6, animType: 'none', noCycle: true,
+        ...geom, padT: 4, padB: 6, animType: 'matrix', seed: globalIdx + 1, noCycle: true,
         panelBg: th.panelBg, panelBdr: th.panelBdr, accent: th.accent,
       }), 'utf8');
       console.log(`${bName}: ${fs.statSync(bPath).size} bytes`);

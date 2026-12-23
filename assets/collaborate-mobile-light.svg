@@ -106,8 +106,8 @@
       <line x1="48" y1="512" x2="552" y2="512" stroke="rgba(31, 35, 40, 0.10)" stroke-width="1"/>
       
       
-    <rect x="48" y="530" width="504" height="36" rx="18" fill="rgba(9, 105, 218, 0.08)" stroke="rgba(9, 105, 218, 0.28)" stroke-width="1"/>
-    <text x="64" y="554" class="serif" font-size="18" font-weight="600" fill="#1f2328">Proof: Agentic CTI-Hybrid, presented at ICCSI 2026</text>
+    <rect x="48" y="547" width="504" height="38" rx="19" fill="rgba(9, 105, 218, 0.08)" stroke="rgba(9, 105, 218, 0.28)" stroke-width="1"/>
+    <text x="300" y="572" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#1f2328">Proof: Agentic CTI-Hybrid, presented at ICCSI 2026</text>
   
     </g>
   
@@ -154,9 +154,9 @@
       <line x1="48" y1="1008" x2="552" y2="1008" stroke="rgba(31, 35, 40, 0.10)" stroke-width="1"/>
       
       
-    <rect x="48" y="1026" width="504" height="56" rx="14" fill="rgba(9, 105, 218, 0.08)" stroke="rgba(9, 105, 218, 0.28)" stroke-width="1"/>
-    <text x="64" y="1050" class="serif" font-size="18" font-weight="600" fill="#1f2328">Proof: NeuralJackal Optimizer (E-GJO</text>
-<text x="64" y="1072" class="serif" font-size="18" font-weight="600" fill="#1f2328">benchmarked against PSO and GA)</text>
+    <rect x="48" y="1033" width="504" height="58" rx="14" fill="rgba(9, 105, 218, 0.08)" stroke="rgba(9, 105, 218, 0.28)" stroke-width="1"/>
+    <text x="300" y="1057" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#1f2328">Proof: NeuralJackal Optimizer (E-GJO</text>
+<text x="300" y="1079" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#1f2328">benchmarked against PSO and GA)</text>
   
     </g>
   
@@ -190,9 +190,9 @@
       <line x1="48" y1="1504" x2="552" y2="1504" stroke="rgba(31, 35, 40, 0.10)" stroke-width="1"/>
       <text x="48" y="1528" font-size="18" font-weight="500" fill="#1f2328">Research: 6G SAGIN Digital Twins · O-RAN DRL Slicing</text>
       
-    <rect x="48" y="1542" width="504" height="56" rx="14" fill="rgba(9, 105, 218, 0.08)" stroke="rgba(9, 105, 218, 0.28)" stroke-width="1"/>
-    <text x="64" y="1566" class="serif" font-size="18" font-weight="600" fill="#1f2328">Proof: SENTINEX, Caterpillar Tech Challenge</text>
-<text x="64" y="1588" class="serif" font-size="18" font-weight="600" fill="#1f2328">2026 Top 10 of 1,500+ teams</text>
+    <rect x="48" y="1546" width="504" height="58" rx="14" fill="rgba(9, 105, 218, 0.08)" stroke="rgba(9, 105, 218, 0.28)" stroke-width="1"/>
+    <text x="300" y="1570" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#1f2328">Proof: SENTINEX, Caterpillar Tech Challenge</text>
+<text x="300" y="1592" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#1f2328">2026 Top 10 of 1,500+ teams</text>
   
     </g>
   
@@ -241,8 +241,8 @@
       <line x1="48" y1="2000" x2="552" y2="2000" stroke="rgba(31, 35, 40, 0.10)" stroke-width="1"/>
       
       
-    <rect x="48" y="2018" width="504" height="36" rx="18" fill="rgba(9, 105, 218, 0.08)" stroke="rgba(9, 105, 218, 0.28)" stroke-width="1"/>
-    <text x="64" y="2042" class="serif" font-size="18" font-weight="600" fill="#1f2328">Proof: CrediSense AI, 1st place at HackRush 2025</text>
+    <rect x="48" y="2035" width="504" height="38" rx="19" fill="rgba(9, 105, 218, 0.08)" stroke="rgba(9, 105, 218, 0.28)" stroke-width="1"/>
+    <text x="300" y="2060" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#1f2328">Proof: CrediSense AI, 1st place at HackRush 2025</text>
   
     </g>
   

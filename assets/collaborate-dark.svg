@@ -105,8 +105,8 @@
       <line x1="56" y1="496" x2="564" y2="496" stroke="rgba(255, 255, 255, 0.10)" stroke-width="1"/>
       
       
-    <rect x="56" y="514" width="508" height="36" rx="18" fill="rgba(88, 182, 255, 0.12)" stroke="rgba(88, 182, 255, 0.36)" stroke-width="1"/>
-    <text x="72" y="538" class="serif" font-size="18" font-weight="600" fill="#e6edf3">Proof: Agentic CTI-Hybrid, presented at ICCSI 2026</text>
+    <rect x="56" y="531" width="508" height="38" rx="19" fill="rgba(88, 182, 255, 0.12)" stroke="rgba(88, 182, 255, 0.36)" stroke-width="1"/>
+    <text x="310" y="556" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#e6edf3">Proof: Agentic CTI-Hybrid, presented at ICCSI 2026</text>
   
     </g>
   
@@ -153,9 +153,9 @@
       <line x1="636" y1="496" x2="1144" y2="496" stroke="rgba(255, 255, 255, 0.10)" stroke-width="1"/>
       
       
-    <rect x="636" y="514" width="508" height="56" rx="14" fill="rgba(88, 182, 255, 0.12)" stroke="rgba(88, 182, 255, 0.36)" stroke-width="1"/>
-    <text x="652" y="538" class="serif" font-size="18" font-weight="600" fill="#e6edf3">Proof: NeuralJackal Optimizer (E-GJO</text>
-<text x="652" y="560" class="serif" font-size="18" font-weight="600" fill="#e6edf3">benchmarked against PSO and GA)</text>
+    <rect x="636" y="521" width="508" height="58" rx="14" fill="rgba(88, 182, 255, 0.12)" stroke="rgba(88, 182, 255, 0.36)" stroke-width="1"/>
+    <text x="890" y="545" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#e6edf3">Proof: NeuralJackal Optimizer (E-GJO</text>
+<text x="890" y="567" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#e6edf3">benchmarked against PSO and GA)</text>
   
     </g>
   
@@ -189,9 +189,9 @@
       <line x1="56" y1="992" x2="564" y2="992" stroke="rgba(255, 255, 255, 0.10)" stroke-width="1"/>
       <text x="56" y="1016" font-size="18" font-weight="500" fill="#e6edf3">Research: 6G SAGIN Digital Twins · O-RAN DRL Slicing</text>
       
-    <rect x="56" y="1030" width="508" height="56" rx="14" fill="rgba(88, 182, 255, 0.12)" stroke="rgba(88, 182, 255, 0.36)" stroke-width="1"/>
-    <text x="72" y="1054" class="serif" font-size="18" font-weight="600" fill="#e6edf3">Proof: SENTINEX, Caterpillar Tech Challenge</text>
-<text x="72" y="1076" class="serif" font-size="18" font-weight="600" fill="#e6edf3">2026 Top 10 of 1,500+ teams</text>
+    <rect x="56" y="1034" width="508" height="58" rx="14" fill="rgba(88, 182, 255, 0.12)" stroke="rgba(88, 182, 255, 0.36)" stroke-width="1"/>
+    <text x="310" y="1058" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#e6edf3">Proof: SENTINEX, Caterpillar Tech Challenge</text>
+<text x="310" y="1080" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#e6edf3">2026 Top 10 of 1,500+ teams</text>
   
     </g>
   
@@ -240,22 +240,94 @@
       <line x1="636" y1="992" x2="1144" y2="992" stroke="rgba(255, 255, 255, 0.10)" stroke-width="1"/>
       
       
-    <rect x="636" y="1010" width="508" height="36" rx="18" fill="rgba(88, 182, 255, 0.12)" stroke="rgba(88, 182, 255, 0.36)" stroke-width="1"/>
-    <text x="652" y="1034" class="serif" font-size="18" font-weight="600" fill="#e6edf3">Proof: CrediSense AI, 1st place at HackRush 2025</text>
+    <rect x="636" y="1027" width="508" height="38" rx="19" fill="rgba(88, 182, 255, 0.12)" stroke="rgba(88, 182, 255, 0.36)" stroke-width="1"/>
+    <text x="890" y="1052" text-anchor="middle" class="serif" font-size="18" font-weight="600" fill="#e6edf3">Proof: CrediSense AI, 1st place at HackRush 2025</text>
   
     </g>
   
     <g>
       <rect x="32" y="1124" width="1136" height="112" rx="16" fill="#111822" stroke="rgba(88, 182, 255, 0.20)" stroke-width="1.2"/>
-      <text x="600" y="1158" text-anchor="middle" class="serif" font-size="19" font-weight="700" letter-spacing="1.6" fill="#58b6ff">WAYS TO WORK TOGETHER</text>
-      <text x="184" y="1198" text-anchor="middle" font-size="18" font-weight="600" fill="#e6edf3">Research co-authoring</text><text x="324" y="1198" text-anchor="middle" font-size="18" font-weight="600" fill="#58b6ff">&#8594;</text>
-<text x="464" y="1198" text-anchor="middle" font-size="18" font-weight="600" fill="#e6edf3">Open-source builds</text><text x="596" y="1198" text-anchor="middle" font-size="18" font-weight="600" fill="#58b6ff">&#8594;</text>
-<text x="728" y="1198" text-anchor="middle" font-size="18" font-weight="600" fill="#e6edf3">Hackathon teams</text><text x="868" y="1198" text-anchor="middle" font-size="18" font-weight="600" fill="#58b6ff">&#8594;</text>
-<text x="1008" y="1198" text-anchor="middle" font-size="18" font-weight="600" fill="#e6edf3">Industry prototypes</text>
-      <line x1="92" y1="1218" x2="1108" y2="1218" stroke="rgba(255, 255, 255, 0.10)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="92" y1="1218" x2="1108" y2="1218" stroke="#58b6ff" stroke-width="3" stroke-linecap="round" stroke-dasharray="130 1136">
-        <animate attributeName="stroke-dashoffset" from="130" to="-1016" dur="4.5s" repeatCount="indefinite"/>
-      </line>
+      <text x="600" y="1150" text-anchor="middle" class="serif" font-size="18" font-weight="700" letter-spacing="1.6" fill="#58b6ff">WAYS TO WORK TOGETHER</text>
+      
+        <g>
+          <rect x="48" y="1162" width="267" height="62" rx="11" fill="#131a24" stroke="rgba(88, 182, 255, 0.14)" stroke-width="1"/>
+          <rect x="48" y="1162" width="267" height="62" rx="11" fill="rgba(88, 182, 255, 0.12)" opacity="0">
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="48" y="1162" width="267" height="62" rx="11" fill="none" stroke="#58b6ff" stroke-width="1.8" opacity="0">
+            <animate attributeName="opacity" values="0;0.95;0.95;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+          </rect>
+          <g fill="none" stroke="#9aa4b2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+            <path d="M74 1183H66a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V1189z M74 1183v6h6 M68 1194h8 M68 1198h5"/>
+          </g>
+          <g fill="none" stroke="#58b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100" stroke-dashoffset="100">
+            <path d="M74 1183H66a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V1189z M74 1183v6h6 M68 1194h8 M68 1198h5"/>
+            <animate attributeName="stroke-dashoffset" values="100;0;0;100;100" keyTimes="0;0.10;0.22;0.25;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+          </g>
+          <text x="92" y="1188" font-size="18" font-weight="700" fill="#e6edf3">Research co-authoring</text>
+          <text x="92" y="1210" font-size="16" font-weight="400" fill="#9aa4b2">Papers and experiments</text>
+        </g>
+      
+
+        <g>
+          <rect x="327" y="1162" width="267" height="62" rx="11" fill="#131a24" stroke="rgba(88, 182, 255, 0.14)" stroke-width="1"/>
+          <rect x="327" y="1162" width="267" height="62" rx="11" fill="rgba(88, 182, 255, 0.12)" opacity="0">
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="8s" begin="2s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="327" y="1162" width="267" height="62" rx="11" fill="none" stroke="#58b6ff" stroke-width="1.8" opacity="0">
+            <animate attributeName="opacity" values="0;0.95;0.95;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="8s" begin="2s" repeatCount="indefinite"/>
+          </rect>
+          <g fill="none" stroke="#9aa4b2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+            <path d="M345 1190v6 M357 1192a6 6 0 0 1-6 6H348 M345 1187m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M345 1199m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M357 1189m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/>
+          </g>
+          <g fill="none" stroke="#58b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100" stroke-dashoffset="100">
+            <path d="M345 1190v6 M357 1192a6 6 0 0 1-6 6H348 M345 1187m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M345 1199m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M357 1189m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/>
+            <animate attributeName="stroke-dashoffset" values="100;0;0;100;100" keyTimes="0;0.10;0.22;0.25;1" dur="8s" begin="2s" repeatCount="indefinite"/>
+          </g>
+          <text x="371" y="1188" font-size="18" font-weight="700" fill="#e6edf3">Open-source builds</text>
+          <text x="371" y="1210" font-size="16" font-weight="400" fill="#9aa4b2">Tools and agent systems</text>
+        </g>
+      
+
+        <g>
+          <rect x="606" y="1162" width="267" height="62" rx="11" fill="#131a24" stroke="rgba(88, 182, 255, 0.14)" stroke-width="1"/>
+          <rect x="606" y="1162" width="267" height="62" rx="11" fill="rgba(88, 182, 255, 0.12)" opacity="0">
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="8s" begin="4s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="606" y="1162" width="267" height="62" rx="11" fill="none" stroke="#58b6ff" stroke-width="1.8" opacity="0">
+            <animate attributeName="opacity" values="0;0.95;0.95;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="8s" begin="4s" repeatCount="indefinite"/>
+          </rect>
+          <g fill="none" stroke="#9aa4b2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+            <path d="M631 1183L622 1195h7l-1 8 9-12h-7l1-8z"/>
+          </g>
+          <g fill="none" stroke="#58b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100" stroke-dashoffset="100">
+            <path d="M631 1183L622 1195h7l-1 8 9-12h-7l1-8z"/>
+            <animate attributeName="stroke-dashoffset" values="100;0;0;100;100" keyTimes="0;0.10;0.22;0.25;1" dur="8s" begin="4s" repeatCount="indefinite"/>
+          </g>
+          <text x="650" y="1188" font-size="18" font-weight="700" fill="#e6edf3">Hackathon teams</text>
+          <text x="650" y="1210" font-size="16" font-weight="400" fill="#9aa4b2">Fast, focused building</text>
+        </g>
+      
+
+        <g>
+          <rect x="885" y="1162" width="267" height="62" rx="11" fill="#131a24" stroke="rgba(88, 182, 255, 0.14)" stroke-width="1"/>
+          <rect x="885" y="1162" width="267" height="62" rx="11" fill="rgba(88, 182, 255, 0.12)" opacity="0">
+            <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="8s" begin="6s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="885" y="1162" width="267" height="62" rx="11" fill="none" stroke="#58b6ff" stroke-width="1.8" opacity="0">
+            <animate attributeName="opacity" values="0;0.95;0.95;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="8s" begin="6s" repeatCount="indefinite"/>
+          </rect>
+          <g fill="none" stroke="#9aa4b2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+            <path d="M909 1183l8.5 5v10L909 1203l-8.5-5V1188L909 1183z M909 1203V1193 M917.5 1188L909 1193 900.5 1188"/>
+          </g>
+          <g fill="none" stroke="#58b6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100" stroke-dashoffset="100">
+            <path d="M909 1183l8.5 5v10L909 1203l-8.5-5V1188L909 1183z M909 1203V1193 M917.5 1188L909 1193 900.5 1188"/>
+            <animate attributeName="stroke-dashoffset" values="100;0;0;100;100" keyTimes="0;0.10;0.22;0.25;1" dur="8s" begin="6s" repeatCount="indefinite"/>
+          </g>
+          <text x="929" y="1188" font-size="18" font-weight="700" fill="#e6edf3">Industry prototypes</text>
+          <text x="929" y="1210" font-size="16" font-weight="400" fill="#9aa4b2">From idea to working demo</text>
+        </g>
+      
     </g>
   
   </g>
