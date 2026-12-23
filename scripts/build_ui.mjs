@@ -1110,9 +1110,7 @@ for (const theme of ['dark', 'light']) {
     write(`about-opento-${theme}.svg`, buildFocusRowSvg('OPEN TO', CONFIG.openTo, true, theme));
     write(`now-strip-${theme}.svg`, buildNowStrip(theme));
     write(`glance-${theme}.svg`, buildGlance(theme));
-    write(`glance-header-${theme}.svg`, wrapInPanelTile(buildGlanceHeader(theme), theme, {
-      outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, animType: 'constellation', seed: 0,
-    }));
+    write(`glance-header-${theme}.svg`, buildGlanceHeader(theme));
     CONFIG.metrics.forEach((m, idx) => {
       const geom = idx < 4
         ? rowTileGeom(4, idx, { totalW: 900, outer: 14, gap: 10 })

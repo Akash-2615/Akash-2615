@@ -822,9 +822,7 @@ function buildHeaderSvg(themeName) {
 // ---------------------------------------------------------------------------
 for (const theme of ['dark', 'light']) {
   const files = [
-    [`philosophy-header-${theme}.svg`, wrapInPanelTile(buildHeaderSvg(theme), theme, {
-      outW: 900, padL: 14, padR: 14, padT: 0, padB: 4, edgeL: true, edgeR: true, animType: 'horizon', seed: 3,
-    })],
+    [`philosophy-header-${theme}.svg`, buildHeaderSvg(theme)],
     [`philosophy-principles-${theme}.svg`, wrapInPanelTile(buildPrinciplesSvg(theme), theme, {
       outW: 900, padL: 14, padR: 14, padT: 6, padB: 6, edgeL: true, edgeR: true, animType: 'horizon', seed: 0,
     })],

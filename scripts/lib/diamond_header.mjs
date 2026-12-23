@@ -133,9 +133,9 @@ export function buildDiamondHeaderSvg({
   font,
   themeName,
   idPrefix,
-  W = 872,
-  H = 64,
-  outerPanelTop = false,
+  W = 900,
+  H = 80,
+  outerPanelTop = true,
 }) {
   const th = THEMES[themeName];
   const id = `${idPrefix}-${themeName}`;
@@ -144,7 +144,7 @@ export function buildDiamondHeaderSvg({
   const boxW = Math.min(W - 40, Math.max(220, Math.ceil(titleW) + 104));
   const boxH = 54;
   const boxX = Math.round((W - boxW) / 2);
-  const boxY = Math.round((H - boxH) / 2);
+  const boxY = outerPanelTop ? 16 : Math.round((H - boxH) / 2);
   const c = 11; // 45-degree diamond chamfer cut
 
   const x1 = boxX;
@@ -157,7 +157,7 @@ export function buildDiamondHeaderSvg({
   const startX = Math.round(W / 2 - titleW / 2);
   const titlePath = font.getPath(titleText, startX, boxY + 32, titleSize, { kerning: true }).toPathData(2);
 
-  const midY = Math.round(H / 2);
+  const midY = Math.round(boxY + boxH / 2);
   const dLeftX = boxX + 24;
   const dRightX = boxX + boxW - 24;
   const dLeft = `<polygon points="${dLeftX - 5},${midY} ${dLeftX},${midY - 5} ${dLeftX + 5},${midY} ${dLeftX},${midY + 5}" fill="${th.accent}" opacity="0.80"><animate attributeName="opacity" values="0.45;1;0.45" dur="4s" repeatCount="indefinite"/></polygon>`;

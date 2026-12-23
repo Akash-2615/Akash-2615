@@ -555,9 +555,7 @@ if (!onlyArg) {
   for (const theme of ['dark', 'light']) {
     const hName = `contact-header-${theme}.svg`;
     const hPath = path.join(OUT_DIR, hName);
-    fs.writeFileSync(hPath, wrapInPanelTile(buildHeaderSvg(theme), theme, {
-      outW: 900, padL: 14, padR: 14, padT: 0, padB: 2, edgeL: true, edgeR: true, animType: 'matrix', seed: 8,
-    }), 'utf8');
+    fs.writeFileSync(hPath, buildHeaderSvg(theme), 'utf8');
     console.log(`${hName}: ${fs.statSync(hPath).size} bytes`);
   }
 }

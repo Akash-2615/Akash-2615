@@ -281,9 +281,7 @@ const CARDS = [
 const generated = [];
 for (const theme of ['dark', 'light']) {
   const files = [
-    [`research-header-${theme}.svg`, wrapInPanelTile(buildHeader(theme), theme, {
-      outW: 900, padL: 14, padR: 14, padT: 0, padB: 4, edgeL: true, edgeR: true, animType: 'waveform', seed: 0,
-    })],
+    [`research-header-${theme}.svg`, buildHeader(theme)],
     ...CARDS.map((c, idx) => [`research-${c.slug}-${theme}.svg`, wrapInPanelTile(buildCategoryCard(c, idx, theme), theme, {
       ...rowTileGeom(3, idx, { totalW: 900, outer: 15, gap: 12 }),
       padT: 4, padB: 6, animType: 'waveform', seed: idx + 1,
