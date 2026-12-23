@@ -70,24 +70,38 @@ function estimateChipWidth(label) {
 }
 
 function renderChips(chips, startX, startY, maxW, t) {
-  let cx = startX;
-  let cy = startY;
   const rowH = 36;
   const gapX = 10;
-  const out = [];
+  const rows = [];
+  let curRow = [];
+  let curW = 0;
 
   for (const chip of chips) {
     const w = estimateChipWidth(chip);
-    if (cx + w > startX + maxW && cx > startX) {
-      cx = startX;
-      cy += rowH;
+    const needed = curRow.length === 0 ? w : curW + gapX + w;
+    if (needed > maxW && curRow.length > 0) {
+      rows.push({ items: curRow, totalW: curW });
+      curRow = [{ chip, w }];
+      curW = w;
+    } else {
+      curRow.push({ chip, w });
+      curW = needed;
     }
-    out.push(
-      `<rect x="${cx}" y="${cy}" width="${w}" height="30" rx="15" fill="${t.chipBg}" stroke="${t.chipBorder}" stroke-width="1"/>` +
-        `<text x="${cx + w / 2}" y="${cy + 21}" text-anchor="middle" font-size="18" font-weight="500" fill="${t.text}">${esc(chip)}</text>`
-    );
-    cx += w + gapX;
   }
+  if (curRow.length > 0) rows.push({ items: curRow, totalW: curW });
+
+  const out = [];
+  rows.forEach((row, rIdx) => {
+    let cx = Math.round(startX + (maxW - row.totalW) / 2);
+    const cy = startY + rIdx * rowH;
+    for (const { chip, w } of row.items) {
+      out.push(
+        `<rect x="${cx}" y="${cy}" width="${w}" height="30" rx="15" fill="${t.chipBg}" stroke="${t.chipBorder}" stroke-width="1"/>` +
+          `<text x="${cx + w / 2}" y="${cy + 21}" text-anchor="middle" font-size="18" font-weight="500" fill="${t.text}">${esc(chip)}</text>`
+      );
+      cx += w + gapX;
+    }
+  });
   return out.join('\n');
 }
 

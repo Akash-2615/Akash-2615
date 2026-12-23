@@ -22,6 +22,7 @@ import logosJson from '@iconify-json/logos/icons.json' with { type: 'json' };
 import deviconJson from '@iconify-json/devicon/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
+import { CYCLE_CSS } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -70,40 +71,40 @@ const CONTACT = {
 };
 
 // ---------------------------------------------------------------------------
-// Design System Tokens (Olive theme)
+// Design System Tokens (synced with assets/ui & 24s cycle15)
 // ---------------------------------------------------------------------------
 const THEMES = {
   dark: {
-    panelBg: '#0d110c',
-    panelBdr: 'rgba(163,190,103,0.24)',
-    surfTop: '#151c13',
-    surfBot: '#10150e',
-    wellBg: '#1c2618',
-    bdrTop: 'rgba(163,190,103,0.28)',
-    bdrBot: 'rgba(163,190,103,0.08)',
+    panelBg: '#0a0e14',
+    panelBdr: 'rgba(88,182,255,0.22)',
+    surfTop: '#131a24',
+    surfBot: '#0e131b',
+    wellBg: '#192230',
+    bdrTop: 'rgba(255,255,255,0.14)',
+    bdrBot: 'rgba(255,255,255,0.04)',
     topHi: 'rgba(255,255,255,0.07)',
-    hairline: 'rgba(163,190,103,0.14)',
-    textPrimary: '#eef2e8',
-    textSecondary: '#a9b49c',
-    textTertiary: '#76826b',
-    glyph: 'rgba(238,242,232,0.92)',
-    accent: '#a3be67',
+    hairline: 'rgba(255,255,255,0.10)',
+    textPrimary: '#e6edf3',
+    textSecondary: '#9aa4b2',
+    textTertiary: '#6b7685',
+    glyph: 'rgba(230,237,243,0.90)',
+    accent: '#58b6ff',
   },
   light: {
-    panelBg: '#f6f8f2',
-    panelBdr: 'rgba(85,107,47,0.24)',
+    panelBg: '#f0f4f8',
+    panelBdr: 'rgba(9,105,218,0.22)',
     surfTop: '#ffffff',
-    surfBot: '#f7f9f4',
-    wellBg: '#ebf0e3',
-    bdrTop: 'rgba(85,107,47,0.24)',
-    bdrBot: 'rgba(85,107,47,0.08)',
-    topHi: 'rgba(255,255,255,0.95)',
-    hairline: 'rgba(85,107,47,0.14)',
-    textPrimary: '#1f2419',
-    textSecondary: '#545e48',
-    textTertiary: '#778269',
-    glyph: 'rgba(31,36,25,0.90)',
-    accent: '#556b2f',
+    surfBot: '#f6f8fa',
+    wellBg: '#eef2f6',
+    bdrTop: 'rgba(31,35,40,0.14)',
+    bdrBot: 'rgba(31,35,40,0.05)',
+    topHi: 'rgba(255,255,255,0.90)',
+    hairline: 'rgba(31,35,40,0.10)',
+    textPrimary: '#1f2328',
+    textSecondary: '#59636e',
+    textTertiary: '#818b98',
+    glyph: 'rgba(31,35,40,0.90)',
+    accent: '#0969da',
   },
 };
 
@@ -345,32 +346,27 @@ function buildFooterSvg(themeName) {
   const H = 260;
   const tr = createTextRenderer(FONTS, `ft${themeName[0]}`);
 
-  const eyebrowSvg = tr.render('cursiveBold', 'Thanks for visiting', 600, 54, 28, {
+  const eyebrowSvg = tr.render('serifBoldItalic', 'Thanks for visiting', 600, 52, 26, {
     anchor: 'middle',
     fill: `url(#${id}-shim)`,
   });
-  const headlineSvg = tr.render('timesBold', 'Let\u2019s build something intelligent.', 600, 102, 38, {
+  const headlineSvg = tr.render('timesBold', 'Let\u2019s build something intelligent.', 600, 100, 38, {
     anchor: 'middle',
     fill: th.textPrimary,
   });
-  const sublineSvg = tr.render('inter500', 'AI / ML Engineer · Coimbatore, India', 600, 228, 20, {
+  const sublineSvg = tr.render('timesBold', 'AI / ML Engineer · Coimbatore, India', 600, 229, 21, {
     anchor: 'middle',
     letterSpacing: 0.03,
-    fill: th.textSecondary,
+    fill: th.textPrimary,
   });
 
-  // Matrix fade glyphs behind the bottom role line (clipped to y: 204..242, x: 340..860)
-  const matrixGlyphs = ['0', '1', 'A', 'F', '7', 'C', '9', '3', 'E', '5'];
-  const subMatrix = [];
-  for (let c = 0; c < 18; c++) {
-    const gx = 355 + c * 29;
-    const gy = 228;
-    const ch = matrixGlyphs[(c * 3 + 5) % matrixGlyphs.length];
-    const dur = (3.6 + (c % 4) * 0.7).toFixed(1);
-    const beg = ((c * 0.28) % 3.2).toFixed(2);
-    subMatrix.push(
-      `<text x="${gx}" y="${gy}" opacity="0.02">${ch}<animate attributeName="opacity" values="0.02;0.18;0.02" dur="${dur}s" begin="${beg}s" repeatCount="indefinite"/></text>`
-    );
+  // Sparkling dot-matrix shimmer inside the bottom pill (matching header-akash-v2.svg)
+  const subDots = [];
+  for (let c = 0; c < 44; c++) {
+    const dx = 370 + c * 10.6;
+    const dy = 212 + ((c * 7) % 3) * 8;
+    const op = [0.58, 0.24, 0.44][c % 3];
+    subDots.push(`<rect x="${dx.toFixed(1)}" y="${dy}" width="2.2" height="2.2" rx="0.5" opacity="${op}"/>`);
   }
 
   // Convert signature "Akash S" directly to absolute SVG <path> strokes for handwriting draw animation
@@ -418,6 +414,7 @@ function buildFooterSvg(themeName) {
   <title>Thanks for visiting — Akash S</title>
   <desc>Thanks for visiting. Let's build something intelligent. Akash S — AI / ML Engineer, Coimbatore, India.</desc>
   <style>
+${CYCLE_CSS}
     .sig-path {
       stroke-dasharray: 420;
       stroke-dashoffset: 420;
@@ -450,21 +447,33 @@ function buildFooterSvg(themeName) {
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="0">
-      <stop offset="0%" stop-color="${th.textSecondary}"/>
-      <stop offset="35%" stop-color="${th.textSecondary}"/>
+      <stop offset="0%" stop-color="${th.textPrimary}"/>
+      <stop offset="35%" stop-color="${th.textPrimary}"/>
       <stop offset="50%" stop-color="${th.accent}"/>
-      <stop offset="65%" stop-color="${th.textSecondary}"/>
-      <stop offset="100%" stop-color="${th.textSecondary}"/>
+      <stop offset="65%" stop-color="${th.textPrimary}"/>
+      <stop offset="100%" stop-color="${th.textPrimary}"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="280 0;860 0" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
-    <clipPath id="${id}-sub-clip">
-      <rect x="340" y="204" width="520" height="38">
-        <animate attributeName="width" values="520;520;0;520" keyTimes="0;0.78;0.88;1" dur="10s" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
+    <linearGradient id="${id}-maskL2R" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000000">
+        <animate attributeName="offset" values="0;0;0;1;1" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0" stop-color="#ffffff">
+        <animate attributeName="offset" values="0;0;0;1;1" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0" stop-color="#ffffff">
+        <animate attributeName="offset" values="0;1;1;1;1" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0" stop-color="#000000">
+        <animate attributeName="offset" values="0;1;1;1;1" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <mask id="${id}-sub-mask">
+      <rect x="340" y="200" width="520" height="44" fill="url(#${id}-maskL2R)"/>
+    </mask>
     ${tr.defsMarkup()}
   </defs>
-  <g>
+  <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-glow)"/>
     <line x1="20" y1="1.5" x2="${W - 20}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
@@ -472,13 +481,17 @@ function buildFooterSvg(themeName) {
     ${buildEdgeNet(true)}
     ${eyebrowSvg}
     ${headlineSvg}
-    <rect x="420" y="120" width="360" height="1.8" rx="0.9" fill="${th.accent}" opacity="0.75">
+    <rect x="420" y="118" width="360" height="1.8" rx="0.9" fill="${th.accent}" opacity="0.75">
       <animate attributeName="x" values="600;420;420;600" keyTimes="0;0.18;0.88;1" dur="10s" repeatCount="indefinite"/>
       <animate attributeName="width" values="0;360;360;0" keyTimes="0;0.18;0.88;1" dur="10s" repeatCount="indefinite"/>
     </rect>
     <path class="sig-path" d="${sigPathData}" fill="${th.accent}" stroke="${th.accent}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" text-anchor="middle" fill="${th.accent}">${subMatrix.join('')}</g>
-    <g clip-path="url(#${id}-sub-clip)">
+    <rect x="350" y="204" width="500" height="36" rx="18" fill="${th.wellBg}" fill-opacity="0.55" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1" mask="url(#${id}-sub-mask)"/>
+    <g fill="${th.accent}" opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0;1;0" keyTimes="0;0.08;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
+      ${subDots.join('')}
+    </g>
+    <g mask="url(#${id}-sub-mask)">
       ${sublineSvg}
     </g>
   </g>
@@ -562,12 +575,10 @@ function contactTileGeom(groupSlug, idx) {
 
 if (!onlyArg) {
   for (const theme of ['dark', 'light']) {
-    const th = THEMES[theme];
     const hName = `contact-header-${theme}.svg`;
     const hPath = path.join(OUT_DIR, hName);
     fs.writeFileSync(hPath, wrapInPanelTile(buildHeaderSvg(theme), theme, {
-      outW: 900, padL: 14, padR: 14, padT: 0, padB: 2, edgeL: true, edgeR: true, animType: 'matrix', seed: 8, noCycle: true,
-      panelBg: th.panelBg, panelBdr: th.panelBdr, accent: th.accent,
+      outW: 900, padL: 14, padR: 14, padT: 0, padB: 2, edgeL: true, edgeR: true, animType: 'matrix', seed: 8,
     }), 'utf8');
     console.log(`${hName}: ${fs.statSync(hPath).size} bytes`);
   }
@@ -576,12 +587,10 @@ if (!onlyArg) {
 for (const group of CONTACT.groups) {
   if (!onlyArg) {
     for (const theme of ['dark', 'light']) {
-      const th = THEMES[theme];
       const gName = `contact-group-${group.slug}-${theme}.svg`;
       const gPath = path.join(OUT_DIR, gName);
       fs.writeFileSync(gPath, wrapInPanelTile(buildGroupLabelSvg(group, theme), theme, {
-        outW: 900, padL: 14, padR: 14, padT: 4, padB: 2, edgeL: true, edgeR: true, animType: 'matrix', seed: globalIdx, noCycle: true,
-        panelBg: th.panelBg, panelBdr: th.panelBdr, accent: th.accent,
+        outW: 900, padL: 14, padR: 14, padT: 4, padB: 2, edgeL: true, edgeR: true, animType: 'matrix', seed: globalIdx,
       }), 'utf8');
       console.log(`${gName}: ${fs.statSync(gPath).size} bytes`);
     }
@@ -594,12 +603,10 @@ for (const group of CONTACT.groups) {
     }
     const geom = contactTileGeom(group.slug, i);
     for (const theme of ['dark', 'light']) {
-      const th = THEMES[theme];
       const bName = `contact-${item.key}-${theme}.svg`;
       const bPath = path.join(OUT_DIR, bName);
       fs.writeFileSync(bPath, wrapInPanelTile(buildLinkBlockSvg(item, globalIdx, theme), theme, {
-        ...geom, padT: 4, padB: 6, animType: 'matrix', seed: globalIdx + 1, noCycle: true,
-        panelBg: th.panelBg, panelBdr: th.panelBdr, accent: th.accent,
+        ...geom, padT: 4, padB: 6, animType: 'matrix', seed: globalIdx + 1,
       }), 'utf8');
       console.log(`${bName}: ${fs.statSync(bPath).size} bytes`);
     }

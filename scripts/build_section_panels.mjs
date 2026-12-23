@@ -45,11 +45,7 @@ function esc(s) {
 
 function buildTopPanel(slug, label, themeName) {
   const isContact = slug === 'contact';
-  const th = isContact
-    ? (themeName === 'dark'
-        ? { panelBg: '#0d110c', panelBdr: 'rgba(163,190,103,0.24)', topHi: 'rgba(255,255,255,0.07)', accent: '#a3be67' }
-        : { panelBg: '#f6f8f2', panelBdr: 'rgba(85,107,47,0.24)', topHi: 'rgba(255,255,255,0.9)', accent: '#556b2f' })
-    : THEMES[themeName];
+  const th = THEMES[themeName];
   const id = `pt-${slug}-${themeName}`;
   const W = 900;
   const H = isContact ? 18 : 34;
@@ -65,13 +61,13 @@ function buildTopPanel(slug, label, themeName) {
   <title>${esc(label)} Panel Top</title>
   <desc>Overall background panel top frame for ${esc(label)}</desc>
   <style>
-${isContact ? '' : CYCLE_CSS}
+${CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 18 A 17 17 0 0 1 18 1 L ${W - 18} 1 A 17 17 0 0 1 ${W - 1} 18 L ${W - 1} ${H} Z"/></clipPath>
   </defs>
-  <g${isContact ? '' : ' class="accent-cycle"'}>
+  <g class="accent-cycle">
     <path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H} Z" fill="${th.panelBg}"/>
     ${bgEffects}
     <line x1="18" y1="1.5" x2="${W - 18}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
@@ -82,11 +78,7 @@ ${isContact ? '' : CYCLE_CSS}
 
 function buildBotPanel(slug, label, themeName) {
   const isContact = slug === 'contact';
-  const th = isContact
-    ? (themeName === 'dark'
-        ? { panelBg: '#0d110c', panelBdr: 'rgba(163,190,103,0.24)', topHi: 'rgba(255,255,255,0.07)', accent: '#a3be67' }
-        : { panelBg: '#f6f8f2', panelBdr: 'rgba(85,107,47,0.24)', topHi: 'rgba(255,255,255,0.9)', accent: '#556b2f' })
-    : THEMES[themeName];
+  const th = THEMES[themeName];
   const id = `pb-${slug}-${themeName}`;
   const W = 900;
   const H = isContact ? 18 : 38;
@@ -105,13 +97,13 @@ function buildBotPanel(slug, label, themeName) {
   <title>${esc(label)} Panel Footer</title>
   <desc>Overall background panel bottom frame for ${esc(label)}</desc>
   <style>
-${isContact ? '' : CYCLE_CSS}
+${CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 0 L 1 20 A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} 20 L ${W - 1} 0 Z"/></clipPath>
   </defs>
-  <g${isContact ? '' : ' class="accent-cycle"'}>
+  <g class="accent-cycle">
     <path d="M 0.5 0 L 0.5 20 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 20 L ${W - 0.5} 0 Z" fill="${th.panelBg}"/>
     ${bgEffects}
     <path d="M 0.5 0 L 0.5 20 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 20 L ${W - 0.5} 0" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
