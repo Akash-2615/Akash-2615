@@ -1,45 +1,52 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { getIconData, iconToSVG } from '@iconify/utils';
+import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
+import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { CYCLE_CSS } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'assets');
 
+// Synced with assets/ui and assets/panels + 24s cycle15 hue-rotate
 const THEMES = {
   dark: {
-    bg: '#0d1117',
-    cardBg: '#1c1214',
-    cardBorder: '#3b2327',
-    insetBg: '#140d0f',
-    insetBorder: '#2e1b1f',
-    accent: '#ff8a93',
-    accentSoft: 'rgba(255, 138, 147, 0.14)',
-    accentBorder: 'rgba(255, 138, 147, 0.35)',
-    text: '#f5e9ea',
-    textMuted: '#cbb6b8',
-    textSubtle: '#9e8789',
-    chipBg: '#27181b',
-    chipBorder: '#472a2f',
-    divider: '#321e22',
-    stripBg: '#151013',
+    panelBg: '#0a0e14',
+    panelBdr: 'rgba(88, 182, 255, 0.24)',
+    topHi: 'rgba(255, 255, 255, 0.08)',
+    cardBg: '#131a24',
+    cardBorder: 'rgba(88, 182, 255, 0.20)',
+    insetBg: '#0e131b',
+    insetBorder: 'rgba(88, 182, 255, 0.14)',
+    accent: '#58b6ff',
+    accentSoft: 'rgba(88, 182, 255, 0.12)',
+    accentBorder: 'rgba(88, 182, 255, 0.36)',
+    text: '#e6edf3',
+    textMuted: '#9aa4b2',
+    chipBg: '#192230',
+    chipBorder: 'rgba(88, 182, 255, 0.22)',
+    divider: 'rgba(255, 255, 255, 0.10)',
+    stripBg: '#111822',
   },
   light: {
-    bg: '#ffffff',
-    cardBg: '#fffafb',
-    cardBorder: '#f0cfd5',
-    insetBg: '#fdf2f4',
-    insetBorder: '#f2d6dc',
-    accent: '#b4233c',
-    accentSoft: 'rgba(180, 35, 60, 0.08)',
-    accentBorder: 'rgba(180, 35, 60, 0.28)',
+    panelBg: '#f0f4f8',
+    panelBdr: 'rgba(9, 105, 218, 0.22)',
+    topHi: 'rgba(255, 255, 255, 0.92)',
+    cardBg: '#ffffff',
+    cardBorder: 'rgba(9, 105, 218, 0.18)',
+    insetBg: '#f6f8fa',
+    insetBorder: 'rgba(9, 105, 218, 0.14)',
+    accent: '#0969da',
+    accentSoft: 'rgba(9, 105, 218, 0.08)',
+    accentBorder: 'rgba(9, 105, 218, 0.28)',
     text: '#1f2328',
-    textMuted: '#4b3b3e',
-    textSubtle: '#6e565a',
-    chipBg: '#fbecef',
-    chipBorder: '#ecc8d0',
-    divider: '#f0d7dc',
-    stripBg: '#fdf5f7',
+    textMuted: '#59636e',
+    chipBg: '#eef4fb',
+    chipBorder: 'rgba(9, 105, 218, 0.22)',
+    divider: 'rgba(31, 35, 40, 0.10)',
+    stripBg: '#f8fafc',
   },
 };
 
@@ -84,7 +91,6 @@ function renderChips(chips, startX, startY, maxW, t) {
   return out.join('\n');
 }
 
-// Visual 01: Agent nodes around an orchestrator with message pulses
 function renderVisual01(x, y, w, h, t, idPrefix) {
   const cx = x + w / 2;
   const cy = y + h / 2;
@@ -131,7 +137,6 @@ function renderVisual01(x, y, w, h, t, idPrefix) {
   `;
 }
 
-// Visual 02: Graph lighting up node by node + curve converging to optimum
 function renderVisual02(x, y, w, h, t, idPrefix) {
   const nodes = [
     { nx: x + 42, ny: y + h / 2 },
@@ -197,7 +202,6 @@ function renderVisual02(x, y, w, h, t, idPrefix) {
   `;
 }
 
-// Visual 03: Live sensor waveform with anomaly spike detected and ringed
 function renderVisual03(x, y, w, h, t) {
   const midY = y + h / 2 + 8;
   const sx = x + 22;
@@ -239,7 +243,6 @@ function renderVisual03(x, y, w, h, t) {
   `;
 }
 
-// Visual 04: Input features flowing into a model, most important ones highlighted
 function renderVisual04(x, y, w, h, t, idPrefix) {
   const fx = x + 26;
   const mx = x + 318;
@@ -371,7 +374,7 @@ function renderCard(c, x, y, cardW, cardH, t, idPrefix) {
       <rect x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="18" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
       <rect class="border-sweep" x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="18" fill="none" stroke="${t.accent}" stroke-width="2" stroke-dasharray="180 ${perim}" style="animation-delay: ${c.sweepDelay};"/>
       <text x="${innerX}" y="${y + 36}" font-size="18" font-weight="700" letter-spacing="1.4" fill="${t.accent}">${c.num}</text>
-      <text x="${innerX}" y="${y + 68}" font-size="25" font-weight="700" font-family="Georgia, 'Times New Roman', Times, serif" fill="${t.text}">${esc(c.title)}</text>
+      <text x="${innerX}" y="${y + 68}" font-size="25" font-weight="700" class="serif" fill="${t.text}">${esc(c.title)}</text>
       ${c.visual(innerX, y + 84, innerW, 118, t, idPrefix)}
       ${purposeSvg}
       ${chipsSvg}
@@ -385,11 +388,12 @@ function renderCard(c, x, y, cardW, cardH, t, idPrefix) {
 function svgWrapper(W, H, perim, t, body) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Let's Build Together — Open to research, open-source and applied AI collaborations across Agentic and Reasoning Systems, Learning Methods, Industrial and Connected Systems, and Trust and Domains.">
   <style>
+${CYCLE_CSS}
     text {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
     }
     .serif {
-      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-family: 'Times New Roman', Times, Georgia, serif;
     }
     .card {
       opacity: 0;
@@ -413,10 +417,14 @@ function svgWrapper(W, H, perim, t, body) {
     @media (prefers-reduced-motion: reduce) {
       .card { opacity: 1; transform: none; animation: none; }
       .border-sweep { animation: none; opacity: 0; }
+      * { animation: none !important; }
     }
   </style>
-  <rect width="${W}" height="${H}" rx="20" fill="${t.bg}"/>
-  ${body}
+  <g class="accent-cycle">
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.panelBg}" stroke="${t.panelBdr}" stroke-width="1"/>
+    <line x1="20" y1="1.5" x2="${W - 20}" y2="1.5" stroke="${t.topHi}" stroke-width="1"/>
+    ${body}
+  </g>
 </svg>
 `;
 }
@@ -456,8 +464,10 @@ function buildDesktopSvg(themeName) {
     })
     .join('\n');
 
-  const closingY = stripY + stripH + 44;
-  const H = closingY + 32;
+  const ctaY = stripY + stripH + 20;
+  const ctaH = 68;
+  const ctaPerim = 2 * (stripW + ctaH);
+  const H = ctaY + ctaH + 28;
 
   const body = `
     <text x="${W / 2}" y="64" text-anchor="middle" class="serif" font-size="38" font-weight="700" fill="${t.text}">Let&#8217;s Build Together</text>
@@ -465,14 +475,24 @@ function buildDesktopSvg(themeName) {
     ${cardsSvg}
     <g>
       <rect x="${padX}" y="${stripY}" width="${stripW}" height="${stripH}" rx="16" fill="${t.stripBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
-      <text x="${W / 2}" y="${stripY + 34}" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="1.4" fill="${t.accent}">WAYS TO WORK TOGETHER</text>
+      <text x="${W / 2}" y="${stripY + 34}" text-anchor="middle" class="serif" font-size="19" font-weight="700" letter-spacing="1.6" fill="${t.accent}">WAYS TO WORK TOGETHER</text>
       ${stepsSvg}
       <line x1="${padX + 60}" y1="${stripY + 94}" x2="${padX + stripW - 60}" y2="${stripY + 94}" stroke="${t.divider}" stroke-width="2" stroke-linecap="round"/>
       <line x1="${padX + 60}" y1="${stripY + 94}" x2="${padX + stripW - 60}" y2="${stripY + 94}" stroke="${t.accent}" stroke-width="3" stroke-linecap="round" stroke-dasharray="130 ${stripW}">
         <animate attributeName="stroke-dashoffset" from="130" to="-${stripW - 120}" dur="4.5s" repeatCount="indefinite"/>
       </line>
     </g>
-    <text x="${W / 2}" y="${closingY}" text-anchor="middle" class="serif" font-style="italic" font-size="21" fill="${t.text}">&#8220;If you&#8217;re building something at the frontier of applied AI, let&#8217;s talk.&#8221;</text>
+    <g>
+      <rect x="${padX}" y="${ctaY}" width="${stripW}" height="${ctaH}" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
+      <rect x="${padX}" y="${ctaY}" width="${stripW}" height="${ctaH}" rx="14" fill="none" stroke="${t.accent}" stroke-width="1.8" stroke-dasharray="160 ${ctaPerim}" opacity="0.75">
+        <animate attributeName="stroke-dashoffset" from="160" to="-${ctaPerim}" dur="6.5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="${padX + 34}" cy="${ctaY + ctaH / 2}" r="5" fill="${t.accent}">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="4;6;4" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="${W / 2}" y="${ctaY + 41}" text-anchor="middle" class="serif" font-style="italic" font-size="22" fill="${t.text}">&#8220;If you&#8217;re building something at the frontier of applied AI, let&#8217;s talk.&#8221;</text>
+    </g>
   `;
 
   return svgWrapper(W, H, perim, t, body);
@@ -497,8 +517,10 @@ function buildMobileSvg(themeName) {
   const stripH = 148;
   const stripW = cardW;
 
-  const closingY = stripY + stripH + 42;
-  const H = closingY + 62;
+  const ctaY = stripY + stripH + 20;
+  const ctaH = 92;
+  const ctaPerim = 2 * (stripW + ctaH);
+  const H = ctaY + ctaH + 26;
 
   const body = `
     <text x="${W / 2}" y="58" text-anchor="middle" class="serif" font-size="34" font-weight="700" fill="${t.text}">Let&#8217;s Build Together</text>
@@ -507,7 +529,7 @@ function buildMobileSvg(themeName) {
     ${cardsSvg}
     <g>
       <rect x="${padX}" y="${stripY}" width="${stripW}" height="${stripH}" rx="16" fill="${t.stripBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
-      <text x="${W / 2}" y="${stripY + 34}" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="1.4" fill="${t.accent}">WAYS TO WORK TOGETHER</text>
+      <text x="${W / 2}" y="${stripY + 34}" text-anchor="middle" class="serif" font-size="19" font-weight="700" letter-spacing="1.6" fill="${t.accent}">WAYS TO WORK TOGETHER</text>
       <text x="${padX + 150}" y="${stripY + 72}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.text}">Research co-authoring</text>
       <text x="${padX + 276}" y="${stripY + 72}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.accent}">&#8594;</text>
       <text x="${padX + 410}" y="${stripY + 72}" text-anchor="middle" font-size="18" font-weight="600" fill="${t.text}">Open-source builds</text>
@@ -519,11 +541,51 @@ function buildMobileSvg(themeName) {
         <animate attributeName="stroke-dashoffset" from="90" to="-${stripW - 72}" dur="4.5s" repeatCount="indefinite"/>
       </line>
     </g>
-    <text x="${W / 2}" y="${closingY}" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="${t.text}">&#8220;If you&#8217;re building something at the frontier</text>
-    <text x="${W / 2}" y="${closingY + 28}" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="${t.text}">of applied AI, let&#8217;s talk.&#8221;</text>
+    <g>
+      <rect x="${padX}" y="${ctaY}" width="${stripW}" height="${ctaH}" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
+      <rect x="${padX}" y="${ctaY}" width="${stripW}" height="${ctaH}" rx="14" fill="none" stroke="${t.accent}" stroke-width="1.8" stroke-dasharray="120 ${ctaPerim}" opacity="0.75">
+        <animate attributeName="stroke-dashoffset" from="120" to="-${ctaPerim}" dur="6.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="${W / 2}" y="${ctaY + 38}" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="${t.text}">&#8220;If you&#8217;re building something at the frontier</text>
+      <text x="${W / 2}" y="${ctaY + 68}" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="${t.text}">of applied AI, let&#8217;s talk.&#8221;</text>
+    </g>
   `;
 
   return svgWrapper(W, H, perim, t, body);
+}
+
+// Clickable icon pill buttons below the SVG (Email, LinkedIn, Portfolio)
+function buildActionButton(key, label, iconSpec, brandColor, themeName) {
+  const t = THEMES[themeName];
+  const W = 210;
+  const H = 52;
+  const iconData = iconSpec.si
+    ? getIconData(simpleIconsJson, iconSpec.si)
+    : getIconData(lucideJson, iconSpec.lucide);
+  const rendered = iconToSVG(iconData, { height: 20 });
+  const vb = rendered.attributes.viewBox || '0 0 24 24';
+  const body = iconSpec.si
+    ? rendered.body.replace(/currentColor/g, brandColor).replace(/fill="[^"]*"/g, `fill="${brandColor}"`)
+    : rendered.body.replace(/currentColor/g, brandColor);
+  const iconSvg = iconSpec.si
+    ? `<svg x="20" y="16" width="20" height="20" viewBox="${vb}" fill="${brandColor}">${body}</svg>`
+    : `<svg x="20" y="16" width="20" height="20" viewBox="${vb}" fill="none" stroke="${brandColor}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(label)}">
+  <style>
+${CYCLE_CSS}
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g class="accent-cycle">
+    <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
+    <rect x="12" y="10" width="36" height="32" rx="9" fill="${brandColor}" fill-opacity="0.14" stroke="${brandColor}" stroke-opacity="0.35" stroke-width="1"/>
+    ${iconSvg}
+    <text x="62" y="32" font-size="18" font-weight="600" fill="${t.text}">${esc(label)}</text>
+    <path d="M180 30l6-6m-4.5 0H186v4.5" fill="none" stroke="${t.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
+`;
 }
 
 for (const theme of ['dark', 'light']) {
@@ -534,4 +596,15 @@ for (const theme of ['dark', 'light']) {
   const mobilePath = path.join(OUT_DIR, `collaborate-mobile-${theme}.svg`);
   fs.writeFileSync(mobilePath, buildMobileSvg(theme), 'utf8');
   console.log(`Wrote ${mobilePath}`);
+
+  const buttons = [
+    ['email', 'Email', { si: 'gmail' }, '#EA4335'],
+    ['linkedin', 'LinkedIn', { si: 'linkedin' }, '#0A66C2'],
+    ['portfolio', 'Portfolio', { lucide: 'globe' }, THEMES[theme].accent],
+  ];
+  for (const [key, label, spec, color] of buttons) {
+    const btnPath = path.join(OUT_DIR, `collaborate-link-${key}-${theme}.svg`);
+    fs.writeFileSync(btnPath, buildActionButton(key, label, spec, color, theme), 'utf8');
+    console.log(`Wrote ${btnPath}`);
+  }
 }
