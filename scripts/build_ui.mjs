@@ -15,6 +15,7 @@ import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
+import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -971,23 +972,11 @@ function buildGlanceSubPanel(m, idx, themeName) {
 }
 
 function buildGlanceHeader(themeName) {
-  const th = DS[themeName];
-  const id = `gh-${themeName}`;
-  const W = 900;
-  const H = 56;
-  const defs = cardDefs(id, th, { cornerGlow: true, sweep: true });
-  const surf = cardSurface({ id, x: 0.5, y: 0.5, w: W - 1, h: H - 1, th, r: 16, cornerGlow: true, sweep: true });
-  const title = textToPath(FONTS.inter600, 'OVERVIEW', 24, 450, 35, { anchor: 'middle', letterSpacing: 0.02, fill: th.textPrimary });
-  const pill = `  <rect x="764" y="16" width="108" height="24" rx="12" fill="${th.accent}" fill-opacity="0.12" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1"/>
-  ${textToPath(FONTS.mono500, 'OVERVIEW', 10, 818, 31.5, { anchor: 'middle', letterSpacing: 0.14, fill: th.accent })}`;
-  const borderGlow = glowingBorderWave(W, H, 16, th);
-  return wrapSvg({
-    width: W,
-    height: H,
-    title: 'OVERVIEW',
-    desc: 'Overview metrics',
-    defs,
-    body: `${surf}\n  ${title}\n${pill}\n${borderGlow}`,
+  return buildDiamondHeaderSvg({
+    titleText: 'OVERVIEW',
+    font: FONTS.inter600,
+    themeName,
+    idPrefix: 'gh',
   });
 }
 

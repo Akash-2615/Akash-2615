@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -114,61 +115,12 @@ function hudBrackets(W, H, color, len = 12, pad = 6) {
 }
 
 function buildHeader(themeName) {
-  const th = THEMES[themeName];
-  const id = `ah-${themeName}`;
-  const W = 900;
-  const H = 56;
-  const titleText = 'ACHIEVEMENTS & RECOGNITION';
-  const titleSize = 24;
-  const titleW = Math.ceil(fontBold.getAdvanceWidth(titleText, titleSize, { kerning: true, letterSpacing: 0.02 }));
-  const startX = Math.round(450 - titleW / 2);
-  const endX = startX + titleW + 4;
-  const titlePath = fontBold.getPath(titleText, startX, 35, titleSize, { kerning: true, letterSpacing: 0.02 }).toPathData(2);
-  const mat = matrixGrid(W, H, th.accent, 16, 0.16);
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
-  <title>ACHIEVEMENTS &amp; RECOGNITION</title>
-  <desc>Achievements and Recognition</desc>
-  <style>
-${CYCLE_CSS}
-  </style>
-  <defs>
-    <clipPath id="${id}-outer"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="12"/></clipPath>
-    <clipPath id="${id}-clip"><rect x="${startX - 2}" y="8" width="${titleW + 6}" height="34">
-      <animate attributeName="width" values="0;${titleW + 6};${titleW + 6};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
-    </rect></clipPath>
-    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="240" y2="0">
-      <stop offset="0%" stop-color="${th.title}"/>
-      <stop offset="35%" stop-color="${th.title}"/>
-      <stop offset="50%" stop-color="${th.accent}"/>
-      <stop offset="65%" stop-color="${th.title}"/>
-      <stop offset="100%" stop-color="${th.title}"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="${startX - 240} 0;${endX + 40} 0" dur="4s" repeatCount="indefinite"/>
-    </linearGradient>
-  </defs>
-  <g class="accent-cycle">
-    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${th.bgTop}" stroke="${th.bdr}" stroke-width="1"/>
-    <g clip-path="url(#${id}-outer)">
-${mat}
-    </g>
-${hudBrackets(W, H, th.accent, 10, 5)}
-    <g clip-path="url(#${id}-clip)">
-      <path d="${titlePath}" fill="${th.glitchA}" opacity="0">
-        <animate attributeName="opacity" values="0;0;0.75;0;0;0.6;0;0" keyTimes="0;0.42;0.44;0.46;0.84;0.86;0.88;1" dur="5s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="translate" values="0 0;-3 0;2 -1;0 0;3 0;0 0" keyTimes="0;0.42;0.44;0.46;0.86;1" dur="5s" repeatCount="indefinite"/>
-      </path>
-      <path d="${titlePath}" fill="${th.glitchB}" opacity="0">
-        <animate attributeName="opacity" values="0;0;0.75;0;0;0.6;0;0" keyTimes="0;0.42;0.44;0.46;0.84;0.86;0.88;1" dur="5s" repeatCount="indefinite"/>
-        <animateTransform attributeName="transform" type="translate" values="0 0;3 0;-2 1;0 0;-3 0;0 0" keyTimes="0;0.42;0.44;0.46;0.86;1" dur="5s" repeatCount="indefinite"/>
-      </path>
-      <path d="${titlePath}" fill="url(#${id}-shim)"/>
-    </g>
-    <rect x="${endX}" y="15" width="2.2" height="22" rx="1" fill="${th.accent}">
-      <animate attributeName="x" values="${startX};${endX};${endX};${startX}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
-    </rect>
-  </g>
-</svg>\n`;
+  return buildDiamondHeaderSvg({
+    titleText: 'ACHIEVEMENTS & RECOGNITION',
+    font: fontBold,
+    themeName,
+    idPrefix: 'ah',
+  });
 }
 
 function buildAchievementCard(item, idx, themeName) {

@@ -13,6 +13,7 @@ import logosJson from '@iconify-json/logos/icons.json' with { type: 'json' };
 import deviconJson from '@iconify-json/devicon/icons.json' with { type: 'json' };
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -336,56 +337,15 @@ const CYCLE_CSS = `    @keyframes cycle15 {
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }`;
 
 function buildProjectsHeader(themeName) {
-  const th = THEMES[themeName];
-  const id = `ph-${themeName}`;
-  const W = 900;
-  const H = 64;
-  const titleText = 'FEATURED PROJECTS';
-  const titleSize = 24;
-  const titleW = Math.ceil(fontBold.getAdvanceWidth(titleText, titleSize, { kerning: true }));
-  const startX = Math.round(450 - titleW / 2);
-  const endX = startX + titleW + 4;
-  const titlePath = fontBold.getPath(titleText, startX, 38, titleSize, { kerning: true }).toPathData(2);
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
-  <title>FEATURED PROJECTS</title>
-  <desc>Featured Projects</desc>
-  <style>
-${CYCLE_CSS}
-  </style>
-  <defs>
-    <clipPath id="${id}-clip"><rect x="${startX - 2}" y="12" width="${titleW + 6}" height="34">
-      <animate attributeName="width" values="0;${titleW + 6};${titleW + 6};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
-    </rect></clipPath>
-    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="240" y2="0">
-      <stop offset="0%" stop-color="${th.title}"/>
-      <stop offset="35%" stop-color="${th.title}"/>
-      <stop offset="50%" stop-color="${th.accent}"/>
-      <stop offset="65%" stop-color="${th.title}"/>
-      <stop offset="100%" stop-color="${th.title}"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="${startX - 240} 0;${endX + 40} 0" dur="4s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="${id}-line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
-      <stop offset="20%" stop-color="${th.accent}" stop-opacity="0.45"/>
-      <stop offset="80%" stop-color="${th.accent}" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <g class="accent-cycle">
-    <path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H} Z" fill="${th.panelBg}"/>
-    <path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H}" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
-    <line x1="18.5" y1="1.5" x2="${W - 18.5}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
-    <g clip-path="url(#${id}-clip)">
-      <path d="${titlePath}" fill="url(#${id}-shim)"/>
-    </g>
-    <rect x="${endX}" y="18" width="2.2" height="22" rx="1" fill="${th.accent}">
-      <animate attributeName="x" values="${startX};${endX};${endX};${startX}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
-    </rect>
-    <line x1="28" y1="54" x2="872" y2="54" stroke="${th.hairline}" stroke-width="1"/>
-  </g>
-</svg>\n`;
+  return buildDiamondHeaderSvg({
+    titleText: 'FEATURED PROJECTS',
+    font: fontBold,
+    themeName,
+    idPrefix: 'prh',
+    W: 900,
+    H: 74,
+    outerPanelTop: true,
+  });
 }
 
 function buildProjectsFooter(themeName) {

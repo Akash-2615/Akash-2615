@@ -16,6 +16,7 @@ import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
+import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -110,64 +111,12 @@ function simpleGlyph(name, size, x, y, color, prefix) {
 }
 
 function buildHeader(themeName) {
-  const th = THEMES[themeName];
-  const id = `rh-${themeName}`;
-  const W = 900;
-  const H = 48;
-  const titleText = 'RESEARCH & PUBLICATIONS';
-  const titleSize = 24;
-  const titleW = Math.ceil(fontBold.getAdvanceWidth(titleText, titleSize, { kerning: true }));
-  const startX = Math.round(450 - titleW / 2);
-  const endX = startX + titleW + 4;
-  const titlePath = fontBold.getPath(titleText, startX, 27, titleSize, { kerning: true }).toPathData(2);
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
-  <title>RESEARCH &amp; PUBLICATIONS</title>
-  <desc>Research &amp; Publications</desc>
-  <style>
-${CYCLE_CSS}
-  </style>
-  <defs>
-    <clipPath id="${id}-clip"><rect x="${startX - 2}" y="2" width="${titleW + 6}" height="34">
-      <animate attributeName="width" values="0;${titleW + 6};${titleW + 6};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
-    </rect></clipPath>
-    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="240" y2="0">
-      <stop offset="0%" stop-color="${th.title}"/>
-      <stop offset="35%" stop-color="${th.title}"/>
-      <stop offset="50%" stop-color="${th.accent}"/>
-      <stop offset="65%" stop-color="${th.title}"/>
-      <stop offset="100%" stop-color="${th.title}"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="${startX - 240} 0;${endX + 40} 0" dur="4s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="${id}-line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
-      <stop offset="20%" stop-color="${th.accent}" stop-opacity="0.35"/>
-      <stop offset="80%" stop-color="${th.accent}" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
-      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="${id}-lclip"><rect x="120" y="39" width="660" height="3"/></clipPath>
-  </defs>
-  <g class="accent-cycle">
-    <g clip-path="url(#${id}-clip)">
-      <path d="${titlePath}" fill="url(#${id}-shim)"/>
-    </g>
-    <rect x="${endX}" y="6" width="2.4" height="23" rx="1" fill="${th.accent}">
-      <animate attributeName="x" values="${startX};${endX};${endX};${startX}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
-    </rect>
-    <line x1="120" y1="40" x2="780" y2="40" stroke="url(#${id}-line)" stroke-width="1"/>
-    <g clip-path="url(#${id}-lclip)">
-      <rect x="-40" y="39" width="160" height="2" fill="url(#${id}-swp)">
-        <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
-      </rect>
-    </g>
-  </g>
-</svg>\n`;
+  return buildDiamondHeaderSvg({
+    titleText: 'RESEARCH & PUBLICATIONS',
+    font: fontBold,
+    themeName,
+    idPrefix: 'rh',
+  });
 }
 
 function buildCategoryCard(card, idx, themeName) {

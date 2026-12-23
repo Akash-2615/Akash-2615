@@ -23,6 +23,7 @@ import deviconJson from '@iconify-json/devicon/icons.json' with { type: 'json' }
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
 import { CYCLE_CSS } from './lib/matrix.mjs';
+import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -352,7 +353,7 @@ function buildFooterSvg(themeName) {
   });
   const headlineSvg = tr.render('timesBold', 'Let\u2019s build something intelligent.', 600, 100, 38, {
     anchor: 'middle',
-    fill: th.textPrimary,
+    fill: `url(#${id}-shim)`,
   });
   const sublineSvg = tr.render('timesBold', 'AI / ML Engineer · Coimbatore, India', 600, 229, 21, {
     anchor: 'middle',
@@ -452,7 +453,7 @@ ${CYCLE_CSS}
       <stop offset="50%" stop-color="${th.accent}"/>
       <stop offset="65%" stop-color="${th.textPrimary}"/>
       <stop offset="100%" stop-color="${th.textPrimary}"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="280 0;860 0" dur="4.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="120 0;1060 0" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="${id}-maskL2R" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#000000">
@@ -471,11 +472,34 @@ ${CYCLE_CSS}
     <mask id="${id}-sub-mask">
       <rect x="340" y="200" width="520" height="44" fill="url(#${id}-maskL2R)"/>
     </mask>
+    <linearGradient id="${id}-scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="70%" stop-color="${th.accent}" stop-opacity="0.06"/>
+      <stop offset="96%" stop-color="${th.accent}" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="${id}-card-clip">
+      <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="17"/>
+    </clipPath>
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="${th.accent}" stroke-width="1.3" opacity="0.20">
+      <animate attributeName="opacity" values="0.18;0.62;0.18" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="${th.accent}" stroke-width="1.8" stroke-dasharray="220 2720" opacity="0.80">
+      <animate attributeName="stroke-dashoffset" values="220;-2720" dur="7s" repeatCount="indefinite"/>
+    </rect>
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-glow)"/>
+    <g clip-path="url(#${id}-card-clip)">
+      <rect x="-140" y="0" width="140" height="${H}" fill="url(#${id}-scan)">
+        <animate attributeName="x" values="-140;${W + 40}" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="-2" y="0" width="2" height="${H}" fill="${th.accent}" opacity="0.32">
+        <animate attributeName="x" values="-2;${W + 178}" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
     <line x1="20" y1="1.5" x2="${W - 20}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
     ${buildEdgeNet(false)}
     ${buildEdgeNet(true)}
@@ -499,64 +523,12 @@ ${CYCLE_CSS}
 }
 
 function buildHeaderSvg(themeName) {
-  const th = THEMES[themeName];
-  const id = `ch-${themeName}`;
-  const W = 872;
-  const H = 64;
-  const c = 12; // diamond chamfer cut size
-  const panelD = `M ${c} 1 L ${W - c} 1 L ${W - 1} ${c} L ${W - 1} ${H - c} L ${W - c} ${H - 1} L ${c} ${H - 1} L 1 ${H - c} L 1 ${c} Z`;
-  const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'j' : 'k');
-  const title = tr.render('timesBold', 'CONNECT & CONTACT', W / 2, 37, 23, {
-    anchor: 'middle',
-    fill: `url(#${id}-shim)`,
-    letterSpacing: 0.04,
+  return buildDiamondHeaderSvg({
+    titleText: 'CONNECT & CONTACT',
+    font: FONTS.timesBold,
+    themeName,
+    idPrefix: 'ch',
   });
-  const line = `<line x1="126" y1="50" x2="${W - 126}" y2="50" stroke="url(#${id}-base)" stroke-width="1"/>` +
-    `<g clip-path="url(#${id}-clip)"><rect x="-40" y="49.25" width="160" height="1.5" fill="url(#${id}-swp)">` +
-    `<animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g>`;
-
-  // Flanking diamond accents
-  const dLeft = `<polygon points="104,31 110,25 116,31 110,37" fill="${th.accent}" opacity="0.75"/>`;
-  const dRight = `<polygon points="${W - 116},31 ${W - 110},25 ${W - 104},31 ${W - 110},37" fill="${th.accent}" opacity="0.75"/>`;
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
-  <title>CONNECT &amp; CONTACT</title>
-  <desc>CONNECT &amp; CONTACT</desc>
-  <style>
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-  </style>
-  <defs>
-    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="${th.surfTop}"/>
-      <stop offset="100%" stop-color="${th.surfBot}"/>
-    </linearGradient>
-    <linearGradient id="${id}-base" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${th.hairline}" stop-opacity="0"/>
-      <stop offset="18%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
-      <stop offset="82%" stop-color="${th.textTertiary}" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="${th.hairline}" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
-      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
-      <stop offset="0%" stop-color="${th.textPrimary}"/>
-      <stop offset="40%" stop-color="${th.textPrimary}"/>
-      <stop offset="50%" stop-color="${th.accent}"/>
-      <stop offset="60%" stop-color="${th.textPrimary}"/>
-      <stop offset="100%" stop-color="${th.textPrimary}"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
-    </linearGradient>
-    <clipPath id="${id}-clip"><rect x="126" y="49" width="${W - 252}" height="3"/></clipPath>
-    ${tr.defsMarkup()}
-  </defs>
-  <g>
-    <path d="${panelD}" fill="url(#${id}-surf)" stroke="${th.bdrTop}" stroke-width="1.2"/>
-    ${dLeft}${dRight}${title}${line}
-  </g>
-</svg>\n`;
 }
 
 // ---------------------------------------------------------------------------

@@ -78,12 +78,17 @@ function renderGroupLabel(slug, label, th, themeName) {
   const id = `grp-${slug}-${themeName}`;
   const isDark = themeName === 'dark';
   const titleText = label.toUpperCase();
-  const titleSize = 18;
+  const titleSize = 15.5;
   const tr = createTextRenderer(`g-${slug}-${themeName[0]}`);
   const tw = Math.ceil(measureText('timesBold', titleText, titleSize, { letterSpacing: 0.08 }));
+  const pillW = Math.min(W - 60, Math.max(180, tw + 68));
+  const pillH = 34;
+  const pillX = Math.round((W - pillW) / 2);
+  const pillY = 12;
+  const midY = pillY + pillH / 2;
   const startX = Math.round(W / 2 - tw / 2);
   const endX = startX + tw + 4;
-  const titleSvg = tr.render('timesBold', titleText, W / 2, 32, titleSize, {
+  const titleSvg = tr.render('timesBold', titleText, W / 2, pillY + 22, titleSize, {
     anchor: 'middle',
     letterSpacing: 0.08,
     fill: `url(#${id}-shim)`,
@@ -91,6 +96,8 @@ function renderGroupLabel(slug, label, th, themeName) {
 
   const panelBg = isDark ? '#0a0e14' : '#f0f4f8';
   const panelBdr = isDark ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
+  const pillBg = isDark ? '#111822' : '#ffffff';
+  const pillBdr = isDark ? 'rgba(88,182,255,0.28)' : 'rgba(9,105,218,0.24)';
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(label)}">
   <title>${escapeXml(label)}</title>
@@ -100,41 +107,42 @@ ${CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <clipPath id="${id}-tclip">
-      <rect x="${startX - 4}" y="12" width="${tw + 12}" height="28">
-        <animate attributeName="width" values="0;${tw + 12};${tw + 12};0" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
-    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
+    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="200" y2="0">
       <stop offset="0%" stop-color="${th.textPrimary}"/>
       <stop offset="35%" stop-color="${th.textPrimary}"/>
       <stop offset="50%" stop-color="${th.accent}"/>
       <stop offset="65%" stop-color="${th.textPrimary}"/>
       <stop offset="100%" stop-color="${th.textPrimary}"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="${startX - 220} 0;${endX + 40} 0" dur="4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="${startX - 200} 0;${endX + 40} 0" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
-    <linearGradient id="${id}-swp" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
-      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="${id}-lclip"><rect x="120" y="44" width="660" height="3"/></clipPath>
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H} Z" fill="${panelBg}"/>
     <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
-    <g clip-path="url(#${id}-tclip)">${titleSvg}</g>
-    <rect x="${startX}" y="16" width="2" height="18" rx="1" fill="${th.accent}">
-      <animate attributeName="x" values="${startX};${endX};${endX};${startX}" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
+    <line x1="24" y1="${midY}" x2="${pillX - 10}" y2="${midY}" stroke="${th.hairline}" stroke-width="0.9"/>
+    <line x1="${pillX + pillW + 10}" y1="${midY}" x2="${W - 24}" y2="${midY}" stroke="${th.hairline}" stroke-width="0.9"/>
+    <circle r="2" fill="${th.accent}" opacity="0.75">
+      <animate attributeName="cx" values="24;${pillX - 10}" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="${midY};${midY}" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.85;0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" fill="${th.accent}" opacity="0.75">
+      <animate attributeName="cx" values="${W - 24};${pillX + pillW + 10}" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="${midY};${midY}" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.85;0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="${pillX}" y="${pillY}" width="${pillW}" height="${pillH}" rx="17" fill="${pillBg}" stroke="${pillBdr}" stroke-width="1"/>
+    <rect x="${pillX}" y="${pillY}" width="${pillW}" height="${pillH}" rx="17" fill="none" stroke="${th.accent}" stroke-width="1.2" opacity="0.16">
+      <animate attributeName="opacity" values="0.12;0.48;0.12" dur="5s" repeatCount="indefinite"/>
     </rect>
-    <line x1="120" y1="45" x2="780" y2="45" stroke="${th.hairline}" stroke-width="0.8"/>
-    <g clip-path="url(#${id}-lclip)">
-      <rect x="-40" y="44.25" width="160" height="1.5" fill="url(#${id}-swp)">
-        <animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/>
-      </rect>
-    </g>
+    <circle cx="${pillX + 18}" cy="${midY}" r="2.6" fill="${th.accent}">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="${pillX + pillW - 18}" cy="${midY}" r="2.6" fill="${th.accent}">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
+    </circle>
+    ${titleSvg}
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H}" fill="none" stroke="${panelBdr}" stroke-width="1"/>
   </g>
 </svg>`;
