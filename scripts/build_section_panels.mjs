@@ -48,7 +48,7 @@ function buildTopPanel(slug, label, themeName) {
   const th = THEMES[themeName];
   const id = `pt-${slug}-${themeName}`;
   const W = 900;
-  const H = 14;
+  const H = 18;
   const bgEffects = isContact
     ? `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}`
     : `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}`;
@@ -60,13 +60,13 @@ ${CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 13 A 12 12 0 0 1 13 1 L ${W - 13} 1 A 12 12 0 0 1 ${W - 1} 13 L ${W - 1} ${H} Z"/></clipPath>
+    <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 17 A 16 16 0 0 1 17 1 L ${W - 17} 1 A 16 16 0 0 1 ${W - 1} 17 L ${W - 1} ${H} Z"/></clipPath>
   </defs>
   <g class="accent-cycle">
-    <path d="M 0.5 ${H} L 0.5 13 A 12.5 12.5 0 0 1 13 0.5 L ${W - 13} 0.5 A 12.5 12.5 0 0 1 ${W - 0.5} 13 L ${W - 0.5} ${H} Z" fill="${th.panelBg}"/>
+    <path d="M 0.5 ${H} L 0.5 17 A 16.5 16.5 0 0 1 17 0.5 L ${W - 17} 0.5 A 16.5 16.5 0 0 1 ${W - 0.5} 17 L ${W - 0.5} ${H} Z" fill="${th.panelBg}"/>
     ${bgEffects}
-    <line x1="14" y1="1.5" x2="${W - 14}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
-    <path d="M 0.5 ${H} L 0.5 13 A 12.5 12.5 0 0 1 13 0.5 L ${W - 13} 0.5 A 12.5 12.5 0 0 1 ${W - 0.5} 13 L ${W - 0.5} ${H}" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
+    <line x1="17" y1="1.5" x2="${W - 17}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
+    <path d="M 0.5 ${H} L 0.5 17 A 16.5 16.5 0 0 1 17 0.5 L ${W - 17} 0.5 A 16.5 16.5 0 0 1 ${W - 0.5} 17 L ${W - 0.5} ${H}" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
   </g>
 </svg>\n`;
 }

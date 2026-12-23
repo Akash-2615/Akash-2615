@@ -356,7 +356,7 @@ function buildExperienceSvg(themeName, state) {
     themeName,
     idPrefix: 'exph',
     W: 900,
-    H: 64,
+    H: 70,
   });
   const hdrParts = [expHdr.markup];
 

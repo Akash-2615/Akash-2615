@@ -25,6 +25,7 @@ import logosJson from '@iconify-json/logos/icons.json' with { type: 'json' };
 import deviconJson from '@iconify-json/devicon/icons.json' with { type: 'json' };
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { buildDiamondHeaderParts } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -620,11 +621,14 @@ function buildTechArsenalSvg(themeName) {
   const subText = 'Tools & Technologies';
 
   const titleText = 'TECH ARSENAL';
-  const titleSize = 24;
-  const titleW = Math.ceil(inter600.getAdvanceWidth(titleText, titleSize, { kerning: true }));
-  const titleStartX = Math.round(450 - titleW / 2);
-  const titleEndX = titleStartX + titleW + 4;
-  const titlePathD = inter600.getPath(titleText, titleStartX, 40, titleSize, { kerning: true }).toPathData(2);
+  const taHdr = buildDiamondHeaderParts({
+    titleText,
+    font: inter600,
+    themeName,
+    idPrefix: 'tah',
+    W: 900,
+    H: 70,
+  });
 
   const headerH = 82;
   const cardW = 423;
@@ -775,17 +779,7 @@ function buildTechArsenalSvg(themeName) {
       <stop offset="100%" stop-color="${accent}" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="18"/></clipPath>
-    <clipPath id="${id}-title-clip"><rect x="${titleStartX - 2}" y="14" width="${titleW + 6}" height="36">
-      <animate attributeName="width" values="0;${titleW + 6};${titleW + 6};0" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
-    </rect></clipPath>
-    <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
-      <stop offset="0%" stop-color="${th.title}"/>
-      <stop offset="35%" stop-color="${th.title}"/>
-      <stop offset="50%" stop-color="${accent}"/>
-      <stop offset="65%" stop-color="${th.title}"/>
-      <stop offset="100%" stop-color="${th.title}"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="${titleStartX - 220} 0;${titleEndX + 40} 0" dur="4s" repeatCount="indefinite"/>
-    </linearGradient>
+    ${taHdr.defs}
 ${lineDefs.join('\n')}
   </defs>
   <g class="accent-cycle">
@@ -800,15 +794,8 @@ ${lineDefs.join('\n')}
         <animateTransform attributeName="transform" type="translate" values="-480 0;0 0" dur="14s" repeatCount="indefinite"/>
       </path>
     </g>
-    <g clip-path="url(#${id}-title-clip)">
-      <path d="${titlePathD}" fill="url(#${id}-shim)"/>
-    </g>
-    <rect x="${titleEndX}" y="19" width="2.2" height="23" rx="1" fill="${accent}">
-      <animate attributeName="x" values="${titleStartX};${titleEndX};${titleEndX};${titleStartX}" keyTimes="0;0.10;0.96;1" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
-    </rect>
-    <text x="450" y="61" text-anchor="middle" font-family="${SANS}" font-size="13" font-weight="500" fill="${th.label}">${esc(subText)}</text>
-    <line x1="28" y1="76" x2="872" y2="76" stroke="${th.lineBase}" stroke-width="1" stroke-opacity="0.65"/>
+    ${taHdr.markup}
+    <text x="450" y="75" text-anchor="middle" font-family="${SANS}" font-size="13" font-weight="500" fill="${th.label}">${esc(subText)}</text>
   </g>
 ${catBlocks}
 ${moreBlock}

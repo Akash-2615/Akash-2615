@@ -343,7 +343,7 @@ function buildProjectsHeader(themeName) {
     themeName,
     idPrefix: 'prh',
     W: 900,
-    H: 74,
+    H: 78,
     outerPanelTop: true,
   });
 }

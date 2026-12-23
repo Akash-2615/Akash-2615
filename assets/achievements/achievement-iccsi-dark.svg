@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="290" height="204" viewBox="0 0 290 204" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="208" viewBox="0 0 300 208" role="img">
   <title>ICCSI 2026 · Springer — Certificate of Appreciation</title>
   <desc>Certificate of Appreciation · S-VYASA · IFIP · Springer AICT · Paper: Agentic CTI-Hybrid</desc>
   <style>
@@ -22,6 +22,35 @@
     .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="300" height="208" fill="#0a0e14"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="#58b6ff"><g opacity="0.03"><text x="17" y="14">5</text><text x="17" y="44">7</text><text x="17" y="73">5</text><text x="17" y="103">7</text><text x="17" y="133">5</text><text x="17" y="163">7</text><text x="17" y="192">5</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.9s" begin="2.70s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="50" y="14">A</text><text x="50" y="44">3</text><text x="50" y="73">A</text><text x="50" y="103">3</text><text x="50" y="133">A</text><text x="50" y="163">3</text><text x="50" y="192">A</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="6.3s" begin="3.60s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="83" y="14">C</text><text x="83" y="44">0</text><text x="83" y="73">C</text><text x="83" y="103">0</text><text x="83" y="133">C</text><text x="83" y="163">0</text><text x="83" y="192">C</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.2s" begin="4.50s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="117" y="14">E</text><text x="117" y="44">F</text><text x="117" y="73">E</text><text x="117" y="103">F</text><text x="117" y="133">E</text><text x="117" y="163">F</text><text x="117" y="192">E</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="5.6s" begin="0.45s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="150" y="14">1</text><text x="150" y="44">9</text><text x="150" y="73">1</text><text x="150" y="103">9</text><text x="150" y="133">1</text><text x="150" y="163">9</text><text x="150" y="192">1</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="7.0s" begin="1.35s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="183" y="14">7</text><text x="183" y="44">5</text><text x="183" y="73">7</text><text x="183" y="103">5</text><text x="183" y="133">7</text><text x="183" y="163">5</text><text x="183" y="192">7</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.9s" begin="2.25s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="217" y="14">3</text><text x="217" y="44">A</text><text x="217" y="73">3</text><text x="217" y="103">A</text><text x="217" y="133">3</text><text x="217" y="163">A</text><text x="217" y="192">3</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="6.3s" begin="3.15s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="250" y="14">0</text><text x="250" y="44">C</text><text x="250" y="73">0</text><text x="250" y="103">C</text><text x="250" y="133">0</text><text x="250" y="163">C</text><text x="250" y="192">0</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="4.2s" begin="4.05s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="283" y="14">F</text><text x="283" y="44">E</text><text x="283" y="73">F</text><text x="283" y="103">E</text><text x="283" y="133">F</text><text x="283" y="163">E</text><text x="283" y="192">F</text><animate attributeName="opacity" values="0.03;0.20;0.03" dur="5.6s" begin="0.00s" repeatCount="indefinite"/></g></g>
+    
+    <line x1="299.5" y1="0" x2="299.5" y2="208" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
+    <svg x="3" y="4" width="282" height="198.37" viewBox="0 0 290 204">
+  <title>ICCSI 2026 · Springer — Certificate of Appreciation</title>
+  <desc>Certificate of Appreciation · S-VYASA · IFIP · Springer AICT · Paper: Agentic CTI-Hybrid</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    /* accent-cycle handled by outer tile */
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
   <defs>
     <linearGradient id="ac-iccsi-dark-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b101b"/>
@@ -42,7 +71,7 @@
       <animateTransform attributeName="gradientTransform" type="translate" values="-120 0;320 0" dur="3.8s" begin="1.4s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
-  <g class="accent-cycle">
+  <g class="accent-cycle-inner">
     <rect x="0.5" y="0.5" width="289" height="203" rx="14" fill="url(#ac-iccsi-dark-bg)" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
     <g clip-path="url(#ac-iccsi-dark-clip)">
     <rect x="25" y="8" width="5" height="5" rx="1" fill="#38bdf8" opacity="0.03"><animate attributeName="opacity" values="0.03;0.11;0.03" dur="4.8s" begin="0.17s" repeatCount="indefinite"/></rect>
@@ -181,5 +210,8 @@
       <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0;0 0" keyTimes="0;0.15;0.3;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" dur="4s" begin="1.4s" repeatCount="indefinite"/>
       <path d="M262 186h9m-3-3 3 3-3 3" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
+  </g>
+</svg>
+
   </g>
 </svg>

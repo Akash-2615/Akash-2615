@@ -379,7 +379,7 @@ function buildEducationSvg(themeName, state) {
     themeName,
     idPrefix: 'eduh',
     W: 900,
-    H: 64,
+    H: 70,
   });
   const hdrParts = [eduHdr.markup];
 
