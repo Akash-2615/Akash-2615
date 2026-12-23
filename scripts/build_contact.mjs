@@ -481,12 +481,18 @@ ${CYCLE_CSS}
     <clipPath id="${id}-card-clip">
       <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="17"/>
     </clipPath>
+    <filter id="${id}-bdr-glow" x="-4%" y="-12%" width="108%" height="124%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="16.5" fill="none" stroke="${th.accent}" stroke-width="3" filter="url(#${id}-bdr-glow)" opacity="0.22">
+      <animate attributeName="opacity" values="0.10;0.48;0.10" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="${th.accent}" stroke-width="1.3" opacity="0.20">
-      <animate attributeName="opacity" values="0.18;0.62;0.18" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.16;0.58;0.16" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" dur="4.5s" repeatCount="indefinite"/>
     </rect>
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="${th.accent}" stroke-width="1.8" stroke-dasharray="220 2720" opacity="0.80">
       <animate attributeName="stroke-dashoffset" values="220;-2720" dur="7s" repeatCount="indefinite"/>
@@ -599,6 +605,6 @@ if (!onlyArg) {
 const reportPath = path.join(__dirname, 'icon-report.json');
 let existingReport = {};
 if (fs.existsSync(reportPath)) {
-  try { existingReport = JSON.parse(fs.readFileSync(reportPath, 'utf8')); } catch {}
+  try { existingReport = JSON.parse(fs.readFileSync(reportPath, 'utf8')); } catch { }
 }
 fs.writeFileSync(reportPath, JSON.stringify({ ...existingReport, contact: iconReport }, null, 2) + '\n', 'utf8');

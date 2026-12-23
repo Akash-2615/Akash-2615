@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="68" viewBox="0 0 900 68" role="img">
   <title>PHILOSOPHY</title>
   <desc>PHILOSOPHY</desc>
   <style>
@@ -23,11 +23,11 @@
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <g class="accent-cycle">
-    <rect x="0" y="0" width="900" height="72" fill="#0a0e14"/>
-    <g fill="none"><line x1="0" y1="36" x2="900" y2="36" stroke="#58b6ff" stroke-width="0.8" stroke-opacity="0.10"/><rect x="-120" y="0" width="120" height="72" fill="#58b6ff" opacity="0.04"><animate attributeName="x" values="-120;940" dur="9s" repeatCount="indefinite"/></rect><circle cx="0" cy="36" r="2.2" fill="#58b6ff" opacity="0.35"><animate attributeName="cx" values="0;900" dur="9s" repeatCount="indefinite"/></circle></g>
-    <line x1="0.5" y1="0" x2="0.5" y2="72" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
-    <line x1="899.5" y1="0" x2="899.5" y2="72" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
-    <svg x="14" y="4" width="872" height="64" viewBox="0 0 872 64">
+    <rect x="0" y="0" width="900" height="68" fill="#0a0e14"/>
+    <g fill="none"><line x1="0" y1="34" x2="900" y2="34" stroke="#58b6ff" stroke-width="0.8" stroke-opacity="0.10"/><rect x="-120" y="0" width="120" height="68" fill="#58b6ff" opacity="0.04"><animate attributeName="x" values="-120;940" dur="9s" repeatCount="indefinite"/></rect><circle cx="0" cy="34" r="2.2" fill="#58b6ff" opacity="0.35"><animate attributeName="cx" values="0;900" dur="9s" repeatCount="indefinite"/></circle></g>
+    <line x1="0.5" y1="0" x2="0.5" y2="68" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
+    <line x1="899.5" y1="0" x2="899.5" y2="68" stroke="rgba(88,182,255,0.22)" stroke-width="1"/>
+    <svg x="14" y="0" width="872" height="64" viewBox="0 0 872 64">
   <title>PHILOSOPHY</title>
   <desc>PHILOSOPHY</desc>
   <style>

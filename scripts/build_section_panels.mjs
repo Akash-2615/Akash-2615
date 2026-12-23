@@ -48,15 +48,10 @@ function buildTopPanel(slug, label, themeName) {
   const th = THEMES[themeName];
   const id = `pt-${slug}-${themeName}`;
   const W = 900;
-  const H = isContact ? 18 : 34;
+  const H = 14;
   const bgEffects = isContact
     ? `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}`
-    : `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}
-    <g clip-path="url(#${id}-clip)">
-      <path d="M-120 18 Q 120 4 360 18 T 840 18 T 1320 18" fill="none" stroke="${th.accent}" stroke-width="1.2" stroke-opacity="0.16">
-        <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="12s" repeatCount="indefinite"/>
-      </path>
-    </g>`;
+    : `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>${esc(label)} Panel Top</title>
   <desc>Overall background panel top frame for ${esc(label)}</desc>
@@ -65,13 +60,13 @@ ${CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 18 A 17 17 0 0 1 18 1 L ${W - 18} 1 A 17 17 0 0 1 ${W - 1} 18 L ${W - 1} ${H} Z"/></clipPath>
+    <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 13 A 12 12 0 0 1 13 1 L ${W - 13} 1 A 12 12 0 0 1 ${W - 1} 13 L ${W - 1} ${H} Z"/></clipPath>
   </defs>
   <g class="accent-cycle">
-    <path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H} Z" fill="${th.panelBg}"/>
+    <path d="M 0.5 ${H} L 0.5 13 A 12.5 12.5 0 0 1 13 0.5 L ${W - 13} 0.5 A 12.5 12.5 0 0 1 ${W - 0.5} 13 L ${W - 0.5} ${H} Z" fill="${th.panelBg}"/>
     ${bgEffects}
-    <line x1="18" y1="1.5" x2="${W - 18}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
-    <path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H}" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
+    <line x1="14" y1="1.5" x2="${W - 14}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
+    <path d="M 0.5 ${H} L 0.5 13 A 12.5 12.5 0 0 1 13 0.5 L ${W - 13} 0.5 A 12.5 12.5 0 0 1 ${W - 0.5} 13 L ${W - 0.5} ${H}" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
   </g>
 </svg>\n`;
 }

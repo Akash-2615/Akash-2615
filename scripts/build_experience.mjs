@@ -17,6 +17,7 @@ import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { matrixLayer } from './lib/matrix.mjs';
+import { buildDiamondHeaderParts } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -349,10 +350,15 @@ function buildExperienceSvg(themeName, state) {
   const W = 900;
   const HDR_H = 68;
   const tr = createTextRenderer(FONTS, themeName === 'dark' ? 'e' : 'f');
-  const hdrParts = [];
-  hdrParts.push(tr.render('timesBold', 'EXPERIENCE TIMELINE', 450, 42, 24, { anchor: 'middle', fill: `url(#${id}-shim)`, letterSpacing: 0.02 }));
-  hdrParts.push(`<line x1="120" y1="56" x2="780" y2="56" stroke="url(#${id}-hbase)" stroke-width="1"/>`);
-  hdrParts.push(`<g clip-path="url(#${id}-hclip)"><rect x="-40" y="55.25" width="160" height="1.5" fill="url(#${id}-hswp)"><animateTransform attributeName="transform" type="translate" values="0 0;860 0" dur="6s" repeatCount="indefinite"/></rect></g>`);
+  const expHdr = buildDiamondHeaderParts({
+    titleText: 'EXPERIENCE TIMELINE',
+    font: FONTS.timesBold,
+    themeName,
+    idPrefix: 'exph',
+    W: 900,
+    H: 64,
+  });
+  const hdrParts = [expHdr.markup];
 
   const parts = [];
 
@@ -628,6 +634,7 @@ function buildExperienceSvg(themeName, state) {
     </linearGradient>
     <clipPath id="${id}-hclip"><rect x="120" y="55" width="660" height="3"/></clipPath>
     <clipPath id="${id}-mclip"><rect x="1" y="1" width="${W - 2}" height="${totalH - 2}" rx="17"/></clipPath>
+    ${expHdr.defs}
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
