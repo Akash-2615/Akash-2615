@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36" role="img" aria-label="Collaborate panel bottom">
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="cbot-clip-light"><path d="M 0.5 0 L 0.5 18 A 17.5 17.5 0 0 0 18 35.5 L 882 35.5 A 17.5 17.5 0 0 0 899.5 18 L 899.5 0 Z"/></clipPath>
+  </defs>
+  <g class="accent-cycle">
+    <path d="M 0.5 0 L 0.5 18 A 17.5 17.5 0 0 0 18 35.5 L 882 35.5 A 17.5 17.5 0 0 0 899.5 18 L 899.5 0 Z" fill="#f0f4f8"/>
+    <g clip-path="url(#cbot-clip-light)">
+      <path d="M-120 18 Q 120 4 360 18 T 840 18 T 1320 18" fill="none" stroke="#0969da" stroke-width="1.4" stroke-opacity="0.16">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <path d="M 0.5 0 L 0.5 18 A 17.5 17.5 0 0 0 18 35.5 L 882 35.5 A 17.5 17.5 0 0 0 899.5 18 L 899.5 0" fill="none" stroke="rgba(9, 105, 218, 0.22)" stroke-width="1"/>
+  </g>
+</svg>

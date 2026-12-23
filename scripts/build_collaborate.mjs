@@ -356,18 +356,24 @@ function renderCard(c, x, y, cardW, cardH, t, idPrefix) {
     ? c.research
         .map(
           (line, li) =>
-            `<text x="${innerX}" y="${y + 390 + li * 23}" font-size="18" font-weight="500" fill="${t.text}">${esc(line)}</text>`
+            `<text x="${innerX}" y="${y + 388 + li * 22}" font-size="18" font-weight="500" fill="${t.text}">${esc(line)}</text>`
         )
         .join('\n')
     : '';
 
-  const proofStartY = c.research ? y + 422 : y + 398;
-  const proofSvg = c.proofLines
-    .map(
-      (line, li) =>
-        `<text x="${innerX}" y="${proofStartY + li * 23}" font-size="18" font-weight="500" fill="${t.accent}">${esc(line)}</text>`
-    )
-    .join('\n');
+  const proofBoxY = c.research ? y + 402 : y + 382;
+  const proofBoxH = c.proofLines.length > 1 ? 56 : 36;
+  const proofRx = c.proofLines.length > 1 ? 14 : 18;
+  const proofTextY = proofBoxY + 24;
+  const proofSvg = `
+    <rect x="${innerX}" y="${proofBoxY}" width="${innerW}" height="${proofBoxH}" rx="${proofRx}" fill="${t.accentSoft}" stroke="${t.accentBorder}" stroke-width="1"/>
+    ${c.proofLines
+      .map(
+        (line, li) =>
+          `<text x="${innerX + 16}" y="${proofTextY + li * 22}" class="serif" font-size="18" font-weight="600" fill="${t.text}">${esc(line)}</text>`
+      )
+      .join('\n')}
+  `;
 
   return `
     <g class="card" style="animation-delay: ${c.stagger};">
@@ -385,7 +391,47 @@ function renderCard(c, x, y, cardW, cardH, t, idPrefix) {
   `;
 }
 
+function buildOuterPanelBgAnim(W, H, t) {
+  // Subtle animated horizon + wave + pulsing grid nodes on the overall bg panel
+  const waveY1 = Math.round(H * 0.25);
+  const waveY2 = Math.round(H * 0.72);
+  const p1 = `M -120 ${waveY1} Q ${Math.round(W * 0.25)} ${waveY1 - 24} ${Math.round(W * 0.5)} ${waveY1} T ${W + 120} ${waveY1} T ${W * 2 + 120} ${waveY1}`;
+  const p2 = `M -120 ${waveY2} Q ${Math.round(W * 0.25)} ${waveY2 + 22} ${Math.round(W * 0.5)} ${waveY2} T ${W + 120} ${waveY2} T ${W * 2 + 120} ${waveY2}`;
+  const dots = [];
+  const cols = Math.max(6, Math.round(W / 90));
+  const rows = Math.max(2, Math.round(H / 110));
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      const dx = Math.round(((c + 0.5) * W) / cols);
+      const dy = Math.round(((r + 0.5) * H) / rows);
+      const dur = (4.0 + ((c + r) % 4) * 0.9).toFixed(1);
+      const begin = (((c * 3 + r * 5) % 9) * 0.45).toFixed(2);
+      dots.push(
+        `<circle cx="${dx}" cy="${dy}" r="1.4" fill="${t.accent}" opacity="0.06">` +
+        `<animate attributeName="opacity" values="0.04;0.24;0.04" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/></circle>`
+      );
+    }
+  }
+  return `
+    <g>${dots.join('')}</g>
+    <g fill="none" stroke="${t.accent}" stroke-linecap="round">
+      <path d="${p1}" stroke-width="1.2" stroke-opacity="0.12" stroke-dasharray="10 8">
+        <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="7s" repeatCount="indefinite"/>
+      </path>
+      <path d="${p2}" stroke-width="1" stroke-opacity="0.09" stroke-dasharray="14 10">
+        <animate attributeName="stroke-dashoffset" from="0" to="48" dur="9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <rect x="-160" y="0" width="160" height="${H}" fill="${t.accent}" opacity="0.025">
+      <animate attributeName="x" values="-160;${W + 80}" dur="11s" repeatCount="indefinite"/>
+    </rect>
+  `;
+}
+
 function svgWrapper(W, H, perim, t, body) {
+  const r = 20;
+  const clipId = `collab-clip-${W}-${H}`;
+  const topPath = `M 0.5 ${H} L 0.5 ${r} A ${r - 0.5} ${r - 0.5} 0 0 1 ${r} 0.5 L ${W - r} 0.5 A ${r - 0.5} ${r - 0.5} 0 0 1 ${W - 0.5} ${r} L ${W - 0.5} ${H}`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Let's Build Together — Open to research, open-source and applied AI collaborations across Agentic and Reasoning Systems, Learning Methods, Industrial and Connected Systems, and Trust and Domains.">
   <style>
 ${CYCLE_CSS}
@@ -420,9 +466,16 @@ ${CYCLE_CSS}
       * { animation: none !important; }
     }
   </style>
+  <defs>
+    <clipPath id="${clipId}"><path d="${topPath} Z"/></clipPath>
+  </defs>
   <g class="accent-cycle">
-    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.panelBg}" stroke="${t.panelBdr}" stroke-width="1"/>
+    <path d="${topPath} Z" fill="${t.panelBg}"/>
+    <g clip-path="url(#${clipId})">
+      ${buildOuterPanelBgAnim(W, H, t)}
+    </g>
     <line x1="20" y1="1.5" x2="${W - 20}" y2="1.5" stroke="${t.topHi}" stroke-width="1"/>
+    <path d="${topPath}" fill="none" stroke="${t.panelBdr}" stroke-width="1.33"/>
     ${body}
   </g>
 </svg>
@@ -433,7 +486,7 @@ function buildDesktopSvg(themeName) {
   const t = THEMES[themeName];
   const W = 1200;
   const cardW = 556;
-  const cardH = 468;
+  const cardH = 472;
   const gap = 24;
   const padX = 32;
   const gridTop = 132;
@@ -464,10 +517,7 @@ function buildDesktopSvg(themeName) {
     })
     .join('\n');
 
-  const ctaY = stripY + stripH + 20;
-  const ctaH = 68;
-  const ctaPerim = 2 * (stripW + ctaH);
-  const H = ctaY + ctaH + 28;
+  const H = stripY + stripH + 14;
 
   const body = `
     <text x="${W / 2}" y="64" text-anchor="middle" class="serif" font-size="38" font-weight="700" fill="${t.text}">Let&#8217;s Build Together</text>
@@ -482,17 +532,6 @@ function buildDesktopSvg(themeName) {
         <animate attributeName="stroke-dashoffset" from="130" to="-${stripW - 120}" dur="4.5s" repeatCount="indefinite"/>
       </line>
     </g>
-    <g>
-      <rect x="${padX}" y="${ctaY}" width="${stripW}" height="${ctaH}" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
-      <rect x="${padX}" y="${ctaY}" width="${stripW}" height="${ctaH}" rx="14" fill="none" stroke="${t.accent}" stroke-width="1.8" stroke-dasharray="160 ${ctaPerim}" opacity="0.75">
-        <animate attributeName="stroke-dashoffset" from="160" to="-${ctaPerim}" dur="6.5s" repeatCount="indefinite"/>
-      </rect>
-      <circle cx="${padX + 34}" cy="${ctaY + ctaH / 2}" r="5" fill="${t.accent}">
-        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="4;6;4" dur="2.8s" repeatCount="indefinite"/>
-      </circle>
-      <text x="${W / 2}" y="${ctaY + 41}" text-anchor="middle" class="serif" font-style="italic" font-size="22" fill="${t.text}">&#8220;If you&#8217;re building something at the frontier of applied AI, let&#8217;s talk.&#8221;</text>
-    </g>
   `;
 
   return svgWrapper(W, H, perim, t, body);
@@ -503,7 +542,7 @@ function buildMobileSvg(themeName) {
   const W = 600;
   const padX = 24;
   const cardW = W - 2 * padX; // 552
-  const cardH = 468;
+  const cardH = 472;
   const gap = 24;
   const gridTop = 148;
   const perim = 2 * (cardW + cardH);
@@ -517,10 +556,7 @@ function buildMobileSvg(themeName) {
   const stripH = 148;
   const stripW = cardW;
 
-  const ctaY = stripY + stripH + 20;
-  const ctaH = 92;
-  const ctaPerim = 2 * (stripW + ctaH);
-  const H = ctaY + ctaH + 26;
+  const H = stripY + stripH + 14;
 
   const body = `
     <text x="${W / 2}" y="58" text-anchor="middle" class="serif" font-size="34" font-weight="700" fill="${t.text}">Let&#8217;s Build Together</text>
@@ -540,14 +576,6 @@ function buildMobileSvg(themeName) {
       <line x1="${padX + 36}" y1="${stripY + 128}" x2="${padX + stripW - 36}" y2="${stripY + 128}" stroke="${t.accent}" stroke-width="3" stroke-linecap="round" stroke-dasharray="90 ${stripW}">
         <animate attributeName="stroke-dashoffset" from="90" to="-${stripW - 72}" dur="4.5s" repeatCount="indefinite"/>
       </line>
-    </g>
-    <g>
-      <rect x="${padX}" y="${ctaY}" width="${stripW}" height="${ctaH}" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
-      <rect x="${padX}" y="${ctaY}" width="${stripW}" height="${ctaH}" rx="14" fill="none" stroke="${t.accent}" stroke-width="1.8" stroke-dasharray="120 ${ctaPerim}" opacity="0.75">
-        <animate attributeName="stroke-dashoffset" from="120" to="-${ctaPerim}" dur="6.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="${W / 2}" y="${ctaY + 38}" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="${t.text}">&#8220;If you&#8217;re building something at the frontier</text>
-      <text x="${W / 2}" y="${ctaY + 68}" text-anchor="middle" class="serif" font-style="italic" font-size="20" fill="${t.text}">of applied AI, let&#8217;s talk.&#8221;</text>
     </g>
   `;
 
@@ -588,6 +616,33 @@ ${CYCLE_CSS}
 `;
 }
 
+function buildBotPanelSvg(themeName) {
+  const t = THEMES[themeName];
+  const W = 900;
+  const H = 36;
+  const r = 18;
+  const botPath = `M 0.5 0 L 0.5 ${H - r} A ${r - 0.5} ${r - 0.5} 0 0 0 ${r} ${H - 0.5} L ${W - r} ${H - 0.5} A ${r - 0.5} ${r - 0.5} 0 0 0 ${W - 0.5} ${H - r} L ${W - 0.5} 0`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Collaborate panel bottom">
+  <style>
+${CYCLE_CSS}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="cbot-clip-${themeName}"><path d="${botPath} Z"/></clipPath>
+  </defs>
+  <g class="accent-cycle">
+    <path d="${botPath} Z" fill="${t.panelBg}"/>
+    <g clip-path="url(#cbot-clip-${themeName})">
+      <path d="M-120 18 Q 120 4 360 18 T 840 18 T 1320 18" fill="none" stroke="${t.accent}" stroke-width="1.4" stroke-opacity="0.16">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <path d="${botPath}" fill="none" stroke="${t.panelBdr}" stroke-width="1"/>
+  </g>
+</svg>
+`;
+}
+
 for (const theme of ['dark', 'light']) {
   const desktopPath = path.join(OUT_DIR, `collaborate-${theme}.svg`);
   fs.writeFileSync(desktopPath, buildDesktopSvg(theme), 'utf8');
@@ -596,6 +651,10 @@ for (const theme of ['dark', 'light']) {
   const mobilePath = path.join(OUT_DIR, `collaborate-mobile-${theme}.svg`);
   fs.writeFileSync(mobilePath, buildMobileSvg(theme), 'utf8');
   console.log(`Wrote ${mobilePath}`);
+
+  const botPath = path.join(OUT_DIR, `collaborate-bot-${theme}.svg`);
+  fs.writeFileSync(botPath, buildBotPanelSvg(theme), 'utf8');
+  console.log(`Wrote ${botPath}`);
 
   const buttons = [
     ['email', 'Email', { si: 'gmail' }, '#EA4335'],

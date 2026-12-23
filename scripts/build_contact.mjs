@@ -273,7 +273,7 @@ function buildLinkBlockSvg(item, globalIndex, themeName) {
   const th = THEMES[themeName];
   const id = `cb-${item.key}-${themeName}`;
   const W = 204;
-  const H = 98;
+  const H = 92;
   const tr = createTextRenderer(FONTS, `${item.key.slice(0, 2)}${themeName[0]}`);
 
   let subText = item.sub;
@@ -284,12 +284,13 @@ function buildLinkBlockSvg(item, globalIndex, themeName) {
   const subW = measureText(FONTS.inter500, subText, subSize);
   if (subW > 172) subSize = +(13.5 * (172 / subW)).toFixed(2);
 
-  const iconMarkup = resolveIcon(item.key, item.icon, 20, 22, 19, th.glyph, `${id}-ic`);
+  const iconMarkup = resolveIcon(item.key, item.icon, 20, 23, 22, th.glyph, `${id}-ic`);
   const waveBegin = (globalIndex * 0.5).toFixed(1);
   const fadeDelay = (globalIndex * 0.08).toFixed(2);
 
-  const labelSvg = tr.render('inter600', item.label, 16, 64, 16, { fill: th.textPrimary });
-  const subSvg = tr.render('inter500', subText, 16, 84, subSize, { fill: th.textSecondary });
+  // App name placed to the right of the icon box; subtitle cleanly below
+  const labelSvg = tr.render('inter600', item.label, 60, 38, 16.5, { fill: th.textPrimary });
+  const subSvg = tr.render('inter500', subText, 16, 73, subSize, { fill: th.textSecondary });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>${escapeXml(item.label)}: ${escapeXml(subText)}</title>
@@ -325,11 +326,11 @@ function buildLinkBlockSvg(item, globalIndex, themeName) {
       <animate attributeName="opacity" values="0.14;0.52;0.14" dur="6s" begin="${waveBegin}s" repeatCount="indefinite"/>
     </rect>
     <line x1="16" y1="4.5" x2="${W - 16}" y2="4.5" stroke="${th.topHi}" stroke-width="1"/>
-    <rect x="16" y="13" width="32" height="32" rx="8" fill="${th.wellBg}" stroke="${th.hairline}" stroke-width="1"/>
+    <rect x="16" y="15" width="34" height="34" rx="9" fill="${th.wellBg}" stroke="${th.hairline}" stroke-width="1"/>
     ${iconMarkup}
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" begin="${waveBegin}s" repeatCount="indefinite"/>
-      <path d="M${W - 24} 21l6-6m-4 0h4v4" fill="none" stroke="${th.textSecondary}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M${W - 22} 21l6-6m-4 0h4v4" fill="none" stroke="${th.textSecondary}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
     ${labelSvg}
     ${subSvg}
