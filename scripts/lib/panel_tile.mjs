@@ -162,6 +162,10 @@ export function wrapInPanelTile(svgStr, themeName = 'dark', {
   animType = 'none',
   seed = 0,
   extraH = 0,
+  panelBg: customPanelBg = null,
+  panelBdr: customPanelBdr = null,
+  accent: customAccent = null,
+  noCycle = false,
 } = {}) {
   const vbMatch = svgStr.match(/viewBox="0\s+0\s+([\d.]+)\s+([\d.]+)"/);
   const wMatch = svgStr.match(/\bwidth="([\d.]+)"/);
@@ -174,9 +178,9 @@ export function wrapInPanelTile(svgStr, themeName = 'dark', {
   const outH = Math.round(innerH + padT + padB + extraH);
 
   const isDark = themeName === 'dark';
-  const panelBg = isDark ? '#0a0e14' : '#f0f4f8';
-  const panelBdr = isDark ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
-  const accent = isDark ? '#58b6ff' : '#0969da';
+  const panelBg = customPanelBg || (isDark ? '#0a0e14' : '#f0f4f8');
+  const panelBdr = customPanelBdr || (isDark ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)');
+  const accent = customAccent || (isDark ? '#58b6ff' : '#0969da');
 
   const bgRect = rounded
     ? `<rect x="0.5" y="0.5" width="${outW - 1}" height="${outH - 1}" rx="16" fill="${panelBg}" stroke="${panelBdr}" stroke-width="1"/>`
@@ -201,10 +205,10 @@ export function wrapInPanelTile(svgStr, themeName = 'dark', {
   ${titleTag}
   ${descTag}
   <style>
-${CYCLE_CSS}
+${noCycle ? '' : CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <g class="accent-cycle">
+  <g${noCycle ? '' : ' class="accent-cycle"'}>
     ${bgRect}
     ${bgMarkup}
     ${leftLine}

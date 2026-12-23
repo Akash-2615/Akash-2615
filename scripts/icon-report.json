@@ -207,10 +207,9 @@
   "contact": {
     "portfolio": "lucide:globe",
     "resume": "lucide:file-text",
-    "github": "simple-icons:github",
     "linkedin": "simple-icons:linkedin",
     "credly": "simple-icons:credly",
-    "medium": "simple-icons:medium",
+    "medium": "custom:medium",
     "substack": "simple-icons:substack",
     "orcid": "simple-icons:orcid",
     "x": "simple-icons:x",

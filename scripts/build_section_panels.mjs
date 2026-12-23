@@ -44,28 +44,36 @@ function esc(s) {
 }
 
 function buildTopPanel(slug, label, themeName) {
-  const th = THEMES[themeName];
+  const isContact = slug === 'contact';
+  const th = isContact
+    ? (themeName === 'dark'
+        ? { panelBg: '#0d110c', panelBdr: 'rgba(163,190,103,0.24)', topHi: 'rgba(255,255,255,0.07)', accent: '#a3be67' }
+        : { panelBg: '#f6f8f2', panelBdr: 'rgba(85,107,47,0.24)', topHi: 'rgba(255,255,255,0.9)', accent: '#556b2f' })
+    : THEMES[themeName];
   const id = `pt-${slug}-${themeName}`;
   const W = 900;
   const H = 34;
+  const bgEffects = isContact
+    ? ''
+    : `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}
+    <g clip-path="url(#${id}-clip)">
+      <path d="M-120 18 Q 120 4 360 18 T 840 18 T 1320 18" fill="none" stroke="${th.accent}" stroke-width="1.2" stroke-opacity="0.16">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="12s" repeatCount="indefinite"/>
+      </path>
+    </g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>${esc(label)} Panel Top</title>
   <desc>Overall background panel top frame for ${esc(label)}</desc>
   <style>
-${CYCLE_CSS}
+${isContact ? '' : CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 18 A 17 17 0 0 1 18 1 L ${W - 18} 1 A 17 17 0 0 1 ${W - 1} 18 L ${W - 1} ${H} Z"/></clipPath>
   </defs>
-  <g class="accent-cycle">
+  <g${isContact ? '' : ' class="accent-cycle"'}>
     <path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H} Z" fill="${th.panelBg}"/>
-    ${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}
-    <g clip-path="url(#${id}-clip)">
-      <path d="M-120 18 Q 120 4 360 18 T 840 18 T 1320 18" fill="none" stroke="${th.accent}" stroke-width="1.2" stroke-opacity="0.16">
-        <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="12s" repeatCount="indefinite"/>
-      </path>
-    </g>
+    ${bgEffects}
     <line x1="18" y1="1.5" x2="${W - 18}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
     <path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H}" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
   </g>
@@ -73,23 +81,18 @@ ${CYCLE_CSS}
 }
 
 function buildBotPanel(slug, label, themeName) {
-  const th = THEMES[themeName];
+  const isContact = slug === 'contact';
+  const th = isContact
+    ? (themeName === 'dark'
+        ? { panelBg: '#0d110c', panelBdr: 'rgba(163,190,103,0.24)', topHi: 'rgba(255,255,255,0.07)', accent: '#a3be67' }
+        : { panelBg: '#f6f8f2', panelBdr: 'rgba(85,107,47,0.24)', topHi: 'rgba(255,255,255,0.9)', accent: '#556b2f' })
+    : THEMES[themeName];
   const id = `pb-${slug}-${themeName}`;
   const W = 900;
   const H = 38;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
-  <title>${esc(label)} Panel Footer</title>
-  <desc>Overall background panel bottom frame for ${esc(label)}</desc>
-  <style>
-${CYCLE_CSS}
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-  </style>
-  <defs>
-    <clipPath id="${id}-clip"><path d="M 1 0 L 1 20 A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} 20 L ${W - 1} 0 Z"/></clipPath>
-  </defs>
-  <g class="accent-cycle">
-    <path d="M 0.5 0 L 0.5 20 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 20 L ${W - 0.5} 0 Z" fill="${th.panelBg}"/>
-    ${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}
+  const bgEffects = isContact
+    ? ''
+    : `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}
     <g clip-path="url(#${id}-clip)">
       <path d="M-120 18 Q 120 2 360 18 T 840 18 T 1320 18" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.16">
         <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>
@@ -97,7 +100,20 @@ ${CYCLE_CSS}
       <path d="M-120 24 Q 140 10 400 24 T 920 24 T 1440 24" fill="none" stroke="${th.accent}" stroke-width="1" stroke-opacity="0.10">
         <animateTransform attributeName="transform" type="translate" values="-480 0;0 0" dur="14s" repeatCount="indefinite"/>
       </path>
-    </g>
+    </g>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
+  <title>${esc(label)} Panel Footer</title>
+  <desc>Overall background panel bottom frame for ${esc(label)}</desc>
+  <style>
+${isContact ? '' : CYCLE_CSS}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="${id}-clip"><path d="M 1 0 L 1 20 A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} 20 L ${W - 1} 0 Z"/></clipPath>
+  </defs>
+  <g${isContact ? '' : ' class="accent-cycle"'}>
+    <path d="M 0.5 0 L 0.5 20 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 20 L ${W - 0.5} 0 Z" fill="${th.panelBg}"/>
+    ${bgEffects}
     <path d="M 0.5 0 L 0.5 20 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 20 L ${W - 0.5} 0" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
   </g>
 </svg>\n`;

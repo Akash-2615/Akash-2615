@@ -1,81 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="113" viewBox="0 0 360 113" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="342" height="108" viewBox="0 0 342 108" role="img">
   <title>Medium: Articles</title>
   <desc>Medium link card</desc>
   <style>
-    @keyframes cycle15 {
-      0%, 100% { filter: hue-rotate(0deg); }
-      6.67% { filter: hue-rotate(24deg); }
-      13.33% { filter: hue-rotate(48deg); }
-      20% { filter: hue-rotate(72deg); }
-      26.67% { filter: hue-rotate(96deg); }
-      33.33% { filter: hue-rotate(120deg); }
-      40% { filter: hue-rotate(144deg); }
-      46.67% { filter: hue-rotate(168deg); }
-      53.33% { filter: hue-rotate(192deg); }
-      60% { filter: hue-rotate(216deg); }
-      66.67% { filter: hue-rotate(240deg); }
-      73.33% { filter: hue-rotate(264deg); }
-      80% { filter: hue-rotate(288deg); }
-      86.67% { filter: hue-rotate(312deg); }
-      93.33% { filter: hue-rotate(336deg); }
-    }
-    .accent-cycle { animation: cycle15 24s linear infinite; }
+
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <g class="accent-cycle">
-    <rect x="0" y="0" width="360" height="113" fill="#f0f4f8"/>
-    <g><circle cx="23" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="2.40s" repeatCount="indefinite"/></circle><circle cx="68" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="113" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="1.20s" repeatCount="indefinite"/></circle><circle cx="158" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="2.40s" repeatCount="indefinite"/></circle><circle cx="203" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="248" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="1.20s" repeatCount="indefinite"/></circle><circle cx="293" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="2.40s" repeatCount="indefinite"/></circle><circle cx="338" cy="19" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="23" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="0.80s" repeatCount="indefinite"/></circle><circle cx="68" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="2.00s" repeatCount="indefinite"/></circle><circle cx="113" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="3.20s" repeatCount="indefinite"/></circle><circle cx="158" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="0.80s" repeatCount="indefinite"/></circle><circle cx="203" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="2.00s" repeatCount="indefinite"/></circle><circle cx="248" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="3.20s" repeatCount="indefinite"/></circle><circle cx="293" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="0.80s" repeatCount="indefinite"/></circle><circle cx="338" cy="57" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="2.00s" repeatCount="indefinite"/></circle><circle cx="23" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="2.80s" repeatCount="indefinite"/></circle><circle cx="68" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="0.40s" repeatCount="indefinite"/></circle><circle cx="113" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="1.60s" repeatCount="indefinite"/></circle><circle cx="158" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="2.80s" repeatCount="indefinite"/></circle><circle cx="203" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="3.6s" begin="0.40s" repeatCount="indefinite"/></circle><circle cx="248" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="4.4s" begin="1.60s" repeatCount="indefinite"/></circle><circle cx="293" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.2s" begin="2.80s" repeatCount="indefinite"/></circle><circle cx="338" cy="94" r="1.1" fill="#0969da" opacity="0.06"><animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.0s" begin="0.40s" repeatCount="indefinite"/></circle></g><line x1="0" y1="57" x2="360" y2="57" stroke="#0969da" stroke-width="0.7" stroke-opacity="0.10" stroke-dasharray="6 10"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="5s" repeatCount="indefinite"/></line>
-    <line x1="0.5" y1="0" x2="0.5" y2="113" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+  <g>
+    <rect x="0" y="0" width="342" height="108" fill="#f6f8f2"/>
     
-    <svg x="186" y="4" width="168" height="103.04" viewBox="0 0 150 92">
+    <line x1="0.5" y1="0" x2="0.5" y2="108" stroke="rgba(85,107,47,0.24)" stroke-width="1"/>
+    
+    <svg x="132" y="4" width="204" height="98" viewBox="0 0 204 98">
   <title>Medium: Articles</title>
   <desc>Medium link card</desc>
   <style>
-    @keyframes cycle15 {
-      0%, 100% { filter: hue-rotate(0deg); }
-      6.67% { filter: hue-rotate(24deg); }
-      13.33% { filter: hue-rotate(48deg); }
-      20% { filter: hue-rotate(72deg); }
-      26.67% { filter: hue-rotate(96deg); }
-      33.33% { filter: hue-rotate(120deg); }
-      40% { filter: hue-rotate(144deg); }
-      46.67% { filter: hue-rotate(168deg); }
-      53.33% { filter: hue-rotate(192deg); }
-      60% { filter: hue-rotate(216deg); }
-      66.67% { filter: hue-rotate(240deg); }
-      73.33% { filter: hue-rotate(264deg); }
-      80% { filter: hue-rotate(288deg); }
-      86.67% { filter: hue-rotate(312deg); }
-      93.33% { filter: hue-rotate(336deg); }
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
     }
-    /* accent-cycle handled by outer tile */
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    .card-fade {
+      opacity: 0;
+      animation: cardIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.32s forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card-fade { opacity: 1; transform: none; animation: none !important; }
+      * { animation: none !important; }
+    }
   </style>
   <defs>
     <linearGradient id="cb-medium-light-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#f7f9f4"/>
     </linearGradient>
     <linearGradient id="cb-medium-light-bdr" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="rgba(31,35,40,0.14)"/>
-      <stop offset="100%" stop-color="rgba(31,35,40,0.05)"/>
+      <stop offset="0%" stop-color="rgba(85,107,47,0.24)"/>
+      <stop offset="100%" stop-color="rgba(85,107,47,0.08)"/>
     </linearGradient>
     <path id="mel0" d="M20.1 0L7.3 0L7.3-72.8L27-72.8L40.8-35.2Q41.5-33.1 42.4-29.8Q43.3-26.5 44.3-22.7Q45.2-18.9 46.1-15.3Q46.1-15 46.2-14.7Q46.2-14.9 46.3-15.2Q47.2-18.7 48.1-22.6Q49.1-26.4 50-29.7Q50.9-33.1 51.6-35.2L65.2-72.8L84.9-72.8L84.9 0L71.9 0L71.9-36.7Q71.9-39.1 72-42.4Q72-45.7 72.1-49.5Q72.2-53.3 72.3-57.2Q72.4-59.1 72.4-60.9Q71.8-58.8 71.2-56.7Q70.1-52.7 68.9-48.9Q67.8-45.1 66.8-41.9Q65.8-38.8 65.1-36.7L51.7 0L40.6 0L27-36.7Q26.2-38.8 25.2-41.9Q24.2-45 23.1-48.7Q21.9-52.5 20.8-56.6Q20.2-58.6 19.7-60.5Q19.7-59.1 19.7-57.5Q19.8-53.7 19.9-49.8Q20-45.9 20-42.6Q20.1-39.2 20.1-36.7"/><path id="mel1" d="M30.9 1.1Q22.6 1.1 16.7-2.3Q10.7-5.8 7.5-12.1Q4.3-18.4 4.3-27Q4.3-35.4 7.5-41.7Q10.6-48.1 16.4-51.7Q22.2-55.3 30-55.3Q35-55.3 39.5-53.7Q44-52.1 47.5-48.7Q51-45.3 53-40.1Q55-34.9 55-27.7L55-23.7L16.9-23.7Q17.1-19.2 18.7-16Q20.5-12.5 23.6-10.6Q26.8-8.8 31-8.8Q33.8-8.8 36.1-9.6Q38.3-10.4 40-12Q41.7-13.6 42.5-15.9L54.2-13.5Q52.8-9.1 49.7-5.8Q46.5-2.5 41.7-0.7Q37 1.1 30.9 1.1M17-32.4L42.6-32.4Q42.3-35.4 41.3-37.9Q39.9-41.4 37.1-43.4Q34.3-45.3 30.1-45.3Q25.9-45.3 22.9-43.3Q20-41.4 18.5-38.1Q17.3-35.4 17-32.4"/><path id="mel2" d="M26.9 1Q20.4 1 15.3-2.3Q10.2-5.6 7.3-11.9Q4.3-18.2 4.3-27.2Q4.3-36.3 7.3-42.6Q10.4-48.8 15.5-52.1Q20.6-55.3 26.8-55.3Q31.7-55.3 34.8-53.6Q37.9-52 39.7-49.8Q41.6-47.5 42.5-45.6L43-45.6L43-72.8L55.7-72.8L55.7 0L43.3 0L43.3-8.6L42.5-8.6Q41.5-6.7 39.6-4.4Q37.7-2.2 34.7-0.6Q31.6 1 26.9 1M30.3-9.5Q34.5-9.5 37.4-11.7Q40.2-13.9 41.7-17.9Q43.3-21.9 43.3-27.2Q43.3-32.6 41.8-36.5Q40.3-40.4 37.4-42.6Q34.5-44.8 30.3-44.8Q26-44.8 23.1-42.6Q20.3-40.3 18.8-36.3Q17.3-32.3 17.3-27.2Q17.3-22.2 18.8-18.1Q20.3-14.1 23.2-11.8Q26.1-9.5 30.3-9.5"/><path id="mel3" d="M19.4 0L6.7 0L6.7-54.6L19.4-54.6L19.4 0M13.1-62.3Q10.1-62.3 7.9-64.4Q5.7-66.4 5.7-69.2Q5.7-72.2 7.9-74.2Q10.1-76.2 13.1-76.2Q16.2-76.2 18.3-74.2Q20.5-72.2 20.5-69.3Q20.5-66.4 18.3-64.4Q16.2-62.3 13.1-62.3"/><path id="mel4" d="M25.4 0.7Q19.8 0.7 15.6-1.7Q11.4-4.1 9.1-8.7Q6.7-13.3 6.7-19.9L6.7-54.6L19.4-54.6L19.4-21.8Q19.4-16.4 22.3-13.2Q25.1-10.1 30.1-10.1Q33.5-10.1 36.1-11.6Q38.8-13 40.3-15.9Q41.7-18.7 41.7-22.6L41.7-54.6L54.5-54.6L54.5 0L42.4 0L42.3-10.9Q40.1-5.7 36.5-2.8Q32 0.7 25.4 0.7"/><path id="mel5" d="M19.4 0L6.7 0L6.7-54.6L18.7-54.6L19-44.2Q20.1-47.3 21.9-49.4Q24.3-52.5 27.6-54Q30.9-55.5 34.5-55.5Q40.4-55.5 44.1-51.8Q47-48.8 48.5-43.6Q49.7-46.7 51.6-49Q54.2-52.2 58-53.8Q61.7-55.5 66-55.5Q70.9-55.5 74.8-53.3Q78.7-51.2 81-47Q83.3-42.9 83.3-36.8L83.3 0L70.6 0L70.6-34.9Q70.6-39.9 67.8-42.3Q65-44.6 61.1-44.6Q58.1-44.6 55.9-43.3Q53.6-42 52.4-39.7Q51.2-37.4 51.2-34.3L51.2 0L38.8 0L38.8-35.4Q38.8-39.6 36.2-42.1Q33.6-44.6 29.6-44.6Q26.8-44.6 24.5-43.4Q22.2-42.1 20.8-39.6Q19.4-37.1 19.4-33.4"/><path id="mel6" d="M14.6 0L2.5 0L28.4-72.8L42-72.8L68.4 0L56.3 0L49.7-19.2L21-19.2L14.6 0M24.2-28.5L46.4-28.5L42.2-40.5Q40.5-45.4 38.6-52.1Q37-57.3 35.2-64Q33.3-57.2 31.8-52Q29.8-45.2 28.3-40.5"/><path id="mel7" d="M18 0L7.2 0L7.2-54.6L17.6-54.6L17.6-45.8L18.2-45.8Q19.7-50.3 23.5-52.8Q27.2-55.4 32-55.4Q33.1-55.4 34.4-55.3Q35.7-55.2 36.6-55.1L36.6-44.8Q36-45 34.3-45.2Q32.7-45.4 31-45.4Q27.2-45.4 24.3-43.8Q21.3-42.3 19.6-39.5Q18-36.8 18-33.2"/><path id="mel8" d="M19.7-54.6L30.6-54.6L30.6-45.8L19.7-45.8L19.7-14.7Q19.7-11.5 21.1-9.9Q22.5-8.4 25.6-8.4Q26.5-8.4 27.8-8.6Q29.2-8.8 30.2-9L32.1-0.4Q30.4 0.2 28.4 0.5Q26.5 0.7 24.6 0.7Q17.1 0.7 13-3.1Q8.9-6.9 8.9-13.9L8.9-45.8L1-45.8L1-54.6L8.9-54.6L8.9-67.6L19.7-67.6"/><path id="mel9" d="M18 0L7.2 0L7.2-54.6L18-54.6L18 0M12.6-62.9Q9.9-62.9 7.9-64.8Q5.9-66.7 5.9-69.3Q5.9-72 7.9-73.8Q9.9-75.7 12.6-75.7Q15.4-75.7 17.4-73.8Q19.4-72 19.4-69.3Q19.4-66.7 17.4-64.8Q15.4-62.9 12.6-62.9"/><path id="mela" d="M30.2 1.1Q22.5 1.1 16.7-2.4Q11-5.9 7.9-12.3Q4.7-18.6 4.7-27Q4.7-35.5 7.9-41.9Q11-48.2 16.7-51.8Q22.5-55.3 30.2-55.3Q34.4-55.3 38.1-54.2Q41.8-53.1 44.8-51Q47.9-48.9 49.9-45.9Q52-42.9 53-39.2L42.8-36.7Q42.3-38.8 41.2-40.6Q40-42.3 38.5-43.6Q36.9-44.8 34.8-45.5Q32.7-46.2 30.2-46.2Q25.3-46.2 22-43.6Q18.8-41 17.2-36.6Q15.6-32.3 15.6-27Q15.6-21.8 17.2-17.5Q18.8-13.1 22-10.5Q25.3-8 30.2-8Q32.8-8 34.9-8.7Q37-9.4 38.6-10.7Q40.3-12 41.4-13.8Q42.5-15.6 43-17.8L53.2-15.4Q52.2-11.5 50.1-8.5Q48-5.4 45-3.3Q42-1.1 38.2 0Q34.5 1.1 30.2 1.1"/><path id="melb" d="M7.2-72.8L18-72.8L18 0L7.2 0"/><path id="melc" d="M30.8 1.1Q22.7 1.1 16.8-2.3Q11-5.8 7.8-12.1Q4.7-18.4 4.7-26.9Q4.7-35.3 7.8-41.7Q10.9-48.1 16.6-51.7Q22.2-55.3 29.8-55.3Q34.5-55.3 38.9-53.7Q43.2-52.2 46.7-48.9Q50.1-45.7 52.2-40.5Q54.2-35.3 54.2-27.8L54.2-24L15.5-24Q15.7-19.1 17.4-15.6Q19.3-11.7 22.8-9.7Q26.3-7.8 30.9-7.8Q33.9-7.8 36.3-8.6Q38.8-9.5 40.6-11.2Q42.3-12.9 43.3-15.5L53.4-13.1Q52.1-8.9 49-5.7Q45.8-2.4 41.2-0.7Q36.6 1.1 30.8 1.1M15.5-32L43.6-32Q43.2-35.4 42.1-38.3Q40.5-42.1 37.5-44.2Q34.4-46.4 29.8-46.4Q25.3-46.4 22.1-44.2Q18.8-42 17.2-38.4Q15.8-35.4 15.5-32"/><path id="meld" d="M26.8 1.1Q20.9 1.1 16.3-0.6Q11.7-2.3 8.7-5.6Q5.8-9 4.8-13.8L14.9-15.9Q16-11.7 19.1-9.6Q22.2-7.6 26.9-7.6Q32.1-7.6 35.2-9.7Q38.2-11.9 38.2-14.9Q38.2-17.6 36.4-19.3Q34.5-21 30.6-21.8L21.4-23.9Q13.8-25.6 10.1-29.4Q6.3-33.2 6.3-39Q6.3-43.9 9.1-47.6Q11.8-51.2 16.6-53.2Q21.3-55.3 27.5-55.3Q33.4-55.3 37.6-53.6Q41.8-51.9 44.4-48.8Q47-45.7 48.1-41.7L38.5-39.6Q37.5-42.4 35-44.6Q32.4-46.8 27.6-46.8Q23.1-46.8 20.2-44.8Q17.2-42.8 17.2-39.7Q17.2-37 19.2-35.3Q21.1-33.6 25.6-32.6L34.4-30.6Q42-28.9 45.7-25.2Q49.3-21.6 49.3-15.9Q49.3-10.9 46.5-7.1Q43.6-3.2 38.5-1Q33.5 1.1 26.8 1.1"/>
   </defs>
-  <g class="accent-cycle-inner">
-  <rect x="3.5" y="3.5" width="143" height="85" rx="14" fill="url(#cb-medium-light-surf)" stroke="url(#cb-medium-light-bdr)" stroke-width="1"/>
-  <rect x="3.5" y="3.5" width="143" height="85" rx="14" fill="none" stroke="#0969da" stroke-width="1" opacity="0.14">
-    <animate attributeName="opacity" values="0.14;0.50;0.14;0.14" keyTimes="0;0.043;0.086;1" dur="14s" begin="2.5s" repeatCount="indefinite"/>
-  </rect>
-  <line x1="16" y1="4.5" x2="134" y2="4.5" stroke="rgba(255,255,255,0.90)" stroke-width="1"/>
-  <rect x="14" y="12" width="32" height="32" rx="8" fill="#eef2f6" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
-  <svg x="21.5" y="19.5" width="17" height="17" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet" fill="rgba(31,35,40,0.90)"><path fill="rgba(31,35,40,0.90)" d="M4.21 0A4.2 4.2 0 0 0 0 4.21v15.58A4.2 4.2 0 0 0 4.21 24h15.58A4.2 4.2 0 0 0 24 19.79v-1.093a5 5 0 0 1-.422.02c-2.577 0-4.027-2.146-4.09-4.832a8 8 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.9 3.9 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023q.151 0 .303.01V4.211A4.2 4.2 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435l3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.4 1.4 0 0 0-.342-.047m-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"/></svg>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" repeatCount="indefinite"/>
-    <path d="M126 19l6-6m-4 0h4v4" fill="none" stroke="#59636e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <g fill="#1f2328" transform="scale(0.145)"><use href="#mel0" x="97" y="421"/><use href="#mel1" x="189" y="421"/><use href="#mel2" x="248" y="421"/><use href="#mel3" x="310" y="421"/><use href="#mel4" x="336" y="421"/><use href="#mel5" x="398" y="421"/></g>
-  <g fill="#59636e" transform="scale(0.126)"><use href="#mel6" x="111" y="627"/><use href="#mel7" x="182" y="627"/><use href="#mel8" x="222" y="627"/><use href="#mel9" x="256" y="627"/><use href="#mela" x="282" y="627"/><use href="#melb" x="339" y="627"/><use href="#melc" x="365" y="627"/><use href="#meld" x="423" y="627"/></g>
+  <g class="card-fade">
+    <rect x="3.5" y="3.5" width="197" height="91" rx="14" fill="url(#cb-medium-light-surf)" stroke="url(#cb-medium-light-bdr)" stroke-width="1"/>
+    <rect x="3.5" y="3.5" width="197" height="91" rx="14" fill="none" stroke="#556b2f" stroke-width="1.2" opacity="0.16">
+      <animate attributeName="opacity" values="0.14;0.52;0.14" dur="6s" begin="2.0s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="16" y1="4.5" x2="188" y2="4.5" stroke="rgba(255,255,255,0.95)" stroke-width="1"/>
+    <rect x="16" y="13" width="32" height="32" rx="8" fill="#ebf0e3" stroke="rgba(85,107,47,0.14)" stroke-width="1"/>
+    <svg x="22" y="19" width="20" height="20" viewBox="0 0 24 24" fill="rgba(31,36,25,0.90)"><circle cx="6.2" cy="12" r="4.6"/><ellipse cx="14.6" cy="12" rx="2.3" ry="4.3"/><ellipse cx="19.6" cy="12" rx="1.05" ry="3.9"/></svg>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;2 -2;0 0;0 0" keyTimes="0;0.15;0.30;1" dur="5s" begin="2.0s" repeatCount="indefinite"/>
+      <path d="M180 21l6-6m-4 0h4v4" fill="none" stroke="#545e48" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g fill="#1f2419" transform="scale(0.16)"><use href="#mel0" x="100" y="400"/><use href="#mel1" x="192" y="400"/><use href="#mel2" x="251" y="400"/><use href="#mel3" x="314" y="400"/><use href="#mel4" x="340" y="400"/><use href="#mel5" x="401" y="400"/></g>
+    <g fill="#545e48" transform="scale(0.135)"><use href="#mel6" x="119" y="622"/><use href="#mel7" x="189" y="622"/><use href="#mel8" x="230" y="622"/><use href="#mel9" x="264" y="622"/><use href="#mela" x="289" y="622"/><use href="#melb" x="347" y="622"/><use href="#melc" x="372" y="622"/><use href="#meld" x="431" y="622"/></g>
   </g>
 </svg>
 
