@@ -1,4 +1,4 @@
-import { CYCLE_CSS } from './matrix.mjs';
+import { CYCLE_CSS, matrixLayer } from './matrix.mjs';
 
 const THEMES = {
   dark: {
@@ -106,6 +106,7 @@ export function buildDiamondHeaderParts({
       <animateTransform attributeName="gradientTransform" type="translate" values="${boxX - 260} 0;${boxX + boxW + 40} 0" dur="4.5s" repeatCount="indefinite"/>
     </linearGradient>
     <clipPath id="${id}-lclip"><rect x="${boxX + linePad}" y="${lineY - 1.5}" width="${lineW}" height="3"/></clipPath>
+    ${topClipPath}
   `;
 
   const markup = `
@@ -176,8 +177,13 @@ export function buildDiamondHeaderSvg({
     `<g clip-path="url(#${id}-lclip)"><rect x="${boxX + linePad - 80}" y="${lineY - 0.75}" width="110" height="1.5" fill="url(#${id}-swp)">` +
     `<animateTransform attributeName="transform" type="translate" values="0 0;${lineW + 160} 0" dur="5.5s" repeatCount="indefinite"/></rect></g>`;
 
+  const topClipPath = outerPanelTop
+    ? `<clipPath id="${id}-topclip"><path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H} Z"/></clipPath>`
+    : '';
+
   const outerTopMarkup = outerPanelTop
     ? `<path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H} Z" fill="${th.panelBg}"/>
+       ${matrixLayer(W, H, th.accent, { cols: 26, maxOpacity: 0.22, clipId: `${id}-topclip` })}
        <path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H}" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
        <line x1="18.5" y1="1.5" x2="${W - 18.5}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>`
     : '';
@@ -214,6 +220,7 @@ ${CYCLE_CSS}
       <animateTransform attributeName="gradientTransform" type="translate" values="${boxX - 260} 0;${boxX + boxW + 40} 0" dur="4.5s" repeatCount="indefinite"/>
     </linearGradient>
     <clipPath id="${id}-lclip"><rect x="${boxX + linePad}" y="${lineY - 1.5}" width="${lineW}" height="3"/></clipPath>
+    ${topClipPath}
   </defs>
   <g class="accent-cycle">
     ${outerTopMarkup}
