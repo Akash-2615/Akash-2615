@@ -4,6 +4,7 @@
 
 import { createTextRenderer, measureText } from '../text.mjs';
 import { svgShell } from '../svg.mjs';
+import { glowFilterDef, breathingGlowBorder } from '../../../lib/matrix.mjs';
 
 export function renderHero(data, th, themeName) {
   const id = `t-hero-${themeName}`;
@@ -34,7 +35,8 @@ export function renderHero(data, th, themeName) {
       <stop offset="65%" stop-color="${th.textPrimary}"/>
       <stop offset="100%" stop-color="${th.textPrimary}"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="-200 0;${cursorEnd + 40} 0" dur="4s" repeatCount="indefinite"/>
-    </linearGradient>`;
+    </linearGradient>
+    ${glowFilterDef(`${id}-pglow`)}`;
 
   parts.push(`<g clip-path="url(#${id}-tclip)">${tr.render('timesBold', heroTitle, 24, 59, titleSize, { letterSpacing: 0.02, fill: `url(#${id}-shim)` })}</g>`);
   parts.push(`<rect x="${cursorStart}" y="39" width="2.2" height="21" rx="1" fill="${th.accent}">` +
@@ -49,6 +51,7 @@ export function renderHero(data, th, themeName) {
   const py = 26;
 
   parts.push(`<rect x="${px}" y="${py}" width="${pw}" height="28" rx="14" fill="${th.wellBg}" stroke="${th.hairline}" stroke-width="1"/>`);
+  parts.push(breathingGlowBorder(px, py, pw, 28, 14, th.accent, `${id}-pglow`, 0));
   parts.push(
     `<circle cx="${px + 14}" cy="${py + 14}" r="3.5" fill="${th.green}">` +
       `<animate attributeName="opacity" values="0.45;1;0.45" dur="3s" repeatCount="indefinite"/>` +
