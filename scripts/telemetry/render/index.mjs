@@ -5,7 +5,7 @@ import opentype from 'opentype.js';
 import { THEMES } from './tokens.mjs';
 import { createTextRenderer, measureText } from './text.mjs';
 import { svgShell, setPanelFrame, escapeXml } from './svg.mjs';
-import { CYCLE_CSS, matrixLayer, heartbeatFilterDef, heartbeatStrokeMarkup } from '../../lib/matrix.mjs';
+import { CYCLE_CSS, matrixLayer, heartbeatFilterDef, heartbeatStrokeMarkup, glowFilterDef, breathingGlowBorder } from '../../lib/matrix.mjs';
 import { renderHero } from './widgets/01-hero.mjs';
 import { renderKpis } from './widgets/02-kpi.mjs';
 import { renderHeatmap } from './widgets/03-heatmap.mjs';
@@ -116,6 +116,7 @@ ${CYCLE_CSS}
       <animateTransform attributeName="gradientTransform" type="translate" values="${startX - 200} 0;${endX + 40} 0" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
     ${heartbeatFilterDef(`${id}-hbf`)}
+    ${glowFilterDef(`${id}-pglow`)}
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
@@ -134,9 +135,7 @@ ${CYCLE_CSS}
       <animate attributeName="opacity" values="0;0.85;0" dur="3.6s" repeatCount="indefinite"/>
     </circle>
     <rect x="${pillX}" y="${pillY}" width="${pillW}" height="${pillH}" rx="17" fill="${pillBg}" stroke="${pillBdr}" stroke-width="1"/>
-    <rect x="${pillX}" y="${pillY}" width="${pillW}" height="${pillH}" rx="17" fill="none" stroke="${th.accent}" stroke-width="1.2" opacity="0.16">
-      <animate attributeName="opacity" values="0.12;0.48;0.12" dur="5s" repeatCount="indefinite"/>
-    </rect>
+    ${breathingGlowBorder(pillX, pillY, pillW, pillH, 17, th.accent, `${id}-pglow`, 0)}
     <circle cx="${pillX + 18}" cy="${midY}" r="2.6" fill="${th.accent}">
       <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
     </circle>
