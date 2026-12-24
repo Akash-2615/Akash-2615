@@ -13,6 +13,7 @@ import logosJson from '@iconify-json/logos/icons.json' with { type: 'json' };
 import deviconJson from '@iconify-json/devicon/icons.json' with { type: 'json' };
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
+import { heartbeatFilterDef, heartbeatStrokeMarkup } from './lib/matrix.mjs';
 import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -361,6 +362,7 @@ ${CYCLE_CSS}
   </style>
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 0 L 1 26 A 17 17 0 0 0 18 43 L ${W - 18} 43 A 17 17 0 0 0 ${W - 1} 26 L ${W - 1} 0 Z"/></clipPath>
+    ${heartbeatFilterDef(`${id}-hbf`)}
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 0 L 0.5 26 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 26 L ${W - 0.5} 0 Z" fill="${th.panelBg}"/>
@@ -373,6 +375,7 @@ ${CYCLE_CSS}
       </path>
     </g>
     <path d="M 0.5 0 L 0.5 26 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 26 L ${W - 0.5} 0" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
+    ${heartbeatStrokeMarkup(`M 1 0 L 1 26 A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} 26 L ${W - 1} 0`, th.accent, `${id}-hbf`)}
   </g>
 </svg>\n`;
 }
@@ -501,8 +504,8 @@ function buildProjectCard(proj, idx, themeName) {
 
   const outerEdge =
     col === 0
-      ? `    <line x1="0.5" y1="0" x2="0.5" y2="${H}" stroke="${th.panelBdr}" stroke-width="1"/>`
-      : `    <line x1="${W - 0.5}" y1="0" x2="${W - 0.5}" y2="${H}" stroke="${th.panelBdr}" stroke-width="1"/>`;
+      ? `    <line x1="0.5" y1="0" x2="0.5" y2="${H}" stroke="${th.panelBdr}" stroke-width="1"/>\n    ${heartbeatStrokeMarkup(`x1="1" y1="0" x2="1" y2="${H}"`, th.accent, `${id}-bglow`, { isLine: true })}`
+      : `    <line x1="${W - 0.5}" y1="0" x2="${W - 0.5}" y2="${H}" stroke="${th.panelBdr}" stroke-width="1"/>\n    ${heartbeatStrokeMarkup(`x1="${W - 1}" y1="0" x2="${W - 1}" y2="${H}"`, th.accent, `${id}-bglow`, { isLine: true })}`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>${esc(proj.num)} · ${esc(proj.name)}</title>

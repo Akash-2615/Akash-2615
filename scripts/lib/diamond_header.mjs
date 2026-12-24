@@ -1,4 +1,4 @@
-import { CYCLE_CSS, matrixLayer } from './matrix.mjs';
+import { CYCLE_CSS, matrixLayer, heartbeatFilterDef, heartbeatStrokeMarkup } from './matrix.mjs';
 
 const THEMES = {
   dark: {
@@ -177,13 +177,16 @@ export function buildDiamondHeaderSvg({
     `<animateTransform attributeName="transform" type="translate" values="0 0;${lineW + 160} 0" dur="5.5s" repeatCount="indefinite"/></rect></g>`;
 
   const topClipPath = outerPanelTop
-    ? `<clipPath id="${id}-topclip"><path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H} Z"/></clipPath>`
+    ? `<clipPath id="${id}-topclip"><path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H} Z"/></clipPath>
+       ${heartbeatFilterDef(`${id}-hbf`)}`
     : '';
 
+  const topBorderD = `M 1 ${H} L 1 18 A 17 17 0 0 1 18 1 L ${W - 18} 1 A 17 17 0 0 1 ${W - 1} 18 L ${W - 1} ${H}`;
   const outerTopMarkup = outerPanelTop
     ? `<path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H} Z" fill="${th.panelBg}"/>
        ${matrixLayer(W, H, th.accent, { cols: 26, maxOpacity: 0.22, clipId: `${id}-topclip` })}
        <path d="M 0.5 ${H} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${H}" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
+       ${heartbeatStrokeMarkup(topBorderD, th.accent, `${id}-hbf`)}
        <line x1="18.5" y1="1.5" x2="${W - 18.5}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>`
     : '';
 

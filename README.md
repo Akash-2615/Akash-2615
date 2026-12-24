@@ -1,5 +1,5 @@
 <div align="center">
-  <img alt="AKASH — AIML Engineer &amp; Researcher · Building intelligent systems that hold up in the real world" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/header-akash-v2.svg?v=28" width="100%" />
+  <img alt="AKASH — AIML Engineer &amp; Researcher · Building intelligent systems that hold up in the real world" src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/header-akash-v2.svg?v=29" width="100%" />
 </div>
 
 <p align="center">

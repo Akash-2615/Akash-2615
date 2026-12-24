@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
-import { CYCLE_CSS, matrixLayer } from './lib/matrix.mjs';
+import { CYCLE_CSS, matrixLayer, heartbeatFilterDef, heartbeatStrokeMarkup } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -61,12 +61,14 @@ ${CYCLE_CSS}
   </style>
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 ${H} L 1 17 A 16 16 0 0 1 17 1 L ${W - 17} 1 A 16 16 0 0 1 ${W - 1} 17 L ${W - 1} ${H} Z"/></clipPath>
+    ${heartbeatFilterDef(`${id}-hbf`)}
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 ${H} L 0.5 17 A 16.5 16.5 0 0 1 17 0.5 L ${W - 17} 0.5 A 16.5 16.5 0 0 1 ${W - 0.5} 17 L ${W - 0.5} ${H} Z" fill="${th.panelBg}"/>
     ${bgEffects}
     <line x1="17" y1="1.5" x2="${W - 17}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
     <path d="M 0.5 ${H} L 0.5 17 A 16.5 16.5 0 0 1 17 0.5 L ${W - 17} 0.5 A 16.5 16.5 0 0 1 ${W - 0.5} 17 L ${W - 0.5} ${H}" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
+    ${heartbeatStrokeMarkup(`M 1 ${H} L 1 17 A 16 16 0 0 1 17 1 L ${W - 17} 1 A 16 16 0 0 1 ${W - 1} 17 L ${W - 1} ${H}`, th.accent, `${id}-hbf`)}
   </g>
 </svg>\n`;
 }
@@ -97,11 +99,13 @@ ${CYCLE_CSS}
   </style>
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 0 L 1 20 A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} 20 L ${W - 1} 0 Z"/></clipPath>
+    ${heartbeatFilterDef(`${id}-hbf`)}
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 0 L 0.5 20 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 20 L ${W - 0.5} 0 Z" fill="${th.panelBg}"/>
     ${bgEffects}
     <path d="M 0.5 0 L 0.5 20 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 20 L ${W - 0.5} 0" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
+    ${heartbeatStrokeMarkup(`M 1 0 L 1 20 A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} 20 L ${W - 1} 0`, th.accent, `${id}-hbf`)}
   </g>
 </svg>\n`;
 }

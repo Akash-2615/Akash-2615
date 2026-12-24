@@ -51,6 +51,7 @@
   </style>
   <defs>
     <clipPath id="collab-clip-600-2294"><path d="M 0.5 2294 L 0.5 20 A 19.5 19.5 0 0 1 20 0.5 L 580 0.5 A 19.5 19.5 0 0 1 599.5 20 L 599.5 2294 Z"/></clipPath>
+    <filter id="collab-clip-600-2294-hbf" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter>
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 2294 L 0.5 20 A 19.5 19.5 0 0 1 20 0.5 L 580 0.5 A 19.5 19.5 0 0 1 599.5 20 L 599.5 2294 Z" fill="#0a0e14"/>
@@ -72,6 +73,7 @@
     </g>
     <line x1="20" y1="1.5" x2="580" y2="1.5" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1"/>
     <path d="M 0.5 2294 L 0.5 20 A 19.5 19.5 0 0 1 20 0.5 L 580 0.5 A 19.5 19.5 0 0 1 599.5 20 L 599.5 2294" fill="none" stroke="rgba(88, 182, 255, 0.24)" stroke-width="1.33"/>
+    <path d="M 0.5 2294 L 0.5 20 A 19.5 19.5 0 0 1 20 0.5 L 580 0.5 A 19.5 19.5 0 0 1 599.5 20 L 599.5 2294" fill="none" stroke="#58b6ff" stroke-width="4" filter="url(#collab-clip-600-2294-hbf)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></path><path d="M 0.5 2294 L 0.5 20 A 19.5 19.5 0 0 1 20 0.5 L 580 0.5 A 19.5 19.5 0 0 1 599.5 20 L 599.5 2294" fill="none" stroke="#58b6ff" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></path>
     
     <text x="300" y="58" text-anchor="middle" class="serif" font-size="34" font-weight="700" fill="#e6edf3">Let&#8217;s Build Together</text>
     <text x="300" y="92" text-anchor="middle" font-size="18" font-weight="400" fill="#9aa4b2">Open to research, open-source and</text>

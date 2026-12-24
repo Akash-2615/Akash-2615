@@ -75,17 +75,13 @@
     }
     .banner-cycle { animation: cycle15 24s linear infinite; }
     @keyframes borderPulse {
-      0%, 100% { opacity: 0.04; }
-      50% { opacity: 1; }
+      0%, 100% { opacity: 0.08; }
+      24%, 80% { opacity: 1; }
+      94% { opacity: 0.08; }
     }
-    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
-    @keyframes borderPulse {
-      0%, 100% { opacity: 0.04; }
-      50% { opacity: 1; }
-    }
-    .border-glow { animation: borderPulse 2.4s ease-in-out infinite; }
+    .border-glow { animation: borderPulse 4.8s linear infinite; }
     @media (prefers-reduced-motion: reduce) {
-      .banner-cycle { animation: none !important; }
+      .banner-cycle, .border-glow { animation: none !important; }
     }
   </style>
   <g class="banner-cycle">
@@ -1514,28 +1510,28 @@
         <animate attributeName="y1" values="92;126;148;92" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="x2" values="108;86;116;108" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y2" values="78;118;104;78" dur="4.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0;0.65;0.65;0;0" keyTimes="0;0.24;0.62;0.86;1" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0;0.65;0.65;0;0" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
       </line>
       <line stroke-opacity="0">
         <animate attributeName="x1" values="108;86;116;108" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y1" values="78;118;104;78" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="x2" values="74;98;56;74" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y2" values="204;172;186;204" dur="4.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0;0.6;0.6;0;0" keyTimes="0;0.24;0.62;0.86;1" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0;0.6;0.6;0;0" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
       </line>
       <line stroke-opacity="0">
         <animate attributeName="x1" values="42;68;52;42" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y1" values="92;126;148;92" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="x2" values="34;62;46;34" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y2" values="236;208;254;236" dur="4.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0;0.55;0.55;0;0" keyTimes="0;0.24;0.62;0.86;1" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0;0.55;0.55;0;0" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
       </line>
       <line stroke-opacity="0">
         <animate attributeName="x1" values="74;98;56;74" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y1" values="204;172;186;204" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="x2" values="112;92;124;112" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y2" values="286;260;298;286" dur="4.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0;0.55;0.55;0;0" keyTimes="0;0.24;0.62;0.86;1" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0;0.55;0.55;0;0" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
       </line>
 
       <!-- Right transient links (synchronized 4.8s cycle) -->
@@ -1544,28 +1540,28 @@
         <animate attributeName="y1" values="84;116;102;84" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="x2" values="1232;1206;1244;1232" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y2" values="114;142;158;114" dur="4.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0;0.65;0.65;0;0" keyTimes="0;0.24;0.62;0.86;1" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0;0.65;0.65;0;0" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
       </line>
       <line stroke-opacity="0">
         <animate attributeName="x1" values="1232;1206;1244;1232" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y1" values="114;142;158;114" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="x2" values="1184;1210;1168;1184" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y2" values="214;182;228;214" dur="4.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0;0.6;0.6;0;0" keyTimes="0;0.24;0.62;0.86;1" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0;0.6;0.6;0;0" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
       </line>
       <line stroke-opacity="0">
         <animate attributeName="x1" values="1166;1192;1154;1166" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y1" values="84;116;102;84" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="x2" values="1152;1174;1146;1152" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y2" values="164;196;184;164" dur="4.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0;0.55;0.55;0;0" keyTimes="0;0.24;0.62;0.86;1" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0;0.55;0.55;0;0" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
       </line>
       <line stroke-opacity="0">
         <animate attributeName="x1" values="1184;1210;1168;1184" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y1" values="214;182;228;214" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="x2" values="1236;1212;1246;1236" dur="4.8s" repeatCount="indefinite"/>
         <animate attributeName="y2" values="286;258;304;286" dur="4.8s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0;0.55;0.55;0;0" keyTimes="0;0.24;0.62;0.86;1" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0;0.55;0.55;0;0" keyTimes="0;0.24;0.80;0.94;1" dur="4.8s" repeatCount="indefinite"/>
       </line>
     </g>
 

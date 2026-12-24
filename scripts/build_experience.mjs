@@ -16,7 +16,7 @@ import { fileURLToPath } from 'node:url';
 import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
-import { matrixLayer, glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
+import { matrixLayer, glowFilterDef, breathingGlowBorder, heartbeatFilterDef, heartbeatStrokeMarkup } from './lib/matrix.mjs';
 import { buildDiamondHeaderParts } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -637,6 +637,7 @@ function buildExperienceSvg(themeName, state) {
     <clipPath id="${id}-hclip"><rect x="120" y="55" width="660" height="3"/></clipPath>
     <clipPath id="${id}-mclip"><path d="M 1 ${totalH} L 1 18 A 17 17 0 0 1 18 1 L ${W - 18} 1 A 17 17 0 0 1 ${W - 1} 18 L ${W - 1} ${totalH} Z"/></clipPath>
     ${glowFilterDef(`${id}-bglow`)}
+    ${heartbeatFilterDef(`${id}-hbf`)}
     ${expHdr.defs}
     ${tr.defsMarkup()}
   </defs>
@@ -644,6 +645,7 @@ function buildExperienceSvg(themeName, state) {
   <path d="M 0.5 ${totalH} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${totalH} Z" fill="${panelBg}"/>
   ${matrixLayer(W, totalH, th.accent, { cols: 18, maxOpacity: themeName === 'dark' ? 0.16 : 0.10, clipId: `${id}-mclip` })}
   <path d="M 0.5 ${totalH} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${totalH}" fill="none" stroke="${panelBdr}" stroke-width="1"/>
+  ${heartbeatStrokeMarkup(`M 1 ${totalH} L 1 18 A 17 17 0 0 1 18 1 L ${W - 18} 1 A 17 17 0 0 1 ${W - 1} 18 L ${W - 1} ${totalH}`, th.accent, `${id}-hbf`)}
   ${hdrParts.join('')}
   <g transform="translate(0, ${HDR_H})">${parts.join('')}</g>
   </g>
@@ -697,6 +699,7 @@ function buildExperiencePill(themeName) {
     <filter id="${id}-glow" x="-15%" y="-40%" width="130%" height="180%">
       <feGaussianBlur stdDeviation="3"/>
     </filter>
+    ${heartbeatFilterDef(`${id}-hbf`)}
     <clipPath id="${id}-mclip"><path d="M 1 0 L 1 ${H - 18} A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} ${H - 18} L ${W - 1} 0 Z"/></clipPath>
     ${tr.defsMarkup()}
   </defs>
@@ -704,6 +707,7 @@ function buildExperiencePill(themeName) {
   <path d="M 0.5 0 L 0.5 ${H - 18} A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} ${H - 18} L ${W - 0.5} 0 Z" fill="${panelBg}"/>
   ${matrixLayer(W, H, th.accent, { cols: 18, maxOpacity: themeName === 'dark' ? 0.16 : 0.10, clipId: `${id}-mclip` })}
   <path d="M 0.5 0 L 0.5 ${H - 18} A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} ${H - 18} L ${W - 0.5} 0" fill="none" stroke="${panelBdr}" stroke-width="1"/>
+  ${heartbeatStrokeMarkup(`M 1 0 L 1 ${H - 18} A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} ${H - 18} L ${W - 1} 0`, th.accent, `${id}-hbf`)}
   <rect x="${pillX + 0.5}" y="${pillY + 0.5}" width="${pillW - 1}" height="${pillH - 1}" rx="19" fill="none" stroke="${th.accent}" stroke-width="2.6" filter="url(#${id}-glow)" opacity="0.22">
     <animate attributeName="opacity" values="0.14;0.52;0.14" dur="3.6s" repeatCount="indefinite"/>
   </rect>

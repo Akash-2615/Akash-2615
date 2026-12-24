@@ -23,7 +23,7 @@ import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import skillIconsJson from '@iconify-json/skill-icons/icons.json' with { type: 'json' };
 import logosJson from '@iconify-json/logos/icons.json' with { type: 'json' };
 import deviconJson from '@iconify-json/devicon/icons.json' with { type: 'json' };
-import { glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
+import { glowFilterDef, breathingGlowBorder, heartbeatFilterDef, heartbeatStrokeMarkup } from './lib/matrix.mjs';
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { buildDiamondHeaderParts } from './lib/diamond_header.mjs';
@@ -783,12 +783,14 @@ function buildTechArsenalSvg(themeName) {
     </radialGradient>
     <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="18"/></clipPath>
     ${glowFilterDef(`${id}-bglow`)}
+    ${heartbeatFilterDef(`${id}-hbf`)}
     ${taHdr.defs}
 ${lineDefs.join('\n')}
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="18" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
     <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="18" fill="url(#${id}-glow)"/>
+    ${heartbeatStrokeMarkup(`x="1" y="1" width="${width - 2}" height="${height - 2}" rx="18"`, accent, `${id}-hbf`, { isRect: true })}
     <line x1="18.5" y1="1.5" x2="${width - 18.5}" y2="1.5" stroke="${hi}" stroke-width="1"/>
     <g clip-path="url(#${id}-outer-clip)">
       <path d="M-120 ${height - 52} Q 120 ${height - 87} 360 ${height - 52} T 840 ${height - 52} T 1320 ${height - 52}" fill="none" stroke="${accent}" stroke-width="1.5" stroke-opacity="0.12">

@@ -62,3 +62,18 @@ export function breathingGlowBorder(x, y, w, h, rx, accent, filterId, beginSec =
     `<animate attributeName="opacity" values="0.14;0.58;0.14" dur="4.2s"${begin} repeatCount="indefinite"/></rect>`
   );
 }
+
+export function heartbeatFilterDef(id) {
+  return `<filter id="${id}" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter>`;
+}
+
+export function heartbeatStrokeMarkup(dOrAttrs, accent, filterId, { isLine = false, isRect = false } = {}) {
+  const geom = isLine || isRect ? dOrAttrs : `d="${dOrAttrs}"`;
+  const tag = isLine ? 'line' : isRect ? 'rect' : 'path';
+  const animGlow = `<animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/>`;
+  const animCore = `<animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/>`;
+  return (
+    `<${tag} ${geom} fill="none" stroke="${accent}" stroke-width="4" filter="url(#${filterId})" opacity="0.14">${animGlow}</${tag}>` +
+    `<${tag} ${geom} fill="none" stroke="${accent}" stroke-width="2" opacity="0.28">${animCore}</${tag}>`
+  );
+}

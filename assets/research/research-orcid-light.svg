@@ -22,11 +22,12 @@
     .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  <defs><filter id="pt-hb-light-5" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter></defs>
   <g class="accent-cycle">
     <rect x="0" y="0" width="280" height="131" fill="#f0f4f8"/>
     <g fill="none" stroke="#0969da" stroke-linecap="round"><path d="M 0 45 Q 70 27 140 45 T 280 45" stroke-width="1" stroke-opacity="0.13" stroke-dasharray="10 8"><animate attributeName="stroke-dashoffset" from="0" to="-36" dur="6s" repeatCount="indefinite"/></path><path d="M 0 89 Q 70 103 140 89 T 280 89" stroke-width="0.9" stroke-opacity="0.10" stroke-dasharray="14 10"><animate attributeName="stroke-dashoffset" from="0" to="48" dur="8s" repeatCount="indefinite"/></path></g>
     
-    <line x1="279.5" y1="0" x2="279.5" y2="131" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+    <line x1="279.5" y1="0" x2="279.5" y2="131" stroke="rgba(9,105,218,0.22)" stroke-width="1"/><line x1="279" y1="0" x2="279" y2="131" fill="none" stroke="#0969da" stroke-width="4" filter="url(#pt-hb-light-5)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></line><line x1="279" y1="0" x2="279" y2="131" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></line>
     <svg x="6" y="4" width="259" height="118.07" viewBox="0 0 272 124">
   <title>ORCID 0009-0006-8048-0498</title>
   <desc>ORCID Researcher Profile: 0009-0006-8048-0498</desc>

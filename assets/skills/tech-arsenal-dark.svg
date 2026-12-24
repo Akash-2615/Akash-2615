@@ -37,6 +37,7 @@
     </radialGradient>
     <clipPath id="ta-dark-outer-clip"><rect x="1" y="1" width="898" height="644" rx="18"/></clipPath>
     <filter id="ta-dark-bglow" x="-6%" y="-8%" width="112%" height="116%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="ta-dark-hbf" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter>
     
     <linearGradient id="tah-dark-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#131a24"/>
@@ -116,6 +117,7 @@
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="899" height="645" rx="18" fill="url(#ta-dark-surf)" stroke="url(#ta-dark-bdr)" stroke-width="1"/>
     <rect x="0.5" y="0.5" width="899" height="645" rx="18" fill="url(#ta-dark-glow)"/>
+    <rect x="1" y="1" width="898" height="644" rx="18" fill="none" stroke="#58b6ff" stroke-width="4" filter="url(#ta-dark-hbf)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect><rect x="1" y="1" width="898" height="644" rx="18" fill="none" stroke="#58b6ff" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect>
     <line x1="18.5" y1="1.5" x2="881.5" y2="1.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
     <g clip-path="url(#ta-dark-outer-clip)">
       <path d="M-120 594 Q 120 559 360 594 T 840 594 T 1320 594" fill="none" stroke="#58b6ff" stroke-width="1.5" stroke-opacity="0.12">

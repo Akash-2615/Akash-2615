@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { getIconData, iconToSVG } from '@iconify/utils';
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
-import { CYCLE_CSS } from './lib/matrix.mjs';
+import { CYCLE_CSS, heartbeatFilterDef, heartbeatStrokeMarkup } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -487,6 +487,7 @@ ${CYCLE_CSS}
   </style>
   <defs>
     <clipPath id="${clipId}"><path d="${topPath} Z"/></clipPath>
+    ${heartbeatFilterDef(`${clipId}-hbf`)}
   </defs>
   <g class="accent-cycle">
     <path d="${topPath} Z" fill="${t.panelBg}"/>
@@ -495,6 +496,7 @@ ${CYCLE_CSS}
     </g>
     <line x1="20" y1="1.5" x2="${W - 20}" y2="1.5" stroke="${t.topHi}" stroke-width="1"/>
     <path d="${topPath}" fill="none" stroke="${t.panelBdr}" stroke-width="1.33"/>
+    ${heartbeatStrokeMarkup(topPath, t.accent, `${clipId}-hbf`)}
     ${body}
   </g>
 </svg>
@@ -692,6 +694,7 @@ ${CYCLE_CSS}
   </style>
   <defs>
     <clipPath id="cbot-clip-${themeName}"><path d="${botPath} Z"/></clipPath>
+    ${heartbeatFilterDef(`cbot-hbf-${themeName}`)}
   </defs>
   <g class="accent-cycle">
     <path d="${botPath} Z" fill="${t.panelBg}"/>
@@ -701,6 +704,7 @@ ${CYCLE_CSS}
       </path>
     </g>
     <path d="${botPath}" fill="none" stroke="${t.panelBdr}" stroke-width="1"/>
+    ${heartbeatStrokeMarkup(botPath, t.accent, `cbot-hbf-${themeName}`)}
   </g>
 </svg>
 `;

@@ -53,6 +53,7 @@
   <g class="accent-cycle">
     <rect x="0" y="0" width="450" height="276" fill="#101620"/>
     <line x1="449.5" y1="0" x2="449.5" y2="276" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <line x1="449" y1="0" x2="449" y2="276" fill="none" stroke="#58b6ff" stroke-width="4" filter="url(#pj-architectai-dark-bglow)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></line><line x1="449" y1="0" x2="449" y2="276" fill="none" stroke="#58b6ff" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></line>
     <rect x="7.5" y="6.5" width="422" height="263" rx="14" fill="url(#pj-architectai-dark-surf)" stroke="url(#pj-architectai-dark-bdr)" stroke-width="1"/>
     <rect x="7.5" y="6.5" width="422" height="263" rx="14" fill="url(#pj-architectai-dark-glow)"/>
     <rect x="7.5" y="6.5" width="422" height="263" rx="14" fill="none" stroke="#58b6ff" stroke-width="2.4" filter="url(#pj-architectai-dark-bglow)" opacity="0.16">

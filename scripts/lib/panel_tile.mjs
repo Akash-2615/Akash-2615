@@ -3,7 +3,7 @@
  * so multi-card README sections render as one continuous unbroken panel.
  */
 
-import { CYCLE_CSS } from './matrix.mjs';
+import { CYCLE_CSS, heartbeatFilterDef, heartbeatStrokeMarkup } from './matrix.mjs';
 
 const GLYPHS = ['0', '1', 'A', 'F', '7', 'C', '9', '3', 'E', '5'];
 
@@ -182,11 +182,12 @@ export function wrapInPanelTile(svgStr, themeName = 'dark', {
   const panelBdr = customPanelBdr || (isDark ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)');
   const accent = customAccent || (isDark ? '#58b6ff' : '#0969da');
 
+  const hbFilterId = `pt-hb-${themeName}-${seed}`;
   const bgRect = rounded
-    ? `<rect x="0.5" y="0.5" width="${outW - 1}" height="${outH - 1}" rx="16" fill="${panelBg}" stroke="${panelBdr}" stroke-width="1"/>`
+    ? `<rect x="0.5" y="0.5" width="${outW - 1}" height="${outH - 1}" rx="16" fill="${panelBg}" stroke="${panelBdr}" stroke-width="1"/>${heartbeatStrokeMarkup(`x="1" y="1" width="${outW - 2}" height="${outH - 2}" rx="16"`, accent, hbFilterId, { isRect: true })}`
     : `<rect x="0" y="0" width="${outW}" height="${outH}" fill="${panelBg}"/>`;
-  const leftLine = !rounded && edgeL ? `<line x1="0.5" y1="0" x2="0.5" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>` : '';
-  const rightLine = !rounded && edgeR ? `<line x1="${outW - 0.5}" y1="0" x2="${outW - 0.5}" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>` : '';
+  const leftLine = !rounded && edgeL ? `<line x1="0.5" y1="0" x2="0.5" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>${heartbeatStrokeMarkup(`x1="1" y1="0" x2="1" y2="${outH}"`, accent, hbFilterId, { isLine: true })}` : '';
+  const rightLine = !rounded && edgeR ? `<line x1="${outW - 0.5}" y1="0" x2="${outW - 0.5}" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>${heartbeatStrokeMarkup(`x1="${outW - 1}" y1="0" x2="${outW - 1}" y2="${outH}"`, accent, hbFilterId, { isLine: true })}` : '';
 
   const titleMatch = svgStr.match(/<title>([\s\S]*?)<\/title>/);
   const descMatch = svgStr.match(/<desc>([\s\S]*?)<\/desc>/);
@@ -208,6 +209,7 @@ export function wrapInPanelTile(svgStr, themeName = 'dark', {
 ${noCycle ? '' : CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  <defs>${heartbeatFilterDef(hbFilterId)}</defs>
   <g${noCycle ? '' : ' class="accent-cycle"'}>
     ${bgRect}
     ${bgMarkup}

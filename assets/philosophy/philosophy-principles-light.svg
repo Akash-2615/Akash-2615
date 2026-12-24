@@ -22,11 +22,12 @@
     .accent-cycle { animation: cycle15 24s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  <defs><filter id="pt-hb-light-0" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter></defs>
   <g class="accent-cycle">
     <rect x="0" y="0" width="900" height="403" fill="#f0f4f8"/>
     <g fill="none"><line x1="0" y1="202" x2="900" y2="202" stroke="#0969da" stroke-width="0.8" stroke-opacity="0.10"/><rect x="-120" y="0" width="120" height="403" fill="#0969da" opacity="0.04"><animate attributeName="x" values="-120;940" dur="9s" repeatCount="indefinite"/></rect><circle cx="0" cy="202" r="2.2" fill="#0969da" opacity="0.35"><animate attributeName="cx" values="0;900" dur="9s" repeatCount="indefinite"/></circle></g>
-    <line x1="0.5" y1="0" x2="0.5" y2="403" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
-    <line x1="899.5" y1="0" x2="899.5" y2="403" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+    <line x1="0.5" y1="0" x2="0.5" y2="403" stroke="rgba(9,105,218,0.22)" stroke-width="1"/><line x1="1" y1="0" x2="1" y2="403" fill="none" stroke="#0969da" stroke-width="4" filter="url(#pt-hb-light-0)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></line><line x1="1" y1="0" x2="1" y2="403" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></line>
+    <line x1="899.5" y1="0" x2="899.5" y2="403" stroke="rgba(9,105,218,0.22)" stroke-width="1"/><line x1="899" y1="0" x2="899" y2="403" fill="none" stroke="#0969da" stroke-width="4" filter="url(#pt-hb-light-0)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></line><line x1="899" y1="0" x2="899" y2="403" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></line>
     <svg x="14" y="6" width="872" height="391.43" viewBox="0 0 900 404">
   <title>Philosophy Principles — Akash S</title>
   <desc>Four engineering principles: Invention, First Principles, Multi-Agent Cognition, and Trust &amp; Clarity</desc>
