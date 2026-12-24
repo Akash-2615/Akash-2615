@@ -1080,14 +1080,14 @@ function buildMoreProjectsPill(themeName) {
   const id = `mpp-${themeName}`;
   const W = 900;
   const H = 74;
-  const pillW = 304;
+  const label = 'More Projects on Portfolio';
+  const labelW = fontBold.getAdvanceWidth(label, 14, { kerning: true });
+  const pillW = Math.ceil(labelW) + 78;
   const pillH = 38;
   const pillX = Math.round((W - pillW) / 2);
   const pillY = 12;
   const perim = Math.round(2 * (pillW + pillH));
-  const label = 'More Projects on Portfolio';
-  const labelW = fontBold.getAdvanceWidth(label, 14, { kerning: true });
-  const labelX = Math.round(pillX + 36 + (pillW - 72 - labelW) / 2);
+  const labelX = Math.round(pillX + 33);
   const labelPath = fontBold.getPath(label, labelX, pillY + 24, 14, { kerning: true }).toPathData(2);
   const botD = `M 1 0 L 1 ${H - 18} A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} ${H - 18} L ${W - 1} 0`;
 
