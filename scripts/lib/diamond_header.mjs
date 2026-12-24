@@ -106,7 +106,6 @@ export function buildDiamondHeaderParts({
       <animateTransform attributeName="gradientTransform" type="translate" values="${boxX - 260} 0;${boxX + boxW + 40} 0" dur="4.5s" repeatCount="indefinite"/>
     </linearGradient>
     <clipPath id="${id}-lclip"><rect x="${boxX + linePad}" y="${lineY - 1.5}" width="${lineW}" height="3"/></clipPath>
-    ${topClipPath}
   `;
 
   const markup = `
