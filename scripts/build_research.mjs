@@ -17,6 +17,7 @@ import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type:
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
 import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
+import { glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -149,10 +150,12 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="${isDark ? '0.09' : '0.05'}"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </radialGradient>
+    ${glowFilterDef(`${id}-bglow`)}
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="15" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="15" fill="url(#${id}-glow)"/>
+    ${breathingGlowBorder(0.5, 0.5, W - 1, H - 1, 15, th.accent, `${id}-bglow`, idx * 0.45)}
     <line x1="15" y1="1.5" x2="${W - 15}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
     <rect x="${W - 56}" y="14" width="36" height="36" rx="10" fill="${th.wellBg}" stroke="${th.wellBdr}" stroke-width="1"/>
     ${icon}
@@ -201,10 +204,12 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="${isDark ? '0.09' : '0.05'}"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </radialGradient>
+    ${glowFilterDef(`${id}-bglow`)}
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="15" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="15" fill="url(#${id}-glow)"/>
+    ${breathingGlowBorder(0.5, 0.5, W - 1, H - 1, 15, th.accent, `${id}-bglow`, 1.35)}
     <line x1="15" y1="1.5" x2="${W - 15}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
     <rect x="22" y="16" width="${pill1W}" height="22" rx="11" fill="${th.badgeBg}" stroke="${th.badgeBdr}" stroke-width="1"/>
     <text x="${22 + pill1W / 2}" y="30.5" text-anchor="middle" font-family="${SANS}" font-size="10.5" font-weight="700" fill="${th.accent}">FEATURED PAPER</text>
@@ -253,10 +258,12 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.orcid}" stop-opacity="${isDark ? '0.10' : '0.06'}"/>
       <stop offset="100%" stop-color="${th.orcid}" stop-opacity="0"/>
     </radialGradient>
+    ${glowFilterDef(`${id}-bglow`)}
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="15" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="15" fill="url(#${id}-glow)"/>
+    ${breathingGlowBorder(0.5, 0.5, W - 1, H - 1, 15, th.accent, `${id}-bglow`, 1.8)}
     <line x1="15" y1="1.5" x2="${W - 15}" y2="1.5" stroke="${th.hi}" stroke-width="1"/>
     <rect x="20" y="18" width="36" height="36" rx="10" fill="${th.wellBg}" stroke="${th.wellBdr}" stroke-width="1"/>
     ${orcidGlyph}

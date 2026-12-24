@@ -16,7 +16,7 @@ import { fileURLToPath } from 'node:url';
 import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
-import { matrixLayer } from './lib/matrix.mjs';
+import { matrixLayer, glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
 import { buildDiamondHeaderParts } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -364,6 +364,7 @@ function buildExperienceSvg(themeName, state) {
 
   // A. Stats Strip (12px outer edge padding)
   parts.push(`<rect x="12.5" y="12.5" width="${W - 25}" height="83" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
+  parts.push(breathingGlowBorder(12.5, 12.5, W - 25, 83, 14, th.accent, `${id}-bglow`, 0));
   parts.push(`<line x1="28" y1="13.5" x2="${W - 28}" y2="13.5" stroke="${th.topHi}" stroke-width="1"/>`);
   parts.push(`<line x1="260" y1="28" x2="260" y2="80" stroke="${th.hairline}" stroke-width="1"/>`);
   parts.push(`<line x1="524" y1="28" x2="524" y2="80" stroke="${th.hairline}" stroke-width="1"/>`);
@@ -490,6 +491,7 @@ function buildExperienceSvg(themeName, state) {
 
     // Card surface
     parts.push(`<rect x="${cardX + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
+    parts.push(breathingGlowBorder(cardX + 0.5, cy + 0.5, cardW - 1, cardH - 1, 14, th.accent, `${id}-bglow`, (idx + 1) * 0.45));
     parts.push(`<line x1="${cardX + 16}" y1="${cy + 1.5}" x2="${cardX + cardW - 16}" y2="${cy + 1.5}" stroke="${th.topHi}" stroke-width="1"/>`);
 
     // Faint vertical gridlines (6% dark / 8% light) & vertical Today marker inside bar column of this card
@@ -576,7 +578,7 @@ function buildExperienceSvg(themeName, state) {
   parts.push(`<line x1="${todayBarX}" y1="${axisY}" x2="${todayBarX}" y2="${lastCardBottom}" stroke="${th.accent}" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="5 4"/>`);
   parts.push(`<circle cx="${todayBarX}" cy="${axisY}" r="3" fill="${th.accent}"/>`);
 
-  const totalH = curY + 20 + HDR_H;
+  const totalH = curY + 8 + HDR_H;
 
   const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
   const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
@@ -633,13 +635,15 @@ function buildExperienceSvg(themeName, state) {
       <animateTransform attributeName="gradientTransform" type="translate" values="-340 0;960 0" dur="4.5s" repeatCount="indefinite"/>
     </linearGradient>
     <clipPath id="${id}-hclip"><rect x="120" y="55" width="660" height="3"/></clipPath>
-    <clipPath id="${id}-mclip"><rect x="1" y="1" width="${W - 2}" height="${totalH - 2}" rx="17"/></clipPath>
+    <clipPath id="${id}-mclip"><path d="M 1 ${totalH} L 1 18 A 17 17 0 0 1 18 1 L ${W - 18} 1 A 17 17 0 0 1 ${W - 1} 18 L ${W - 1} ${totalH} Z"/></clipPath>
+    ${glowFilterDef(`${id}-bglow`)}
     ${expHdr.defs}
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${totalH - 1}" rx="18" fill="${panelBg}" stroke="${panelBdr}" stroke-width="1"/>
+  <path d="M 0.5 ${totalH} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${totalH} Z" fill="${panelBg}"/>
   ${matrixLayer(W, totalH, th.accent, { cols: 18, maxOpacity: themeName === 'dark' ? 0.16 : 0.10, clipId: `${id}-mclip` })}
+  <path d="M 0.5 ${totalH} L 0.5 18 A 17.5 17.5 0 0 1 18 0.5 L ${W - 18} 0.5 A 17.5 17.5 0 0 1 ${W - 0.5} 18 L ${W - 0.5} ${totalH}" fill="none" stroke="${panelBdr}" stroke-width="1"/>
   ${hdrParts.join('')}
   <g transform="translate(0, ${HDR_H})">${parts.join('')}</g>
   </g>
@@ -649,10 +653,17 @@ function buildExperienceSvg(themeName, state) {
 function buildExperiencePill(themeName) {
   const th = THEMES[themeName];
   const id = `expp-${themeName}`;
-  const W = 252;
-  const H = 36;
+  const W = 900;
+  const H = 66;
+  const pillW = 260;
+  const pillH = 38;
+  const pillX = Math.round((W - pillW) / 2);
+  const pillY = 8;
+  const perim = Math.round(2 * (pillW + pillH));
+  const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
+  const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
   const tr = createTextRenderer(FONTS, `xp${themeName[0]}`);
-  const labelSvg = tr.render('inter600', 'View full experience', 34, 22.5, 13, { fill: th.textPrimary });
+  const labelSvg = tr.render('inter600', 'View full experience', pillX + 38, pillY + 23.5, 13, { fill: th.textPrimary });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>View full experience on portfolio</title>
@@ -683,17 +694,32 @@ function buildExperiencePill(themeName) {
       <stop offset="0%" stop-color="${th.surfTop}"/>
       <stop offset="100%" stop-color="${th.surfBot}"/>
     </linearGradient>
+    <filter id="${id}-glow" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <clipPath id="${id}-mclip"><path d="M 1 0 L 1 ${H - 18} A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} ${H - 18} L ${W - 1} 0 Z"/></clipPath>
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-surf)" stroke="${th.accent}" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="20" cy="18" r="3" fill="${th.accent}">
+  <path d="M 0.5 0 L 0.5 ${H - 18} A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} ${H - 18} L ${W - 0.5} 0 Z" fill="${panelBg}"/>
+  ${matrixLayer(W, H, th.accent, { cols: 18, maxOpacity: themeName === 'dark' ? 0.16 : 0.10, clipId: `${id}-mclip` })}
+  <path d="M 0.5 0 L 0.5 ${H - 18} A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} ${H - 18} L ${W - 0.5} 0" fill="none" stroke="${panelBdr}" stroke-width="1"/>
+  <rect x="${pillX + 0.5}" y="${pillY + 0.5}" width="${pillW - 1}" height="${pillH - 1}" rx="19" fill="none" stroke="${th.accent}" stroke-width="2.6" filter="url(#${id}-glow)" opacity="0.22">
+    <animate attributeName="opacity" values="0.14;0.52;0.14" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="${pillX + 0.5}" y="${pillY + 0.5}" width="${pillW - 1}" height="${pillH - 1}" rx="19" fill="url(#${id}-surf)" stroke="${th.accent}" stroke-width="1.1" stroke-opacity="0.45">
+    <animate attributeName="stroke-opacity" values="0.35;0.90;0.35" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="${pillX + 0.5}" y="${pillY + 0.5}" width="${pillW - 1}" height="${pillH - 1}" rx="19" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-dasharray="110 ${perim}" opacity="0.80">
+    <animate attributeName="stroke-dashoffset" values="110;-${perim}" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="${pillX + 22}" cy="${pillY + 19}" r="3" fill="${th.accent}">
     <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
   </circle>
   ${labelSvg}
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 0;2 0;0 0;0 0" keyTimes="0;0.18;0.36;1" dur="4s" repeatCount="indefinite"/>
-    <path d="M${W - 26} 18h9m-3.5-3.5L${W - 17} 18l-3.5 3.5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M${pillX + pillW - 28} ${pillY + 19}h9m-3.5-3.5L${pillX + pillW - 19} ${pillY + 19}l-3.5 3.5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   </g>
 </svg>\n`;

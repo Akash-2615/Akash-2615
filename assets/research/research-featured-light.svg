@@ -64,10 +64,12 @@
       <stop offset="0%" stop-color="#0969da" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </radialGradient>
+    <filter id="rf-light-bglow" x="-6%" y="-8%" width="112%" height="116%"><feGaussianBlur stdDeviation="2.5"/></filter>
   </defs>
   <g class="accent-cycle-inner">
     <rect x="0.5" y="0.5" width="615" height="123" rx="15" fill="url(#rf-light-surf)" stroke="url(#rf-light-bdr)" stroke-width="1"/>
     <rect x="0.5" y="0.5" width="615" height="123" rx="15" fill="url(#rf-light-glow)"/>
+    <rect x="0.5" y="0.5" width="615" height="123" rx="15" fill="none" stroke="#0969da" stroke-width="2.4" filter="url(#rf-light-bglow)" opacity="0.14"><animate attributeName="opacity" values="0.08;0.38;0.08" dur="4.2s" begin="1.35s" repeatCount="indefinite"/></rect><rect x="0.5" y="0.5" width="615" height="123" rx="15" fill="none" stroke="#0969da" stroke-width="1.1" opacity="0.22"><animate attributeName="opacity" values="0.14;0.58;0.14" dur="4.2s" begin="1.35s" repeatCount="indefinite"/></rect>
     <line x1="15" y1="1.5" x2="601" y2="1.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
     <rect x="22" y="16" width="114" height="22" rx="11" fill="rgba(9,105,218,0.08)" stroke="rgba(9,105,218,0.35)" stroke-width="1"/>
     <text x="79" y="30.5" text-anchor="middle" font-family="'Times New Roman',Times,Georgia,serif" font-size="10.5" font-weight="700" fill="#0969da">FEATURED PAPER</text>

@@ -523,6 +523,9 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="${isDark ? '0.08' : '0.05'}"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </radialGradient>
+    <filter id="${id}-bglow" x="-4%" y="-6%" width="108%" height="112%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
     <clipPath id="${id}-tclip"><rect x="${cx + padX - 1}" y="${cy + 12}" width="${totalTitleW + 4}" height="26">
       <animate attributeName="width" values="0;${totalTitleW + 4};${totalTitleW + 4};0" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
     </rect></clipPath>
@@ -540,6 +543,12 @@ ${CYCLE_CSS}
 ${outerEdge}
     <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
     <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="url(#${id}-glow)"/>
+    <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="none" stroke="${th.accent}" stroke-width="2.4" filter="url(#${id}-bglow)" opacity="0.16">
+      <animate attributeName="opacity" values="0.10;0.42;0.10" dur="4.2s" begin="${(idx * 0.45).toFixed(2)}s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="none" stroke="${th.accent}" stroke-width="1.1" opacity="0.24">
+      <animate attributeName="opacity" values="0.16;0.62;0.16" dur="4.2s" begin="${(idx * 0.45).toFixed(2)}s" repeatCount="indefinite"/>
+    </rect>
     <line x1="${cx + 14}" y1="${cy + 1.5}" x2="${cx + cardW - 14}" y2="${cy + 1.5}" stroke="${th.hi}" stroke-width="1"/>
     <g clip-path="url(#${id}-tclip)">
       <path d="${numPath}" fill="${th.accent}"/>
@@ -832,6 +841,9 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.accent}" stop-opacity="${isDark ? '0.08' : '0.05'}"/>
       <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
     </radialGradient>
+    <filter id="${id}-bglow" x="-4%" y="-6%" width="108%" height="112%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>

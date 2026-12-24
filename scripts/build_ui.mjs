@@ -16,6 +16,7 @@ import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type:
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
 import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
+import { glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -221,7 +222,7 @@ ${body}
 </svg>\n`;
 }
 
-function cardDefs(id, th, { cornerGlow = false, sweep = false } = {}) {
+function cardDefs(id, th, { cornerGlow = false, sweep = false, breathingGlow = false } = {}) {
   const isDark = th === DS.dark;
   const surfMid = isDark ? '#142033' : '#f0f5fc';
   let d = `    <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
@@ -247,13 +248,19 @@ function cardDefs(id, th, { cornerGlow = false, sweep = false } = {}) {
       <stop offset="100%" stop-color="${th.sweepColor}" stop-opacity="0"/>
     </linearGradient>`;
   }
+  if (breathingGlow) {
+    d += `\n    ${glowFilterDef(`${id}-bglow`)}`;
+  }
   return d;
 }
 
-function cardSurface({ id, x, y, w, h, rx = DS.radius.card, th, cornerGlow = false }) {
+function cardSurface({ id, x, y, w, h, rx = DS.radius.card, th, cornerGlow = false, breathing = false, beginSec = 0 }) {
   let out = `  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`;
   if (cornerGlow) {
     out += `\n  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="url(#${id}-glow)"/>`;
+  }
+  if (breathing) {
+    out += `\n  ${breathingGlowBorder(x, y, w, h, rx, th.accent, `${id}-bglow`, beginSec)}`;
   }
   // Inner top highlight (1px line inside top edge)
   out += `\n  <line x1="${x + rx}" y1="${y + 1}" x2="${x + w - rx}" y2="${y + 1}" stroke="${th.topHighlight}" stroke-width="1"/>`;
@@ -532,13 +539,13 @@ function buildAboutCard(themeName) {
     <animate attributeName="r" values="3.5;7.5;3.5" dur="3s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;0;0.7" dur="3s" repeatCount="indefinite"/>
   </circle>`;
-  const nowEyebrow = textToPath(FONTS.mono500, 'NOW', 10, 46, 226.5, { letterSpacing: 0.14, fill: th.textTertiary });
+  const nowEyebrow = textToPath(FONTS.mono500, 'NOW', 10, 46, 226.5, { letterSpacing: 0.14, fill: th.green });
   const nowText = textToPath(FONTS.inter500, 'Student & Graduate Intern · Caterpillar Inc.', 12, 82, 227, { fill: th.textPrimary });
   const rowDiv = `  <line x1="366" y1="208" x2="366" y2="238" stroke="${th.hairline}" stroke-width="1"/>`;
 
   const openLabel = textToPath(FONTS.mono500, 'OPEN TO', 10, 382, 226.5, {
     letterSpacing: 0.14,
-    fill: th.textTertiary,
+    fill: th.textPrimary,
   });
   let curX = 452;
   const openPills = CONFIG.openTo
@@ -548,9 +555,9 @@ function buildAboutCard(themeName) {
       const px = curX;
       const py = 209;
       curX += pw + 8;
-      const dot = `<circle cx="${px + 12}" cy="${py + 14}" r="2.8" fill="${th.green}" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`;
-      const txt = textToPath(FONTS.inter500, item, 12, px + 21, py + 18, { fill: th.textSecondary });
-      return `  <rect x="${px}" y="${py}" width="${pw}" height="28" rx="14" fill="none" stroke="${th.pillBorder}" stroke-width="1"/>\n  ${dot}${txt}`;
+      const dot = `<circle cx="${px + 12}" cy="${py + 14}" r="2.8" fill="${th.green}" opacity="0.90"><animate attributeName="opacity" values="0.60;1;0.60" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></circle>`;
+      const txt = textToPath(FONTS.inter500, item, 12, px + 21, py + 18, { fill: th.textPrimary });
+      return `  <rect x="${px}" y="${py}" width="${pw}" height="28" rx="14" fill="${th.pillBg}" stroke="${th.accent}" stroke-opacity="0.55" stroke-width="1"><animate attributeName="stroke-opacity" values="0.40;0.85;0.40" dur="3.6s" begin="${(idx * 0.6).toFixed(1)}s" repeatCount="indefinite"/></rect>\n  ${dot}${txt}`;
     })
     .join('\n');
 
@@ -906,9 +913,9 @@ function buildGlance(themeName) {
 function buildGlanceSubPanel(m, idx, themeName) {
   const th = DS[themeName];
   const id = `gs-${m.slug}-${themeName}`;
-  const defs = cardDefs(id, th, { sweep: false });
+  const defs = cardDefs(id, th, { sweep: false, breathingGlow: true });
   // 220x118 with 4px transparent margin -> card is 212x110
-  const surf = cardSurface({ id, x: 4.5, y: 4.5, w: 211, h: 109, th, r: 14, sweep: false });
+  const surf = cardSurface({ id, x: 4.5, y: 4.5, w: 211, h: 109, th, r: 14, sweep: false, breathing: true, beginSec: idx * 0.45 });
 
   // Icon well (top-right)
   const well = `  <rect x="168" y="18" width="32" height="32" rx="8" fill="${th.wellBg}" stroke="${th.wellBorder}" stroke-width="1"/>`;

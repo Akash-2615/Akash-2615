@@ -35,6 +35,9 @@
       <stop offset="0%" stop-color="#0969da" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </radialGradient>
+    <filter id="pj-vyron-light-bglow" x="-4%" y="-6%" width="108%" height="112%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
     <clipPath id="pj-vyron-light-tclip"><rect x="35" y="18" width="325" height="26">
       <animate attributeName="width" values="0;325;325;0" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
     </rect></clipPath>
@@ -52,6 +55,12 @@
     <line x1="0.5" y1="0" x2="0.5" y2="276" stroke="rgba(31,35,40,0.12)" stroke-width="1"/>
     <rect x="20.5" y="6.5" width="422" height="263" rx="14" fill="url(#pj-vyron-light-surf)" stroke="url(#pj-vyron-light-bdr)" stroke-width="1"/>
     <rect x="20.5" y="6.5" width="422" height="263" rx="14" fill="url(#pj-vyron-light-glow)"/>
+    <rect x="20.5" y="6.5" width="422" height="263" rx="14" fill="none" stroke="#0969da" stroke-width="2.4" filter="url(#pj-vyron-light-bglow)" opacity="0.16">
+      <animate attributeName="opacity" values="0.10;0.42;0.10" dur="4.2s" begin="0.00s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="20.5" y="6.5" width="422" height="263" rx="14" fill="none" stroke="#0969da" stroke-width="1.1" opacity="0.24">
+      <animate attributeName="opacity" values="0.16;0.62;0.16" dur="4.2s" begin="0.00s" repeatCount="indefinite"/>
+    </rect>
     <line x1="34" y1="7.5" x2="429" y2="7.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
     <g clip-path="url(#pj-vyron-light-tclip)">
       <path d="M42.95 32.03Q42.95 33.52 42.53 34.81Q42.28 35.60 41.86 36.11Q41.44 36.61 40.91 36.91Q40.37 37.21 39.74 37.21Q39.02 37.21 38.45 36.84Q37.87 36.47 37.42 35.79Q37.10 35.29 36.86 34.47Q36.54 33.35 36.54 32.15Q36.54 30.53 37 29.18Q37.37 28.06 38.13 27.46Q38.89 26.86 39.74 26.86Q40.61 26.86 41.36 27.45Q42.11 28.04 42.46 29.04Q42.95 30.41 42.95 32.03M40.67 35.17L40.69 32.02Q40.69 29.41 40.67 28.98Q40.59 27.96 40.31 27.60Q40.13 27.37 39.72 27.37Q39.41 27.37 39.22 27.54Q38.95 27.80 38.86 28.45Q38.76 29.10 38.76 32.97Q38.76 35.08 38.91 35.80Q39.02 36.32 39.22 36.49Q39.43 36.67 39.76 36.67Q40.13 36.67 40.31 36.44Q40.62 36.03 40.67 35.17M48.14 26.86L48.39 26.86L48.39 34.99Q48.39 35.90 48.47 36.15Q48.55 36.41 48.80 36.57Q49.06 36.73 49.62 36.73L49.85 36.73L49.85 37L44.62 37L44.62 36.73L44.88 36.73Q45.52 36.73 45.79 36.58Q46.06 36.44 46.16 36.18Q46.25 35.92 46.25 34.99L46.25 29.84Q46.25 29.15 46.19 28.98Q46.12 28.80 45.94 28.68Q45.76 28.56 45.53 28.56Q45.16 28.56 44.62 28.80L44.49 28.53L48.14 26.86M57.25 30.86Q57.65 30.86 57.93 31.14Q58.21 31.43 58.21 31.82Q58.21 32.22 57.93 32.51Q57.64 32.79 57.25 32.79Q56.84 32.79 56.56 32.51Q56.28 32.22 56.28 31.82Q56.28 31.43 56.56 31.14Q56.84 30.86 57.25 30.86" fill="#0969da"/>

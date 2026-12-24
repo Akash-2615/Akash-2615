@@ -68,9 +68,11 @@
       <stop offset="50%" stop-color="rgba(31,35,40,0.14)"/>
       <stop offset="100%" stop-color="#0969da" stop-opacity="0.16"/>
     </linearGradient>
+    <filter id="gs-achievements-light-bglow" x="-6%" y="-8%" width="112%" height="116%"><feGaussianBlur stdDeviation="2.5"/></filter>
   </defs>
   <g class="accent-cycle-inner">
   <rect x="4.5" y="4.5" width="211" height="109" rx="16" fill="url(#gs-achievements-light-surf)" stroke="url(#gs-achievements-light-bdr)" stroke-width="1"/>
+  <rect x="4.5" y="4.5" width="211" height="109" rx="16" fill="none" stroke="#0969da" stroke-width="2.4" filter="url(#gs-achievements-light-bglow)" opacity="0.14"><animate attributeName="opacity" values="0.08;0.38;0.08" dur="4.2s" begin="2.70s" repeatCount="indefinite"/></rect><rect x="4.5" y="4.5" width="211" height="109" rx="16" fill="none" stroke="#0969da" stroke-width="1.1" opacity="0.22"><animate attributeName="opacity" values="0.14;0.58;0.14" dur="4.2s" begin="2.70s" repeatCount="indefinite"/></rect>
   <line x1="20.5" y1="5.5" x2="199.5" y2="5.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
   <rect x="168" y="18" width="32" height="32" rx="8" fill="#eef2f6" stroke="rgba(31,35,40,0.08)" stroke-width="1"/>
   <svg x="175" y="25" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0969da" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="#0969da" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M10 14.66V17a1 1 0 0 1-1 1a2 2 0 0 0-2 2v2m7-7.34V17a1 1 0 0 0 1 1a2 2 0 0 1 2 2v2m.916-12H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3M4 22h16"/><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"/><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"/></g></svg>

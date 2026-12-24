@@ -107,16 +107,16 @@
     <animate attributeName="r" values="3.5;7.5;3.5" dur="3s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;0;0.7" dur="3s" repeatCount="indefinite"/>
   </circle>
-  <text x="46" y="226.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="10" font-weight="500" fill="#818b98" letter-spacing="0.14em">NOW</text>
+  <text x="46" y="226.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="10" font-weight="500" fill="#1a7f37" letter-spacing="0.14em">NOW</text>
   <text x="82" y="227" font-family="'Times New Roman',Times,Georgia,serif" font-size="12" font-weight="500" fill="#1f2328">Student &amp; Graduate Intern · Caterpillar Inc.</text>
   <line x1="366" y1="208" x2="366" y2="238" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
-  <text x="382" y="226.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="10" font-weight="500" fill="#818b98" letter-spacing="0.14em">OPEN TO</text>
-  <rect x="452" y="209" width="124" height="28" rx="14" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <circle cx="464" cy="223" r="2.8" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></circle><text x="473" y="227" font-family="'Times New Roman',Times,Georgia,serif" font-size="12" font-weight="500" fill="#59636e">Job Opportunities</text>
-  <rect x="584" y="209" width="82" height="28" rx="14" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <circle cx="596" cy="223" r="2.8" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle><text x="605" y="227" font-family="'Times New Roman',Times,Georgia,serif" font-size="12" font-weight="500" fill="#59636e">Research</text>
-  <rect x="674" y="209" width="109" height="28" rx="14" fill="none" stroke="rgba(31,35,40,0.14)" stroke-width="1"/>
-  <circle cx="686" cy="223" r="2.8" fill="#1a7f37" opacity="0.55"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle><text x="695" y="227" font-family="'Times New Roman',Times,Georgia,serif" font-size="12" font-weight="500" fill="#59636e">Collaborations</text>
+  <text x="382" y="226.5" font-family="'Times New Roman',Times,Georgia,serif" font-size="10" font-weight="500" fill="#1f2328" letter-spacing="0.14em">OPEN TO</text>
+  <rect x="452" y="209" width="124" height="28" rx="14" fill="undefined" stroke="#0969da" stroke-opacity="0.55" stroke-width="1"><animate attributeName="stroke-opacity" values="0.40;0.85;0.40" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></rect>
+  <circle cx="464" cy="223" r="2.8" fill="#1a7f37" opacity="0.90"><animate attributeName="opacity" values="0.60;1;0.60" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></circle><text x="473" y="227" font-family="'Times New Roman',Times,Georgia,serif" font-size="12" font-weight="500" fill="#1f2328">Job Opportunities</text>
+  <rect x="584" y="209" width="82" height="28" rx="14" fill="undefined" stroke="#0969da" stroke-opacity="0.55" stroke-width="1"><animate attributeName="stroke-opacity" values="0.40;0.85;0.40" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></rect>
+  <circle cx="596" cy="223" r="2.8" fill="#1a7f37" opacity="0.90"><animate attributeName="opacity" values="0.60;1;0.60" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle><text x="605" y="227" font-family="'Times New Roman',Times,Georgia,serif" font-size="12" font-weight="500" fill="#1f2328">Research</text>
+  <rect x="674" y="209" width="109" height="28" rx="14" fill="undefined" stroke="#0969da" stroke-opacity="0.55" stroke-width="1"><animate attributeName="stroke-opacity" values="0.40;0.85;0.40" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></rect>
+  <circle cx="686" cy="223" r="2.8" fill="#1a7f37" opacity="0.90"><animate attributeName="opacity" values="0.60;1;0.60" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle><text x="695" y="227" font-family="'Times New Roman',Times,Georgia,serif" font-size="12" font-weight="500" fill="#1f2328">Collaborations</text>
 
   </g>
 </svg>

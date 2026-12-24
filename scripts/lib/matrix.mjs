@@ -48,3 +48,17 @@ export function matrixLayer(W, H, accent, { cols = 26, maxOpacity = 0.22, clipId
   const clipAttr = clipId ? ` clip-path="url(#${clipId})"` : '';
   return `<g${clipAttr} font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="${accent}">${els.join('')}</g>`;
 }
+
+export function glowFilterDef(id) {
+  return `<filter id="${id}" x="-6%" y="-8%" width="112%" height="116%"><feGaussianBlur stdDeviation="2.5"/></filter>`;
+}
+
+export function breathingGlowBorder(x, y, w, h, rx, accent, filterId, beginSec = 0) {
+  const begin = beginSec ? ` begin="${Number(beginSec).toFixed(2)}s"` : '';
+  return (
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="none" stroke="${accent}" stroke-width="2.4" filter="url(#${filterId})" opacity="0.14">` +
+    `<animate attributeName="opacity" values="0.08;0.38;0.08" dur="4.2s"${begin} repeatCount="indefinite"/></rect>` +
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="none" stroke="${accent}" stroke-width="1.1" opacity="0.22">` +
+    `<animate attributeName="opacity" values="0.14;0.58;0.14" dur="4.2s"${begin} repeatCount="indefinite"/></rect>`
+  );
+}

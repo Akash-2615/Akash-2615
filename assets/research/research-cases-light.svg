@@ -64,10 +64,12 @@
       <stop offset="0%" stop-color="#0969da" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </radialGradient>
+    <filter id="rc-cases-light-bglow" x="-6%" y="-8%" width="112%" height="116%"><feGaussianBlur stdDeviation="2.5"/></filter>
   </defs>
   <g class="accent-cycle-inner">
     <rect x="0.5" y="0.5" width="289" height="131" rx="15" fill="url(#rc-cases-light-surf)" stroke="url(#rc-cases-light-bdr)" stroke-width="1"/>
     <rect x="0.5" y="0.5" width="289" height="131" rx="15" fill="url(#rc-cases-light-glow)"/>
+    <rect x="0.5" y="0.5" width="289" height="131" rx="15" fill="none" stroke="#0969da" stroke-width="2.4" filter="url(#rc-cases-light-bglow)" opacity="0.14"><animate attributeName="opacity" values="0.08;0.38;0.08" dur="4.2s" begin="0.45s" repeatCount="indefinite"/></rect><rect x="0.5" y="0.5" width="289" height="131" rx="15" fill="none" stroke="#0969da" stroke-width="1.1" opacity="0.22"><animate attributeName="opacity" values="0.14;0.58;0.14" dur="4.2s" begin="0.45s" repeatCount="indefinite"/></rect>
     <line x1="15" y1="1.5" x2="275" y2="1.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
     <rect x="234" y="14" width="36" height="36" rx="10" fill="rgba(31,35,40,0.04)" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
     <svg x="243" y="23" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="#0969da" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v16m8.001-2A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2a5 5 0 0 1 4-2z"/></svg>

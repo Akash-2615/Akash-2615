@@ -23,6 +23,7 @@ import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import skillIconsJson from '@iconify-json/skill-icons/icons.json' with { type: 'json' };
 import logosJson from '@iconify-json/logos/icons.json' with { type: 'json' };
 import deviconJson from '@iconify-json/devicon/icons.json' with { type: 'json' };
+import { glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { buildDiamondHeaderParts } from './lib/diamond_header.mjs';
@@ -664,6 +665,7 @@ function buildTechArsenalSvg(themeName) {
     </linearGradient>`);
 
       const subCardBox = `    <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="${surfTop}" fill-opacity="0.78" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    ${breathingGlowBorder(cx + 0.5, cy + 0.5, cardW - 1, cardH - 1, 14, accent, `${id}-bglow`, cIdx * 0.45)}
     <line x1="${cx + 14}" y1="${cy + 1.5}" x2="${cx + cardW - 14}" y2="${cy + 1.5}" stroke="${hi}" stroke-width="1"/>`;
 
       const catTitleSize = 12.5;
@@ -726,6 +728,7 @@ function buildTechArsenalSvg(themeName) {
 
   const moreBlock = `  <g class="accent-cycle">
     <rect x="${moreCx + 0.5}" y="${moreCy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="${surfTop}" fill-opacity="0.78" stroke="url(#${id}-bdr)" stroke-width="1"/>
+    ${breathingGlowBorder(moreCx + 0.5, moreCy + 0.5, cardW - 1, cardH - 1, 14, accent, `${id}-bglow`, 1.35)}
     <line x1="${moreCx + 14}" y1="${moreCy + 1.5}" x2="${moreCx + cardW - 14}" y2="${moreCy + 1.5}" stroke="${hi}" stroke-width="1"/>
     <rect x="${morePillX}" y="${moreCy + 11}" width="${morePillW}" height="22" rx="11" fill="${accent}" fill-opacity="${isDark ? '0.14' : '0.10'}" stroke="${accent}" stroke-opacity="0.48" stroke-width="1"/>
     <path d="${morePillPath}" fill="${th.title}"/>
@@ -779,6 +782,7 @@ function buildTechArsenalSvg(themeName) {
       <stop offset="100%" stop-color="${accent}" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="18"/></clipPath>
+    ${glowFilterDef(`${id}-bglow`)}
     ${taHdr.defs}
 ${lineDefs.join('\n')}
   </defs>

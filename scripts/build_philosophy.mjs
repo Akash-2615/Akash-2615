@@ -16,6 +16,7 @@ import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { wrapInPanelTile } from './lib/panel_tile.mjs';
 import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
+import { glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -388,6 +389,7 @@ function buildPrinciplesSvg(themeName) {
     const cy = row * (cardH + gap);
 
     parts.push(`<rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
+    parts.push(breathingGlowBorder(cx + 0.5, cy + 0.5, cardW - 1, cardH - 1, 16, th.accent, `${id}-bglow`, idx * 0.45));
     parts.push(`<line x1="${cx + 16}" y1="${cy + 1.5}" x2="${cx + cardW - 16}" y2="${cy + 1.5}" stroke="${th.topHi}" stroke-width="1"/>`);
     parts.push(`<rect x="${cx + 20}" y="${cy + 1}" width="28" height="2" rx="1" fill="${th.accent}"/>`);
 
@@ -462,6 +464,7 @@ function buildPrinciplesSvg(themeName) {
   </style>
   <defs>
     <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16"/></clipPath>
+    ${glowFilterDef(`${id}-bglow`)}
     <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="${th.surfTop}"/>
       <stop offset="100%" stop-color="${th.surfBot}"/>
@@ -633,6 +636,7 @@ function buildCollabSvg(themeName) {
   </style>
   <defs>
     <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16"/></clipPath>
+    ${glowFilterDef(`${id}-bglow`)}
     <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="${th.surfTop}"/>
       <stop offset="100%" stop-color="${th.surfBot}"/>
@@ -769,6 +773,7 @@ function buildCtaSvg(themeName) {
   </style>
   <defs>
     <clipPath id="${id}-outer-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16"/></clipPath>
+    ${glowFilterDef(`${id}-bglow`)}
     <linearGradient id="${id}-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="${th.surfTop}"/>
       <stop offset="100%" stop-color="${th.surfBot}"/>

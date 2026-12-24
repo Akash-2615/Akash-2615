@@ -53,6 +53,7 @@
   </style>
   <defs>
     <clipPath id="pc-light-outer-clip"><rect x="1" y="1" width="898" height="400" rx="16"/></clipPath>
+    <filter id="pc-light-bglow" x="-6%" y="-8%" width="112%" height="116%"><feGaussianBlur stdDeviation="2.5"/></filter>
     <linearGradient id="pc-light-surf" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
       <stop offset="100%" stop-color="#f6f8fa"/>

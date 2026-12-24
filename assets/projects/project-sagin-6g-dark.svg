@@ -35,6 +35,9 @@
       <stop offset="0%" stop-color="#58b6ff" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#58b6ff" stop-opacity="0"/>
     </radialGradient>
+    <filter id="pj-sagin-6g-dark-bglow" x="-4%" y="-6%" width="108%" height="112%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
     <clipPath id="pj-sagin-6g-dark-tclip"><rect x="22" y="18" width="277" height="26">
       <animate attributeName="width" values="0;277;277;0" keyTimes="0;0.12;0.96;1" dur="10s" repeatCount="indefinite"/>
     </rect></clipPath>
@@ -52,6 +55,12 @@
     <line x1="449.5" y1="0" x2="449.5" y2="276" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
     <rect x="7.5" y="6.5" width="422" height="263" rx="14" fill="url(#pj-sagin-6g-dark-surf)" stroke="url(#pj-sagin-6g-dark-bdr)" stroke-width="1"/>
     <rect x="7.5" y="6.5" width="422" height="263" rx="14" fill="url(#pj-sagin-6g-dark-glow)"/>
+    <rect x="7.5" y="6.5" width="422" height="263" rx="14" fill="none" stroke="#58b6ff" stroke-width="2.4" filter="url(#pj-sagin-6g-dark-bglow)" opacity="0.16">
+      <animate attributeName="opacity" values="0.10;0.42;0.10" dur="4.2s" begin="2.25s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="7.5" y="6.5" width="422" height="263" rx="14" fill="none" stroke="#58b6ff" stroke-width="1.1" opacity="0.24">
+      <animate attributeName="opacity" values="0.16;0.62;0.16" dur="4.2s" begin="2.25s" repeatCount="indefinite"/>
+    </rect>
     <line x1="21" y1="7.5" x2="416" y2="7.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
     <g clip-path="url(#pj-sagin-6g-dark-tclip)">
       <path d="M29.95 32.03Q29.95 33.52 29.53 34.81Q29.28 35.60 28.86 36.11Q28.44 36.61 27.91 36.91Q27.37 37.21 26.74 37.21Q26.02 37.21 25.45 36.84Q24.87 36.47 24.42 35.79Q24.10 35.29 23.86 34.47Q23.54 33.35 23.54 32.15Q23.54 30.53 24 29.18Q24.37 28.06 25.13 27.46Q25.89 26.86 26.74 26.86Q27.61 26.86 28.36 27.45Q29.11 28.04 29.46 29.04Q29.95 30.41 29.95 32.03M27.67 35.17L27.69 32.02Q27.69 29.41 27.67 28.98Q27.59 27.96 27.31 27.60Q27.13 27.37 26.72 27.37Q26.41 27.37 26.22 27.54Q25.95 27.80 25.86 28.45Q25.76 29.10 25.76 32.97Q25.76 35.08 25.91 35.80Q26.02 36.32 26.22 36.49Q26.43 36.67 26.76 36.67Q27.13 36.67 27.31 36.44Q27.62 36.03 27.67 35.17M37.55 26.86L37.55 27.07Q36.22 27.41 35.42 27.94Q34.62 28.47 34.15 29.23Q33.69 29.98 33.43 31.10Q33.75 30.88 33.96 30.82Q34.44 30.67 34.92 30.67Q36.04 30.67 36.78 31.48Q37.52 32.29 37.52 33.69Q37.52 34.67 37.12 35.49Q36.72 36.31 35.98 36.76Q35.24 37.21 34.40 37.21Q33.48 37.21 32.70 36.70Q31.93 36.20 31.49 35.23Q31.06 34.27 31.06 33.13Q31.06 31.46 31.86 30.02Q32.66 28.58 34.14 27.73Q35.61 26.88 37.55 26.86M33.33 31.70Q33.28 32.71 33.28 33.18Q33.28 34.19 33.47 35.13Q33.66 36.08 34 36.46Q34.24 36.73 34.57 36.73Q34.91 36.73 35.17 36.34Q35.44 35.95 35.44 34.74Q35.44 32.72 34.95 31.95Q34.63 31.46 34.10 31.46Q33.80 31.46 33.33 31.70M44.25 30.86Q44.65 30.86 44.93 31.14Q45.21 31.43 45.21 31.82Q45.21 32.22 44.93 32.51Q44.64 32.79 44.25 32.79Q43.84 32.79 43.56 32.51Q43.28 32.22 43.28 31.82Q43.28 31.43 43.56 31.14Q43.84 30.86 44.25 30.86" fill="#58b6ff"/>
