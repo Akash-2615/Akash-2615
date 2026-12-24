@@ -408,6 +408,7 @@ function buildLinkBlock(item, themeName) {
   const H = 74;
   const defs = cardDefs(id, th, { cornerGlow: false, sweep: false });
   const surf = cardSurface({ id, x: 3.5, y: 3.5, w: W - 7, h: H - 7, rx: 12, th });
+  const borderWave = heartbeatStrokeMarkup(`x="3.5" y="3.5" width="${W - 7}" height="${H - 7}" rx="12"`, th.accent, `${id}-hbf`, { isRect: true });
 
   const bc = item.brandColor || th.accent;
   const well = `  <rect x="16" y="19" width="36" height="36" rx="9" fill="${bc}" fill-opacity="0.14" stroke="${bc}" stroke-opacity="0.35" stroke-width="1"/>
@@ -433,7 +434,7 @@ function buildLinkBlock(item, themeName) {
     title: item.title,
     desc: `${item.title}: ${item.sub}`,
     defs,
-    body: `${surf}\n${well}\n${arrow}\n  ${title}\n  ${sub}`,
+    body: `${surf}\n${borderWave}\n${well}\n${arrow}\n  ${title}\n  ${sub}`,
   });
 }
 

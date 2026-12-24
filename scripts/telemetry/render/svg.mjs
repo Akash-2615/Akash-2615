@@ -96,7 +96,7 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
-    ${(pf.edgeL || pf.edgeR) ? heartbeatFilterDef(hbFilterId) : ''}
+    ${heartbeatFilterDef(hbFilterId)}
     ${allExtraDefs}
     ${tr ? tr.defsMarkup() : ''}
   </defs>
@@ -107,6 +107,7 @@ ${CYCLE_CSS}
     ${rightLine}
     <svg x="${pf.padL}" y="${pf.padT}" width="${innerW}" height="${innerH}" viewBox="0 0 ${W} ${H}">
       <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="${radius}" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
+      ${heartbeatStrokeMarkup(`x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="${radius}"`, th.accent, hbFilterId, { isRect: true })}
       <line x1="${radius}" y1="1.5" x2="${W - radius}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
       ${body}
     </svg>

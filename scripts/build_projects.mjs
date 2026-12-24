@@ -546,11 +546,11 @@ ${CYCLE_CSS}
 ${outerEdge}
     <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
     <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="url(#${id}-glow)"/>
-    <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="none" stroke="${th.accent}" stroke-width="2.4" filter="url(#${id}-bglow)" opacity="0.16">
-      <animate attributeName="opacity" values="0.10;0.42;0.10" dur="4.2s" begin="${(idx * 0.45).toFixed(2)}s" repeatCount="indefinite"/>
+    <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="none" stroke="${th.accent}" stroke-width="4" filter="url(#${id}-bglow)" opacity="0.14">
+      <animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" begin="${(idx * 0.45).toFixed(2)}s" repeatCount="indefinite"/>
     </rect>
-    <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="none" stroke="${th.accent}" stroke-width="1.1" opacity="0.24">
-      <animate attributeName="opacity" values="0.16;0.62;0.16" dur="4.2s" begin="${(idx * 0.45).toFixed(2)}s" repeatCount="indefinite"/>
+    <rect x="${cx + 0.5}" y="${cy + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="14" fill="none" stroke="${th.accent}" stroke-width="2" opacity="0.28">
+      <animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" begin="${(idx * 0.45).toFixed(2)}s" repeatCount="indefinite"/>
     </rect>
     <line x1="${cx + 14}" y1="${cy + 1.5}" x2="${cx + cardW - 14}" y2="${cy + 1.5}" stroke="${th.hi}" stroke-width="1"/>
     <g clip-path="url(#${id}-tclip)">
@@ -1078,10 +1078,18 @@ function buildMoreProjectsPill(themeName) {
   const th = THEMES[themeName];
   const isDark = themeName === 'dark';
   const id = `mpp-${themeName}`;
-  const W = 280;
-  const H = 36;
+  const W = 900;
+  const H = 74;
+  const pillW = 304;
+  const pillH = 38;
+  const pillX = Math.round((W - pillW) / 2);
+  const pillY = 12;
+  const perim = Math.round(2 * (pillW + pillH));
   const label = 'More Projects on Portfolio';
-  const labelPath = fontBold.getPath(label, 34, 22.5, 13, { kerning: true }).toPathData(2);
+  const labelW = fontBold.getAdvanceWidth(label, 14, { kerning: true });
+  const labelX = Math.round(pillX + 36 + (pillW - 72 - labelW) / 2);
+  const labelPath = fontBold.getPath(label, labelX, pillY + 24, 14, { kerning: true }).toPathData(2);
+  const botD = `M 1 0 L 1 ${H - 18} A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} ${H - 18} L ${W - 1} 0`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>More Projects on Portfolio</title>
@@ -1094,16 +1102,34 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.surfTop}"/>
       <stop offset="100%" stop-color="${th.surfBot}"/>
     </linearGradient>
+    <clipPath id="${id}-clip"><path d="${botD} Z"/></clipPath>
+    ${heartbeatFilterDef(`${id}-hbf`)}
+    ${heartbeatFilterDef(`${id}-pglow`)}
   </defs>
   <g class="accent-cycle">
-    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="url(#${id}-bg)" stroke="${th.accent}" stroke-opacity="0.55" stroke-width="1"/>
-    <circle cx="20" cy="18" r="3.2" fill="${th.accent}">
+    <path d="M 0.5 0 L 0.5 ${H - 18} A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} ${H - 18} L ${W - 0.5} 0 Z" fill="${th.panelBg}"/>
+    <g clip-path="url(#${id}-clip)">
+      <path d="M-120 38 Q 120 18 360 38 T 840 38 T 1320 38" fill="none" stroke="${th.accent}" stroke-width="1.5" stroke-opacity="0.16">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="10s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-120 48 Q 140 30 400 48 T 920 48 T 1440 48" fill="none" stroke="${th.accent}" stroke-width="1" stroke-opacity="0.10">
+        <animateTransform attributeName="transform" type="translate" values="-480 0;0 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <path d="M 0.5 0 L 0.5 ${H - 18} A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} ${H - 18} L ${W - 0.5} 0" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
+    ${heartbeatStrokeMarkup(botD, th.accent, `${id}-hbf`)}
+    ${heartbeatStrokeMarkup(`x="${pillX + 0.5}" y="${pillY + 0.5}" width="${pillW - 1}" height="${pillH - 1}" rx="19"`, th.accent, `${id}-pglow`, { isRect: true })}
+    <rect x="${pillX + 0.5}" y="${pillY + 0.5}" width="${pillW - 1}" height="${pillH - 1}" rx="19" fill="url(#${id}-bg)" stroke="${th.accent}" stroke-opacity="0.55" stroke-width="1"/>
+    <rect x="${pillX + 0.5}" y="${pillY + 0.5}" width="${pillW - 1}" height="${pillH - 1}" rx="19" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-dasharray="110 ${perim}" opacity="0.80">
+      <animate attributeName="stroke-dashoffset" values="110;-${perim}" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="${pillX + 22}" cy="${pillY + 19}" r="3.2" fill="${th.accent}">
       <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/>
     </circle>
     <path d="${labelPath}" fill="${isDark ? '#f1f5f9' : '#1f2328'}"/>
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0;2 0;0 0;0 0" keyTimes="0;0.18;0.36;1" dur="3.5s" repeatCount="indefinite"/>
-      <path d="M${W - 26} 18h9m-3.5-3.5L${W - 17} 18l-3.5 3.5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M${pillX + pillW - 28} ${pillY + 19}h9m-3.5-3.5L${pillX + pillW - 19} ${pillY + 19}l-3.5 3.5" fill="none" stroke="${th.accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g>
 </svg>\n`;

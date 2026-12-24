@@ -665,7 +665,7 @@ function buildExperiencePill(themeName) {
   const panelBg = themeName === 'dark' ? '#0a0e14' : '#f0f4f8';
   const panelBdr = themeName === 'dark' ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
   const tr = createTextRenderer(FONTS, `xp${themeName[0]}`);
-  const labelSvg = tr.render('inter600', 'View full experience', pillX + 38, pillY + 23.5, 13, { fill: th.textPrimary });
+  const labelSvg = tr.render('timesBold', 'View full experience', pillX + 38, pillY + 23.5, 13.5, { fill: th.textPrimary });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img">
   <title>View full experience on portfolio</title>

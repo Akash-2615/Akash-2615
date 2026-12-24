@@ -56,10 +56,10 @@ export function glowFilterDef(id) {
 export function breathingGlowBorder(x, y, w, h, rx, accent, filterId, beginSec = 0) {
   const begin = beginSec ? ` begin="${Number(beginSec).toFixed(2)}s"` : '';
   return (
-    `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="none" stroke="${accent}" stroke-width="2.4" filter="url(#${filterId})" opacity="0.14">` +
-    `<animate attributeName="opacity" values="0.08;0.38;0.08" dur="4.2s"${begin} repeatCount="indefinite"/></rect>` +
-    `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="none" stroke="${accent}" stroke-width="1.1" opacity="0.22">` +
-    `<animate attributeName="opacity" values="0.14;0.58;0.14" dur="4.2s"${begin} repeatCount="indefinite"/></rect>`
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="none" stroke="${accent}" stroke-width="4" filter="url(#${filterId})" opacity="0.14">` +
+    `<animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s"${begin} repeatCount="indefinite"/></rect>` +
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="none" stroke="${accent}" stroke-width="2" opacity="0.28">` +
+    `<animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s"${begin} repeatCount="indefinite"/></rect>`
   );
 }
 

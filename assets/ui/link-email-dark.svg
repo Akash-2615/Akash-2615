@@ -38,6 +38,7 @@
   <g class="accent-cycle">
   <rect x="3.5" y="3.5" width="213" height="67" rx="12" fill="url(#lk-email-dark-surf)" stroke="url(#lk-email-dark-bdr)" stroke-width="1"/>
   <line x1="15.5" y1="4.5" x2="204.5" y2="4.5" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+<rect x="3.5" y="3.5" width="213" height="67" rx="12" fill="none" stroke="#58b6ff" stroke-width="4" filter="url(#lk-email-dark-hbf)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect><rect x="3.5" y="3.5" width="213" height="67" rx="12" fill="none" stroke="#58b6ff" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect>
   <rect x="16" y="19" width="36" height="36" rx="9" fill="#EA4335" fill-opacity="0.14" stroke="#EA4335" stroke-opacity="0.35" stroke-width="1"/>
   <svg x="25.5" y="28.5" width="17" height="17" viewBox="0 0 24 24" fill="#EA4335"><path fill="#EA4335" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64L12 9.548l6.545-4.91l1.528-1.145C21.69 2.28 24 3.434 24 5.457"/></svg>
   <g>

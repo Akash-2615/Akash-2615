@@ -203,18 +203,5 @@
       "source": "simple-icons:mlflow",
       "fallback": false
     }
-  ],
-  "contact": {
-    "portfolio": "lucide:globe",
-    "resume": "lucide:file-text",
-    "linkedin": "simple-icons:linkedin",
-    "credly": "simple-icons:credly",
-    "medium": "custom:medium",
-    "substack": "simple-icons:substack",
-    "orcid": "simple-icons:orcid",
-    "x": "simple-icons:x",
-    "instagram": "simple-icons:instagram",
-    "email": "lucide:mail",
-    "whatsapp": "simple-icons:whatsapp"
-  }
+  ]
 }
