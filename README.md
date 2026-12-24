@@ -12,8 +12,8 @@
 <p align="center">
   <a href="https://akash-aiml-engineer.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=19">
-      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=19" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-dark.svg?v=20">
+      <img alt="Portfolio — Explore my AI/ML projects &amp; experience at akash-aiml-engineer.vercel.app." src="https://raw.githubusercontent.com/Akash-2615/Akash-2615/main/assets/ui/portfolio-card-light.svg?v=20" width="100%">
     </picture>
   </a>
 </p>

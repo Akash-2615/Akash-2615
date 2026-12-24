@@ -388,13 +388,15 @@ function buildPortfolioCard(themeName) {
   ${btnText}
   ${btnArrow}`;
 
+  const borderWave = glowingBorderWave(W, H, 16, th, id);
+
   return wrapSvg({
     width: W,
     height: H,
     title: 'Portfolio — Akash S',
     desc: 'Explore my AI/ML projects and experience at akash-aiml-engineer.vercel.app.',
     defs,
-    body: `${surf}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}`,
+    body: `${surf}\n${borderWave}\n${constellation}\n  ${eyebrow}\n${livePill}\n  ${headline}\n  ${urlLine}\n${cta}`,
   });
 }
 

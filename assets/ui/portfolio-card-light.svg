@@ -43,6 +43,7 @@
   <rect x="0.5" y="0.5" width="899" height="125" rx="16" fill="url(#pf-light-surf)" stroke="url(#pf-light-bdr)" stroke-width="1"/>
   <rect x="0.5" y="0.5" width="899" height="125" rx="16" fill="url(#pf-light-glow)"/>
   <line x1="16.5" y1="1.5" x2="883.5" y2="1.5" stroke="rgba(255,255,255,0.9)" stroke-width="1"/>
+<rect x="1" y="1" width="898" height="124" rx="16" fill="none" stroke="#0969da" stroke-width="4" filter="url(#pf-light-hbf)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect><rect x="1" y="1" width="898" height="124" rx="16" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect>
   <g>
     <line x1="520" y1="28" x2="568" y2="50" stroke="#0969da" stroke-opacity="0.18" stroke-width="1"/>
     <line x1="568" y1="50" x2="542" y2="88" stroke="#0969da" stroke-opacity="0.18" stroke-width="1"/>
