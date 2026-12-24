@@ -513,6 +513,7 @@ function buildCollabSvg(themeName) {
   const parts = [];
 
   parts.push(`<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
+  parts.push(breathingGlowBorder(0.5, 0.5, W - 1, H - 1, 16, th.accent, `${id}-bglow`, 0));
   parts.push(`<line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>`);
 
   // Pulsing rounded-square matrix background (matching MY CORE DOMAIN)
@@ -685,6 +686,7 @@ function buildCtaSvg(themeName) {
   const parts = [];
 
   parts.push(`<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>`);
+  parts.push(breathingGlowBorder(0.5, 0.5, W - 1, H - 1, 16, th.accent, `${id}-bglow`, 0));
   parts.push(`<line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>`);
 
   // Pulsing rounded-square matrix background (matching MY CORE DOMAIN)

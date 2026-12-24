@@ -13,6 +13,7 @@
  */
 
 import fs from 'node:fs';
+import { glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import opentype from 'opentype.js';
@@ -320,13 +321,12 @@ function buildLinkBlockSvg(item, globalIndex, themeName) {
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
+    ${glowFilterDef(`${id}-bglow`)}
     ${tr.defsMarkup()}
   </defs>
   <g class="card-fade">
     <rect x="3.5" y="3.5" width="${W - 7}" height="${H - 7}" rx="14" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
-    <rect x="3.5" y="3.5" width="${W - 7}" height="${H - 7}" rx="14" fill="none" stroke="${th.accent}" stroke-width="1.2" opacity="0.16">
-      <animate attributeName="opacity" values="0.14;0.52;0.14" dur="6s" begin="${waveBegin}s" repeatCount="indefinite"/>
-    </rect>
+    ${breathingGlowBorder(3.5, 3.5, W - 7, H - 7, 14, th.accent, `${id}-bglow`, globalIndex * 0.35)}
     <line x1="16" y1="4.5" x2="${W - 16}" y2="4.5" stroke="${th.topHi}" stroke-width="1"/>
     <rect x="16" y="15" width="34" height="34" rx="9" fill="${th.wellBg}" stroke="${th.hairline}" stroke-width="1"/>
     ${iconMarkup}

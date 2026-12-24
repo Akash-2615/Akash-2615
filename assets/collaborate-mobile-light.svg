@@ -52,6 +52,7 @@
   <defs>
     <clipPath id="collab-clip-600-2294"><path d="M 0.5 2294 L 0.5 20 A 19.5 19.5 0 0 1 20 0.5 L 580 0.5 A 19.5 19.5 0 0 1 599.5 20 L 599.5 2294 Z"/></clipPath>
     <filter id="collab-clip-600-2294-hbf" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter>
+    <filter id="collab-cbglow" x="-6%" y="-8%" width="112%" height="116%"><feGaussianBlur stdDeviation="2.5"/></filter>
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 2294 L 0.5 20 A 19.5 19.5 0 0 1 20 0.5 L 580 0.5 A 19.5 19.5 0 0 1 599.5 20 L 599.5 2294 Z" fill="#f0f4f8"/>
@@ -81,6 +82,7 @@
     
     <g class="card" style="animation-delay: 0s;">
       <rect x="24" y="148" width="552" height="472" rx="18" fill="#ffffff" stroke="rgba(9, 105, 218, 0.18)" stroke-width="1.2"/>
+      <rect x="24" y="148" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="4" filter="url(#collab-cbglow)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect><rect x="24" y="148" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect>
       <rect class="border-sweep" x="24" y="148" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="2" stroke-dasharray="180 2048" style="animation-delay: 0s;"/>
       <text x="48" y="184" font-size="18" font-weight="700" letter-spacing="1.4" fill="#0969da">TRACK 01</text>
       <text x="48" y="216" font-size="25" font-weight="700" class="serif" fill="#1f2328">Agentic &amp; Reasoning Systems</text>
@@ -116,6 +118,7 @@
 
     <g class="card" style="animation-delay: 0.15s;">
       <rect x="24" y="644" width="552" height="472" rx="18" fill="#ffffff" stroke="rgba(9, 105, 218, 0.18)" stroke-width="1.2"/>
+      <rect x="24" y="644" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="4" filter="url(#collab-cbglow)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" begin="0.15s" repeatCount="indefinite"/></rect><rect x="24" y="644" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" begin="0.15s" repeatCount="indefinite"/></rect>
       <rect class="border-sweep" x="24" y="644" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="2" stroke-dasharray="180 2048" style="animation-delay: 1.5s;"/>
       <text x="48" y="680" font-size="18" font-weight="700" letter-spacing="1.4" fill="#0969da">TRACK 02</text>
       <text x="48" y="712" font-size="25" font-weight="700" class="serif" fill="#1f2328">Learning Methods</text>
@@ -165,6 +168,7 @@
 
     <g class="card" style="animation-delay: 0.30s;">
       <rect x="24" y="1140" width="552" height="472" rx="18" fill="#ffffff" stroke="rgba(9, 105, 218, 0.18)" stroke-width="1.2"/>
+      <rect x="24" y="1140" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="4" filter="url(#collab-cbglow)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" begin="0.30s" repeatCount="indefinite"/></rect><rect x="24" y="1140" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" begin="0.30s" repeatCount="indefinite"/></rect>
       <rect class="border-sweep" x="24" y="1140" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="2" stroke-dasharray="180 2048" style="animation-delay: 3.0s;"/>
       <text x="48" y="1176" font-size="18" font-weight="700" letter-spacing="1.4" fill="#0969da">TRACK 03</text>
       <text x="48" y="1208" font-size="25" font-weight="700" class="serif" fill="#1f2328">Industrial &amp; Connected Systems</text>
@@ -201,6 +205,7 @@
 
     <g class="card" style="animation-delay: 0.45s;">
       <rect x="24" y="1636" width="552" height="472" rx="18" fill="#ffffff" stroke="rgba(9, 105, 218, 0.18)" stroke-width="1.2"/>
+      <rect x="24" y="1636" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="4" filter="url(#collab-cbglow)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" begin="0.45s" repeatCount="indefinite"/></rect><rect x="24" y="1636" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" begin="0.45s" repeatCount="indefinite"/></rect>
       <rect class="border-sweep" x="24" y="1636" width="552" height="472" rx="18" fill="none" stroke="#0969da" stroke-width="2" stroke-dasharray="180 2048" style="animation-delay: 4.5s;"/>
       <text x="48" y="1672" font-size="18" font-weight="700" letter-spacing="1.4" fill="#0969da">TRACK 04</text>
       <text x="48" y="1704" font-size="25" font-weight="700" class="serif" fill="#1f2328">Trust &amp; Domains</text>

@@ -63,6 +63,7 @@
       <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="ac-caterpillar-dark-clip"><rect x="1" y="1" width="288" height="202" rx="14"/></clipPath>
+    <filter id="ac-caterpillar-dark-bglow" x="-6%" y="-8%" width="112%" height="116%"><feGaussianBlur stdDeviation="2.5"/></filter>
     <linearGradient id="ac-caterpillar-dark-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="140" y2="0">
       <stop offset="0%" stop-color="#f1f5f9"/>
       <stop offset="35%" stop-color="#f1f5f9"/>
@@ -74,6 +75,7 @@
   </defs>
   <g class="accent-cycle-inner">
     <rect x="0.5" y="0.5" width="289" height="203" rx="14" fill="url(#ac-caterpillar-dark-bg)" stroke="#fbbf24" stroke-opacity="0.38" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="289" height="203" rx="14" fill="none" stroke="#fbbf24" stroke-width="4" filter="url(#ac-caterpillar-dark-bglow)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" begin="0.45s" repeatCount="indefinite"/></rect><rect x="0.5" y="0.5" width="289" height="203" rx="14" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" begin="0.45s" repeatCount="indefinite"/></rect>
     <g clip-path="url(#ac-caterpillar-dark-clip)">
     <rect x="25" y="8" width="5" height="5" rx="1" fill="#fbbf24" opacity="0.03"><animate attributeName="opacity" values="0.03;0.11;0.03" dur="4.8s" begin="0.17s" repeatCount="indefinite"/></rect>
     <rect x="40" y="8" width="5" height="5" rx="1" fill="#fbbf24" opacity="0.03"><animate attributeName="opacity" values="0.03;0.11;0.03" dur="3.2s" begin="0.34s" repeatCount="indefinite"/></rect>

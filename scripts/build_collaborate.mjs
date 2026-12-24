@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { getIconData, iconToSVG } from '@iconify/utils';
 import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type: 'json' };
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
-import { CYCLE_CSS, heartbeatFilterDef, heartbeatStrokeMarkup } from './lib/matrix.mjs';
+import { CYCLE_CSS, heartbeatFilterDef, heartbeatStrokeMarkup, glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -397,6 +397,7 @@ function renderCard(c, x, y, cardW, cardH, t, idPrefix) {
   return `
     <g class="card" style="animation-delay: ${c.stagger};">
       <rect x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="18" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2"/>
+      ${breathingGlowBorder(x, y, cardW, cardH, 18, t.accent, 'collab-cbglow', parseFloat(c.stagger))}
       <rect class="border-sweep" x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="18" fill="none" stroke="${t.accent}" stroke-width="2" stroke-dasharray="180 ${perim}" style="animation-delay: ${c.sweepDelay};"/>
       <text x="${innerX}" y="${y + 36}" font-size="18" font-weight="700" letter-spacing="1.4" fill="${t.accent}">${c.num}</text>
       <text x="${innerX}" y="${y + 68}" font-size="25" font-weight="700" class="serif" fill="${t.text}">${esc(c.title)}</text>
@@ -488,6 +489,7 @@ ${CYCLE_CSS}
   <defs>
     <clipPath id="${clipId}"><path d="${topPath} Z"/></clipPath>
     ${heartbeatFilterDef(`${clipId}-hbf`)}
+    ${glowFilterDef('collab-cbglow')}
   </defs>
   <g class="accent-cycle">
     <path d="${topPath} Z" fill="${t.panelBg}"/>

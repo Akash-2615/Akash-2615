@@ -15,6 +15,7 @@ import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
 import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
+import { glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -156,6 +157,7 @@ ${CYCLE_CSS}
       <stop offset="100%" stop-color="${color}" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="${id}-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="14"/></clipPath>
+    ${glowFilterDef(`${id}-bglow`)}
     <linearGradient id="${id}-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="140" y2="0">
       <stop offset="0%" stop-color="${th.title}"/>
       <stop offset="35%" stop-color="${th.title}"/>
@@ -167,6 +169,7 @@ ${CYCLE_CSS}
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="url(#${id}-bg)" stroke="${color}" stroke-opacity="0.38" stroke-width="1"/>
+    ${breathingGlowBorder(0.5, 0.5, W - 1, H - 1, 14, color, `${id}-bglow`, idx * 0.45)}
     <g clip-path="url(#${id}-clip)">
 ${mat}
       <rect x="0" y="-30" width="${W}" height="28" fill="url(#${id}-scan)">
@@ -221,9 +224,11 @@ ${CYCLE_CSS}
   </style>
   <defs>
     <clipPath id="${id}-clip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="12"/></clipPath>
+    ${glowFilterDef(`${id}-bglow`)}
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${th.bgTop}" stroke="${th.bdr}" stroke-width="1"/>
+    ${breathingGlowBorder(0.5, 0.5, W - 1, H - 1, 12, th.accent, `${id}-bglow`, 0)}
     <g clip-path="url(#${id}-clip)">
 ${mat}
     </g>
