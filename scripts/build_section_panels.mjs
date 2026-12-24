@@ -79,6 +79,10 @@ function buildBotPanel(slug, label, themeName) {
   const id = `pb-${slug}-${themeName}`;
   const W = 900;
   const H = isContact ? 18 : 38;
+  const r = Math.min(17, H - 2);
+  const cy = H - r - 1;
+  const botInnerD = `M 1 0 L 1 ${cy} A ${r} ${r} 0 0 0 ${r + 1} ${H - 1} L ${W - r - 1} ${H - 1} A ${r} ${r} 0 0 0 ${W - 1} ${cy} L ${W - 1} 0`;
+  const botOuterD = `M 0.5 0 L 0.5 ${cy} A ${r + 0.5} ${r + 0.5} 0 0 0 ${r + 1} ${H - 0.5} L ${W - r - 1} ${H - 0.5} A ${r + 0.5} ${r + 0.5} 0 0 0 ${W - 0.5} ${cy} L ${W - 0.5} 0`;
   const bgEffects = isContact
     ? `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}`
     : `${matrixLayer(W, H, th.accent, { cols: 28, maxOpacity: themeName === 'dark' ? 0.24 : 0.16, clipId: `${id}-clip` })}
@@ -98,14 +102,14 @@ ${CYCLE_CSS}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <clipPath id="${id}-clip"><path d="M 1 0 L 1 20 A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} 20 L ${W - 1} 0 Z"/></clipPath>
+    <clipPath id="${id}-clip"><path d="${botInnerD} Z"/></clipPath>
     ${heartbeatFilterDef(`${id}-hbf`)}
   </defs>
   <g class="accent-cycle">
-    <path d="M 0.5 0 L 0.5 20 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 20 L ${W - 0.5} 0 Z" fill="${th.panelBg}"/>
+    <path d="${botOuterD} Z" fill="${th.panelBg}"/>
     ${bgEffects}
-    <path d="M 0.5 0 L 0.5 20 A 17.5 17.5 0 0 0 18 ${H - 0.5} L ${W - 18} ${H - 0.5} A 17.5 17.5 0 0 0 ${W - 0.5} 20 L ${W - 0.5} 0" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
-    ${heartbeatStrokeMarkup(`M 1 0 L 1 20 A 17 17 0 0 0 18 ${H - 1} L ${W - 18} ${H - 1} A 17 17 0 0 0 ${W - 1} 20 L ${W - 1} 0`, th.accent, `${id}-hbf`)}
+    <path d="${botOuterD}" fill="none" stroke="${th.panelBdr}" stroke-width="1"/>
+    ${heartbeatStrokeMarkup(botInnerD, th.accent, `${id}-hbf`)}
   </g>
 </svg>\n`;
 }
