@@ -2,7 +2,7 @@
  * svg.mjs — Shared SVG card shell & formatting helpers.
  */
 
-import { matrixLayer } from '../../lib/matrix.mjs';
+import { matrixLayer, heartbeatFilterDef, heartbeatStrokeMarkup } from '../../lib/matrix.mjs';
 
 export function escapeXml(str) {
   return String(str ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -51,8 +51,9 @@ export function svgShell({ id, W, H, radius = 14, th, title, desc, defsExtra = '
   const isDark = th.surfTop === '#131a24';
   const panelBg = isDark ? '#0a0e14' : '#f0f4f8';
   const panelBdr = isDark ? 'rgba(88,182,255,0.22)' : 'rgba(9,105,218,0.22)';
-  const leftLine = pf.edgeL ? `<line x1="0.5" y1="0" x2="0.5" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>` : '';
-  const rightLine = pf.edgeR ? `<line x1="${outW - 0.5}" y1="0" x2="${outW - 0.5}" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>` : '';
+  const hbFilterId = `${id}-hbf`;
+  const leftLine = pf.edgeL ? `<line x1="0.5" y1="0" x2="0.5" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>${heartbeatStrokeMarkup(`x1="1" y1="0" x2="1" y2="${outH}"`, th.accent, hbFilterId, { isLine: true })}` : '';
+  const rightLine = pf.edgeR ? `<line x1="${outW - 0.5}" y1="0" x2="${outW - 0.5}" y2="${outH}" stroke="${panelBdr}" stroke-width="1"/>${heartbeatStrokeMarkup(`x1="${outW - 1}" y1="0" x2="${outW - 1}" y2="${outH}"`, th.accent, hbFilterId, { isLine: true })}` : '';
   let matrixMarkup = '';
   if (pf.edgeL || pf.edgeR || pf.padL > 0 || pf.padR > 0) {
     if (outW >= 800 && pf.padL >= 12 && pf.padR >= 12) {
@@ -95,6 +96,7 @@ ${CYCLE_CSS}
       <stop offset="0%" stop-color="${th.bdrTop}"/>
       <stop offset="100%" stop-color="${th.bdrBot}"/>
     </linearGradient>
+    ${(pf.edgeL || pf.edgeR) ? heartbeatFilterDef(hbFilterId) : ''}
     ${allExtraDefs}
     ${tr ? tr.defsMarkup() : ''}
   </defs>

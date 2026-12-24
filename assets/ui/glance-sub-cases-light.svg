@@ -72,6 +72,7 @@
       <stop offset="100%" stop-color="#0969da" stop-opacity="0.16"/>
     </linearGradient>
     <filter id="gs-cases-light-bglow" x="-6%" y="-8%" width="112%" height="116%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="gs-cases-light-hbf" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter>
   </defs>
   <g class="accent-cycle-inner">
   <rect x="4.5" y="4.5" width="211" height="109" rx="16" fill="url(#gs-cases-light-surf)" stroke="url(#gs-cases-light-bdr)" stroke-width="1"/>

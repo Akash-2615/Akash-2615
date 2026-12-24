@@ -16,7 +16,7 @@ import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type:
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
 import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
-import { glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
+import { glowFilterDef, breathingGlowBorder, heartbeatFilterDef, heartbeatStrokeMarkup } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -251,6 +251,7 @@ function cardDefs(id, th, { cornerGlow = false, sweep = false, breathingGlow = f
   if (breathingGlow) {
     d += `\n    ${glowFilterDef(`${id}-bglow`)}`;
   }
+  d += `\n    ${heartbeatFilterDef(`${id}-hbf`)}`;
   return d;
 }
 
@@ -282,8 +283,9 @@ function renderGlyph(spec, size, x, y, color, prefix) {
   return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
 }
 
-function glowingBorderWave() {
-  return '';
+function glowingBorderWave(W, H, rx, th, id) {
+  if (!id) return '';
+  return heartbeatStrokeMarkup(`x="1" y="1" width="${W - 2}" height="${H - 2}" rx="${rx}"`, th.accent, `${id}-hbf`, { isRect: true });
 }
 
 // ---------------------------------------------------------------------------
@@ -561,7 +563,7 @@ function buildAboutCard(themeName) {
     })
     .join('\n');
 
-  const borderWave = glowingBorderWave(W, H, 16, th);
+  const borderWave = glowingBorderWave(W, H, 16, th, id);
 
   return wrapSvg({
     width: W,
@@ -694,7 +696,7 @@ function buildFocusRowSvg(label, items, withGreenDot, themeName) {
     <animate attributeName="opacity" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" dur="10s" repeatCount="indefinite"/>
   </rect>`;
     const headSep = `  <line x1="28" y1="50" x2="872" y2="50" stroke="${th.hairline}" stroke-width="1"/>`;
-    const borderWave = glowingBorderWave(W, totalH, 16, th);
+    const borderWave = glowingBorderWave(W, totalH, 16, th, id);
 
     return wrapSvg({
       width: W,
@@ -829,7 +831,7 @@ function buildGlance(themeName) {
     </path>
   </g>`;
 
-  const borderWave = glowingBorderWave(W, H, 18, th);
+  const borderWave = glowingBorderWave(W, H, 18, th, id);
 
   const durSec = 10;
   const cssParts = [];

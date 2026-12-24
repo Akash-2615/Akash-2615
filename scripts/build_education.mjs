@@ -17,7 +17,7 @@ import { fileURLToPath } from 'node:url';
 import opentype from 'opentype.js';
 import { getIconData, iconToSVG, replaceIDs } from '@iconify/utils';
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
-import { matrixLayer, glowFilterDef, breathingGlowBorder } from './lib/matrix.mjs';
+import { matrixLayer, heartbeatFilterDef, heartbeatStrokeMarkup } from './lib/matrix.mjs';
 import { buildDiamondHeaderParts } from './lib/diamond_header.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -500,14 +500,14 @@ function buildEducationSvg(themeName, state) {
     </linearGradient>
     <clipPath id="${id}-hclip"><rect x="120" y="53" width="660" height="3"/></clipPath>
     <clipPath id="${id}-mclip"><rect x="1" y="1" width="${W - 2}" height="${totalH - 2}" rx="15"/></clipPath>
-    ${glowFilterDef(`${id}-bglow`)}
+    ${heartbeatFilterDef(`${id}-hbf`)}
     ${eduHdr.defs}
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${totalH - 1}" rx="16" fill="url(#${id}-surf)" stroke="url(#${id}-bdr)" stroke-width="1"/>
     ${matrixLayer(W, totalH, th.accent, { cols: 24, maxOpacity: themeName === 'dark' ? 0.16 : 0.10, clipId: `${id}-mclip` })}
-    ${breathingGlowBorder(0.5, 0.5, W - 1, totalH - 1, 16, th.accent, `${id}-bglow`, 0)}
+    ${heartbeatStrokeMarkup(`x="1" y="1" width="${W - 2}" height="${totalH - 2}" rx="16"`, th.accent, `${id}-hbf`, { isRect: true })}
     <line x1="16" y1="1.5" x2="${W - 16}" y2="1.5" stroke="${th.topHi}" stroke-width="1"/>
     ${hdrParts.join('\n  ')}
     <g transform="translate(0, ${HDR_H})">${parts.join('\n  ')}</g>

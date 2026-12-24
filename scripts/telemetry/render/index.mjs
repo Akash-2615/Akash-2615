@@ -5,7 +5,7 @@ import opentype from 'opentype.js';
 import { THEMES } from './tokens.mjs';
 import { createTextRenderer, measureText } from './text.mjs';
 import { svgShell, setPanelFrame, escapeXml } from './svg.mjs';
-import { CYCLE_CSS, matrixLayer } from '../../lib/matrix.mjs';
+import { CYCLE_CSS, matrixLayer, heartbeatFilterDef, heartbeatStrokeMarkup } from '../../lib/matrix.mjs';
 import { renderHero } from './widgets/01-hero.mjs';
 import { renderKpis } from './widgets/02-kpi.mjs';
 import { renderHeatmap } from './widgets/03-heatmap.mjs';
@@ -115,6 +115,7 @@ ${CYCLE_CSS}
       <stop offset="100%" stop-color="${th.textPrimary}"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="${startX - 200} 0;${endX + 40} 0" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
+    ${heartbeatFilterDef(`${id}-hbf`)}
     ${tr.defsMarkup()}
   </defs>
   <g class="accent-cycle">
@@ -144,6 +145,7 @@ ${CYCLE_CSS}
     </circle>
     ${titleSvg}
     <path d="M 0.5 ${H} L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L ${W - 16} 0.5 A 15.5 15.5 0 0 1 ${W - 0.5} 16 L ${W - 0.5} ${H}" fill="none" stroke="${panelBdr}" stroke-width="1"/>
+    ${heartbeatStrokeMarkup(`M 1 ${H} L 1 16 A 15 15 0 0 1 16 1 L ${W - 16} 1 A 15 15 0 0 1 ${W - 1} 16 L ${W - 1} ${H}`, th.accent, `${id}-hbf`)}
   </g>
 </svg>`;
 }
@@ -163,11 +165,13 @@ ${CYCLE_CSS}
   </style>
   <defs>
     <clipPath id="${id}-clip"><path d="M 1 0 L 1 12 A 15 15 0 0 0 16 ${H - 1} L ${W - 16} ${H - 1} A 15 15 0 0 0 ${W - 1} 12 L ${W - 1} 0 Z"/></clipPath>
+    ${heartbeatFilterDef(`${id}-hbf`)}
   </defs>
   <g class="accent-cycle">
     <path d="M 0.5 0 L 0.5 12 A 15.5 15.5 0 0 0 16 ${H - 0.5} L ${W - 16} ${H - 0.5} A 15.5 15.5 0 0 0 ${W - 0.5} 12 L ${W - 0.5} 0 Z" fill="${panelBg}"/>
     ${matrixLayer(W, H, th.accent, { cols: 30, maxOpacity: themeName === 'dark' ? 0.38 : 0.22, clipId: `${id}-clip` })}
     <path d="M 0.5 0 L 0.5 12 A 15.5 15.5 0 0 0 16 ${H - 0.5} L ${W - 16} ${H - 0.5} A 15.5 15.5 0 0 0 ${W - 0.5} 12 L ${W - 0.5} 0" fill="none" stroke="${panelBdr}" stroke-width="1"/>
+    ${heartbeatStrokeMarkup(`M 1 0 L 1 12 A 15 15 0 0 0 16 ${H - 1} L ${W - 16} ${H - 1} A 15 15 0 0 0 ${W - 1} 12 L ${W - 1} 0`, th.accent, `${id}-hbf`)}
   </g>
 </svg>`;
 }

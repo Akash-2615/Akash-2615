@@ -42,6 +42,7 @@
       <stop offset="50%" stop-color="#0969da" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </linearGradient>
+    <filter id="ac-light-hbf" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter>
     <clipPath id="ac-light-hi-clip"><rect x="28" y="14" width="105" height="38">
       <animate attributeName="width" values="0;105;105;0" keyTimes="0;0.04;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
@@ -117,6 +118,6 @@
   <circle cx="596" cy="223" r="2.8" fill="#1a7f37" opacity="0.90"><animate attributeName="opacity" values="0.60;1;0.60" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle><text x="605" y="227" font-family="'Times New Roman',Times,Georgia,serif" font-size="12" font-weight="500" fill="#1f2328">Research</text>
   <rect x="674" y="209" width="109" height="28" rx="14" fill="undefined" stroke="#0969da" stroke-opacity="0.55" stroke-width="1"><animate attributeName="stroke-opacity" values="0.40;0.85;0.40" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></rect>
   <circle cx="686" cy="223" r="2.8" fill="#1a7f37" opacity="0.90"><animate attributeName="opacity" values="0.60;1;0.60" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle><text x="695" y="227" font-family="'Times New Roman',Times,Georgia,serif" font-size="12" font-weight="500" fill="#1f2328">Collaborations</text>
-
+<rect x="1" y="1" width="898" height="258" rx="16" fill="none" stroke="#0969da" stroke-width="4" filter="url(#ac-light-hbf)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect><rect x="1" y="1" width="898" height="258" rx="16" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect>
   </g>
 </svg>
