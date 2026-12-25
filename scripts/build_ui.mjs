@@ -16,7 +16,7 @@ import simpleIconsJson from '@iconify-json/simple-icons/icons.json' with { type:
 import lucideJson from '@iconify-json/lucide/icons.json' with { type: 'json' };
 import { wrapInPanelTile, rowTileGeom } from './lib/panel_tile.mjs';
 import { buildDiamondHeaderSvg } from './lib/diamond_header.mjs';
-import { glowFilterDef, breathingGlowBorder, heartbeatFilterDef, heartbeatStrokeMarkup } from './lib/matrix.mjs';
+import { matrixLayer, glowFilterDef, breathingGlowBorder, heartbeatFilterDef, heartbeatStrokeMarkup } from './lib/matrix.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -449,21 +449,34 @@ function buildAboutCard(themeName) {
   const W = 900;
   const H = 260;
   const hiW = Math.ceil(measureText(FONTS.inter600, 'Hi there!', 26));
+  const portraitMatrix = JSON.parse(fs.readFileSync(path.join(__dirname, 'assets', 'portrait_matrix.json'), 'utf8'));
+  const px = 738;
+  const py = 64;
+  const pw = 136;
+  const ph = 122;
   const defs = cardDefs(id, th, { cornerGlow: true, sweep: true }) + `
+    <clipPath id="${id}-mclip"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="15"/></clipPath>
+    <clipPath id="${id}-pic-clip"><rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="14"/></clipPath>
+    ${glowFilterDef(`${id}-pbglow`)}
+    <linearGradient id="${id}-pscan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="${th.accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${th.accent}" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="${th.accent}" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="${id}-hi-clip"><rect x="28" y="14" width="${hiW + 4}" height="38">
       <animate attributeName="width" values="0;${hiW + 4};${hiW + 4};0" keyTimes="0;0.04;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l1-clip"><rect x="28" y="64" width="844" height="30">
-      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.03;0.07;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <clipPath id="${id}-l1-clip"><rect x="28" y="64" width="690" height="30">
+      <animate attributeName="width" values="0;0;690;690;0" keyTimes="0;0.03;0.07;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l2-clip"><rect x="28" y="91" width="844" height="30">
-      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.065;0.105;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <clipPath id="${id}-l2-clip"><rect x="28" y="91" width="690" height="30">
+      <animate attributeName="width" values="0;0;690;690;0" keyTimes="0;0.065;0.105;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l3-clip"><rect x="28" y="118" width="844" height="30">
-      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.10;0.14;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <clipPath id="${id}-l3-clip"><rect x="28" y="118" width="690" height="30">
+      <animate attributeName="width" values="0;0;690;690;0" keyTimes="0;0.10;0.14;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
-    <clipPath id="${id}-l4-clip"><rect x="28" y="145" width="844" height="30">
-      <animate attributeName="width" values="0;0;844;844;0" keyTimes="0;0.135;0.17;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <clipPath id="${id}-l4-clip"><rect x="28" y="145" width="690" height="30">
+      <animate attributeName="width" values="0;0;690;690;0" keyTimes="0;0.135;0.17;0.97;1" dur="12s" repeatCount="indefinite"/>
     </rect></clipPath>
     <linearGradient id="${id}-shimmer" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
       <stop offset="0%" stop-color="${th.textSecondary}"/>
@@ -511,31 +524,56 @@ function buildAboutCard(themeName) {
           : esc(text)
       )
       .join('');
-    return `  <g clip-path="url(#${clipId})">\n    <text x="${x}" y="${y}" font-family="'Times New Roman',Times,Georgia,serif" font-size="16.5" font-weight="400" fill="url(#${id}-shimmer)">${inner}</text>\n  </g>`;
+    return `  <g clip-path="url(#${clipId})">\n    <text x="${x}" y="${y}" font-family="'Times New Roman',Times,Georgia,serif" font-size="15.5" font-weight="400" fill="url(#${id}-shimmer)">${inner}</text>\n  </g>`;
   }
 
   const line1 = renderMixedLine([
     { text: "I'm an ", bold: false },
     { text: 'AI/ML Engineer', bold: true },
-    { text: ' building intelligent systems with machine learning, deep learning, generative AI', bold: false },
+    { text: ' building intelligent systems with machine learning,', bold: false },
   ], 28, 86, `${id}-l1-clip`);
 
   const line2 = renderMixedLine([
-    { text: 'and agentic AI. I work on real-world projects across ', bold: false },
-    { text: 'RAG, multi-agent systems, computer vision', bold: true },
-    { text: ' and', bold: false },
+    { text: 'deep learning, generative AI and agentic AI. I work on ', bold: false },
+    { text: 'RAG, multi-agent systems,', bold: true },
   ], 28, 113, `${id}-l2-clip`);
 
   const line3 = renderMixedLine([
+    { text: 'computer vision', bold: true },
+    { text: ' and ', bold: false },
     { text: 'predictive analytics', bold: true },
-    { text: ", and I'm currently exploring ", bold: false },
-    { text: 'scalable AI architectures, LLMs and autonomous AI agents', bold: true },
+    { text: ', exploring ', bold: false },
+    { text: 'LLMs & autonomous agents', bold: true },
     { text: '.', bold: false },
   ], 28, 140, `${id}-l3-clip`);
 
   const line4 = renderMixedLine([
     { text: 'Open to job opportunities, research and collaborations that create meaningful real-world impact.', bold: false },
   ], 28, 167, `${id}-l4-clip`);
+
+  // Right-side micro-pixel LED dot-matrix portrait (all pixels saturated so cycle15 hue-rotates in sync)
+  const padInX = 4;
+  const padInY = 3;
+  const stepX = (pw - 2 * padInX) / portraitMatrix.cols;
+  const stepY = (ph - 2 * padInY) / portraitMatrix.rows;
+  const cw = +(stepX * 0.76).toFixed(2);
+  const ch = +(stepY * 0.76).toFixed(2);
+  const isDark = themeName === 'dark';
+  const hiColor = isDark ? '#93d5ff' : '#0550ae';
+  const ledCells = portraitMatrix.cells.map(([c, r, op, hi], idx) => {
+    const x = +(px + padInX + c * stepX).toFixed(1);
+    const y = +(py + padInY + r * stepY).toFixed(1);
+    const fillCol = hi ? hiColor : th.accent;
+    const baseOp = op;
+    const anim = idx % 19 === 0
+      ? `<animate attributeName="opacity" values="${baseOp};${Math.min(1, +(baseOp + 0.25).toFixed(2))};${baseOp}" dur="${(2.6 + (idx % 4) * 0.7).toFixed(1)}s" begin="${((idx * 0.13) % 2.4).toFixed(2)}s" repeatCount="indefinite"/>`
+      : '';
+    return `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="0.4" fill="${fillCol}" opacity="${baseOp}">${anim}</rect>`;
+  }).join('');
+
+  const portraitBox = `  <g>${ledCells}</g>`;
+
+  const panelMat = matrixLayer(W, H, th.accent, { cols: 26, maxOpacity: themeName === 'dark' ? 0.14 : 0.08, clipId: `${id}-mclip` });
 
   // Bottom row inside Hi there! / About panel: NOW (left) | OPEN TO (right)
   const openSep = `  <line x1="28" y1="192" x2="872" y2="192" stroke="${th.hairline}" stroke-width="1"/>`;
@@ -574,7 +612,7 @@ function buildAboutCard(themeName) {
     title: 'Hi there! — About Me',
     desc: "I'm an AI/ML Engineer building intelligent systems with machine learning, deep learning, generative AI and agentic AI. NOW: Student & Graduate Intern at Caterpillar Inc. Open to Job Opportunities, Research, Collaborations.",
     defs,
-    body: `${surf}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}\n${openSep}\n${nowDot}\n  ${nowEyebrow}\n  ${nowText}\n${rowDiv}\n  ${openLabel}\n${openPills}\n${borderWave}`,
+    body: `${surf}\n${panelMat}\n${hiGroup}\n${cursor}\n${tagPill}\n${sep}\n${line1}\n${line2}\n${line3}\n${line4}\n${portraitBox}\n${openSep}\n${nowDot}\n  ${nowEyebrow}\n  ${nowText}\n${rowDiv}\n  ${openLabel}\n${openPills}\n${borderWave}`,
   });
 }
 
