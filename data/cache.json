@@ -1,0 +1,3228 @@
+{
+  "years": {
+    "2024": [
+      {
+        "date": "2023-12-31",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-01-01",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-01-02",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-01-03",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-01-04",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-01-05",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-01-06",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-01-07",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-01-08",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-01-09",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-01-10",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-01-11",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-01-12",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-01-13",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-01-14",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-01-15",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-01-16",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-01-17",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-01-18",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-01-19",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-01-20",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-01-21",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-01-22",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-01-23",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-01-24",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-01-25",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-01-26",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-01-27",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-01-28",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-01-29",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-01-30",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-01-31",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-02-01",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-02-02",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-02-03",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-02-04",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-02-05",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-02-06",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-02-07",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-02-08",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-02-09",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-02-10",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-02-11",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-02-12",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-02-13",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-02-14",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-02-15",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-02-16",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-02-17",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-02-18",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-02-19",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-02-20",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-02-21",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-02-22",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-02-23",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-02-24",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-02-25",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-02-26",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-02-27",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-02-28",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-02-29",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-03-01",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-03-02",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-03-03",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-03-04",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-03-05",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-03-06",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-03-07",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-03-08",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-03-09",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-03-10",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-03-11",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-03-12",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-03-13",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-03-14",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-03-15",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-03-16",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-03-17",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-03-18",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-03-19",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-03-20",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-03-21",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-03-22",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-03-23",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-03-24",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-03-25",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-03-26",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-03-27",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-03-28",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-03-29",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-03-30",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-03-31",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-04-01",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-04-02",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-04-03",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-04-04",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-04-05",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-04-06",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-04-07",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-04-08",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-04-09",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-04-10",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-04-11",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-04-12",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-04-13",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-04-14",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-04-15",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-04-16",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-04-17",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-04-18",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-04-19",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-04-20",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-04-21",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-04-22",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-04-23",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-04-24",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-04-25",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-04-26",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-04-27",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-04-28",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-04-29",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-04-30",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-05-01",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-05-02",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-05-03",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-05-04",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-05-05",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-05-06",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-05-07",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-05-08",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-05-09",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-05-10",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-05-11",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-05-12",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-05-13",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-05-14",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-05-15",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-05-16",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-05-17",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-05-18",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-05-19",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-05-20",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-05-21",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-05-22",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-05-23",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-05-24",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-05-25",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-05-26",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-05-27",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-05-28",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-05-29",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-05-30",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-05-31",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-06-01",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-06-02",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-06-03",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-06-04",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-06-05",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-06-06",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-06-07",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-06-08",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-06-09",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-06-10",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-06-11",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-06-12",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-06-13",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-06-14",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-06-15",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-06-16",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-06-17",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-06-18",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-06-19",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-06-20",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-06-21",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-06-22",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-06-23",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-06-24",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-06-25",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-06-26",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-06-27",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-06-28",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-06-29",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-06-30",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-07-01",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-07-02",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-07-03",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-07-04",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-07-05",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-07-06",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-07-07",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-07-08",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-07-09",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-07-10",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-07-11",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-07-12",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-07-13",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-07-14",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-07-15",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-07-16",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-07-17",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-07-18",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-07-19",
+        "contributionCount": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2024-07-20",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-07-21",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-07-22",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-07-23",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-07-24",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-07-25",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-07-26",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-07-27",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-07-28",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-07-29",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-07-30",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-07-31",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-08-01",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-08-02",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-08-03",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-08-04",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-08-05",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-08-06",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-08-07",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-08-08",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-08-09",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-08-10",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-08-11",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-08-12",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-08-13",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-08-14",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-08-15",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-08-16",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-08-17",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-08-18",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-08-19",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-08-20",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-08-21",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-08-22",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-08-23",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-08-24",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-08-25",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-08-26",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-08-27",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-08-28",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-08-29",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-08-30",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-08-31",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-09-01",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-09-02",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-09-03",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-09-04",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-09-05",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-09-06",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-09-07",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-09-08",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-09-09",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-09-10",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-09-11",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-09-12",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-09-13",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-09-14",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-09-15",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-09-16",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-09-17",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-09-18",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-09-19",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-09-20",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-09-21",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-09-22",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-09-23",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-09-24",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-09-25",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-09-26",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-09-27",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-09-28",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-09-29",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-09-30",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-10-01",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-10-02",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-10-03",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-10-04",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-10-05",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-10-06",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-10-07",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-10-08",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-10-09",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-10-10",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-10-11",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-10-12",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-10-13",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-10-14",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-10-15",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-10-16",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-10-17",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-10-18",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-10-19",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-10-20",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-10-21",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-10-22",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-10-23",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-10-24",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-10-25",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-10-26",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-10-27",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-10-28",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-10-29",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-10-30",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-10-31",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-11-01",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-11-02",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-11-03",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-11-04",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-11-05",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-11-06",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-11-07",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-11-08",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-11-09",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-11-10",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-11-11",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-11-12",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-11-13",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-11-14",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-11-15",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-11-16",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-11-17",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-11-18",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-11-19",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-11-20",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-11-21",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-11-22",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-11-23",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-11-24",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-11-25",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-11-26",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-11-27",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-11-28",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-11-29",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-11-30",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-12-01",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-12-02",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-12-03",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-12-04",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-12-05",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-12-06",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-12-07",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-12-08",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-12-09",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-12-10",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-12-11",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-12-12",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-12-13",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-12-14",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-12-15",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-12-16",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-12-17",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-12-18",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-12-19",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-12-20",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-12-21",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-12-22",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-12-23",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-12-24",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2024-12-25",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2024-12-26",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2024-12-27",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2024-12-28",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2024-12-29",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2024-12-30",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2024-12-31",
+        "contributionCount": 0,
+        "weekday": 2
+      }
+    ]
+  },
+  "repoHistory": {
+    "Akash-2615": {
+      "name": "Akash-2615",
+      "url": "https://github.com/Akash-2615/Akash-2615",
+      "pushedAt": "2026-12-26T09:20:44Z",
+      "since90": "2026-09-28",
+      "totalCount": 279,
+      "nodes": [
+        {
+          "oid": "48499cd7645b06fb3885431b6af8e07e273078e6",
+          "messageHeadline": "Bump about-card cache-buster after removing pixel portrait",
+          "committedDate": "2026-12-25T07:00:59Z",
+          "additions": 2,
+          "deletions": 2,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/48499cd7645b06fb3885431b6af8e07e273078e6"
+        },
+        {
+          "oid": "52b2001e917776f3ecef4401bf60d63ca3332fef",
+          "messageHeadline": "Revert \"Add micro-pixel color-synced LED matrix portrait to About Me …",
+          "committedDate": "2026-12-25T06:58:07Z",
+          "additions": 43,
+          "deletions": 102,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/52b2001e917776f3ecef4401bf60d63ca3332fef"
+        },
+        {
+          "oid": "aa166d51281112aabd9c970efc8fbc75389d0073",
+          "messageHeadline": "Add micro-pixel color-synced LED matrix portrait to About Me panel",
+          "committedDate": "2026-12-25T06:56:19Z",
+          "additions": 102,
+          "deletions": 43,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/aa166d51281112aabd9c970efc8fbc75389d0073"
+        },
+        {
+          "oid": "bc125971923e0f73edbf50c88ac6cb3202779133",
+          "messageHeadline": "Tightly size and center More Projects on Portfolio pill",
+          "committedDate": "2026-12-24T04:48:57Z",
+          "additions": 19,
+          "deletions": 19,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/bc125971923e0f73edbf50c88ac6cb3202779133"
+        },
+        {
+          "oid": "ca6cb88896b4b304b1cfdc9225b5676d6467221a",
+          "messageHeadline": "Tightly size and center View full experience pill",
+          "committedDate": "2026-12-24T04:47:54Z",
+          "additions": 19,
+          "deletions": 17,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/ca6cb88896b4b304b1cfdc9225b5676d6467221a"
+        },
+        {
+          "oid": "10b9b5bd739dd95c3af8210ee06fe37fd8c2dd05",
+          "messageHeadline": "Fix contact-bot bottom corner arc geometry at H=18",
+          "committedDate": "2026-12-24T04:44:55Z",
+          "additions": 17,
+          "deletions": 13,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/10b9b5bd739dd95c3af8210ee06fe37fd8c2dd05"
+        },
+        {
+          "oid": "7c3af95c428327de2e16478b2ec3383d842b26d3",
+          "messageHeadline": "Add lub-dub breathing glow borders to achievements, collaborate track…",
+          "committedDate": "2026-12-24T04:43:49Z",
+          "additions": 115,
+          "deletions": 79,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/7c3af95c428327de2e16478b2ec3383d842b26d3"
+        },
+        {
+          "oid": "a1a5953795b56f905772e9afe2d336bae10c32c6",
+          "messageHeadline": "Add lub-dub heartbeat border to portfolio-card and bump cache-buster",
+          "committedDate": "2026-12-24T04:40:53Z",
+          "additions": 7,
+          "deletions": 3,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/a1a5953795b56f905772e9afe2d336bae10c32c6"
+        },
+        {
+          "oid": "dc7af38892c45259c2dd24136051c2ce77d419df",
+          "messageHeadline": "Add breathing glow border to telemetry subcategory header pills",
+          "committedDate": "2026-12-24T04:39:34Z",
+          "additions": 3,
+          "deletions": 4,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/dc7af38892c45259c2dd24136051c2ce77d419df"
+        },
+        {
+          "oid": "8f5774cc8c2ec67ecf054e8a63b8c1393d832df6",
+          "messageHeadline": "Add breathing glow border to telemetry Synced pill",
+          "committedDate": "2026-12-24T04:38:46Z",
+          "additions": 4,
+          "deletions": 1,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/8f5774cc8c2ec67ecf054e8a63b8c1393d832df6"
+        },
+        {
+          "oid": "f7d64f670738183b4895ea0f52e76ca4bf8f0c06",
+          "messageHeadline": "Add lub-dub glow to portfolio/link/sub-panels, move more-projects ins…",
+          "committedDate": "2026-12-24T04:37:58Z",
+          "additions": 227,
+          "deletions": 172,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/f7d64f670738183b4895ea0f52e76ca4bf8f0c06"
+        },
+        {
+          "oid": "770b657d51e613d54f55da091a2bfc353a51e2bc",
+          "messageHeadline": "Add lub-dub heartbeat outer panel borders to remaining panels and tel…",
+          "committedDate": "2026-12-24T04:32:28Z",
+          "additions": 82,
+          "deletions": 42,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/770b657d51e613d54f55da091a2bfc353a51e2bc"
+        },
+        {
+          "oid": "266db70ac39c6e1ade517efe5dd550b2bd76a871",
+          "messageHeadline": "Add thick heartbeat glow borders to outer panels and sync hero header…",
+          "committedDate": "2026-12-24T04:26:41Z",
+          "additions": 374,
+          "deletions": 114,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/266db70ac39c6e1ade517efe5dd550b2bd76a871"
+        },
+        {
+          "oid": "207a6294a02d1b1325aca115638d04c29b1e53ba",
+          "messageHeadline": "Move experience pill inside panel, boost about-card contrast, and add…",
+          "committedDate": "2026-12-24T04:19:22Z",
+          "additions": 487,
+          "deletions": 117,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/207a6294a02d1b1325aca115638d04c29b1e53ba"
+        },
+        {
+          "oid": "481e46da17b607a9089f65fe8a6543cfc18f6956",
+          "messageHeadline": "Fix ReferenceError topClipPath in buildDiamondHeaderParts",
+          "committedDate": "2026-12-24T04:09:36Z",
+          "additions": 6,
+          "deletions": 7,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/481e46da17b607a9089f65fe8a6543cfc18f6956"
+        },
+        {
+          "oid": "6d552307744d606b84757cfd41a9e3e9b32108a1",
+          "messageHeadline": "Add clipped matrix background to outer-panel section headers and bump…",
+          "committedDate": "2026-12-23T08:55:58Z",
+          "additions": 33,
+          "deletions": 6,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/6d552307744d606b84757cfd41a9e3e9b32108a1"
+        },
+        {
+          "oid": "ba36de87e7e2a7d6ccf74e723b59f8aa8b122401",
+          "messageHeadline": "Fix panel top seam by integrating outer panel cap into section header…",
+          "committedDate": "2026-12-23T08:52:15Z",
+          "additions": 175,
+          "deletions": 485,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/ba36de87e7e2a7d6ccf74e723b59f8aa8b122401"
+        },
+        {
+          "oid": "e6453562a64a70081577f78e0320d3597b16a14f",
+          "messageHeadline": "Wrap Achievements in bg panel, add Tech Arsenal diamond header, adjus…",
+          "committedDate": "2026-12-23T08:48:22Z",
+          "additions": 586,
+          "deletions": 236,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/e6453562a64a70081577f78e0320d3597b16a14f"
+        },
+        {
+          "oid": "762bc2eeb5572d077d4615316044b0681a404ab4",
+          "messageHeadline": "Tighten top panel spacing, add Experience/Education diamond sub-panel…",
+          "committedDate": "2026-12-23T08:39:20Z",
+          "additions": 608,
+          "deletions": 415,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/762bc2eeb5572d077d4615316044b0681a404ab4"
+        },
+        {
+          "oid": "8effac80f0405b661eda533b0a07a4133d6d3367",
+          "messageHeadline": "Add dynamic diamond-cut headers, capsule telemetry sub-panels, and fo…",
+          "committedDate": "2026-12-23T08:18:25Z",
+          "additions": 783,
+          "deletions": 742,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/8effac80f0405b661eda533b0a07a4133d6d3367"
+        },
+        {
+          "oid": "37c6058c4deffbf96c3667da0101e5a702d51352",
+          "messageHeadline": "Sync contact/footer color cycle, center track pills, and remove heade…",
+          "committedDate": "2026-12-23T08:05:25Z",
+          "additions": 1383,
+          "deletions": 724,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/37c6058c4deffbf96c3667da0101e5a702d51352"
+        },
+        {
+          "oid": "6e4072bf466cf2b5ef580f74910ab8d359848032",
+          "messageHeadline": "Finalize collaborate tiles, diamond-cut contact header, matrix bg, an…",
+          "committedDate": "2026-12-23T07:58:30Z",
+          "additions": 489,
+          "deletions": 214,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/6e4072bf466cf2b5ef580f74910ab8d359848032"
+        },
+        {
+          "oid": "5149ae6f435a7ce418b781b29f7e01304b9df479",
+          "messageHeadline": "Move CTA to collaborate panel, add Proof pills, and align contact car…",
+          "committedDate": "2026-12-23T07:48:12Z",
+          "additions": 862,
+          "deletions": 642,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/5149ae6f435a7ce418b781b29f7e01304b9df479"
+        },
+        {
+          "oid": "1d41c97484f0743c009f28fac6b395b700eff19a",
+          "messageHeadline": "Sync collaborate panel colors, add outer panel, CTA animation, and ic…",
+          "committedDate": "2026-12-23T07:40:48Z",
+          "additions": 896,
+          "deletions": 517,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/1d41c97484f0743c009f28fac6b395b700eff19a"
+        },
+        {
+          "oid": "24c7dd7efe49059c847c48c0b7e9342f813f1753",
+          "messageHeadline": "Redesign Connect & Contact section and animated olive footer",
+          "committedDate": "2026-12-23T07:33:19Z",
+          "additions": 1304,
+          "deletions": 1997,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/24c7dd7efe49059c847c48c0b7e9342f813f1753"
+        },
+        {
+          "oid": "e15aeff9b343c2e008b439e0a8acfe605b986a50",
+          "messageHeadline": "Add animated collaborate section, fix Resume glyph, and enlarge card …",
+          "committedDate": "2026-12-23T07:21:38Z",
+          "additions": 1509,
+          "deletions": 116,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/e15aeff9b343c2e008b439e0a8acfe605b986a50"
+        },
+        {
+          "oid": "467a8fc953ff1610517422958ca51cf305203a08",
+          "messageHeadline": "Update Get in touch CTA link to #contact",
+          "committedDate": "2026-12-23T07:14:22Z",
+          "additions": 1,
+          "deletions": 1,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/467a8fc953ff1610517422958ca51cf305203a08"
+        },
+        {
+          "oid": "0eeda66b0568a5d8cd2cb65e6601fd09c8409edc",
+          "messageHeadline": "Sync quote pill and noise band with quoteMask on 4.8s cycle",
+          "committedDate": "2026-12-22T18:12:57Z",
+          "additions": 3,
+          "deletions": 5,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/0eeda66b0568a5d8cd2cb65e6601fd09c8409edc"
+        },
+        {
+          "oid": "5addef282f2e9ef31bcbca91d6a25e04fdc98e8b",
+          "messageHeadline": "Auto-sync live Komarev profile views count into animated Overview bad…",
+          "committedDate": "2026-12-22T18:10:50Z",
+          "additions": 42,
+          "deletions": 12,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/5addef282f2e9ef31bcbca91d6a25e04fdc98e8b"
+        },
+        {
+          "oid": "bb1cd1f2a027d312dc43a9f5aa2ef9609ad46460",
+          "messageHeadline": "Synchronize all header banner animations to a faster 4.8s cycle",
+          "committedDate": "2026-12-22T18:09:28Z",
+          "additions": 79,
+          "deletions": 79,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/bb1cd1f2a027d312dc43a9f5aa2ef9609ad46460"
+        },
+        {
+          "oid": "b57d58b6854b2cf95c343f643831adbbbacb3738",
+          "messageHeadline": "Merge Overview profile views row into single full-width SVG to fix br…",
+          "committedDate": "2026-12-22T18:07:13Z",
+          "additions": 337,
+          "deletions": 2,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/b57d58b6854b2cf95c343f643831adbbbacb3738"
+        },
+        {
+          "oid": "1704cc32c1205d732f59c15665ea3f0ff135c58d",
+          "messageHeadline": "Add synchronized color-cycling live animated Profile Views badge",
+          "committedDate": "2026-12-22T18:02:15Z",
+          "additions": 189,
+          "deletions": 1,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/1704cc32c1205d732f59c15665ea3f0ff135c58d"
+        },
+        {
+          "oid": "0d46401879a357a6ea4e1cd30ae3dd6b4204c6d9",
+          "messageHeadline": "Unify letterSpacing 0.02 on GITHUB TELEMETRY and ACHIEVEMENTS & RECOG…",
+          "committedDate": "2026-12-22T17:58:52Z",
+          "additions": 30,
+          "deletions": 30,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/0d46401879a357a6ea4e1cd30ae3dd6b4204c6d9"
+        },
+        {
+          "oid": "846492ae4e4eb579b5b27b75d95e86f9632b72ab",
+          "messageHeadline": "Restore normal Times New Roman typing+shimmer animation for telemetry…",
+          "committedDate": "2026-12-22T17:58:00Z",
+          "additions": 245,
+          "deletions": 374,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/846492ae4e4eb579b5b27b75d95e86f9632b72ab"
+        },
+        {
+          "oid": "c395248307890ea55645412e86a2e2dd76a15280",
+          "messageHeadline": "Replace static constellation with live drifting nodes that transientl…",
+          "committedDate": "2026-12-22T17:53:24Z",
+          "additions": 94,
+          "deletions": 24,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/c395248307890ea55645412e86a2e2dd76a15280"
+        },
+        {
+          "oid": "4e3cc10025863dbd4c981a55989996910aa80707",
+          "messageHeadline": "Replace END OF TRANSMISSION with cursive bold shimmer Akash S in footer",
+          "committedDate": "2026-12-22T17:51:53Z",
+          "additions": 15,
+          "deletions": 15,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/4e3cc10025863dbd4c981a55989996910aa80707"
+        },
+        {
+          "oid": "beaaa55b858f1a155207f96adaea95c668cffa88",
+          "messageHeadline": "Add minimal color-synced constellation meshes around AKASH in header",
+          "committedDate": "2026-12-22T17:48:19Z",
+          "additions": 30,
+          "deletions": 1,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/beaaa55b858f1a155207f96adaea95c668cffa88"
+        },
+        {
+          "oid": "e7fea1b9ffd13de6ca9ced620688dcae94493f89",
+          "messageHeadline": "feat(telemetry): render subcategory headers with 5x7 dot-matrix noise…",
+          "committedDate": "2026-12-22T17:44:56Z",
+          "additions": 430,
+          "deletions": 334,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/e7fea1b9ffd13de6ca9ced620688dcae94493f89"
+        },
+        {
+          "oid": "ef7214cad8cc7dacb3ec26fab697c07806a545bb",
+          "messageHeadline": "style(ui): unify all main section headings to 24px matching FEATURED …",
+          "committedDate": "2026-12-22T17:41:49Z",
+          "additions": 80,
+          "deletions": 80,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/ef7214cad8cc7dacb3ec26fab697c07806a545bb"
+        },
+        {
+          "oid": "0827b8b6a7caf5d8ec9e59eab2fd3225dcf6cf96",
+          "messageHeadline": "fix(philosophy): size bottom cluster sub-panels to fit all 4 topic ro…",
+          "committedDate": "2026-12-22T17:40:29Z",
+          "additions": 16,
+          "deletions": 15,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/0827b8b6a7caf5d8ec9e59eab2fd3225dcf6cf96"
+        },
+        {
+          "oid": "2dfea8075be8ed726fcca95a7dcffb796ee27a00",
+          "messageHeadline": "feat(philosophy): wrap collaboration clusters in opaque sub-panels wi…",
+          "committedDate": "2026-12-22T17:39:57Z",
+          "additions": 28,
+          "deletions": 17,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/2dfea8075be8ed726fcca95a7dcffb796ee27a00"
+        },
+        {
+          "oid": "d774462e257f2ad1c688145e231597a666ebc839",
+          "messageHeadline": "feat(philosophy): add MY CORE DOMAIN pulsing square-matrix backdrop t…",
+          "committedDate": "2026-12-22T17:36:14Z",
+          "additions": 58,
+          "deletions": 5,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/d774462e257f2ad1c688145e231597a666ebc839"
+        },
+        {
+          "oid": "0fe53f76974a6b8b8ff7b1dbbccff4eee8410694",
+          "messageHeadline": "style(ui): render Philosophy, Open to Collaborate On, and Connect & C…",
+          "committedDate": "2026-12-22T17:33:41Z",
+          "additions": 35,
+          "deletions": 25,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/0fe53f76974a6b8b8ff7b1dbbccff4eee8410694"
+        },
+        {
+          "oid": "c239a17405b98a10ee2d95772d813eef4c7a9cfc",
+          "messageHeadline": "fix(fonts): bundle Times New Roman Bold and Bold Italic in scripts/fo…",
+          "committedDate": "2026-12-22T17:31:03Z",
+          "additions": 13,
+          "deletions": 10,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/c239a17405b98a10ee2d95772d813eef4c7a9cfc"
+        },
+        {
+          "oid": "2e08c7b780e54d783c523329f63f544ff5ea00eb",
+          "messageHeadline": "feat(overview): upgrade Profile Views wings with equalizer bars, sona…",
+          "committedDate": "2026-12-22T17:29:28Z",
+          "additions": 188,
+          "deletions": 50,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/2e08c7b780e54d783c523329f63f544ff5ea00eb"
+        },
+        {
+          "oid": "387144d58b057202820df76056174c5034ddc23d",
+          "messageHeadline": "style(ui): tighten letter-spacing on Education, Experience Timeline, …",
+          "committedDate": "2026-12-22T17:28:16Z",
+          "additions": 32,
+          "deletions": 32,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/387144d58b057202820df76056174c5034ddc23d"
+        },
+        {
+          "oid": "208d6da7cafe3a710ec7874b23f26b5688716a02",
+          "messageHeadline": "feat(telemetry): add matrix fade animation to all telemetry widget pa…",
+          "committedDate": "2026-12-22T17:27:00Z",
+          "additions": 131,
+          "deletions": 12,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/208d6da7cafe3a710ec7874b23f26b5688716a02"
+        },
+        {
+          "oid": "a816b1a5653c422ebf45f3f823013466eec8f394",
+          "messageHeadline": "style(telemetry): fix left-edge clip in group headers and render GITH…",
+          "committedDate": "2026-12-22T17:24:56Z",
+          "additions": 110,
+          "deletions": 68,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/a816b1a5653c422ebf45f3f823013466eec8f394"
+        },
+        {
+          "oid": "807f42252b91f682ad552f124a84f86a39869a91",
+          "messageHeadline": "feat(contact): make footer a standalone panel with bold cursive text,…",
+          "committedDate": "2026-12-22T17:23:07Z",
+          "additions": 190,
+          "deletions": 116,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/807f42252b91f682ad552f124a84f86a39869a91"
+        },
+        {
+          "oid": "54a4119ca6688d61958ccf15c6facd007def8f0f",
+          "messageHeadline": "feat(overview): move Profile Views counter inside Overview bottom cen…",
+          "committedDate": "2026-12-22T17:20:46Z",
+          "additions": 225,
+          "deletions": 5,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/54a4119ca6688d61958ccf15c6facd007def8f0f"
+        },
+        {
+          "oid": "2b35db8804d295db38e7c6b32f154aee61c9ce31",
+          "messageHeadline": "style(readme): add neural-node category divider lines before Philosop…",
+          "committedDate": "2026-12-22T17:19:04Z",
+          "additions": 3,
+          "deletions": 3,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/2b35db8804d295db38e7c6b32f154aee61c9ce31"
+        },
+        {
+          "oid": "7a156d82cf879a64b2ba43c08deea143a8930b02",
+          "messageHeadline": "style(telemetry): add shimmer gradient and sweeping underline to subc…",
+          "committedDate": "2026-12-22T17:18:17Z",
+          "additions": 371,
+          "deletions": 111,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/7a156d82cf879a64b2ba43c08deea143a8930b02"
+        },
+        {
+          "oid": "345fb2401fc213d333a58e7fc5b1690c4d56abe3",
+          "messageHeadline": "feat(telemetry): add arcade arena frame, HUD pills, scanline, and leg…",
+          "committedDate": "2026-12-22T17:16:12Z",
+          "additions": 53,
+          "deletions": 6,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/345fb2401fc213d333a58e7fc5b1690c4d56abe3"
+        },
+        {
+          "oid": "caa25f72ac8c477fa056184ef9f3038c66877bba",
+          "messageHeadline": "refactor(readme): replace GITHUB TELEMETRY header with standalone LIV…",
+          "committedDate": "2026-12-22T17:14:45Z",
+          "additions": 13,
+          "deletions": 13,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/caa25f72ac8c477fa056184ef9f3038c66877bba"
+        },
+        {
+          "oid": "36161f29819640318a98585637ed4e329377fe5a",
+          "messageHeadline": "style(ui): render Education and Experience Timeline headings in Times…",
+          "committedDate": "2026-12-22T17:13:06Z",
+          "additions": 224,
+          "deletions": 202,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/36161f29819640318a98585637ed4e329377fe5a"
+        },
+        {
+          "oid": "28d6ecf4f2ec3e46d88730b6ef8d2e9784291d66",
+          "messageHeadline": "fix(ui): remove duplicate inner accent-cycle class so all cards and p…",
+          "committedDate": "2026-12-22T16:41:13Z",
+          "additions": 91,
+          "deletions": 90,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/28d6ecf4f2ec3e46d88730b6ef8d2e9784291d66"
+        },
+        {
+          "oid": "d8548a70c69606b3915a50f783da322e1dcef856",
+          "messageHeadline": "style(ui): center category divider line vertically with 16px equal pa…",
+          "committedDate": "2026-12-22T16:38:08Z",
+          "additions": 18,
+          "deletions": 27,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/d8548a70c69606b3915a50f783da322e1dcef856"
+        },
+        {
+          "oid": "18f1b1594a030fc60680e9cf0708fcade56f8def",
+          "messageHeadline": "feat(ui): make category dividers end-to-end with animated neural nodes",
+          "committedDate": "2026-12-22T16:35:15Z",
+          "additions": 78,
+          "deletions": 31,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/18f1b1594a030fc60680e9cf0708fcade56f8def"
+        },
+        {
+          "oid": "f89787e5f263a466a24570f287ed179814c9b36b",
+          "messageHeadline": "fix(ui): use rect + userSpaceOnUse gradient so category dividers rend…",
+          "committedDate": "2026-12-22T16:32:22Z",
+          "additions": 15,
+          "deletions": 15,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/f89787e5f263a466a24570f287ed179814c9b36b"
+        },
+        {
+          "oid": "b66e13c66fdc77f8509c22d8d6e6c906fb38467b",
+          "messageHeadline": "style(ui): make category divider lines more prominent across README",
+          "committedDate": "2026-12-22T16:30:17Z",
+          "additions": 30,
+          "deletions": 27,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/b66e13c66fdc77f8509c22d8d6e6c906fb38467b"
+        },
+        {
+          "oid": "2526184201105b74893ac2a19680c90fb72e4bb8",
+          "messageHeadline": "style(telemetry): boost matrix animation visibility in subcategory he…",
+          "committedDate": "2026-12-22T16:29:37Z",
+          "additions": 33,
+          "deletions": 33,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/2526184201105b74893ac2a19680c90fb72e4bb8"
+        },
+        {
+          "oid": "3804c036b5d882be973738973d7fea4d0f18ad9b",
+          "messageHeadline": "style(readme): apply same tight divider spacing between all categories",
+          "committedDate": "2026-12-22T16:28:25Z",
+          "additions": 5,
+          "deletions": 29,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/3804c036b5d882be973738973d7fea4d0f18ad9b"
+        },
+        {
+          "oid": "3c410aab3331549780f6f6d685ff380a5cb223f5",
+          "messageHeadline": "style(readme): join Overview, divider, and Tech Arsenal with zero par…",
+          "committedDate": "2026-12-22T16:26:47Z",
+          "additions": 7,
+          "deletions": 9,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/3c410aab3331549780f6f6d685ff380a5cb223f5"
+        },
+        {
+          "oid": "eb8385286d90011f8019d72057cfbde440505a40",
+          "messageHeadline": "style(readme): eliminate extra paragraph gap between Overview and Tec…",
+          "committedDate": "2026-12-22T16:23:44Z",
+          "additions": 1,
+          "deletions": 3,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/eb8385286d90011f8019d72057cfbde440505a40"
+        },
+        {
+          "oid": "e3585828763424de11db79464a1dbc955e99f382",
+          "messageHeadline": "style(telemetry): render subcategory headers in Times New Roman Bold …",
+          "committedDate": "2026-12-22T16:22:26Z",
+          "additions": 127,
+          "deletions": 108,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/e3585828763424de11db79464a1dbc955e99f382"
+        },
+        {
+          "oid": "434d336ffd3bcfc3133e74f780d4eb5b1adc6d2d",
+          "messageHeadline": "style(readme): tighten and equalize vertical spacing across all sections",
+          "committedDate": "2026-12-22T16:19:08Z",
+          "additions": 3,
+          "deletions": 5,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/434d336ffd3bcfc3133e74f780d4eb5b1adc6d2d"
+        },
+        {
+          "oid": "b5c22095d9fc677757b9172f6531795f9167c7ea",
+          "messageHeadline": "style(readme): tighten divider height to 10px across all sections",
+          "committedDate": "2026-12-22T16:18:29Z",
+          "additions": 13,
+          "deletions": 13,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/b5c22095d9fc677757b9172f6531795f9167c7ea"
+        },
+        {
+          "oid": "ae84c1fec6b9b27d8824d30cab459ee6b97e2819",
+          "messageHeadline": "style(readme): reduce gap between Overview and Tech Arsenal",
+          "committedDate": "2026-12-22T16:17:37Z",
+          "additions": 2,
+          "deletions": 7,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/ae84c1fec6b9b27d8824d30cab459ee6b97e2819"
+        },
+        {
+          "oid": "e653bcb5e7fa8ad26b8cf4c452a161f9b75d0e45",
+          "messageHeadline": "style(research,philosophy): unify sweeping underline gradient animation",
+          "committedDate": "2026-12-22T16:08:53Z",
+          "additions": 122,
+          "deletions": 12,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/e653bcb5e7fa8ad26b8cf4c452a161f9b75d0e45"
+        },
+        {
+          "oid": "d11a2e9e3aacfe150b8347a2128c72193b9748c8",
+          "messageHeadline": "style(philosophy,contact): align Open to Collaborate heading size and…",
+          "committedDate": "2026-12-22T16:07:24Z",
+          "additions": 118,
+          "deletions": 122,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/d11a2e9e3aacfe150b8347a2128c72193b9748c8"
+        },
+        {
+          "oid": "c50994019852257a1b5df62bff121ed913f5f57f",
+          "messageHeadline": "docs(telemetry): rename subcategory headers to relevant descriptive l…",
+          "committedDate": "2026-12-22T16:06:19Z",
+          "additions": 187,
+          "deletions": 187,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/c50994019852257a1b5df62bff121ed913f5f57f"
+        },
+        {
+          "oid": "59cbc7273692113f7b16ff0acb2c2182a7c1e8d2",
+          "messageHeadline": "style(readme): add uniform divider lines and equal spacing between al…",
+          "committedDate": "2026-12-22T16:04:53Z",
+          "additions": 22,
+          "deletions": 21,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/59cbc7273692113f7b16ff0acb2c2182a7c1e8d2"
+        },
+        {
+          "oid": "fc9a6b7953f2fcb3c6de7af765f30bac65944c3a",
+          "messageHeadline": "style(research): add sweeping underline animation to header",
+          "committedDate": "2026-12-22T16:03:31Z",
+          "additions": 40,
+          "deletions": 7,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/fc9a6b7953f2fcb3c6de7af765f30bac65944c3a"
+        },
+        {
+          "oid": "003ab536afa1b9ea1fec5fd5da084b2eac92ecc9",
+          "messageHeadline": "docs(readme): bump ci-status SVG cache-buster to v=5",
+          "committedDate": "2026-12-22T16:02:31Z",
+          "additions": 1,
+          "deletions": 1,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/003ab536afa1b9ea1fec5fd5da084b2eac92ecc9"
+        },
+        {
+          "oid": "e94353d1512452a3e5305da6308508fcefdbc330",
+          "messageHeadline": "feat(contact): generate contact-header SVGs inside unified panel",
+          "committedDate": "2026-12-22T15:58:29Z",
+          "additions": 185,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/e94353d1512452a3e5305da6308508fcefdbc330"
+        },
+        {
+          "oid": "3fe17978bf6459ea783b25047e6339293ee3b027",
+          "messageHeadline": "feat(contact): merge CONNECT & CONTACT heading inside unified panel",
+          "committedDate": "2026-12-22T15:58:03Z",
+          "additions": 1,
+          "deletions": 3,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/3fe17978bf6459ea783b25047e6339293ee3b027"
+        },
+        {
+          "oid": "29edcf94594954658064b23558e68523552d7356",
+          "messageHeadline": "feat(philosophy): merge PHILOSOPHY heading inside unified panel",
+          "committedDate": "2026-12-22T15:57:09Z",
+          "additions": 181,
+          "deletions": 3,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/29edcf94594954658064b23558e68523552d7356"
+        },
+        {
+          "oid": "fba316182df3f44708c1084917beb5a3f73dcd30",
+          "messageHeadline": "feat(education): merge EDUCATION heading inside unified education panel",
+          "committedDate": "2026-12-22T15:56:22Z",
+          "additions": 311,
+          "deletions": 225,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/fba316182df3f44708c1084917beb5a3f73dcd30"
+        },
+        {
+          "oid": "c26756a612339da32e5bbaf71559958b25c028d0",
+          "messageHeadline": "style(achievements): remove overall background panel",
+          "committedDate": "2026-12-22T15:55:01Z",
+          "additions": 26,
+          "deletions": 342,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/c26756a612339da32e5bbaf71559958b25c028d0"
+        },
+        {
+          "oid": "caf293013bd98ff3d71e5b45e004db092a70584a",
+          "messageHeadline": "style(philosophy): center quotes horizontally and vertically in princ…",
+          "committedDate": "2026-12-22T15:53:50Z",
+          "additions": 17,
+          "deletions": 14,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/caf293013bd98ff3d71e5b45e004db092a70584a"
+        },
+        {
+          "oid": "705e1ca631849f1ddd43b56b663201e77559370d",
+          "messageHeadline": "chore(telemetry): remove year filters from Contributions Skyline",
+          "committedDate": "2026-12-22T15:52:48Z",
+          "additions": 6,
+          "deletions": 353,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/705e1ca631849f1ddd43b56b663201e77559370d"
+        },
+        {
+          "oid": "169f9e16889c4ece3ea8f4caf7a041646e7a9aeb",
+          "messageHeadline": "docs(readme): bump telemetry SVG cache-buster to v=4 for PROJECTS STATS",
+          "committedDate": "2026-12-22T15:51:40Z",
+          "additions": 9,
+          "deletions": 9,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/169f9e16889c4ece3ea8f4caf7a041646e7a9aeb"
+        },
+        {
+          "oid": "ce4d15e5fb9e1ddfc9194133a8de72ba8a7d69c9",
+          "messageHeadline": "style(philosophy): remove In practice lines and make quotes larger, b…",
+          "committedDate": "2026-12-22T15:51:04Z",
+          "additions": 29,
+          "deletions": 27,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/ce4d15e5fb9e1ddfc9194133a8de72ba8a7d69c9"
+        },
+        {
+          "oid": "fd7124adc6818362af430c7680dc300043531e65",
+          "messageHeadline": "docs(readme): split skyline year filters into individual 2026, 2025, …",
+          "committedDate": "2026-12-22T15:48:25Z",
+          "additions": 14,
+          "deletions": 2,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/fd7124adc6818362af430c7680dc300043531e65"
+        },
+        {
+          "oid": "b4890cb74269e30216f718661f07e4f906e232ba",
+          "messageHeadline": "feat: remove numbered eyebrow prefixes from all section headings",
+          "committedDate": "2026-12-22T15:46:13Z",
+          "additions": 274,
+          "deletions": 305,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/b4890cb74269e30216f718661f07e4f906e232ba"
+        },
+        {
+          "oid": "d10595ace384118a26a5401d3938731a78643cfe",
+          "messageHeadline": "feat(experience): merge heading inside unified experience-timeline panel",
+          "committedDate": "2026-12-22T15:45:30Z",
+          "additions": 86,
+          "deletions": 18,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/d10595ace384118a26a5401d3938731a78643cfe"
+        },
+        {
+          "oid": "740397addba1677b4c3de6db80c7f6c9426c8387",
+          "messageHeadline": "feat: add shimmer animation to all section headings and rename teleme…",
+          "committedDate": "2026-12-22T15:44:03Z",
+          "additions": 336,
+          "deletions": 64,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/740397addba1677b4c3de6db80c7f6c9426c8387"
+        },
+        {
+          "oid": "35f9988b450fff60f059c4a3a807ce6c107a874e",
+          "messageHeadline": "feat: upgrade all section headings and subheadings to full-caps highl…",
+          "committedDate": "2026-12-22T15:39:37Z",
+          "additions": 1004,
+          "deletions": 209,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/35f9988b450fff60f059c4a3a807ce6c107a874e"
+        },
+        {
+          "oid": "393d657d99c9c3b3f907296e757aacdae5d9c603",
+          "messageHeadline": "feat(telemetry): add year filter (12M, 2026, 2025, 2024) for Contribu…",
+          "committedDate": "2026-12-22T15:25:39Z",
+          "additions": 5238,
+          "deletions": 24,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/393d657d99c9c3b3f907296e757aacdae5d9c603"
+        },
+        {
+          "oid": "4b5481004ff03d4ad6bb9bca22eb0e01cdd7f7e5",
+          "messageHeadline": "feat: add crisp Education heading panel, increase Telemetry row spaci…",
+          "committedDate": "2026-12-22T15:21:59Z",
+          "additions": 404,
+          "deletions": 298,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/4b5481004ff03d4ad6bb9bca22eb0e01cdd7f7e5"
+        },
+        {
+          "oid": "9b40287f742835f9ed141a9808b5054d5ca322e5",
+          "messageHeadline": "feat: add row/widget spacing in telemetry panels and split Open to Co…",
+          "committedDate": "2026-12-22T15:15:41Z",
+          "additions": 301,
+          "deletions": 295,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/9b40287f742835f9ed141a9808b5054d5ca322e5"
+        },
+        {
+          "oid": "66a895dab8e89a68fec8d00db6e07ac96ba0549e",
+          "messageHeadline": "feat: add seamless full-width panel backdrops with unique animations …",
+          "committedDate": "2026-12-22T15:11:37Z",
+          "additions": 3502,
+          "deletions": 492,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/66a895dab8e89a68fec8d00db6e07ac96ba0549e"
+        },
+        {
+          "oid": "e500e260929f8cf01d75679bfb789facfab12726",
+          "messageHeadline": "chore(telemetry): remove 'How these numbers are computed' details block",
+          "committedDate": "2026-12-22T14:59:23Z",
+          "additions": 0,
+          "deletions": 13,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/e500e260929f8cf01d75679bfb789facfab12726"
+        },
+        {
+          "oid": "d82c05ef18bdee29d6cf39e9e53c79d9d1aa6f6e",
+          "messageHeadline": "Revert \"feat(about): add circular portrait with rotating ring strip t…",
+          "committedDate": "2026-12-22T14:52:33Z",
+          "additions": 36,
+          "deletions": 68,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/d82c05ef18bdee29d6cf39e9e53c79d9d1aa6f6e"
+        },
+        {
+          "oid": "2d65794072c707279af042d07807562d251926cc",
+          "messageHeadline": "feat(about): add circular portrait with rotating ring strip to About …",
+          "committedDate": "2026-12-22T14:50:29Z",
+          "additions": 68,
+          "deletions": 36,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/2d65794072c707279af042d07807562d251926cc"
+        },
+        {
+          "oid": "052e0aea26125d19d2e2accd937685a8d95b5e15",
+          "messageHeadline": "style(telemetry): enlarge subcategory headers with typing effect and …",
+          "committedDate": "2026-12-20T16:08:46Z",
+          "additions": 325,
+          "deletions": 219,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/052e0aea26125d19d2e2accd937685a8d95b5e15"
+        },
+        {
+          "oid": "810c1c11f04ae9d185ab2f65e4b7f3008503810d",
+          "messageHeadline": "feat(ui): add matrix-fade backgrounds and telemetry subcategory panels",
+          "committedDate": "2026-12-20T16:07:38Z",
+          "additions": 1152,
+          "deletions": 349,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/810c1c11f04ae9d185ab2f65e4b7f3008503810d"
+        },
+        {
+          "oid": "820c346495860eddc6e9970643ebf890a8767e71",
+          "messageHeadline": "style(telemetry): thicken typography outlines across all telemetry wi…",
+          "committedDate": "2026-12-20T16:03:01Z",
+          "additions": 139,
+          "deletions": 76,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/820c346495860eddc6e9970643ebf890a8767e71"
+        },
+        {
+          "oid": "e1479b25d8c5bf1c7d0e846ecfaf3d050087c02e",
+          "messageHeadline": "feat(telemetry): add 24s synchronized color cycling to all widgets",
+          "committedDate": "2026-12-20T15:57:26Z",
+          "additions": 1451,
+          "deletions": 189,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/e1479b25d8c5bf1c7d0e846ecfaf3d050087c02e"
+        },
+        {
+          "oid": "95bd73dc42bcdbd9d397761465ad159b18e2870e",
+          "messageHeadline": "fix(telemetry): remove diagonal slash band from skyline-3d and lift p…",
+          "committedDate": "2026-12-20T15:56:28Z",
+          "additions": 4,
+          "deletions": 12,
+          "url": "https://github.com/Akash-2615/Akash-2615/commit/95bd73dc42bcdbd9d397761465ad159b18e2870e"
+        }
+      ]
+    },
+    "Parkinson_Disease_prediction": {
+      "name": "Parkinson_Disease_prediction",
+      "url": "https://github.com/Akash-2615/Parkinson_Disease_prediction",
+      "pushedAt": "2026-12-18T19:15:40Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "4f3af5709f2eed4e6b4ad933fbb315afca845908",
+          "messageHeadline": "docs: enhance README with complete project and dataset analysis",
+          "committedDate": "2026-12-18T19:15:38Z",
+          "additions": 149,
+          "deletions": 92,
+          "url": "https://github.com/Akash-2615/Parkinson_Disease_prediction/commit/4f3af5709f2eed4e6b4ad933fbb315afca845908"
+        }
+      ]
+    },
+    "Automatic_Image_Colourization": {
+      "name": "Automatic_Image_Colourization",
+      "url": "https://github.com/Akash-2615/Automatic_Image_Colourization",
+      "pushedAt": "2026-12-18T19:09:06Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "9efba0a40c83b0c3163ff98d9398c30e0ab2c090",
+          "messageHeadline": "docs: rewrite README with detailed architecture and run instructions",
+          "committedDate": "2026-12-18T19:09:04Z",
+          "additions": 105,
+          "deletions": 136,
+          "url": "https://github.com/Akash-2615/Automatic_Image_Colourization/commit/9efba0a40c83b0c3163ff98d9398c30e0ab2c090"
+        }
+      ]
+    },
+    "computer-vision-implementations": {
+      "name": "computer-vision-implementations",
+      "url": "https://github.com/Akash-2615/computer-vision-implementations",
+      "pushedAt": "2026-12-01T20:47:43Z",
+      "since90": "2026-09-28",
+      "totalCount": 2,
+      "nodes": [
+        {
+          "oid": "41cb2e36e4805984570c6e567ef6c69d9622ef04",
+          "messageHeadline": "Format affine matrix multiplication notation in README",
+          "committedDate": "2026-12-01T20:47:40Z",
+          "additions": 2,
+          "deletions": 2,
+          "url": "https://github.com/Akash-2615/computer-vision-implementations/commit/41cb2e36e4805984570c6e567ef6c69d9622ef04"
+        },
+        {
+          "oid": "f4634cd7b27634f920bef1396e6d3952476c2ef5",
+          "messageHeadline": "Organize CV implementations, datasets, outputs, and end-to-end README",
+          "committedDate": "2026-12-01T20:42:59Z",
+          "additions": 90403,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/computer-vision-implementations/commit/f4634cd7b27634f920bef1396e6d3952476c2ef5"
+        }
+      ]
+    },
+    "UEBA-Anomaly-Detection": {
+      "name": "UEBA-Anomaly-Detection",
+      "url": "https://github.com/Akash-2615/UEBA-Anomaly-Detection",
+      "pushedAt": "2026-12-01T20:20:03Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "3a3dd59dd315f77e44605bfe5d4467e74263ddc2",
+          "messageHeadline": "Add UEBA anomaly detection dashboard, pipeline, and README",
+          "committedDate": "2026-12-01T20:19:52Z",
+          "additions": 5923,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/UEBA-Anomaly-Detection/commit/3a3dd59dd315f77e44605bfe5d4467e74263ddc2"
+        }
+      ]
+    },
+    "botnet-traffic-classifier": {
+      "name": "botnet-traffic-classifier",
+      "url": "https://github.com/Akash-2615/botnet-traffic-classifier",
+      "pushedAt": "2026-12-01T20:13:04Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "03eb29a43ce666fbf1b71e97558ee44557f2375f",
+          "messageHeadline": "Initial commit: KDDCup99 botnet classifier with Streamlit frontend",
+          "committedDate": "2026-12-01T20:12:55Z",
+          "additions": 783,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/botnet-traffic-classifier/commit/03eb29a43ce666fbf1b71e97558ee44557f2375f"
+        }
+      ]
+    },
+    "cti-sentinel": {
+      "name": "cti-sentinel",
+      "url": "https://github.com/Akash-2615/cti-sentinel",
+      "pushedAt": "2026-12-01T20:08:59Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "6ca018df88092c71981a1e2a6287befdbcd8b3f0",
+          "messageHeadline": "Add CTI Sentinel Streamlit frontend, backend scripts, and README",
+          "committedDate": "2026-12-01T20:08:17Z",
+          "additions": 48314,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/cti-sentinel/commit/6ca018df88092c71981a1e2a6287befdbcd8b3f0"
+        }
+      ]
+    },
+    "Threat-shield-ransomware-detector": {
+      "name": "Threat-shield-ransomware-detector",
+      "url": "https://github.com/Akash-2615/Threat-shield-ransomware-detector",
+      "pushedAt": "2026-12-01T19:59:12Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "54860f644977ee75b36d1a77b97563bd5b680234",
+          "messageHeadline": "Initial commit: Threat Shield ransomware detection dashboard",
+          "committedDate": "2026-12-01T19:59:02Z",
+          "additions": 1451,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/Threat-shield-ransomware-detector/commit/54860f644977ee75b36d1a77b97563bd5b680234"
+        }
+      ]
+    },
+    "pedestrian-detection-optical-flow-surveillance": {
+      "name": "pedestrian-detection-optical-flow-surveillance",
+      "url": "https://github.com/Akash-2615/pedestrian-detection-optical-flow-surveillance",
+      "pushedAt": "2026-12-01T19:46:40Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "94aeb1d0f06ba57a5f5a32b01054cf32be6f627b",
+          "messageHeadline": "Initial commit: add CV case study notebook and README",
+          "committedDate": "2026-12-01T19:46:19Z",
+          "additions": 1118,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/pedestrian-detection-optical-flow-surveillance/commit/94aeb1d0f06ba57a5f5a32b01054cf32be6f627b"
+        }
+      ]
+    },
+    "Stepwise-AI-Agent-Planner-": {
+      "name": "Stepwise-AI-Agent-Planner-",
+      "url": "https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-",
+      "pushedAt": "2026-12-01T19:25:29Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "18345b496abfd7c22236af671b643144536a44db",
+          "messageHeadline": "Add output screenshots and PDF; ignore .mov files",
+          "committedDate": "2026-12-01T19:25:23Z",
+          "additions": 3,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/Stepwise-AI-Agent-Planner-/commit/18345b496abfd7c22236af671b643144536a44db"
+        }
+      ]
+    },
+    "twitter-spam-account-detector": {
+      "name": "twitter-spam-account-detector",
+      "url": "https://github.com/Akash-2615/twitter-spam-account-detector",
+      "pushedAt": "2026-12-01T19:06:35Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "5a15faf882da3a1d40729f356e08c85127c92458",
+          "messageHeadline": "Update README.md",
+          "committedDate": "2026-12-01T19:06:31Z",
+          "additions": 38,
+          "deletions": 160,
+          "url": "https://github.com/Akash-2615/twitter-spam-account-detector/commit/5a15faf882da3a1d40729f356e08c85127c92458"
+        }
+      ]
+    },
+    "VYRON": {
+      "name": "VYRON",
+      "url": "https://github.com/Akash-2615/VYRON",
+      "pushedAt": "2026-12-22T15:59:52Z",
+      "since90": "2026-09-28",
+      "totalCount": 26,
+      "nodes": [
+        {
+          "oid": "06ab1041a78060a68fc767495bae3b84737f2b69",
+          "messageHeadline": "ci: add GitHub Actions verification workflow",
+          "committedDate": "2026-12-22T15:59:51Z",
+          "additions": 30,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/VYRON/commit/06ab1041a78060a68fc767495bae3b84737f2b69"
+        },
+        {
+          "oid": "e578af41594e290466a97e547b33b849256fb983",
+          "messageHeadline": "Sync KNOWLEDGE.md with current config and 2-step matching presets.",
+          "committedDate": "2026-11-12T12:33:05Z",
+          "additions": 177,
+          "deletions": 31,
+          "url": "https://github.com/Akash-2615/VYRON/commit/e578af41594e290466a97e547b33b849256fb983"
+        },
+        {
+          "oid": "4d8cc67d8706ccffe65f9a058d730f39c89c379f",
+          "messageHeadline": "Document the 2-step detect→embed identity path and tone down accuracy…",
+          "committedDate": "2026-11-08T10:22:46Z",
+          "additions": 23,
+          "deletions": 12,
+          "url": "https://github.com/Akash-2615/VYRON/commit/4d8cc67d8706ccffe65f9a058d730f39c89c379f"
+        },
+        {
+          "oid": "6576547670699e4d0f2efd668595efffa6c982b4",
+          "messageHeadline": "Document the tuned config.json as the recommended accuracy profile in…",
+          "committedDate": "2026-11-08T10:18:50Z",
+          "additions": 86,
+          "deletions": 58,
+          "url": "https://github.com/Akash-2615/VYRON/commit/6576547670699e4d0f2efd668595efffa6c982b4"
+        },
+        {
+          "oid": "165655603d8dd8b09bcd5960fe267bf6cf786109",
+          "messageHeadline": "Remove the demo recording script from docs.",
+          "committedDate": "2026-11-08T10:12:10Z",
+          "additions": 0,
+          "deletions": 184,
+          "url": "https://github.com/Akash-2615/VYRON/commit/165655603d8dd8b09bcd5960fe267bf6cf786109"
+        },
+        {
+          "oid": "0f62d846295947917c39db91515ba7c130c4395c",
+          "messageHeadline": "Add YouTube demo link and recording script to the README pack.",
+          "committedDate": "2026-11-08T10:11:38Z",
+          "additions": 185,
+          "deletions": 1,
+          "url": "https://github.com/Akash-2615/VYRON/commit/0f62d846295947917c39db91515ba7c130c4395c"
+        },
+        {
+          "oid": "d3d7d93058284792d4432e5ecbe3926f3e4b0842",
+          "messageHeadline": "Harden live stream stop, sync dashboard events, and add sample output…",
+          "committedDate": "2026-11-08T07:17:15Z",
+          "additions": 885,
+          "deletions": 225,
+          "url": "https://github.com/Akash-2615/VYRON/commit/d3d7d93058284792d4432e5ecbe3926f3e4b0842"
+        },
+        {
+          "oid": "ed320c7abf132c00c8a99217d3648405e33df8fe",
+          "messageHeadline": "Point README clone paths at the renamed VYRON repository.",
+          "committedDate": "2026-11-07T19:44:31Z",
+          "additions": 3,
+          "deletions": 3,
+          "url": "https://github.com/Akash-2615/VYRON/commit/ed320c7abf132c00c8a99217d3648405e33df8fe"
+        },
+        {
+          "oid": "0ce79695ab3d94404a5adc120ecf0f5d1ade489e",
+          "messageHeadline": "Trim the interview walkthrough section from PROMPTS.md.",
+          "committedDate": "2026-11-07T19:43:35Z",
+          "additions": 0,
+          "deletions": 6,
+          "url": "https://github.com/Akash-2615/VYRON/commit/0ce79695ab3d94404a5adc120ecf0f5d1ade489e"
+        },
+        {
+          "oid": "b662bac6e9c6cf2fc71bcda4446c88e6d5145565",
+          "messageHeadline": "Add PLANNING.md and reshape README for hackathon submission.",
+          "committedDate": "2026-11-07T19:43:07Z",
+          "additions": 512,
+          "deletions": 281,
+          "url": "https://github.com/Akash-2615/VYRON/commit/b662bac6e9c6cf2fc71bcda4446c88e6d5145565"
+        },
+        {
+          "oid": "7f7a9d83b718d530720ab1e5bfb3dd02f4262f47",
+          "messageHeadline": "Refresh README and docs for VYRON submission clarity.",
+          "committedDate": "2026-11-07T19:38:33Z",
+          "additions": 391,
+          "deletions": 336,
+          "url": "https://github.com/Akash-2615/VYRON/commit/7f7a9d83b718d530720ab1e5bfb3dd02f4262f47"
+        },
+        {
+          "oid": "57d7c50b049ca2d561b16e7484305a841943365f",
+          "messageHeadline": "Show the VYRON architecture diagram in the README.",
+          "committedDate": "2026-11-07T19:32:09Z",
+          "additions": 3,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/VYRON/commit/57d7c50b049ca2d561b16e7484305a841943365f"
+        },
+        {
+          "oid": "ac520bae09d94e33800b1bfb11af6c8b6315be2d",
+          "messageHeadline": "Fix preprocess visibility and hung-tracker Start/clear path.",
+          "committedDate": "2026-11-07T19:31:57Z",
+          "additions": 439,
+          "deletions": 103,
+          "url": "https://github.com/Akash-2615/VYRON/commit/ac520bae09d94e33800b1bfb11af6c8b6315be2d"
+        },
+        {
+          "oid": "8b7326abebf4c6286c1e4ddea50fae8956426f9a",
+          "messageHeadline": "Remove the shortcut badge from the ARIA topbar pill.",
+          "committedDate": "2026-11-07T18:50:30Z",
+          "additions": 0,
+          "deletions": 17,
+          "url": "https://github.com/Akash-2615/VYRON/commit/8b7326abebf4c6286c1e4ddea50fae8956426f9a"
+        },
+        {
+          "oid": "2e184723b288dc12a4473f126f3769399c060e4e",
+          "messageHeadline": "Add sample video and tidy gitignore for a clean interviewer checkout.",
+          "committedDate": "2026-11-07T18:49:14Z",
+          "additions": 8,
+          "deletions": 3,
+          "url": "https://github.com/Akash-2615/VYRON/commit/2e184723b288dc12a4473f126f3769399c060e4e"
+        },
+        {
+          "oid": "335094c1ce7ea93704a0d2bac7e6f628a262bfbd",
+          "messageHeadline": "Ship ARIA v2, optional video preprocess, and away→face claim fixes.",
+          "committedDate": "2026-11-07T18:46:14Z",
+          "additions": 6049,
+          "deletions": 905,
+          "url": "https://github.com/Akash-2615/VYRON/commit/335094c1ce7ea93704a0d2bac7e6f628a262bfbd"
+        },
+        {
+          "oid": "876c2173341a337128a2e3df50c7277459ce88ec",
+          "messageHeadline": "chore: keep empty data/ directory placeholders tracked",
+          "committedDate": "2026-11-07T12:39:21Z",
+          "additions": 0,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/VYRON/commit/876c2173341a337128a2e3df50c7277459ce88ec"
+        },
+        {
+          "oid": "f8803e516e154d718bbe16d9b136df6d5f27b033",
+          "messageHeadline": "refactor(structure): data/deploy layout, Makefile, and docs",
+          "committedDate": "2026-11-07T12:39:16Z",
+          "additions": 212,
+          "deletions": 110,
+          "url": "https://github.com/Akash-2615/VYRON/commit/f8803e516e154d718bbe16d9b136df6d5f27b033"
+        },
+        {
+          "oid": "fe2723262a91146f37ef2a401738f4794ee6a40f",
+          "messageHeadline": "refactor(structure): move Python tree under backend/ with root shim",
+          "committedDate": "2026-11-07T12:39:12Z",
+          "additions": 734,
+          "deletions": 452,
+          "url": "https://github.com/Akash-2615/VYRON/commit/fe2723262a91146f37ef2a401738f4794ee6a40f"
+        },
+        {
+          "oid": "d4aac3cbaf62a1c94b56615682452547c8b28bfe",
+          "messageHeadline": "refactor(step5): layer checker, architecture docs, session_svc package",
+          "committedDate": "2026-11-07T12:12:15Z",
+          "additions": 307,
+          "deletions": 31,
+          "url": "https://github.com/Akash-2615/VYRON/commit/d4aac3cbaf62a1c94b56615682452547c8b28bfe"
+        },
+        {
+          "oid": "d9876095583f16be76a812eb0f7640df1b7d6966",
+          "messageHeadline": "refactor(step4): move presence, pipeline, reporting, session, visualize",
+          "committedDate": "2026-11-07T12:10:18Z",
+          "additions": 1411,
+          "deletions": 1316,
+          "url": "https://github.com/Akash-2615/VYRON/commit/d9876095583f16be76a812eb0f7640df1b7d6966"
+        },
+        {
+          "oid": "c43088558031938a9cc8d8acfce94ace02a6642d",
+          "messageHeadline": "refactor(step3): move detection, recognition, tracking, video_io pack…",
+          "committedDate": "2026-11-07T12:09:06Z",
+          "additions": 1229,
+          "deletions": 1118,
+          "url": "https://github.com/Akash-2615/VYRON/commit/c43088558031938a9cc8d8acfce94ace02a6642d"
+        },
+        {
+          "oid": "8f33c6e63b2c119bf336635bdedbf947939e7b1a",
+          "messageHeadline": "refactor(step2): move database and bootstrap into src/storage",
+          "committedDate": "2026-11-07T12:08:29Z",
+          "additions": 905,
+          "deletions": 846,
+          "url": "https://github.com/Akash-2615/VYRON/commit/8f33c6e63b2c119bf336635bdedbf947939e7b1a"
+        },
+        {
+          "oid": "d68025a79433aa2bb12324da9069445e4c08b596",
+          "messageHeadline": "refactor(step1): move config, clock, event_logger into core/event_log…",
+          "committedDate": "2026-11-07T12:07:50Z",
+          "additions": 520,
+          "deletions": 451,
+          "url": "https://github.com/Akash-2615/VYRON/commit/d68025a79433aa2bb12324da9069445e4c08b596"
+        },
+        {
+          "oid": "5ce45337a8754a958b32765f738f4aafecfb362a",
+          "messageHeadline": "chore: baseline working tree before modular refactor",
+          "committedDate": "2026-11-07T12:03:48Z",
+          "additions": 14240,
+          "deletions": 893,
+          "url": "https://github.com/Akash-2615/VYRON/commit/5ce45337a8754a958b32765f738f4aafecfb362a"
+        },
+        {
+          "oid": "8a22cd5ebc7c6fd4c67250b9584d167703b5f41d",
+          "messageHeadline": "Add live monitor, clothing attributes, and away-walker tracking.",
+          "committedDate": "2026-11-06T09:13:26Z",
+          "additions": 6216,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/VYRON/commit/8a22cd5ebc7c6fd4c67250b9584d167703b5f41d"
+        }
+      ]
+    },
+    "Resume": {
+      "name": "Resume",
+      "url": "https://github.com/Akash-2615/Resume",
+      "pushedAt": "2026-10-25T20:20:37Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "9b1912c83933403c7b4d59bb1d18b1294cf25175",
+          "messageHeadline": "Add files via upload",
+          "committedDate": "2026-10-25T20:20:36Z",
+          "additions": 0,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/Resume/commit/9b1912c83933403c7b4d59bb1d18b1294cf25175"
+        }
+      ]
+    },
+    "cineguard-ai": {
+      "name": "cineguard-ai",
+      "url": "https://github.com/Akash-2615/cineguard-ai",
+      "pushedAt": "2026-10-21T19:26:16Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "26fd211314da88e99c871fc4898ae6668478cfa2",
+          "messageHeadline": "Add the CineGuard cinema phone-detection proof of concept.",
+          "committedDate": "2026-10-21T19:25:58Z",
+          "additions": 9705,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/cineguard-ai/commit/26fd211314da88e99c871fc4898ae6668478cfa2"
+        }
+      ]
+    },
+    "SECURE-RAG-AGENT": {
+      "name": "SECURE-RAG-AGENT",
+      "url": "https://github.com/Akash-2615/SECURE-RAG-AGENT",
+      "pushedAt": "2026-10-15T20:09:13Z",
+      "since90": "2026-09-28",
+      "totalCount": 0,
+      "nodes": []
+    },
+    "6G-SAGIN-AI-Synergistic-optimisation-": {
+      "name": "6G-SAGIN-AI-Synergistic-optimisation-",
+      "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-",
+      "pushedAt": "2026-12-22T16:00:01Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "80944468d952225ce4919978f21b29f4f59ee9ac",
+          "messageHeadline": "ci: add GitHub Actions verification workflow",
+          "committedDate": "2026-12-22T16:00:00Z",
+          "additions": 32,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/6G-SAGIN-AI-Synergistic-optimisation-/commit/80944468d952225ce4919978f21b29f4f59ee9ac"
+        }
+      ]
+    },
+    "O-RAN_ARCHITECTURE": {
+      "name": "O-RAN_ARCHITECTURE",
+      "url": "https://github.com/Akash-2615/O-RAN_ARCHITECTURE",
+      "pushedAt": "2026-12-22T15:59:55Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "2788e1f878048734447829a369be4e757ce3d75d",
+          "messageHeadline": "ci: add GitHub Actions verification workflow",
+          "committedDate": "2026-12-22T15:59:55Z",
+          "additions": 30,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/O-RAN_ARCHITECTURE/commit/2788e1f878048734447829a369be4e757ce3d75d"
+        }
+      ]
+    },
+    "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM": {
+      "name": "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+      "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM",
+      "pushedAt": "2026-12-22T15:59:59Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "1f50b448d65ceb93c6b871fc66d26e72f5b6caff",
+          "messageHeadline": "ci: add GitHub Actions verification workflow",
+          "committedDate": "2026-12-22T15:59:58Z",
+          "additions": 32,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM/commit/1f50b448d65ceb93c6b871fc66d26e72f5b6caff"
+        }
+      ]
+    },
+    "Architect-AI": {
+      "name": "Architect-AI",
+      "url": "https://github.com/Akash-2615/Architect-AI",
+      "pushedAt": "2026-12-22T15:59:57Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "5c23ce2f722326b85579a7a2783f0613df00c785",
+          "messageHeadline": "ci: add GitHub Actions verification workflow",
+          "committedDate": "2026-12-22T15:59:56Z",
+          "additions": 32,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/Architect-AI/commit/5c23ce2f722326b85579a7a2783f0613df00c785"
+        }
+      ]
+    },
+    "Forensic_Financial_Suite": {
+      "name": "Forensic_Financial_Suite",
+      "url": "https://github.com/Akash-2615/Forensic_Financial_Suite",
+      "pushedAt": "2026-12-22T15:59:54Z",
+      "since90": "2026-09-28",
+      "totalCount": 1,
+      "nodes": [
+        {
+          "oid": "d9b8077b92de0e0cfe6aa58224b206cf0f7382e5",
+          "messageHeadline": "ci: add GitHub Actions verification workflow",
+          "committedDate": "2026-12-22T15:59:53Z",
+          "additions": 30,
+          "deletions": 0,
+          "url": "https://github.com/Akash-2615/Forensic_Financial_Suite/commit/d9b8077b92de0e0cfe6aa58224b206cf0f7382e5"
+        }
+      ]
+    }
+  },
+  "repoStars": {
+    "Akash-2615": {
+      "stars": 1,
+      "dates": []
+    },
+    "Automatic_Image_Colourization": {
+      "stars": 1,
+      "dates": []
+    },
+    "Stepwise-AI-Agent-Planner-": {
+      "stars": 1,
+      "dates": []
+    },
+    "VYRON": {
+      "stars": 1,
+      "dates": []
+    },
+    "Graph-of-Thoughts": {
+      "stars": 1,
+      "dates": []
+    },
+    "SatVision-Lab": {
+      "stars": 1,
+      "dates": []
+    },
+    "6G-SAGIN-AI-Synergistic-optimisation-": {
+      "stars": 1,
+      "dates": []
+    },
+    "O-RAN_ARCHITECTURE": {
+      "stars": 1,
+      "dates": []
+    },
+    "SENTINEX-DIESEL-ENGINE-LEAK-DETECTION-SYSTEM": {
+      "stars": 1,
+      "dates": []
+    },
+    "Liquid_Neural_Networks-Temperature_Forecasting": {
+      "stars": 1,
+      "dates": []
+    },
+    "Architect-AI": {
+      "stars": 1,
+      "dates": []
+    },
+    "Forensic_Financial_Suite": {
+      "stars": 1,
+      "dates": []
+    },
+    "Deep_Fake_Detector": {
+      "stars": 1,
+      "dates": []
+    }
+  }
+}
