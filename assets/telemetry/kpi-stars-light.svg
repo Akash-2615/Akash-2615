@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="124" viewBox="0 0 150 124" role="img">
+  <title>Stars earned: 13</title>
+  <desc>Stars earned metric (13)</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    .t { stroke-width: 2.2px; stroke-linejoin: round; paint-order: stroke; }
+    .t { stroke-width: 2.2px; stroke-linejoin: round; paint-order: stroke; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="t-kpi-stars-light-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="t-kpi-stars-light-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(31,35,40,0.14)"/>
+      <stop offset="100%" stop-color="rgba(31,35,40,0.05)"/>
+    </linearGradient>
+    <filter id="t-kpi-stars-light-hbf" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter>
+    
+    <path id="k4l0" d="M21-73L35-73L35 0L22 0L22-61L22-61L5-49L5-61"/><path id="k4l1" d="M32 1Q24 1 18-2Q12-4 9-9Q5-14 5-20L18-20Q19-17 20-15Q22-12 25-11Q28-10 32-10Q36-10 39-11Q42-13 43-15Q45-18 45-21Q45-24 43-27Q42-29 38-31Q35-32 30-32L24-32L24-42L30-42Q34-42 37-44Q40-45 42-47Q43-50 43-53Q43-56 42-58Q40-60 38-62Q35-63 32-63Q29-63 26-62Q23-61 21-58Q19-56 19-53L7-53Q7-59 10-64Q14-69 19-71Q25-74 32-74Q39-74 45-71Q50-68 53-64Q56-59 56-54Q56-47 52-43Q49-39 43-38L43-37Q48-37 51-34Q55-32 57-28Q59-25 59-20Q59-14 55-9Q52-4 46-2Q40 1 32 1"/><path id="k4l2" d="M32 1Q24 1 18-1Q12-4 9-9Q6-14 5-20L16-20Q17-16 19-14Q21-11 25-10Q28-9 32-9Q37-9 41-10Q44-11 46-14Q48-17 48-20Q48-23 47-25Q45-27 42-29Q39-30 35-31L26-34Q17-36 12-41Q7-45 7-53Q7-59 11-64Q14-69 20-71Q26-74 33-74Q40-74 46-71Q52-69 55-64Q58-59 58-54L48-54Q47-59 43-61Q39-64 33-64Q28-64 25-63Q22-61 20-59Q18-56 18-53Q18-50 20-48Q23-46 26-44Q29-43 31-42L38-41Q42-40 46-38Q49-37 52-34Q56-32 57-29Q59-25 59-20Q59-14 56-9Q53-4 47-2Q41 1 32 1"/><path id="k4l3" d="M20-55L31-55L31-46L20-46L20-15Q20-11 21-10Q22-8 26-8Q26-8 28-9Q29-9 30-9L32 0Q30 0 28 0Q26 1 25 1Q17 1 13-3Q9-7 9-14L9-46L1-46L1-55L9-55L9-68L20-68"/><path id="k4l4" d="M23 1Q17 1 13-1Q9-3 6-6Q4-10 4-15Q4-20 6-23Q8-26 11-28Q14-30 17-30Q21-31 25-32Q30-32 33-33Q36-33 37-34Q39-35 39-37L39-37Q39-40 38-42Q36-44 34-45Q32-47 28-47Q25-47 22-45Q20-44 18-43Q17-41 16-39L6-42Q7-47 11-50Q14-53 19-54Q23-55 28-55Q31-55 35-54Q39-54 42-52Q45-50 48-46Q50-42 50-36L50 0L39 0L39-7L39-7Q38-5 35-3Q33-1 30 0Q27 1 23 1M25-7Q29-7 32-9Q36-11 37-14Q39-17 39-20L39-27Q38-26 37-26Q35-25 33-25Q31-24 29-24Q27-24 26-24Q23-23 20-22Q18-22 16-20Q15-18 15-15Q15-13 16-11Q17-9 20-8Q22-7 25-7"/><path id="k4l5" d="M18 0L7 0L7-55L18-55L18-46L18-46Q20-50 23-53Q27-55 32-55Q33-55 34-55Q36-55 37-55L37-45Q36-45 34-45Q33-45 31-45Q27-45 24-44Q21-42 20-40Q18-37 18-33"/><path id="k4l6" d="M27 1Q21 1 16-1Q12-2 9-6Q6-9 5-14L15-16Q16-12 19-10Q22-8 27-8Q32-8 35-10Q38-12 38-15Q38-18 36-19Q34-21 31-22L21-24Q14-26 10-29Q6-33 6-39Q6-44 9-48Q12-51 17-53Q21-55 27-55Q33-55 38-54Q42-52 44-49Q47-46 48-42L39-40Q38-42 35-45Q32-47 28-47Q23-47 20-45Q17-43 17-40Q17-37 19-35Q21-34 26-33L34-31Q42-29 46-25Q49-22 49-16Q49-11 46-7Q44-3 39-1Q33 1 27 1"/><path id="k4l7" d="M31 1Q23 1 17-2Q11-6 8-12Q5-18 5-27Q5-35 8-42Q11-48 17-52Q22-55 30-55Q35-55 39-54Q43-52 47-49Q50-46 52-40Q54-35 54-28L54-24L15-24Q16-19 17-16Q19-12 23-10Q26-8 31-8Q34-8 36-9Q39-9 41-11Q42-13 43-15L53-13Q52-9 49-6Q46-2 41-1Q37 1 31 1M16-32L44-32Q43-35 42-38Q41-42 37-44Q34-46 30-46Q25-46 22-44Q19-42 17-38Q16-35 16-32"/><path id="k4l8" d="M18-32L18 0L7 0L7-55L17-55L18-44Q20-49 23-52Q28-55 34-55Q40-55 44-53Q48-51 51-46Q53-41 53-35L53 0L42 0L42-33Q42-39 39-43Q36-46 31-46Q27-46 24-44Q21-43 20-40Q18-37 18-32"/><path id="k4l9" d="M28 1Q21 1 16-2Q11-6 8-12Q5-18 5-27Q5-36 8-42Q11-49 16-52Q21-55 28-55Q33-55 36-54Q39-52 41-50Q42-47 43-46L44-46L44-73L55-73L55 0L44 0L44-9L43-9Q42-7 41-5Q39-2 36-1Q32 1 28 1M30-8Q34-8 38-10Q41-13 42-17Q44-22 44-27Q44-33 42-37Q41-41 38-44Q35-46 30-46Q25-46 22-44Q19-41 17-37Q16-33 16-27Q16-22 17-17Q19-13 22-11Q25-8 30-8"/><path id="k4la" d="M19 0L8 0L8-73L32-73Q39-73 45-70Q50-68 53-63Q56-58 56-51Q56-44 53-39Q50-34 45-32Q39-29 32-29L19-29L19 0M19-63L19-39L32-39Q38-39 41-42Q45-45 45-51Q45-57 41-60Q38-63 32-63"/><path id="k4lb" d="M30 1Q20 1 14-5Q8-10 8-20L8-55L19-55L19-20Q19-15 22-12Q25-8 30-8Q35-8 38-12Q41-15 41-20L41-55L52-55L52-20Q52-10 46-5Q40 1 30 1"/><path id="k4lc" d="M34 1Q27 1 23-3Q20-6 19-10L19-10L19 0L8 0L8-73L19-73L19-57L19-44L19-44Q20-49 23-52Q27-56 34-56Q42-56 47-50Q52-45 52-35L52-20Q52-10 47-5Q42 1 34 1M30-8Q36-8 39-11Q42-14 42-20L42-35Q42-40 39-44Q36-47 30-47Q25-47 22-43Q19-40 19-35L19-20Q19-15 22-12Q25-8 30-8"/><path id="k4ld" d="M55 0L38 0Q33 0 29-2Q25-4 23-8Q21-12 21-17L21-63L3-63L3-73L32-73L32-17Q32-13 34-12Q35-10 38-10L55-10"/><path id="k4le" d="M56 0L8 0L8-10L27-10L27-45L11-45L11-55L38-55L38-10L56-10L56 0M32-64Q28-64 26-66Q24-68 24-71Q24-74 26-76Q28-78 32-78Q35-78 37-76Q39-74 39-71Q39-68 37-66Q35-64 32-64"/><path id="k4lf" d="M30 1Q24 1 18-2Q13-4 11-9Q8-14 8-20L8-35Q8-41 11-46Q13-51 18-53Q24-56 30-56Q40-56 46-51Q52-46 53-37L42-37Q42-41 39-44Q36-46 30-46Q25-46 22-43Q19-40 19-35L19-20Q19-15 22-12Q25-8 30-8Q36-8 39-11Q42-14 42-18L53-18Q52-9 46-4Q40 1 30 1"/>
+  </defs>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="150" height="124" fill="#f0f4f8"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="#0969da"><g opacity="0.03"><text x="25" y="14">0</text><text x="25" y="45">C</text><text x="25" y="76">0</text><text x="25" y="107">C</text><animate attributeName="opacity" values="0.02;0.2;0.02" dur="4.2s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="75" y="14">F</text><text x="75" y="45">E</text><text x="75" y="76">F</text><text x="75" y="107">E</text><animate attributeName="opacity" values="0.02;0.2;0.02" dur="5.6s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="125" y="14">9</text><text x="125" y="45">1</text><text x="125" y="76">9</text><text x="125" y="107">1</text><animate attributeName="opacity" values="0.02;0.2;0.02" dur="7.0s" begin="1.80s" repeatCount="indefinite"/></g></g>
+    
+    
+    <svg x="6" y="14" width="138" height="96" viewBox="0 0 135 96">
+      <rect x="0.5" y="0.5" width="134" height="95" rx="14" fill="url(#t-kpi-stars-light-surf)" stroke="url(#t-kpi-stars-light-bdr)" stroke-width="1"/>
+      <rect x="0.5" y="0.5" width="134" height="95" rx="14" fill="none" stroke="#0969da" stroke-width="4" filter="url(#t-kpi-stars-light-hbf)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect><rect x="0.5" y="0.5" width="134" height="95" rx="14" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect>
+      <line x1="14" y1="1.5" x2="121" y2="1.5" stroke="rgba(255,255,255,0.90)" stroke-width="1"/>
+      <g class="t" fill="#1f2328" stroke="#1f2328" transform="scale(0.24)"><use href="#k4l0" x="58" y="167"/><use href="#k4l1" x="101" y="167"/></g><g class="t" fill="#59636e" stroke="#59636e" transform="scale(0.115)"><use href="#k4l2" x="122" y="522"/><use href="#k4l3" x="186" y="522"/><use href="#k4l4" x="221" y="522"/><use href="#k4l5" x="278" y="522"/><use href="#k4l6" x="316" y="522"/><use href="#k4l7" x="397" y="522"/><use href="#k4l4" x="457" y="522"/><use href="#k4l5" x="513" y="522"/><use href="#k4l8" x="553" y="522"/><use href="#k4l7" x="613" y="522"/><use href="#k4l9" x="672" y="522"/></g><g class="t" fill="#818b98" stroke="#818b98" transform="scale(0.1)"><use href="#k4la" x="140" y="780"/><use href="#k4lb" x="200" y="780"/><use href="#k4lc" x="260" y="780"/><use href="#k4ld" x="320" y="780"/><use href="#k4le" x="380" y="780"/><use href="#k4lf" x="440" y="780"/></g><line x1="14" y1="86" x2="121" y2="86" stroke="rgba(31,35,40,0.10)" stroke-width="1.5"/><line x1="14" y1="86" x2="121" y2="86" stroke="#0969da" stroke-width="1.5" stroke-dasharray="28 160" opacity="0.85"><animate attributeName="stroke-dashoffset" values="28;-120" dur="6s" begin="2.4s" repeatCount="indefinite"/></line>
+    </svg>
+  </g>
+</svg>

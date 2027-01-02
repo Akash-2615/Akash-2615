@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="124" viewBox="0 0 150 124" role="img">
+  <title>Followers: 1</title>
+  <desc>Followers metric (1)</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    .t { stroke-width: 2.2px; stroke-linejoin: round; paint-order: stroke; }
+    .t { stroke-width: 2.2px; stroke-linejoin: round; paint-order: stroke; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="t-kpi-followers-light-surf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="t-kpi-followers-light-bdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(31,35,40,0.14)"/>
+      <stop offset="100%" stop-color="rgba(31,35,40,0.05)"/>
+    </linearGradient>
+    <filter id="t-kpi-followers-light-hbf" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter>
+    
+    <path id="k5l0" d="M21-73L35-73L35 0L22 0L22-61L22-61L5-49L5-61"/><path id="k5l1" d="M19 0L8 0L8-73L53-73L53-63L19-63L19-40L50-40L50-30L19-30"/><path id="k5l2" d="M30 1Q23 1 17-2Q11-6 8-12Q5-19 5-27Q5-35 8-42Q11-48 17-52Q23-55 30-55Q38-55 44-52Q49-48 53-42Q56-35 56-27Q56-19 53-12Q49-6 44-2Q38 1 30 1M30-8Q35-8 38-11Q42-13 43-18Q45-22 45-27Q45-32 43-37Q42-41 38-44Q35-46 30-46Q25-46 22-44Q19-41 17-37Q16-32 16-27Q16-22 17-18Q19-13 22-11Q25-8 30-8"/><path id="k5l3" d="M7-73L18-73L18 0L7 0"/><path id="k5l4" d="M30 0L19 0L3-55L14-55L20-32Q21-27 23-21Q24-16 25-11Q26-16 27-20Q29-27 30-32L36-55L47-55L53-32Q54-27 56-21Q57-16 58-11Q59-16 60-20Q61-27 63-32L69-55L80-55L64 0L53 0L46-23Q45-27 44-31Q43-35 42-39Q42-41 41-42Q41-41 41-39Q40-35 39-31Q38-27 37-23"/><path id="k5l5" d="M31 1Q23 1 17-2Q11-6 8-12Q5-18 5-27Q5-35 8-42Q11-48 17-52Q22-55 30-55Q35-55 39-54Q43-52 47-49Q50-46 52-40Q54-35 54-28L54-24L15-24Q16-19 17-16Q19-12 23-10Q26-8 31-8Q34-8 36-9Q39-9 41-11Q42-13 43-15L53-13Q52-9 49-6Q46-2 41-1Q37 1 31 1M16-32L44-32Q43-35 42-38Q41-42 37-44Q34-46 30-46Q25-46 22-44Q19-42 17-38Q16-35 16-32"/><path id="k5l6" d="M18 0L7 0L7-55L18-55L18-46L18-46Q20-50 23-53Q27-55 32-55Q33-55 34-55Q36-55 37-55L37-45Q36-45 34-45Q33-45 31-45Q27-45 24-44Q21-42 20-40Q18-37 18-33"/><path id="k5l7" d="M27 1Q21 1 16-1Q12-2 9-6Q6-9 5-14L15-16Q16-12 19-10Q22-8 27-8Q32-8 35-10Q38-12 38-15Q38-18 36-19Q34-21 31-22L21-24Q14-26 10-29Q6-33 6-39Q6-44 9-48Q12-51 17-53Q21-55 27-55Q33-55 38-54Q42-52 44-49Q47-46 48-42L39-40Q38-42 35-45Q32-47 28-47Q23-47 20-45Q17-43 17-40Q17-37 19-35Q21-34 26-33L34-31Q42-29 46-25Q49-22 49-16Q49-11 46-7Q44-3 39-1Q33 1 27 1"/><path id="k5l8" d="M19 0L8 0L8-73L32-73Q39-73 45-70Q50-68 53-63Q56-58 56-51Q56-44 53-39Q50-34 45-32Q39-29 32-29L19-29L19 0M19-63L19-39L32-39Q38-39 41-42Q45-45 45-51Q45-57 41-60Q38-63 32-63"/><path id="k5l9" d="M30 1Q20 1 14-5Q8-10 8-20L8-55L19-55L19-20Q19-15 22-12Q25-8 30-8Q35-8 38-12Q41-15 41-20L41-55L52-55L52-20Q52-10 46-5Q40 1 30 1"/><path id="k5la" d="M34 1Q27 1 23-3Q20-6 19-10L19-10L19 0L8 0L8-73L19-73L19-57L19-44L19-44Q20-49 23-52Q27-56 34-56Q42-56 47-50Q52-45 52-35L52-20Q52-10 47-5Q42 1 34 1M30-8Q36-8 39-11Q42-14 42-20L42-35Q42-40 39-44Q36-47 30-47Q25-47 22-43Q19-40 19-35L19-20Q19-15 22-12Q25-8 30-8"/><path id="k5lb" d="M55 0L38 0Q33 0 29-2Q25-4 23-8Q21-12 21-17L21-63L3-63L3-73L32-73L32-17Q32-13 34-12Q35-10 38-10L55-10"/><path id="k5lc" d="M56 0L8 0L8-10L27-10L27-45L11-45L11-55L38-55L38-10L56-10L56 0M32-64Q28-64 26-66Q24-68 24-71Q24-74 26-76Q28-78 32-78Q35-78 37-76Q39-74 39-71Q39-68 37-66Q35-64 32-64"/><path id="k5ld" d="M30 1Q24 1 18-2Q13-4 11-9Q8-14 8-20L8-35Q8-41 11-46Q13-51 18-53Q24-56 30-56Q40-56 46-51Q52-46 53-37L42-37Q42-41 39-44Q36-46 30-46Q25-46 22-43Q19-40 19-35L19-20Q19-15 22-12Q25-8 30-8Q36-8 39-11Q42-14 42-18L53-18Q52-9 46-4Q40 1 30 1"/>
+  </defs>
+  <g class="accent-cycle">
+    <rect x="0" y="0" width="150" height="124" fill="#f0f4f8"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" text-anchor="middle" fill="#0969da"><g opacity="0.03"><text x="25" y="14">0</text><text x="25" y="45">C</text><text x="25" y="76">0</text><text x="25" y="107">C</text><animate attributeName="opacity" values="0.02;0.2;0.02" dur="4.2s" begin="0.00s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="75" y="14">F</text><text x="75" y="45">E</text><text x="75" y="76">F</text><text x="75" y="107">E</text><animate attributeName="opacity" values="0.02;0.2;0.02" dur="5.6s" begin="0.90s" repeatCount="indefinite"/></g><g opacity="0.03"><text x="125" y="14">9</text><text x="125" y="45">1</text><text x="125" y="76">9</text><text x="125" y="107">1</text><animate attributeName="opacity" values="0.02;0.2;0.02" dur="7.0s" begin="1.80s" repeatCount="indefinite"/></g></g>
+    
+    <line x1="149.5" y1="0" x2="149.5" y2="124" stroke="rgba(9,105,218,0.22)" stroke-width="1"/><line x1="149" y1="0" x2="149" y2="124" fill="none" stroke="#0969da" stroke-width="4" filter="url(#t-kpi-followers-light-hbf)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></line><line x1="149" y1="0" x2="149" y2="124" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></line>
+    <svg x="6" y="14" width="130" height="96" viewBox="0 0 135 96">
+      <rect x="0.5" y="0.5" width="134" height="95" rx="14" fill="url(#t-kpi-followers-light-surf)" stroke="url(#t-kpi-followers-light-bdr)" stroke-width="1"/>
+      <rect x="0.5" y="0.5" width="134" height="95" rx="14" fill="none" stroke="#0969da" stroke-width="4" filter="url(#t-kpi-followers-light-hbf)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect><rect x="0.5" y="0.5" width="134" height="95" rx="14" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect>
+      <line x1="14" y1="1.5" x2="121" y2="1.5" stroke="rgba(255,255,255,0.90)" stroke-width="1"/>
+      <g class="t" fill="#1f2328" stroke="#1f2328" transform="scale(0.24)"><use href="#k5l0" x="58" y="167"/></g><g class="t" fill="#59636e" stroke="#59636e" transform="scale(0.115)"><use href="#k5l1" x="122" y="522"/><use href="#k5l2" x="177" y="522"/><use href="#k5l3" x="237" y="522"/><use href="#k5l3" x="263" y="522"/><use href="#k5l2" x="288" y="522"/><use href="#k5l4" x="347" y="522"/><use href="#k5l5" x="428" y="522"/><use href="#k5l6" x="487" y="522"/><use href="#k5l7" x="525" y="522"/></g><g class="t" fill="#818b98" stroke="#818b98" transform="scale(0.1)"><use href="#k5l8" x="140" y="780"/><use href="#k5l9" x="200" y="780"/><use href="#k5la" x="260" y="780"/><use href="#k5lb" x="320" y="780"/><use href="#k5lc" x="380" y="780"/><use href="#k5ld" x="440" y="780"/></g><line x1="14" y1="86" x2="121" y2="86" stroke="rgba(31,35,40,0.10)" stroke-width="1.5"/><line x1="14" y1="86" x2="121" y2="86" stroke="#0969da" stroke-width="1.5" stroke-dasharray="28 160" opacity="0.85"><animate attributeName="stroke-dashoffset" values="28;-120" dur="6s" begin="3.0s" repeatCount="indefinite"/></line>
+    </svg>
+  </g>
+</svg>

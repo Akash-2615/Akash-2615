@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="REPOSITORY INSIGHTS">
+  <title>REPOSITORY INSIGHTS</title>
+  <desc>Subcategory background panel top for REPOSITORY INSIGHTS</desc>
+  <style>
+    @keyframes cycle15 {
+      0%, 100% { filter: hue-rotate(0deg); }
+      6.67% { filter: hue-rotate(24deg); }
+      13.33% { filter: hue-rotate(48deg); }
+      20% { filter: hue-rotate(72deg); }
+      26.67% { filter: hue-rotate(96deg); }
+      33.33% { filter: hue-rotate(120deg); }
+      40% { filter: hue-rotate(144deg); }
+      46.67% { filter: hue-rotate(168deg); }
+      53.33% { filter: hue-rotate(192deg); }
+      60% { filter: hue-rotate(216deg); }
+      66.67% { filter: hue-rotate(240deg); }
+      73.33% { filter: hue-rotate(264deg); }
+      80% { filter: hue-rotate(288deg); }
+      86.67% { filter: hue-rotate(312deg); }
+      93.33% { filter: hue-rotate(336deg); }
+    }
+    .accent-cycle { animation: cycle15 24s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="grp-projects-light-shim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="200" y2="0">
+      <stop offset="0%" stop-color="#1f2328"/>
+      <stop offset="35%" stop-color="#1f2328"/>
+      <stop offset="50%" stop-color="#0969da"/>
+      <stop offset="65%" stop-color="#1f2328"/>
+      <stop offset="100%" stop-color="#1f2328"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="148 0;596 0" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="grp-projects-light-hbf" x="-4%" y="-6%" width="108%" height="112%"><feGaussianBlur stdDeviation="3.5"/></filter>
+    <filter id="grp-projects-light-pglow" x="-6%" y="-8%" width="112%" height="116%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <path id="g-projects-l0" d="M31-30L27-30L27-12Q27-6 27-5Q28-3 30-3Q31-2 36-2L36 0L2 0L2-2Q6-2 8-3Q10-4 10-5Q11-6 11-12L11-55Q11-60 10-61Q10-63 8-64Q6-64 2-64L2-66L33-66Q45-66 50-65Q56-63 59-58Q63-54 63-48Q63-41 58-36Q54-33 48-31L64-9Q67-5 68-3Q70-2 73-2L73 0L52 0L31-30M32-63L27-63L27-34L29-34Q36-34 40-35Q43-36 45-39Q47-43 47-48Q47-55 43-59Q40-63 32-63"/><path id="g-projects-l1" d="M34-62L27-62L27-35L29-35Q35-35 38-39Q41-43 41-51L43-51L43-16L41-16Q41-22 39-26Q37-29 34-31Q32-32 27-32L27-13Q27-8 28-6Q28-5 29-4Q31-4 34-4L38-4Q47-4 52-8Q58-12 60-21L62-21L59 0L2 0L2-2L4-2Q7-2 9-3Q10-4 11-5Q11-6 11-11L11-55Q11-59 11-60Q11-62 9-63Q7-64 4-64L2-64L2-66L57-66L57-47L56-47Q54-54 52-57Q49-60 44-62Q42-62 34-62"/><path id="g-projects-l2" d="M27-30L27-12Q27-6 28-5Q28-3 30-3Q32-2 36-2L36 0L3 0L3-2Q7-2 9-3Q10-4 11-5Q12-6 12-12L12-55Q12-60 11-61Q10-63 9-64Q7-64 3-64L3-66L31-66Q46-66 52-61Q58-56 58-48Q58-42 54-37Q50-33 43-31Q38-30 27-30M29-62L27-62L27-34Q29-34 29-34Q35-34 39-37Q42-41 42-48Q42-56 39-59Q35-62 29-62"/><path id="g-projects-l3" d="M39-67Q54-68 64-58Q74-48 74-33Q74-21 67-11Q57 2 39 2Q21 2 12-11Q4-20 4-33Q4-48 14-58Q24-68 39-67M39-64Q30-64 25-55Q22-47 22-33Q22-16 27-8Q32-2 39-2Q44-2 48-5Q52-8 54-15Q57-21 57-32Q57-46 54-52Q52-59 48-61Q44-64 39-64"/><path id="g-projects-l4" d="M46-68L47-68L48-46L46-46Q44-54 39-59Q33-64 27-64Q22-64 19-61Q16-59 16-55Q16-53 17-51Q18-49 21-47Q24-45 32-41Q44-35 48-30Q52-25 52-19Q52-10 45-4Q39 2 29 2Q26 2 23 1Q20 0 16-1Q13-2 12-2Q11-2 9-1Q8 0 7 2L5 2L5-23L7-23Q9-13 15-7Q21-2 28-2Q34-2 37-5Q40-8 40-12Q40-14 39-16Q38-19 35-20Q33-22 26-26Q17-30 13-33Q9-36 7-40Q5-44 5-49Q5-57 11-62Q17-68 26-68Q29-68 32-67Q34-66 38-65Q41-63 42-63Q43-63 44-64Q45-65 46-68"/><path id="g-projects-l5" d="M34-2L37-2L37 0L2 0L2-2L4-2Q7-2 9-3Q10-4 11-5Q11-6 11-11L11-55Q11-60 11-61Q10-62 9-63Q7-64 4-64L2-64L2-66L37-66L37-64L34-64Q32-64 30-63Q29-63 28-61Q27-60 27-55L27-11Q27-6 28-5Q28-4 30-3Q32-2 34-2"/><path id="g-projects-l6" d="M4-66L63-66L63-48L61-48Q60-54 58-57Q56-60 53-62Q51-62 46-62L41-62L41-11Q41-6 42-5Q42-4 44-3Q46-2 48-2L51-2L51 0L16 0L16-2L18-2Q21-2 23-3Q24-4 25-5Q25-6 25-11L25-62L21-62Q14-62 11-60Q7-56 5-48L4-48"/><path id="g-projects-l7" d="M51-66L71-66L71-64Q68-64 66-62Q64-60 58-51L44-27L44-11Q44-6 45-5Q45-4 47-3Q48-2 51-2L55-2L55 0L17 0L17-2L21-2Q24-2 26-3Q27-4 28-5Q28-6 28-11L28-25L13-53Q8-61 6-63Q4-64 1-64L1-66L33-66L33-64L31-64Q28-64 27-64Q26-63 26-62Q26-60 30-53L42-31L54-51Q58-58 58-61Q58-62 57-63Q55-64 51-64"/><path id="g-projects-l8" d="M1-66L25-66L58-25L58-54Q58-60 56-62Q54-65 48-64L48-66L70-66L70-64Q66-64 64-63Q63-62 62-60Q61-58 61-54L61 2L60 2L15-54L15-12Q15-6 17-4Q20-2 23-2L25-2L25 0L1 0L1-2Q7-2 9-4Q11-6 11-12L11-58L10-60Q8-63 6-63Q4-64 1-64"/><path id="g-projects-l9" d="M67-68L69-68L69-44L67-44Q64-54 57-59Q51-64 43-64Q36-64 31-60Q26-56 24-48Q22-41 22-33Q22-23 24-16Q26-9 31-6Q36-2 43-2Q45-2 48-3Q50-3 53-4L53-18Q53-22 53-23Q52-24 50-25Q49-26 46-26L45-26L45-28L77-28L77-26Q73-26 72-25Q70-24 69-22Q69-22 69-18L69-4Q63-1 56 0Q49 2 42 2Q32 2 26-1Q20-4 15-8Q10-12 7-17Q4-24 4-32Q4-47 15-57Q25-68 41-68Q46-68 50-67Q52-67 57-65Q62-63 63-63Q64-63 65-64Q66-65 67-68"/><path id="g-projects-la" d="M51-32L27-32L27-11Q27-6 28-5Q28-4 30-3Q32-2 35-2L37-2L37 0L2 0L2-2L4-2Q7-2 9-3Q10-4 11-5Q11-6 11-11L11-55Q11-60 11-61Q10-62 9-63Q7-64 4-64L2-64L2-66L37-66L37-64L35-64Q32-64 30-63Q29-63 28-61Q27-60 27-55L27-36L51-36L51-55Q51-60 50-61Q50-62 48-63Q46-64 44-64L41-64L41-66L76-66L76-64L74-64Q71-64 69-63Q68-63 67-61Q67-60 67-55L67-11Q67-6 67-5Q68-4 69-3Q71-2 74-2L76-2L76 0L41 0L41-2L44-2Q46-2 48-3Q49-4 50-5Q51-6 51-11"/>
+  </defs>
+  <g class="accent-cycle">
+    <path d="M 0.5 56 L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L 884 0.5 A 15.5 15.5 0 0 1 899.5 16 L 899.5 56 Z" fill="#f0f4f8"/>
+    <line x1="16" y1="1.5" x2="884" y2="1.5" stroke="rgba(255,255,255,0.90)" stroke-width="1"/>
+    <line x1="24" y1="29" x2="304" y2="29" stroke="rgba(31,35,40,0.10)" stroke-width="0.9"/>
+    <line x1="596" y1="29" x2="876" y2="29" stroke="rgba(31,35,40,0.10)" stroke-width="0.9"/>
+    <circle r="2" fill="#0969da" opacity="0.75">
+      <animate attributeName="cx" values="24;304" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="29;29" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.85;0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" fill="#0969da" opacity="0.75">
+      <animate attributeName="cx" values="876;596" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="29;29" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.85;0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="314" y="12" width="272" height="34" rx="17" fill="#ffffff" stroke="rgba(9,105,218,0.24)" stroke-width="1"/>
+    <rect x="314" y="12" width="272" height="34" rx="17" fill="none" stroke="#0969da" stroke-width="4" filter="url(#grp-projects-light-pglow)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect><rect x="314" y="12" width="272" height="34" rx="17" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></rect>
+    <circle cx="332" cy="29" r="2.6" fill="#0969da">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="568" cy="29" r="2.6" fill="#0969da">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
+    </circle>
+    <g class="t" fill="url(#grp-projects-light-shim)" stroke="url(#grp-projects-light-shim)" transform="scale(0.155)"><use href="#g-projects-l0" x="2246" y="219"/><use href="#g-projects-l1" x="2327" y="219"/><use href="#g-projects-l2" x="2401" y="219"/><use href="#g-projects-l3" x="2470" y="219"/><use href="#g-projects-l4" x="2556" y="219"/><use href="#g-projects-l5" x="2620" y="219"/><use href="#g-projects-l6" x="2667" y="219"/><use href="#g-projects-l3" x="2741" y="219"/><use href="#g-projects-l0" x="2827" y="219"/><use href="#g-projects-l7" x="2907" y="219"/><use href="#g-projects-l5" x="3021" y="219"/><use href="#g-projects-l8" x="3067" y="219"/><use href="#g-projects-l4" x="3148" y="219"/><use href="#g-projects-l5" x="3211" y="219"/><use href="#g-projects-l9" x="3258" y="219"/><use href="#g-projects-la" x="3344" y="219"/><use href="#g-projects-l6" x="3430" y="219"/><use href="#g-projects-l4" x="3504" y="219"/></g>
+    <path d="M 0.5 56 L 0.5 16 A 15.5 15.5 0 0 1 16 0.5 L 884 0.5 A 15.5 15.5 0 0 1 899.5 16 L 899.5 56" fill="none" stroke="rgba(9,105,218,0.22)" stroke-width="1"/>
+    <path d="M 1 56 L 1 16 A 15 15 0 0 1 16 1 L 884 1 A 15 15 0 0 1 899 16 L 899 56" fill="none" stroke="#0969da" stroke-width="4" filter="url(#grp-projects-light-hbf)" opacity="0.14"><animate attributeName="opacity" values="0.14;0.72;0.20;0.58;0.14;0.14" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></path><path d="M 1 56 L 1 16 A 15 15 0 0 1 16 1 L 884 1 A 15 15 0 0 1 899 16 L 899 56" fill="none" stroke="#0969da" stroke-width="2" opacity="0.28"><animate attributeName="opacity" values="0.28;0.94;0.36;0.84;0.28;0.28" keyTimes="0;0.10;0.20;0.30;0.45;1" dur="3.2s" repeatCount="indefinite"/></path>
+  </g>
+</svg>
